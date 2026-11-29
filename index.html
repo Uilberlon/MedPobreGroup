@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rumo à Residência</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plantão organizado — clínico, direto, encorajador, sem enfeite.
+   IDEA: a prancheta de estudo do interno: ficha de evolução diária + mapa das cinco grandes áreas.
+   PICTURE: o "painel do dia" — anel de progresso das 5 áreas e a fila de revisões/questões de hoje.
+   COLOUR and TYPE: azul-Bahia profundo dominante, papel branco, vermelho de acento; Sora + Source Sans 3.
+   LAYOUT: barra de navegação rolável, uma vista por vez, colunas que empilham abaixo de 600px. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f7fb,#0c1222);--card:light-dark(#ffffff,#151d33);--ink:light-dark(#121a2e,#e8ecf6);--mut:light-dark(#5a6378,#9aa4bd);
+--line:light-dark(#dfe3ee,#26304a);--blue:light-dark(#12306b,#7aa2ff);--deep:#12306b;--red:light-dark(#c8102e,#ff6b7d);--ok:light-dark(#11804a,#4fd08c);--warn:light-dark(#a35b00,#ffb44d);
+--cm:#2f6fe4;--cir:#c8102e;--go:#b0368f;--ped:#e08a00;--prev:#11804a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(30px,4.4vw,46px);font-weight:800}h2{font-size:24px;font-weight:700}h3{font-size:18px;font-weight:700}
+a{color:var(--blue)}
+header{background:var(--deep);color:#fff}
+.top{display:flex;align-items:center;gap:14px;padding:14px max(5vw,16px) 0;flex-wrap:wrap}
+.brand{font-family:Sora;font-weight:800;font-size:19px}.brand span{color:#ff8a9a}
+.sync{margin-left:auto;font-size:13px;opacity:.8}
+nav{display:flex;gap:4px;overflow-x:auto;padding:10px max(5vw,16px) 0;scrollbar-width:none}
+nav a{flex:none;color:#dfe6ff;text-decoration:none;padding:10px 14px;border-radius:10px 10px 0 0;font-weight:600;min-height:44px}
+nav a.on{background:var(--bg);color:var(--ink)}
+main{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,40px) max(5vw,16px) 80px}
+.grid{display:grid;gap:16px}.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.mut{color:var(--mut)}.small{font-size:14px}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;background:color-mix(in srgb,var(--c,var(--blue)) 14%,transparent);color:var(--c,var(--blue));white-space:nowrap}
+button,.btn{font:600 15px "Source Sans 3",sans-serif;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+button.pri{background:var(--deep);color:#fff;border-color:var(--deep)}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+select,input,textarea{font:16px "Source Sans 3",sans-serif;min-height:44px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+textarea{width:100%;min-height:90px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center}
+@media(max-width:800px){.hero{grid-template-columns:1fr}}
+.big{font-family:Sora;font-weight:800;font-size:clamp(36px,6vw,56px);line-height:1}
+.bar{height:10px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--c,var(--blue))}
+.arearow{display:grid;grid-template-columns:9em minmax(0,1fr) 4.5em;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+.arearow b{text-align:right;font-variant-numeric:tabular-nums}
+details.area{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:12px;margin:10px 0}
+details.area>summary{cursor:pointer;padding:14px 16px;font-family:Sora;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+details.area>summary::after{content:"+";margin-left:auto;font-size:22px}details.area[open]>summary::after{content:"–"}
+.sub{padding:0 16px 10px}.sub h4{margin:12px 0 4px;font-size:15px;color:var(--mut)}
+.topic{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:18px;min-height:280px;padding:clamp(20px,4vw,40px);display:grid;align-content:center;gap:14px;cursor:pointer;box-shadow:0 8px 24px #0001;text-align:center}
+.fcard .fr{font-family:Sora;font-weight:700;font-size:clamp(19px,2.6vw,24px);line-height:1.3;text-wrap:balance}
+.fcard .vs{font-size:18px;line-height:1.5;border-top:2px dashed var(--line);padding-top:14px;text-wrap:balance}
+.grades{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}.grades button{flex-direction:column;justify-content:center;height:auto;padding:10px 6px;line-height:1.2}.grades small{font-weight:400;color:var(--mut);font-size:13px}
+@media(prefers-reduced-motion:no-preference){.fcard.flip{animation:fl .35s}@keyframes fl{0%{transform:rotateY(70deg);opacity:.4}100%{transform:none;opacity:1}}}
+.ck{display:grid;place-items:center;width:44px;height:44px;cursor:pointer}.ck input{width:24px;height:24px;min-height:0;accent-color:var(--ok);cursor:pointer}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.tacts a.pdfbtn{background:var(--deep);color:#fff;border-color:var(--deep)}
+.tacts button.on{background:var(--ok);color:#fff;border-color:var(--ok)}
+.st{width:34px;height:34px;min-height:34px;padding:0;justify-content:center;border-radius:50%;font-size:14px}
+.st[data-s="1"]{background:var(--warn);color:#fff;border-color:transparent}.st[data-s="2"]{background:var(--ok);color:#fff;border-color:transparent}
+.tacts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.tacts a,.tacts button{min-height:36px;padding:4px 10px;font-size:14px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:14px 0}
+.caso{background:color-mix(in srgb,var(--blue) 7%,transparent);border-radius:10px;padding:12px 14px;margin:10px 0}
+.alt{display:flex;gap:10px;width:100%;text-align:left;justify-content:flex-start;margin:6px 0;padding:10px 12px;height:auto;line-height:1.4}
+.alt b{flex:none;width:1.4em}
+.alt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}.alt.bad{border-color:var(--red);background:color-mix(in srgb,var(--red) 12%,transparent)}
+.alt.pick{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 12%,transparent)}
+.com{border-top:1px dashed var(--line);margin-top:12px;padding-top:12px}
+.timer{font-family:Sora;font-weight:800;font-size:28px;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--mut)}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}@media(max-width:700px){.week{grid-template-columns:1fr 1fr}}
+.day{border-radius:10px;padding:10px;background:var(--card);border:1px solid var(--line);font-size:14px}.day b{display:block;font-family:Sora}
+.modal{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
+.modal.on{display:flex}.modal .card{max-width:760px;width:100%;max-height:85vh;overflow:auto}
+.modal.wide .card{max-width:920px;max-height:92vh;padding:clamp(18px,3vw,36px)}
+@media(max-width:600px){.modal.wide{padding:0}.modal.wide .card{max-height:100vh;height:100vh;border-radius:0}}
+.rd{font-size:17px;line-height:1.65}.rd h3{font-size:21px;margin:30px 0 8px;scroll-margin-top:12px}.rd p{margin:.5em 0}.rd ul{padding-left:1.2em}.rd li{margin:.3em 0}
+.rd table{margin:10px 0;font-size:15px}.rd th{background:color-mix(in srgb,var(--blue) 8%,transparent)}
+.box{border-radius:10px;padding:12px 16px;margin:12px 0;background:color-mix(in srgb,var(--c,var(--blue)) 9%,transparent);border-left:5px solid var(--c,var(--blue))}.box b:first-child{display:block;margin-bottom:2px}
+.toc{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 4px}.toc a{font-size:14px;padding:4px 10px;border:1px solid var(--line);border-radius:99px;text-decoration:none}
+.note{border-left:4px solid var(--warn);padding:8px 12px;background:color-mix(in srgb,var(--warn) 10%,transparent);border-radius:6px;font-size:15px}
+.ring{position:relative;aspect-ratio:1;max-width:300px;margin:auto}.ring svg{width:100%;height:100%}
+.ringtxt{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+pre{white-space:pre-wrap}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .6s}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.topic{grid-template-columns:auto minmax(0,1fr)}.tacts{grid-column:1/-1;justify-content:flex-start}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+<div class="top"><div class="brand">Rumo à <span>Residência</span></div><div class="sync" id="sync">Conectando…</div></div>
+<nav id="nav"></nav>
+</header>
+<main id="app"></main>
+<div class="modal" id="modal"><div class="card"><div class="row" style="justify-content:space-between"><h3 id="mt"></h3><button id="mx">Fechar</button></div><div id="mb"></div></div></div>
+
+<script>
+{
+const TPL=document.documentElement.cloneNode(true);
+let DADOS=null;try{const el=document.getElementById("dados");if(el)DADOS=JSON.parse(el.textContent)}catch(e){}
+const NOCLAUDE=typeof window.claude==="undefined"||!window.claude;
+const OFFLINE=!!DADOS&&NOCLAUDE;let STATIC=false;
+const AREAS={
+cm:{n:"Clínica Médica",c:"var(--cm)",sub:{
+"Cardiologia":["Hipertensão arterial","Insuficiência cardíaca","Síndromes coronarianas agudas","Arritmias e fibrilação atrial","Valvopatias e endocardite","Dislipidemia e risco cardiovascular"],
+"Pneumologia":["Asma","DPOC","Pneumonia adquirida na comunidade","Tromboembolismo pulmonar","Tuberculose","Derrame pleural e nódulo pulmonar"],
+"Endocrinologia":["Diabetes mellitus e complicações agudas","Doenças da tireoide","Adrenal e hipófise","Obesidade e síndrome metabólica","Osteoporose e cálcio"],
+"Nefrologia":["Lesão renal aguda","Doença renal crônica","Distúrbios do sódio e potássio","Distúrbios ácido-base","Glomerulopatias"],
+"Gastro e hepatologia":["Hepatites virais","Cirrose e complicações","Doença inflamatória intestinal","Hemorragia digestiva","Dispepsia, DRGE e H. pylori"],
+"Infectologia":["HIV/aids e infecções oportunistas","Arboviroses (dengue, chikungunya, zika)","Sepse","Meningites e encefalites","Doenças tropicais (Chagas, esquistossomose, leishmanioses)","Infecções sexualmente transmissíveis"],
+"Hematologia":["Anemias","Doença falciforme","Leucemias e linfomas","Distúrbios da hemostasia e trombofilias"],
+"Reumatologia":["Artrite reumatoide","Lúpus eritematoso sistêmico","Gota e artrites microcristalinas","Vasculites","Espondiloartrites"],
+"Neurologia":["AVC isquêmico e hemorrágico","Epilepsia e estado de mal","Cefaleias","Demências e delirium"],
+"Emergência e terapia intensiva":["PCR e ACLS","Choque","Intoxicações exógenas","Insuficiência respiratória e ventilação"],
+"Saúde mental":["Depressão e transtorno bipolar","Ansiedade","Psicoses e esquizofrenia","Álcool e outras drogas","Avaliação de risco de suicídio"]}},
+cir:{n:"Cirurgia",c:"var(--cir)",sub:{
+"Trauma (ATLS)":["Atendimento inicial e via aérea","Choque hemorrágico","Trauma torácico","Trauma abdominal e pélvico","TCE e trauma raquimedular","Queimaduras"],
+"Abdome agudo":["Apendicite aguda","Colecistite e coledocolitíase","Obstrução intestinal","Abdome agudo perfurativo","Abdome agudo vascular","Pancreatite aguda"],
+"Bases da cirurgia":["Pré e pós-operatório","Resposta endócrino-metabólica ao trauma","Cicatrização e feridas","Equilíbrio hidroeletrolítico cirúrgico","Infecção de sítio cirúrgico","Anestesia para o generalista"],
+"Parede e aparelho digestivo":["Hérnias da parede abdominal","Esôfago (DRGE, acalasia, câncer)","Estômago (úlcera, câncer gástrico)","Vias biliares e pâncreas","Fígado (tumores e hipertensão portal)"],
+"Coloproctologia":["Câncer colorretal","Doença diverticular","Doenças orificiais"],
+"Outras cirúrgicas":["Urologia (litíase, HPB, câncer de próstata)","Cirurgia vascular (DAOP, TVP, aneurisma)","Cirurgia pediátrica","Nódulo de tireoide e cabeça e pescoço","Cirurgia torácica"]}},
+go:{n:"Ginecologia e Obstetrícia",c:"var(--go)",sub:{
+"Obstetrícia":["Pré-natal e exames","Sangramentos da 1ª metade","Sangramentos da 2ª metade","Síndromes hipertensivas e pré-eclâmpsia","Diabetes gestacional","Trabalho de parto e partograma","Hemorragia pós-parto e puerpério","Infecções na gestação (sífilis, HIV, toxo, EGB)","Prematuridade e rotura de membranas","Vitalidade fetal","Isoimunização Rh"],
+"Ginecologia":["Ciclo menstrual e amenorreias","Síndrome dos ovários policísticos","Sangramento uterino anormal e miomas","Endometriose","Climatério","Anticoncepção","Infertilidade","Vulvovaginites e DIP"],
+"Oncoginecologia e mama":["Rastreamento do câncer de colo (DNA-HPV)","Câncer de mama e rastreamento","Câncer de endométrio e ovário","Doenças benignas da mama"]}},
+ped:{n:"Pediatria",c:"var(--ped)",sub:{
+"Neonatologia":["Reanimação neonatal","Icterícia neonatal","Distúrbios respiratórios do RN","Sepse e infecções congênitas","Triagem neonatal"],
+"Puericultura":["Aleitamento materno","Crescimento e desenvolvimento","Calendário vacinal (PNI)","Alimentação, desnutrição e obesidade","Adolescência"],
+"Doenças da infância":["Doenças exantemáticas","IVAS, otite e faringite","Bronquiolite e pneumonia","Asma na infância","Diarreia aguda e desidratação","Infecção urinária","Síndromes nefrítica e nefrótica","Cardiopatias congênitas","Febre sem sinais localizatórios"],
+"Urgências pediátricas":["PALS e choque na criança","Intoxicações e acidentes","Violência contra a criança"]}},
+prev:{n:"Preventiva e MFC",c:"var(--prev)",sub:{
+"SUS e políticas":["Princípios e legislação do SUS (8.080 e 8.142)","Atenção Primária e PNAB","Financiamento e gestão do SUS","Política Nacional de Saúde Integral da População Negra","Saúde indígena e populações vulneráveis"],
+"Epidemiologia":["Medidas de frequência e indicadores","Desenhos de estudo","Vieses e confundimento","Testes diagnósticos","Bioestatística","Medicina baseada em evidências"],
+"Vigilância e prevenção":["Vigilância e notificação compulsória","Rastreamento e prevenção quaternária","Saúde do trabalhador"],
+"MFC e ética":["Ferramentas da MFC (genograma, ecomapa, MCCP)","Ética médica e Código de Ética","Atestados, declaração de óbito e documentos"]}}};
+const DECK=[{"id": "b0", "a": "cm", "tema": "Hipertensão arterial", "f": "Qual a 4ª droga na hipertensão resistente?", "v": "Espironolactona."}, {"id": "b1", "a": "cm", "tema": "Hipertensão arterial", "f": "Meta pressórica para a maioria dos hipertensos (Diretriz Brasileira 2025)?", "v": "\u003c 130x80 mmHg."}, {"id": "b2", "a": "cm", "tema": "Insuficiência cardíaca", "f": "Quais os 4 pilares da IC com fração de ejeção reduzida?", "v": "Sacubitril-valsartana (ou IECA/BRA), betabloqueador, espironolactona e iSGLT2."}, {"id": "b3", "a": "cm", "tema": "Síndromes coronarianas agudas", "f": "Tempos-alvo de reperfusão no IAM com supra?", "v": "Porta-balão ≤ 90 min (≤ 120 min com transferência); porta-agulha ≤ 30 min."}, {"id": "b4", "a": "cm", "tema": "Síndromes coronarianas agudas", "f": "IAM inferior com hipotensão e pulmões limpos: o que pensar e o que evitar?", "v": "IAM de VD: fazer V3R/V4R, dar volume; evitar nitrato, diurético e morfina."}, {"id": "b5", "a": "cm", "tema": "Arritmias e fibrilação atrial", "f": "Qual escore orienta a anticoagulação na fibrilação atrial?", "v": "CHA2DS2-VASc: anticoagular se ≥ 2 em homens ou ≥ 3 em mulheres."}, {"id": "b6", "a": "cm", "tema": "Tromboembolismo pulmonar", "f": "Wells alto e paciente estável: próximo exame?", "v": "Angiotomografia de tórax direto (D-dímero não exclui na alta probabilidade)."}, {"id": "b7", "a": "cm", "tema": "Tuberculose", "f": "Esquema básico da tuberculose no adulto?", "v": "2RHZE/4RH — 6 meses."}, {"id": "b8", "a": "cm", "tema": "Diabetes mellitus e complicações agudas", "f": "Qual o potássio mínimo para iniciar insulina na cetoacidose?", "v": "K ≥ 3,3 mEq/L. Abaixo disso, repor potássio primeiro."}, {"id": "b9", "a": "cm", "tema": "Distúrbios do sódio e potássio", "f": "Velocidade máxima de correção da hiponatremia crônica?", "v": "8–10 mEq/L em 24 h (risco de desmielinização osmótica)."}, {"id": "b10", "a": "cm", "tema": "Distúrbios do sódio e potássio", "f": "Primeira medida na hipercalemia com ECG alterado?", "v": "Gluconato de cálcio IV (estabiliza a membrana)."}, {"id": "b11", "a": "cm", "tema": "Distúrbios ácido-base", "f": "Fórmula de Winter?", "v": "pCO2 esperada = 1,5 × HCO3 + 8 (± 2)."}, {"id": "b12", "a": "cm", "tema": "Hepatites virais", "f": "Marcador de infecção aguda pelo vírus da hepatite B?", "v": "Anti-HBc IgM (com HBsAg reagente)."}, {"id": "b13", "a": "cm", "tema": "HIV/aids e infecções oportunistas", "f": "Esquema inicial preferencial de TARV no Brasil?", "v": "Tenofovir + lamivudina + dolutegravir."}, {"id": "b14", "a": "cm", "tema": "Arboviroses (dengue, chikungunya, zika)", "f": "Hidratação inicial na dengue grupo C?", "v": "Cristaloide 10 mL/kg na 1ª hora, com reavaliação."}, {"id": "b15", "a": "cm", "tema": "Doença falciforme", "f": "Doppler transcraniano: idade e valor que indica transfusão crônica?", "v": "Anual dos 2 aos 16 anos; ≥ 200 cm/s."}, {"id": "b16", "a": "cm", "tema": "Doença falciforme", "f": "Queda de Hb com reticulócitos baixos no paciente falciforme?", "v": "Crise aplásica — parvovírus B19."}, {"id": "b17", "a": "cm", "tema": "Meningites e encefalites", "f": "Por que associar ampicilina na meningite bacteriana em > 50 anos?", "v": "Para cobrir Listeria monocytogenes."}, {"id": "b18", "a": "cm", "tema": "AVC isquêmico e hemorrágico", "f": "Janela para trombólise IV no AVC isquêmico?", "v": "Até 4,5 h do início dos sintomas (ou do último momento visto bem)."}, {"id": "b19", "a": "cm", "tema": "Doenças tropicais (Chagas, esquistossomose, leishmanioses)", "f": "A hipertensão portal da esquistossomose é de que tipo?", "v": "Pré-sinusoidal, com função hepática preservada."}, {"id": "b20", "a": "cir", "tema": "Atendimento inicial e via aérea", "f": "Sequência do atendimento no ATLS 10ª edição?", "v": "XABCDE — o X é a hemorragia externa exsanguinante."}, {"id": "b21", "a": "cir", "tema": "Atendimento inicial e via aérea", "f": "Glasgow que indica via aérea definitiva?", "v": "Glasgow ≤ 8."}, {"id": "b22", "a": "cir", "tema": "Atendimento inicial e via aérea", "f": "Via aérea cirúrgica em menores de 12 anos?", "v": "Cricotireoidostomia por punção."}, {"id": "b23", "a": "cir", "tema": "Choque hemorrágico", "f": "Choque classe III: perda estimada e quadro?", "v": "31–40%: taquicardia, hipotensão, confusão e oligúria."}, {"id": "b24", "a": "cir", "tema": "Choque hemorrágico", "f": "Ácido tranexâmico no trauma: dose e janela?", "v": "1 g IV em 10 min + 1 g em 8 h, só nas primeiras 3 h."}, {"id": "b25", "a": "cir", "tema": "Choque hemorrágico", "f": "Limite de cristaloide inicial no adulto (ATLS 10)?", "v": "1 L aquecido; depois, sangue."}, {"id": "b26", "a": "cir", "tema": "Trauma torácico", "f": "Local da descompressão do pneumotórax hipertensivo no adulto?", "v": "4º/5º espaço intercostal, entre as linhas axilares anterior e média."}, {"id": "b27", "a": "cir", "tema": "Trauma torácico", "f": "Critérios de toracotomia no hemotórax?", "v": "> 1.500 mL na drenagem inicial ou > 200 mL/h por 2–4 h."}, {"id": "b28", "a": "cir", "tema": "TCE e trauma raquimedular", "f": "Intervalo lúcido + imagem em lente biconvexa?", "v": "Hematoma extradural — artéria meníngea média."}, {"id": "b29", "a": "cir", "tema": "Queimaduras", "f": "Fórmula de Parkland?", "v": "4 mL × kg × %SCQ (2º e 3º graus); metade nas primeiras 8 h desde a queimadura."}, {"id": "b30", "a": "cir", "tema": "Queimaduras", "f": "Regra dos 9 no adulto?", "v": "Cabeça 9%, cada membro superior 9%, tronco anterior 18%, posterior 18%, cada membro inferior 18%, períneo 1%."}, {"id": "b31", "a": "cir", "tema": "Apendicite aguda", "f": "O que é o sinal de Rovsing?", "v": "Dor na fossa ilíaca direita ao comprimir a fossa ilíaca esquerda."}, {"id": "b32", "a": "cir", "tema": "Colecistite e coledocolitíase", "f": "Tríade de Charcot e pêntade de Reynolds?", "v": "Charcot: febre, icterícia, dor em hipocôndrio direito. Reynolds: + hipotensão e confusão."}, {"id": "b33", "a": "cir", "tema": "Pancreatite aguda", "f": "Definição de pancreatite grave (Atlanta revisada)?", "v": "Falência orgânica persistente por mais de 48 h."}, {"id": "b34", "a": "cir", "tema": "Pancreatite aguda", "f": "Antibiótico profilático na pancreatite necrosante?", "v": "Não. Só se houver necrose infectada ou outra infecção."}, {"id": "b35", "a": "cir", "tema": "Hérnias da parede abdominal", "f": "Hérnia que sai medialmente aos vasos epigástricos inferiores?", "v": "Inguinal direta (triângulo de Hesselbach)."}, {"id": "b36", "a": "cir", "tema": "Hérnias da parede abdominal", "f": "Hérnia mais comum em mulheres com maior risco de encarceramento?", "v": "Femoral — sempre operar."}, {"id": "b37", "a": "cir", "tema": "Obstrução intestinal", "f": "Causa mais comum de obstrução do intestino delgado?", "v": "Bridas (aderências pós-operatórias)."}, {"id": "b38", "a": "cir", "tema": "Resposta endócrino-metabólica ao trauma", "f": "Quais hormônios sobem na resposta ao trauma?", "v": "Cortisol, catecolaminas, glucagon, GH, ADH e aldosterona — com resistência à insulina."}, {"id": "b39", "a": "cir", "tema": "Pré e pós-operatório", "f": "Quantos dias suspender o clopidogrel antes de cirurgia eletiva?", "v": "5 dias (avaliando o risco do stent)."}, {"id": "b40", "a": "cir", "tema": "Urologia (litíase, HPB, câncer de próstata)", "f": "Cálculo ureteral obstrutivo com febre: conduta?", "v": "Antibiótico + desobstrução urgente (cateter duplo J ou nefrostomia)."}, {"id": "b41", "a": "go", "tema": "Diabetes gestacional", "f": "Glicemia de jejum que define diabetes gestacional?", "v": "92 a 125 mg/dL (≥ 126 = diabetes prévio)."}, {"id": "b42", "a": "go", "tema": "Diabetes gestacional", "f": "Pontos de corte do TOTG 75 g na gestação?", "v": "Jejum ≥ 92, 1 h ≥ 180, 2 h ≥ 153 mg/dL — um valor basta."}, {"id": "b43", "a": "go", "tema": "Pré-natal e exames", "f": "Quando fazer imunoglobulina anti-D na Rh negativo não sensibilizada?", "v": "Com 28 semanas e até 72 h após o parto, se o RN for Rh positivo."}, {"id": "b44", "a": "go", "tema": "Pré-natal e exames", "f": "Quando aplicar a dTpa na gestação?", "v": "A partir de 20 semanas, em toda gestação."}, {"id": "b45", "a": "go", "tema": "Síndromes hipertensivas e pré-eclâmpsia", "f": "Critérios diagnósticos de pré-eclâmpsia?", "v": "PA ≥ 140x90 após 20 semanas + proteinúria OU lesão de órgão-alvo."}, {"id": "b46", "a": "go", "tema": "Síndromes hipertensivas e pré-eclâmpsia", "f": "Esquema de Zuspan?", "v": "Sulfato de magnésio 4 g IV em 10–20 min + 1 g/h."}, {"id": "b47", "a": "go", "tema": "Síndromes hipertensivas e pré-eclâmpsia", "f": "Antídoto do sulfato de magnésio?", "v": "Gluconato de cálcio 10%, 10 mL IV."}, {"id": "b48", "a": "go", "tema": "Síndromes hipertensivas e pré-eclâmpsia", "f": "Prevenção da pré-eclâmpsia em gestante de alto risco?", "v": "AAS 100–150 mg à noite, de 12–16 até 36 semanas (+ cálcio se baixa ingestão)."}, {"id": "b49", "a": "go", "tema": "Hemorragia pós-parto e puerpério", "f": "Quais são os 4 Ts da hemorragia pós-parto?", "v": "Tônus, Trauma, Tecido e Trombina."}, {"id": "b50", "a": "go", "tema": "Hemorragia pós-parto e puerpério", "f": "Prevenção universal da hemorragia pós-parto?", "v": "Ocitocina 10 UI IM logo após o nascimento."}, {"id": "b51", "a": "go", "tema": "Sangramentos da 2ª metade", "f": "Sangramento indolor, vermelho vivo e recorrente no 3º trimestre?", "v": "Placenta prévia — não fazer toque antes da ultrassonografia."}, {"id": "b52", "a": "go", "tema": "Sangramentos da 2ª metade", "f": "Dor, hipertonia uterina e sangue escuro?", "v": "Descolamento prematuro de placenta."}, {"id": "b53", "a": "go", "tema": "Sangramentos da 1ª metade", "f": "Critérios para metotrexato na gravidez ectópica?", "v": "Estável, massa \u003c 3,5 cm, beta-hCG \u003c 5.000, sem BCF."}, {"id": "b54", "a": "go", "tema": "Infecções na gestação (sífilis, HIV, toxo, EGB)", "f": "Tratamento da sífilis latente tardia na gestante?", "v": "Penicilina benzatina 2,4 milhões UI por semana, 3 semanas (7,2 milhões)."}, {"id": "b55", "a": "go", "tema": "Trabalho de parto e partograma", "f": "O que é parada secundária da dilatação?", "v": "Dilatação parada por ≥ 2 h na fase ativa com contrações adequadas — geralmente desproporção, indica cesárea."}, {"id": "b56", "a": "go", "tema": "Síndrome dos ovários policísticos", "f": "Critérios de Rotterdam?", "v": "2 de 3: oligo/anovulação, hiperandrogenismo e ovários policísticos (excluídas outras causas)."}, {"id": "b57", "a": "go", "tema": "Anticoncepção", "f": "Enxaqueca com aura e anticoncepcional combinado?", "v": "Categoria 4 da OMS — contraindicado."}, {"id": "b58", "a": "go", "tema": "Rastreamento do câncer de colo (DNA-HPV)", "f": "Rastreio com DNA-HPV: faixa etária e intervalo?", "v": "25 a 64 anos, a cada 5 anos se negativo."}, {"id": "b59", "a": "go", "tema": "Vulvovaginites e DIP", "f": "Critérios de Amsel?", "v": "3 de 4: corrimento homogêneo, pH > 4,5, teste das aminas positivo, clue cells."}, {"id": "b60", "a": "go", "tema": "Climatério", "f": "Janela de oportunidade da terapia hormonal?", "v": "Antes dos 60 anos ou até 10 anos da menopausa."}, {"id": "b61", "a": "go", "tema": "Câncer de mama e rastreamento", "f": "BI-RADS 4 ou 5: conduta?", "v": "Biópsia percutânea com agulha grossa (core biopsy)."}, {"id": "b62", "a": "ped", "tema": "Reanimação neonatal", "f": "Quando indicar ventilação com pressão positiva no RN?", "v": "Apneia, respiração irregular ou FC \u003c 100 bpm após os passos iniciais."}, {"id": "b63", "a": "ped", "tema": "Reanimação neonatal", "f": "Quando iniciar massagem cardíaca no RN?", "v": "FC \u003c 60 bpm após 30 s de VPP efetiva — 3:1, com O2 a 100%."}, {"id": "b64", "a": "ped", "tema": "Reanimação neonatal", "f": "Oxigênio na VPP do RN ≥ 34 semanas e \u003c 34 semanas?", "v": "≥ 34 semanas: ar ambiente (21%). \u003c 34 semanas: 30%."}, {"id": "b65", "a": "ped", "tema": "Icterícia neonatal", "f": "Icterícia nas primeiras 24 horas de vida?", "v": "Sempre patológica — pensar em hemólise."}, {"id": "b66", "a": "ped", "tema": "Icterícia neonatal", "f": "Acolia e colúria no RN: o que investigar e qual o prazo?", "v": "Atresia de vias biliares — cirurgia de Kasai idealmente antes de 60 dias."}, {"id": "b67", "a": "ped", "tema": "Triagem neonatal", "f": "Quando o teste do coraçãozinho é normal?", "v": "SpO2 ≥ 95% no membro superior direito e no inferior, com diferença \u003c 3%, entre 24 e 48 h."}, {"id": "b68", "a": "ped", "tema": "Aleitamento materno", "f": "Contraindicações ao aleitamento materno no Brasil?", "v": "Mãe com HIV ou HTLV 1/2 (e condições raras do bebê, como galactosemia)."}, {"id": "b69", "a": "ped", "tema": "Crescimento e desenvolvimento", "f": "Sorriso social, sentar sem apoio e andar: idades típicas?", "v": "Sorriso ~2 meses; sentar ~6–8 meses; andar ~12–15 meses."}, {"id": "b70", "a": "ped", "tema": "Calendário vacinal (PNI)", "f": "Quais vacinas ao nascer?", "v": "BCG e hepatite B."}, {"id": "b71", "a": "ped", "tema": "Calendário vacinal (PNI)", "f": "Idade máxima para a 1ª dose da vacina rotavírus?", "v": "3 meses e 15 dias."}, {"id": "b72", "a": "ped", "tema": "Diarreia aguda e desidratação", "f": "Plano B de hidratação?", "v": "SRO 50–100 mL/kg em 4–6 h, na unidade de saúde."}, {"id": "b73", "a": "ped", "tema": "Diarreia aguda e desidratação", "f": "Plano C, fase rápida, em crianças ≥ 1 ano?", "v": "30 mL/kg em 30 min + 70 mL/kg em 2 h 30 min."}, {"id": "b74", "a": "ped", "tema": "Diarreia aguda e desidratação", "f": "Dose de zinco na diarreia?", "v": "\u003c 6 meses: 10 mg/dia; ≥ 6 meses: 20 mg/dia; por 10–14 dias."}, {"id": "b75", "a": "ped", "tema": "Doenças exantemáticas", "f": "Febre alta por 3 dias que cede e então surge exantema?", "v": "Exantema súbito (HHV-6)."}, {"id": "b76", "a": "ped", "tema": "Doenças exantemáticas", "f": "Critérios da doença de Kawasaki?", "v": "Febre ≥ 5 dias + 4 de 5: conjuntivite, alterações orais, exantema, alterações de extremidades, linfonodo cervical > 1,5 cm."}, {"id": "b77", "a": "ped", "tema": "Bronquiolite e pneumonia", "f": "Tratamento da bronquiolite?", "v": "Suporte — sem broncodilatador, corticoide ou antibiótico de rotina."}, {"id": "b78", "a": "ped", "tema": "Bronquiolite e pneumonia", "f": "Taquipneia pela OMS conforme a idade?", "v": "\u003c 2 meses ≥ 60; 2–11 meses ≥ 50; 1–4 anos ≥ 40 irpm."}, {"id": "b79", "a": "ped", "tema": "Síndromes nefrítica e nefrótica", "f": "Em quanto tempo o C3 normaliza na glomerulonefrite pós-estreptocócica?", "v": "6 a 8 semanas."}, {"id": "b80", "a": "ped", "tema": "Febre sem sinais localizatórios", "f": "Conduta na febre em RN com menos de 28 dias?", "v": "Internar, colher culturas (inclusive liquor) e iniciar antibiótico IV."}, {"id": "b81", "a": "ped", "tema": "Cardiopatias congênitas", "f": "Conduta na crise hipoxêmica da tetralogia de Fallot?", "v": "Posição genupeitoral, O2, morfina, volume e betabloqueador."}, {"id": "b82", "a": "prev", "tema": "Testes diagnósticos", "f": "Fórmula da sensibilidade?", "v": "VP / (VP + FN)."}, {"id": "b83", "a": "prev", "tema": "Testes diagnósticos", "f": "O que acontece com o VPP quando a prevalência aumenta?", "v": "Aumenta (e o VPN diminui)."}, {"id": "b84", "a": "prev", "tema": "Testes diagnósticos", "f": "Testes em série aumentam o quê? E em paralelo?", "v": "Em série: especificidade. Em paralelo: sensibilidade."}, {"id": "b85", "a": "prev", "tema": "Desenhos de estudo", "f": "Medida de associação do estudo caso-controle?", "v": "Odds ratio."}, {"id": "b86", "a": "prev", "tema": "Desenhos de estudo", "f": "Medida de associação do estudo de coorte?", "v": "Risco relativo (a partir da incidência)."}, {"id": "b87", "a": "prev", "tema": "Medicina baseada em evidências", "f": "Como calcular o NNT?", "v": "1 / redução absoluta do risco."}, {"id": "b88", "a": "prev", "tema": "Bioestatística", "f": "O que é erro tipo I?", "v": "Rejeitar a hipótese nula verdadeira (falso positivo) — probabilidade alfa."}, {"id": "b89", "a": "prev", "tema": "Vieses e confundimento", "f": "O que é fator de confusão?", "v": "Variável associada à exposição e ao desfecho, que não está no caminho causal."}, {"id": "b90", "a": "prev", "tema": "Medidas de frequência e indicadores", "f": "Relação entre prevalência, incidência e duração?", "v": "Prevalência ≈ incidência × duração."}, {"id": "b91", "a": "prev", "tema": "Medidas de frequência e indicadores", "f": "Componentes da mortalidade infantil?", "v": "Neonatal precoce (0–6 dias), neonatal tardia (7–27 dias) e pós-neonatal (28 dias a \u003c 1 ano)."}, {"id": "b92", "a": "prev", "tema": "Medidas de frequência e indicadores", "f": "O que é o índice de Swaroop-Uemura?", "v": "Proporção de óbitos com 50 anos ou mais (quanto maior, melhor)."}, {"id": "b93", "a": "prev", "tema": "Princípios e legislação do SUS (8.080 e 8.142)", "f": "Princípios doutrinários do SUS?", "v": "Universalidade, integralidade e equidade."}, {"id": "b94", "a": "prev", "tema": "Princípios e legislação do SUS (8.080 e 8.142)", "f": "De que trata a Lei 8.142/1990?", "v": "Participação da comunidade e transferências de recursos entre as esferas."}, {"id": "b95", "a": "prev", "tema": "Princípios e legislação do SUS (8.080 e 8.142)", "f": "Composição dos conselhos de saúde?", "v": "50% usuários, 25% trabalhadores, 25% gestores e prestadores."}, {"id": "b96", "a": "prev", "tema": "Princípios e legislação do SUS (8.080 e 8.142)", "f": "Periodicidade das conferências de saúde?", "v": "A cada 4 anos."}, {"id": "b97", "a": "prev", "tema": "Atenção Primária e PNAB", "f": "Atributos essenciais da APS (Starfield)?", "v": "Primeiro contato, longitudinalidade, integralidade e coordenação do cuidado."}, {"id": "b98", "a": "prev", "tema": "Vigilância e notificação compulsória", "f": "Caso suspeito de sarampo: prazo de notificação?", "v": "Imediata — até 24 h, já na suspeita."}, {"id": "b99", "a": "prev", "tema": "Rastreamento e prevenção quaternária", "f": "O que é prevenção quaternária?", "v": "Proteger o paciente de intervenções desnecessárias, sobrediagnóstico e iatrogenia."}, {"id": "b100", "a": "prev", "tema": "Política Nacional de Saúde Integral da População Negra", "f": "Qual portaria instituiu a PNSIPN?", "v": "Portaria GM/MS nº 992/2009."}, {"id": "b101", "a": "prev", "tema": "Atestados, declaração de óbito e documentos", "f": "Morte natural sem assistência médica em local com SVO: quem emite a DO?", "v": "O SVO. Se houver suspeita de causa externa: IML."}, {"id": "b102", "a": "prev", "tema": "Ferramentas da MFC (genograma, ecomapa, MCCP)", "f": "Diferença entre ecomapa e genograma?", "v": "Ecomapa: relações da família com o meio externo. Genograma: estrutura familiar ao longo das gerações."}, {"id": "b103", "a": "prev", "tema": "Ética médica e Código de Ética", "f": "Sigilo com paciente adolescente?", "v": "Mantido se ele tiver discernimento, salvo se a não revelação puder causar dano a ele."}];
+const ORDER=["cm","cir","go","ped","prev"];
+const TOPICS=[];for(const a of ORDER)for(const[s,l]of Object.entries(AREAS[a].sub))for(const t of l)TOPICS.push({id:a+":"+t,a,s,t});
+
+const EDITAIS=[
+{n:"SUS-BA (PSU-BA) 2027",uf:"BA",foco:1,banca:"ABAEM / Strix Educação",quando:"Prova objetiva em 29/11/2026, 14h (inscrições encerradas em 05/11/2026)",
+ formato:"Acesso direto: 75 questões em 25 situações-problema — 45 de múltipla escolha e 30 de resposta curta. 15 questões por área (CM, Cirurgia, GO, Pediatria, Preventiva/MFC); saúde mental e urgência entram de forma transversal. 4 horas, nota máxima 30. Pré-requisito: 45 questões de múltipla escolha, 3 horas.",
+ regras:"Elimina quem fizer menos de 50% da nota máxima. Reserva de 20% das vagas para pessoas negras (especialidades com 3+ vagas) e 5% para PcD (10+ vagas). Bônus de 10% para quem concluiu residência em MFC.",
+ extra:"Cerca de 468 vagas após atualização dos anexos. Instituições incluem Santa Casa da Bahia, Hospital Santo Antônio (OSID), São Rafael, Hospital Português, Hospital da Cidade, SMS Salvador e unidades em Feira de Santana, Itabuna e Vitória da Conquista. Gabarito preliminar 02/12/2026; notas 28/01/2027; classificação 15/02/2027.",
+ link:"https://strixeducacao.com.br/"},
+{n:"ENARE 2026/2027",uf:"Nacional (inclui HUPES/UFBA)",foco:1,banca:"HU Brasil (antiga Ebserh) / FGV",quando:"Inscrições até 29/06 (acesso direto) e 15/07 (demais); prova de pré-requisito em 13/09/2026",
+ formato:"Novidade: no acesso direto, a prova objetiva passou a ser o Enamed (aplicado pelo Inep). Pré-requisito tem prova própria.",
+ regras:"Bônus de 10% para quem concluiu residência em MFC credenciada (Portaria MEC nº 446/2026).",
+ extra:"O HUPES faz a seleção de residência pelo ENARE. Na edição anterior, a Bahia tinha cerca de 657 vagas via ENARE/Enamed (478 de acesso direto).",
+ link:"https://www.gov.br/pt-br/servicos/realizar-residencia-medica-no-hospital-universitario-professor-edgard-santos"},
+{n:"Enamed",uf:"Nacional",foco:1,banca:"Inep",quando:"Anual; o de 2026 serviu de prova objetiva do ENARE acesso direto",
+ formato:"Prova objetiva nacional; feita por concluintes e, de forma voluntária, por médicos formados.",regras:"Várias instituições já aceitam a nota do Enamed na seleção — conferir em cada edital.",extra:"Vale acompanhar: tende a ganhar peso nos próximos anos.",link:""},
+{n:"USP-SP 2027",uf:"SP",banca:"Fuvest",quando:"Prova objetiva em 06/12/2026",formato:"997 vagas em 115 programas (460 de acesso direto). Duas fases: prova objetiva (peso 9) e avaliação curricular (peso 1).",regras:"Não aplica bonificação.",extra:"",link:"https://www.fuvest.br/"},
+{n:"SUS-SP 2027",uf:"SP",banca:"(conferir edital)",quando:"Edital divulgado em out/2026",formato:"Mais de 1,3 mil vagas. Na edição 2026, foram 1.423 vagas e 18,6 candidatos por vaga; Otorrino e Dermato foram as mais disputadas.",regras:"",extra:"",link:""},
+{n:"UNICAMP 2027",uf:"SP",banca:"(conferir edital)",quando:"Prova em 15/11/2026",formato:"Acesso direto com questões de resposta curta — bom treino para quem vai fazer o SUS-BA.",regras:"",extra:"",link:""},
+{n:"UNIFESP 2027",uf:"SP",banca:"(conferir edital)",quando:"Inscrições a partir de 07/10/2026",formato:"",regras:"",extra:"",link:""},
+{n:"USP Ribeirão Preto 2027",uf:"SP",banca:"(conferir edital)",quando:"Prova objetiva em 20/11/2026; prova prática em 05/12/2026",formato:"Tem prova prática.",regras:"",extra:"",link:""},
+{n:"PSU-MG 2027",uf:"MG",banca:"(conferir edital)",quando:"Prova em 22/11/2026",formato:"Seleção unificada de Minas Gerais.",regras:"",extra:"",link:""},
+{n:"AMRIGS 2027",uf:"RS/SC",banca:"AMRIGS/ACM",quando:"Prova em 22/11/2026",formato:"Seleção unificada do Rio Grande do Sul, junto com Santa Catarina.",regras:"",extra:"",link:""},
+{n:"SES-DF 2027",uf:"DF",banca:"(conferir edital)",quando:"Prova em 12/12/2026",formato:"566 vagas; na edição anterior houve análise curricular.",regras:"",extra:"",link:""},
+{n:"SES-PE 2027",uf:"PE",banca:"(conferir edital)",quando:"Prova em 20/12/2026",formato:"Grande seleção do Nordeste; na edição 2026 foram 994 vagas, com análise curricular.",regras:"",extra:"",link:""},
+{n:"SES-GO / PSU-GO 2027",uf:"GO",banca:"(conferir edital)",quando:"Prova em 06/12/2026",formato:"219 vagas.",regras:"",extra:"",link:""},
+{n:"Sírio-Libanês 2027",uf:"SP",banca:"(conferir edital)",quando:"Prova em 27/09/2026",formato:"",regras:"",extra:"",link:""},
+{n:"Iamspe 2027",uf:"SP",banca:"Avança SP",quando:"Ciclo 2027",formato:"",regras:"",extra:"",link:""}];
+const CORTE_SUSBA=[["Anestesiologia",22.15,24.9,27.14],["Cirurgia Geral",19.1,23.4,22.46],["Clínica Médica",17.65,22.05,10.79],["Dermatologia",22.4,26.85,59.5],["Ginecologia e Obstetrícia",19.855,24.25,null],["Infectologia",15.45,21.56,null],["Medicina de Emergência",15.75,17.1,null],["Medicina de Família e Comunidade",16.15,20.4,null],["Medicina Intensiva",15,17.2,null],["Neurologia",21.2,25.55,null],["Oftalmologia",19.55,23.15,null],["Ortopedia e Traumatologia",15.85,21.2,null],["Pediatria",16.05,20.55,null],["Psiquiatria",21.85,25.465,null],["Radiologia e Diagnóstico por Imagem",19.45,23.6,null]];
+const CORTE_ENARE=[["Clínica Médica",780,840,860,"Hospital Ana Nery / HRSAJ: 780 · Vitória da Conquista: 840 · Roberto Santos: 830"],["Cirurgia Geral",810,920,860,"Ernesto Simões Filho: 920 · Roberto Santos: 850 · Juazeiro: 810"],["Pediatria",730,810,800,"Roberto Santos: 810 · SESAB: 760 · Vitória da Conquista: 730"],["Ginecologia e Obstetrícia",825,910,902,"SESAB: 910 · Roberto Santos: 870 · Inst. de Perinatologia: 860"],["Medicina de Família e Comunidade",730,810,810,"FESF Salvador / SESAB: 760"],["Anestesiologia",860,924,910,"Juazeiro: 924 · Costa das Baleias: 910 · Roberto Santos: 902"],["Dermatologia",910,910,910,"Só UFBA"],["Oftalmologia",946,946,946,"Só UFBA"],["Ortopedia e Traumatologia",730,890,770,"Hospital Ortopédico do Estado: 890"],["Psiquiatria",880,900,900,"Juliano Moreira: 900 · Vitória da Conquista: 880"],["Radiologia e Diagnóstico por Imagem",880,890,880,"Roberto Santos: 890 · Juazeiro: 880"],["Neurologia",860,910,910,"Roberto Santos: 900 · Cleriston Andrade: 891"],["Medicina Intensiva",690,847,830,"Vitória da Conquista: 847 · Mário Dourado: 810"],["Medicina de Emergência",600,740,null,"Cleriston Andrade: 600 · Roberto Santos: 740"],["Infectologia",710,760,710,"Instituto Couto Maia: 760"]];
+
+const ESPEC=[
+["Clínica Médica","AD",2],["Cirurgia Geral","AD",3],["Ginecologia e Obstetrícia","AD",3],["Pediatria","AD",3],["Medicina de Família e Comunidade","AD",2],["Medicina Preventiva e Social","AD",2],
+["Anestesiologia","AD",3],["Dermatologia","AD",3],["Infectologia","AD",3],["Medicina de Emergência","AD",3],["Medicina Intensiva","AD",3],["Neurologia","AD",3],["Neurocirurgia","AD",5],
+["Oftalmologia","AD",3],["Ortopedia e Traumatologia","AD",3],["Otorrinolaringologia","AD",3],["Psiquiatria","AD",3],["Radiologia e Diagnóstico por Imagem","AD",3],["Radioterapia","AD",3],
+["Medicina Nuclear","AD",3],["Patologia","AD",3],["Patologia Clínica / Medicina Laboratorial","AD",3],["Genética Médica","AD",3],["Medicina do Trabalho","AD",2],["Medicina Legal e Perícia Médica","AD",3],
+["Medicina Esportiva","AD",3],["Medicina Física e Reabilitação","AD",3],["Acupuntura","AD",2],["Cirurgia Cardiovascular","AD",5],["Cirurgia Vascular","AD/PR",3],
+["Cardiologia","PR: Clínica Médica",2],["Endocrinologia e Metabologia","PR: Clínica Médica",2],["Gastroenterologia","PR: Clínica Médica",2],["Nefrologia","PR: Clínica Médica",2],["Pneumologia","PR: Clínica Médica",2],
+["Reumatologia","PR: Clínica Médica",2],["Hematologia e Hemoterapia","PR: Clínica Médica",2],["Geriatria","PR: Clínica Médica",2],["Alergia e Imunologia","PR: Clínica Médica ou Pediatria",2],["Oncologia Clínica","PR: Clínica Médica",3],["Nutrologia","PR: Clínica Médica",2],
+["Cirurgia do Aparelho Digestivo","PR: Cirurgia Geral",2],["Coloproctologia","PR: Cirurgia Geral",2],["Cirurgia Plástica","PR: Cirurgia Geral",3],["Cirurgia Torácica","PR: Cirurgia Geral",2],["Cirurgia Pediátrica","PR: Cirurgia Geral",3],
+["Cirurgia Oncológica","PR: Cirurgia Geral",3],["Cirurgia de Cabeça e Pescoço","PR: Cirurgia Geral",2],["Urologia","PR: Cirurgia Geral",3],["Mastologia","PR: Cirurgia Geral ou GO",2],["Angiologia","PR: Clínica Médica ou Cirurgia",2],["Endoscopia","PR (várias)",2]];
+
+let S={fc:{},fcx:[],prog:{},hist:{},sims:[],plano:{horas:20,data:"2029-11-25",prova:"SUS-BA",meta:30},espec:{}};
+let RES={},RESD={},RESF={},QSD=[],QSF=[],QS=[],db=null,uid=null,owner=false,sample=null,saveT=null,stateRef=null;
+const $=s=>document.querySelector(s),esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const PDFURL={};
+function mesclar(){RES={...RESD};for(const[t,R]of Object.entries(RESF))RES[t]={...R,_id:RESD[t]?._id};const ids=new Set(QSD.map(q=>q.id));QS=QSD.concat(QSF.filter(q=>!ids.has(q.id)))}
+async function carregarConteudo(){const get=async f=>{try{const r=await fetch("content/"+f);return r.ok?await r.json():null}catch(e){return null}};
+ const[r,q,c]=await Promise.all([get("resumos.json"),get("questoes.json"),get("flashcards.json")]);
+ if(Array.isArray(r)){RESF={};r.forEach(x=>{if(x&&x.tema)RESF[x.tema]=x})}if(Array.isArray(q))QSF=q;if(Array.isArray(c))DECKF=c;mesclar();render();return !!(r||q||c)}
+function pdfHref(t){const R=RES[t];if(!R)return"";if(OFFLINE){if(PDFURL[t])return PDFURL[t];const b=DADOS.pdfs&&DADOS.pdfs[t];if(!b)return"";try{const bin=atob(b),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);PDFURL[t]=URL.createObjectURL(new Blob([u],{type:"application/pdf"}));return PDFURL[t]}catch(e){return""}}
+ if(STATIC)return R.arquivo?"pdf/"+R.arquivo:"";
+ return typeof R.pdf==="string"&&R.pdf.startsWith("/_blob/")?R.pdf:""}
+const today=()=>new Date().toISOString().slice(0,10),addD=(d,n)=>{const x=new Date(d+"T12:00");x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};
+const yt=t=>"https://www.youtube.com/results?search_query="+encodeURIComponent("aula "+t+" residência médica");
+const sync=t=>$("#sync").textContent=t;
+
+function save(){clearTimeout(saveT);saveT=setTimeout(async()=>{
+ try{localStorage.setItem("rr_estado",JSON.stringify(S))}catch(e){}
+ if(stateRef){try{await stateRef.set(JSON.parse(JSON.stringify(S)));sync("Progresso salvo")}catch(e){sync("Não consegui salvar na nuvem — guardado só neste navegador")}}
+},800)}
+
+const VIEWS={inicio:"Início",trilha:"Trilha de estudo",flashcards:"Flashcards",questoes:"Questões",simulado:"Simulados",plano:"Plano e cronograma",editais:"Editais",especialidades:"Especialidades"};
+function navR(){const v=cur();$("#nav").innerHTML=Object.entries(VIEWS).map(([k,n])=>`<a href="#${k}" class="${k==v?"on":""}">${n}</a>`).join("")}
+const cur=()=>{const h=location.hash.slice(1);return VIEWS[h]?h:"inicio"};
+function render(){navR();({inicio:vInicio,trilha:vTrilha,flashcards:vFlash,questoes:vQuestoes,simulado:vSimulado,plano:vPlano,editais:vEditais,especialidades:vEspec})[cur()]()}
+addEventListener("hashchange",()=>{render();scrollTo(0,0)});
+
+function areaStats(a){const ts=TOPICS.filter(t=>t.a==a),done=ts.filter(t=>S.prog[t.id]).length;
+ const qa=QS.filter(q=>q.area==a).map(q=>S.hist[q.id]).filter(Boolean);const ok=qa.filter(h=>h.ok).length;
+ return{tot:ts.length,done,feitas:qa.length,ok,pct:qa.length?Math.round(ok/qa.length*100):null}}
+function dueRevs(){const t=today(),out=[];for(const tp of TOPICS){const p=S.prog[tp.id];if(!p||p.dom)continue;const steps=[1,7,30];const r=p.r||0;if(r<3&&addD(p.d,steps[r])<=t)out.push({...tp,n:r+1})}return out}
+
+function vInicio(){
+ const all=ORDER.map(areaStats),td=all.reduce((s,x)=>s+x.done,0),tt=TOPICS.length,feitas=Object.keys(S.hist).length,acc=Object.values(S.hist).filter(h=>h.ok).length;
+ const hoje=Object.values(S.hist).filter(h=>(h.at||"").startsWith(today())).length;
+ const dias=Math.max(0,Math.round((new Date(S.plano.data)-new Date())/864e5)),revs=dueRevs();
+ const C=2*Math.PI*44;let off=0;const arcs=ORDER.map((a,i)=>{const f=all[i].done/tt,len=f*C,s=`<circle cx="50" cy="50" r="44" fill="none" stroke="${AREAS[a].c}" stroke-width="10" stroke-dasharray="${len} ${C-len}" stroke-dashoffset="${-off}" transform="rotate(-90 50 50)"/>`;off+=len;return s}).join("");
+ $("#app").innerHTML=`<div class="hero"><div><h1>Prancheta de estudo para a residência</h1>
+ <p class="mut">Foco no SUS-BA e no ENARE/Enamed, com as cinco grandes áreas que caem em toda prova de acesso direto — serve para qualquer especialidade que você escolher depois.</p>
+ <div class="grid g3" style="margin-top:16px"><div class="card"><div class="big">${dias}</div><div class="mut small">dias até a prova-alvo (${esc(S.plano.prova)})</div></div>
+ <div class="card"><div class="big">${hoje}<span class="mut" style="font-size:22px">/${S.plano.meta}</span></div><div class="mut small">questões hoje</div></div>
+ <div class="card"><div class="big">${feitas?Math.round(acc/feitas*100)+"%":"—"}</div><div class="mut small">acerto em ${feitas} questões</div></div></div></div>
+ <div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="var(--line)" stroke-width="10"/>${arcs}</svg><div class="ringtxt"><div class="big">${Math.round(td/tt*100)}%</div><div class="mut small">${td} de ${tt} temas estudados</div></div></div></div>
+ <div class="grid g2" style="margin-top:24px"><div class="card"><h2>Por área</h2>${ORDER.map((a,i)=>{const x=all[i];return`<div class="arearow" style="--c:${AREAS[a].c}"><span>${AREAS[a].n}</span><div class="bar"><i style="width:${x.done/x.tot*100}%"></i></div><b>${x.pct==null?"—":x.pct+"%"}</b></div>`}).join("")}<p class="mut small">Barra = temas estudados; número = % de acerto nas questões da área.</p></div>
+ <div class="card"><h2>Revisões de hoje</h2>${(()=>{const n=fcDue().length;return n?`<p><a href="#flashcards"><b>${n} flashcard${n>1?"s":""}</b> para revisar hoje</a></p>`:""})()}${revs.length?revs.slice(0,12).map(r=>`<div class="topic"><span class="pill" style="--c:${AREAS[r.a].c}">R${r.n}</span><span>${esc(r.t)}</span><button data-rev="${esc(r.id)}">Revisado</button></div>`).join(""):`<p class="mut">Nada pendente. Marque temas como estudados na Trilha e as revisões aparecem aqui em 1, 7 e 30 dias.</p>`}
+ <div class="row" style="margin-top:14px"><a class="btn" href="#trilha">Abrir trilha</a><a class="btn" href="#questoes">Fazer questões</a><a class="btn" href="#simulado">Simulado</a></div></div></div>
+ <div class="card" style="margin-top:16px"><h2>${OFFLINE?"Versão offline":STATIC?"Seu progresso neste site":"Usar fora do Claude"}</h2>
+ <p class="mut">${OFFLINE?"Você está usando a cópia offline: trilha, questões, simulados, resumos em PDF, editais e plano funcionam sem internet. O progresso fica salvo neste navegador. Recursos de IA e sincronização só existem na versão do Claude. Use Exportar/Importar progresso para levar seu avanço de um lugar para o outro.":STATIC?"Seu progresso fica salvo neste navegador. Para continuar em outro aparelho ou no Claude, use Exportar e Importar progresso. Para estudar sem internet, baixe a versão offline (um único arquivo).":"Baixe uma cópia completa da plataforma num único arquivo .html: abre em qualquer navegador, sem login e sem internet, com todas as questões, resumos e PDFs de hoje. Baixe de novo quando o conteúdo crescer. Seu progresso vai junto."}</p>
+ <div class="row">${OFFLINE?"":`<button class="pri" id="offbtn">Baixar versão offline</button>`}<button id="expbtn">Exportar progresso</button><label class="btn">Importar progresso<input type="file" id="impfile" accept=".json,application/json" hidden></label></div><p class="mut small" id="offmsg"></p></div>`;
+ bindOffline();
+ $("#app").querySelectorAll("[data-rev]").forEach(b=>b.onclick=()=>{const p=S.prog[b.dataset.rev];p.r=(p.r||0)+1;p.d=today();save();render()});
+}
+
+const FC={area:"",tema:"",modo:"agenda",sess:null};
+let DECKF=[];const allCards=()=>DECK.concat(DECKF,S.fcx||[]);
+const cardsDo=t=>allCards().filter(c=>c.tema==t);
+function fcDue(){const t=today();return allCards().filter(c=>{const s=S.fc[c.id];return s&&s.due<=t})}
+function fcNext(st,q){const s={...(st||{int:0,ef:2.5,n:0})};if(q==0){s.n=0;s.int=0;s.ef=Math.max(1.3,s.ef-.2);s.due=today();return s}
+ if(s.n==0)s.int=[0,1,1,4][q];else if(s.n==1)s.int=[0,3,6,9][q];else s.int=Math.max(s.int+1,Math.round(s.int*[0,1.2,s.ef,s.ef*1.3][q]));
+ s.ef=Math.min(3,Math.max(1.3,s.ef+[0,-.15,0,.15][q]));s.n++;s.due=addD(today(),s.int);return s}
+const dTxt=n=>n<=0?"agora":n==1?"1 dia":n<30?n+" dias":Math.round(n/30)+" mês"+(n>=60?"es":"");
+function fcMontar(){const pool=allCards().filter(c=>(!FC.area||c.a==FC.area)&&(!FC.tema||c.tema==FC.tema));const t=today();
+ let fila;if(FC.modo=="livre")fila=pool.map(c=>[Math.random(),c.id]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+ else{const due=pool.filter(c=>S.fc[c.id]&&S.fc[c.id].due<=t).map(c=>c.id),novos=pool.filter(c=>!S.fc[c.id]).slice(0,20).map(c=>c.id);fila=FC.modo=="rev"?due:due.concat(novos)}
+ FC.sess={fila,i:0,virado:false,ok:0,err:0};}
+function vFlash(){
+ const all=allCards(),t=today(),due=fcDue().length,novos=all.filter(c=>!S.fc[c.id]).length,apr=all.filter(c=>S.fc[c.id]&&S.fc[c.id].int>=21).length;
+ const temas=[...new Set(all.filter(c=>!FC.area||c.a==FC.area).map(c=>c.tema))].sort();
+ const s=FC.sess,c=s&&s.i<s.fila.length?all.find(x=>x.id==s.fila[s.i]):null;
+ let stage="";
+ if(c){const A=AREAS[c.a]||{n:c.a,c:"var(--blue)"},st=S.fc[c.id];
+  stage=`<div class="row" style="justify-content:space-between;margin-bottom:10px"><span class="mut">Card ${s.i+1} de ${s.fila.length}</span><button id="fcsair">Encerrar sessão</button></div>
+  <div class="fcard ${s.virado?"flip":""}" id="fcard" role="button" tabindex="0" aria-label="Virar card"><div><span class="pill" style="--c:${A.c}">${esc(A.n)}</span> <span class="mut small">${esc(c.tema)}</span></div>
+  <div class="fr">${esc(c.f)}</div>${s.virado?`<div class="vs">${esc(c.v)}</div>`:`<div class="mut small">Toque no card ou aperte espaço para ver a resposta</div>`}</div>
+  ${s.virado?`<div class="grades">${["Errei","Difícil","Bom","Fácil"].map((g,q)=>`<button data-g="${q}" style="${q==0?"border-color:var(--red)":q==3?"border-color:var(--ok)":""}"><b>${g}</b><small>${dTxt(fcNext(st,q).int)} · tecla ${q+1}</small></button>`).join("")}</div>`:`<div class="row" style="justify-content:center;margin-top:14px"><button class="pri" id="fcvirar">Mostrar resposta</button></div>`}`}
+ else if(s){stage=`<div class="card" style="text-align:center"><h2>Sessão concluída</h2><p>${s.ok} lembrados · ${s.err} errados. Os cards voltam na data certa para revisão.</p><button class="pri" id="fcnova">Nova sessão</button></div>`}
+ else stage=`<div class="card"><h2>Começar sessão</h2><div class="row"><select id="fca"><option value="">Todas as áreas</option>${ORDER.map(a=>`<option value="${a}" ${FC.area==a?"selected":""}>${AREAS[a].n}</option>`).join("")}</select>
+  <select id="fct"><option value="">Todos os temas</option>${temas.map(x=>`<option ${FC.tema==x?"selected":""}>${esc(x)}</option>`).join("")}</select>
+  <select id="fcm"><option value="agenda">Revisões de hoje + até 20 novos</option><option value="rev" ${FC.modo=="rev"?"selected":""}>Só revisões de hoje</option><option value="livre" ${FC.modo=="livre"?"selected":""}>Treino livre (todos, embaralhados)</option></select>
+  <button class="pri" id="fcgo">Começar</button></div><p class="mut small" id="fcinfo"></p></div>`;
+ $("#app").innerHTML=`<h1>Flashcards</h1><p class="mut">Repetição espaçada: cada resposta reagenda o card — errou, volta hoje; acertou fácil, volta daqui a dias ou semanas. Atalhos: espaço vira o card, teclas 1 a 4 respondem.</p>
+ <div class="grid g3" style="margin:14px 0"><div class="card"><div class="big">${due}</div><div class="mut small">para revisar hoje</div></div><div class="card"><div class="big">${novos}</div><div class="mut small">cards novos de ${all.length}</div></div><div class="card"><div class="big">${apr}</div><div class="mut small">bem aprendidos (intervalo ≥ 21 dias)</div></div></div>
+ ${stage}
+ <details class="card" style="margin-top:20px"><summary style="cursor:pointer;font-family:Sora;font-weight:700">Meus cards (${(S.fcx||[]).length})</summary>
+ <p class="mut small">Crie cards com o que você errou nas questões ou viu na aula.</p>
+ <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))"><label>Frente (pergunta)<textarea id="nf"></textarea></label><label>Verso (resposta)<textarea id="nv"></textarea></label></div>
+ <div class="row" style="margin-top:8px"><select id="na">${ORDER.map(a=>`<option value="${a}">${AREAS[a].n}</option>`).join("")}</select><select id="nt"></select><button class="pri" id="nadd">Adicionar card</button></div>
+ ${sample?`<div class="row" style="margin-top:14px"><button id="nia">Gerar 10 cards do tema com IA</button><span class="mut small" id="niainfo"></span></div>`:""}
+ <div id="nlist" style="margin-top:12px">${(S.fcx||[]).slice().reverse().map(x=>`<div class="topic" style="grid-template-columns:minmax(0,1fr) auto"><div><b>${esc(x.f)}</b><div class="mut small">${esc(x.v)} · ${esc(x.tema)}</div></div><button data-del="${esc(x.id)}">Excluir</button></div>`).join("")}</div></details>`;
+ const fill=()=>{const a=$("#na").value;$("#nt").innerHTML=Object.values(AREAS[a].sub).flat().map(x=>`<option>${esc(x)}</option>`).join("")};$("#na").onchange=fill;
+ if(FC.tema){const tp=TOPICS.find(x=>x.t==FC.tema);if(tp)$("#na").value=tp.a}fill();if(FC.tema)$("#nt").value=FC.tema;
+ $("#nadd").onclick=()=>{const f=$("#nf").value.trim(),v=$("#nv").value.trim();if(!f||!v)return;S.fcx=S.fcx||[];S.fcx.push({id:"u"+Date.now(),a:$("#na").value,tema:$("#nt").value,f,v});save();render()};
+ $("#app").querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{S.fcx=S.fcx.filter(x=>x.id!=b.dataset.del);delete S.fc[b.dataset.del];save();render()});
+ const nia=$("#nia");if(nia)nia.onclick=async()=>{const tema=$("#nt").value,a=$("#na").value;nia.disabled=true;$("#niainfo").textContent="Gerando…";
+  try{let v;const p=`Crie 10 flashcards para revisão de residência médica no Brasil sobre "${tema}" (${AREAS[a].n}): fatos objetivos que mais caem em prova (critérios, doses, condutas, valores de corte), seguindo diretrizes brasileiras atuais. Responda SOMENTE com um array JSON: [{"f":"pergunta curta","v":"resposta curta, até 25 palavras"}].`;
+   try{v=await sample.json(p)}catch(e){const r=await sample(p);v=JSON.parse(r.text.slice(r.text.indexOf("["),r.text.lastIndexOf("]")+1))}
+   const novos=(Array.isArray(v)?v:[]).filter(x=>x&&x.f&&x.v).map((x,i)=>({id:"u"+Date.now()+i,a,tema,f:String(x.f),v:String(x.v),ia:1}));S.fcx=(S.fcx||[]).concat(novos);save();render();}
+  catch(e){$("#niainfo").textContent="Não consegui gerar agora.";nia.disabled=false}};
+ const go=$("#fcgo");if(go){$("#fca").onchange=e=>{FC.area=e.target.value;FC.tema="";render()};$("#fct").onchange=e=>{FC.tema=e.target.value};$("#fcm").onchange=e=>{FC.modo=e.target.value};
+  go.onclick=()=>{fcMontar();if(!FC.sess.fila.length){FC.sess=null;$("#fcinfo").textContent=FC.modo=="rev"?"Nenhuma revisão pendente hoje nesse filtro.":"Nenhum card nesse filtro.";return}render()}}
+ const nv=$("#fcnova");if(nv)nv.onclick=()=>{FC.sess=null;render()};
+ const sair=$("#fcsair");if(sair)sair.onclick=()=>{FC.sess=null;render()};
+ const card=$("#fcard");if(card){card.onclick=()=>{if(!FC.sess.virado){FC.sess.virado=true;render()}};$("#fcvirar")&&($("#fcvirar").onclick=card.onclick)}
+ $("#app").querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>fcGrade(+b.dataset.g));
+}
+function fcGrade(q){const s=FC.sess;if(!s||!s.virado)return;const id=s.fila[s.i];if(FC.modo!="livre"||!S.fc[id]||q==0)S.fc[id]=fcNext(S.fc[id],q);
+ if(q==0){s.err++;if(s.fila.slice(s.i+1).filter(x=>x==id).length<1)s.fila.push(id)}else s.ok++;s.i++;s.virado=false;save();render()}
+addEventListener("keydown",e=>{if(cur()!="flashcards"||!FC.sess||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
+ if(e.key==" "&&!FC.sess.virado&&FC.sess.i<FC.sess.fila.length){e.preventDefault();FC.sess.virado=true;render()}else if(FC.sess.virado&&"1234".includes(e.key))fcGrade(+e.key-1)});
+let downloads=null;
+function b64(buf){let s="";const u=new Uint8Array(buf);for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode.apply(null,u.subarray(i,i+32768));return btoa(s)}
+async function salvarArquivo(nome,conteudo,tipo){
+ if(downloads){await downloads.save({filename:nome,data:new Blob([conteudo],{type:tipo})});return true}
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([conteudo],{type:tipo}));a.download=nome;document.body.appendChild(a);a.click();a.remove();return true}
+async function baixarOffline(){const msg=$("#offmsg"),btn=$("#offbtn");btn.disabled=true;msg.textContent="Montando a cópia offline…";
+ try{const pdfs={};let falhou=0;for(const[t,R]of Object.entries(RES)){const src=STATIC?(R.arquivo?"pdf/"+R.arquivo:""):(typeof R.pdf==="string"&&R.pdf.startsWith("/_blob/")?R.pdf:"");if(!src)continue;try{const r=await fetch(src);if(!r.ok)throw 0;pdfs[t]=b64(await r.arrayBuffer())}catch(e){falhou++}}
+  const res={};for(const[t,R]of Object.entries(RES)){const{_id,pdf,...c}=R;res[t]=c}
+  const dados={gerado:today(),deckf:DECKF,qs:QS.map(q=>{const{_tmp,...c}=q;return c}),res,pdfs,prog:S};
+  const root=TPL.cloneNode(true);root.querySelector("#dados")?.remove();const sc=document.createElement("script");sc.id="dados";sc.type="application/json";sc.textContent=JSON.stringify(dados).replace(/</g,"\\u003c");root.querySelector("body").insertBefore(sc,root.querySelector("body").firstChild);
+  const html="<!DOCTYPE html>\n"+root.outerHTML;
+  await salvarArquivo("rumo-a-residencia-offline.html",html,"text/html");
+  msg.textContent=`Pronto: ${QS.length} questões, ${Object.keys(res).length} resumos e ${Object.keys(pdfs).length} PDFs${falhou?` (${falhou} PDF não puderam ser incluídos)`:""}. Abra o arquivo baixado em qualquer navegador.`}
+ catch(e){msg.textContent="O download foi cancelado ou não pôde ser feito"+(e&&e.code?" ("+e.code+")":"")+"."}
+ btn.disabled=false}
+function bindOffline(){const ob=$("#offbtn");if(ob){if((!db&&!STATIC)||!QS.length){ob.disabled=true;$("#offmsg").textContent="Aguardando o banco de questões carregar…"}ob.onclick=baixarOffline}
+ $("#expbtn").onclick=async()=>{try{await salvarArquivo("progresso-rumo-a-residencia-"+today()+".json",JSON.stringify({tipo:"rumo-progresso",data:today(),S}),"application/json");$("#offmsg").textContent="Progresso exportado. Use Importar progresso na outra versão."}catch(e){$("#offmsg").textContent="Exportação cancelada."}};
+ $("#impfile").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const j=JSON.parse(await f.text());if(j.tipo!=="rumo-progresso"||!j.S)throw 0;
+  const n=j.S;S.prog={...S.prog,...n.prog};S.hist={...S.hist,...n.hist};const vistos=new Set(S.sims.map(x=>JSON.stringify(x)));S.sims=[...S.sims,...(n.sims||[]).filter(x=>!vistos.has(JSON.stringify(x)))];S.espec={...S.espec,...n.espec};S.fc={...S.fc,...(n.fc||{})};const ids=new Set((S.fcx||[]).map(x=>x.id));S.fcx=(S.fcx||[]).concat((n.fcx||[]).filter(x=>!ids.has(x.id)));if(n.plano)S.plano={...S.plano,...n.plano};
+  save();render();$("#offmsg").textContent="Progresso importado e somado ao atual."}catch(err){$("#offmsg").textContent="Arquivo de progresso inválido."}}}
+const OPEN=new Set();let TF="todos";
+const fmt=d=>d?d.slice(8,10)+"/"+d.slice(5,7):"";
+function stOf(id){const p=S.prog[id];return !p?0:p.dom?2:1}
+function marcar(id,v){if(v==0)delete S.prog[id];else{const p=S.prog[id]||{d:today(),r:0};if(v==2)p.dom=today();else delete p.dom;S.prog[id]=p}save()}
+function infoT(id){const p=S.prog[id];if(!p)return"";if(p.dom)return`Dominado em ${fmt(p.dom)}`;const r=p.r||0,steps=[1,7,30];return`Estudado em ${fmt(p.d)}`+(r<3?` · revisão ${r+1} em ${fmt(addD(p.d,steps[r]))}`:" · revisões concluídas")}
+function vTrilha(){
+ const pass=id=>TF=="todos"||(TF=="nao"&&!stOf(id))||(TF=="est"&&stOf(id)==1)||(TF=="dom"&&stOf(id)==2);
+ const tot=TOPICS.length,est=TOPICS.filter(t=>stOf(t.id)).length,dom=TOPICS.filter(t=>stOf(t.id)==2).length;
+ $("#app").innerHTML=`<h1>Trilha de estudo</h1>
+ <p class="mut">Marque <b>Estudei</b> quando terminar um tema (aula + resumo) e <b>Dominei</b> quando estiver seguro nas questões. Temas estudados voltam para revisão em 1, 7 e 30 dias, na aba Início.</p>
+ <div class="card" style="margin:14px 0"><div class="row" style="justify-content:space-between"><b>${est} de ${tot} temas estudados · ${dom} dominados</b><span class="mut small">${Math.round(est/tot*100)}%</span></div><div class="bar" style="margin-top:8px"><i style="width:${est/tot*100}%"></i></div></div>
+ <div class="row" style="margin:10px 0"><input id="busca" placeholder="Buscar tema…" style="flex:1"><select id="tf"><option value="todos">Todos os temas</option><option value="nao">Só não estudados</option><option value="est">Estudados (em revisão)</option><option value="dom">Dominados</option></select><button id="abrir">Abrir todas as áreas</button></div>
+ ${ORDER.map(a=>{const A=AREAS[a],ts=TOPICS.filter(t=>t.a==a),d=ts.filter(t=>stOf(t.id)).length;return`<details class="area" data-a="${a}" style="--c:${A.c}" ${OPEN.has(a)||TF!="todos"?"open":""}><summary>${A.n}<span class="pill" style="--c:${A.c}">${d}/${ts.length} estudados</span></summary><div class="sub">
+ ${Object.entries(A.sub).map(([s,l])=>{const ids=l.map(t=>a+":"+t),ds=ids.filter(id=>stOf(id)).length,vis=l.filter(t=>pass(a+":"+t));if(!vis.length)return"";
+ return`<div class="row" style="justify-content:space-between;margin-top:14px"><h4 style="margin:0">${esc(s)} <span class="mut" style="font-weight:400">· ${ds}/${l.length}</span></h4><button class="small" style="min-height:36px" data-all="${esc(a+"|"+s)}">${ds==l.length?"Desmarcar seção":"Marcar seção como estudada"}</button></div>`+
+ vis.map(t=>{const id=a+":"+t,v=stOf(id),nq=QS.filter(q=>q.tema==t).length;
+ return`<div class="topic tp" data-t="${esc(t.toLowerCase())}"><label class="ck" title="Estudei"><input type="checkbox" data-id="${esc(id)}" ${v?"checked":""}><span class="sr">Estudei ${esc(t)}</span></label>
+ <div><div style="${v?"":"font-weight:600"}">${esc(t)}</div><div class="mut small">${infoT(id)}</div></div>
+ <span class="tacts">${cardsDo(t).length?`<a href="#flashcards" data-fct="${esc(t)}">Cards (${cardsDo(t).length})</a>`:""}<button data-dom="${esc(id)}" class="${v==2?"on":""}" aria-pressed="${v==2}">${v==2?"★ Dominei":"☆ Dominei"}</button><a href="${yt(t)}" target="_blank" rel="noopener">Aulas</a><a href="#questoes" data-fq="${esc(t)}">Questões${nq?" ("+nq+")":""}</a>${pdfHref(t)?`<a href="${esc(pdfHref(t))}" target="_blank" rel="noopener" class="pdfbtn">Resumo (PDF)</a><button data-res="${esc(t)}" data-a="${a}">Ler aqui</button>`:`<button data-res="${esc(t)}" data-a="${a}">${RES[t]?.blocos?"Resumo completo":RES[t]?"Resumo ✓":"Resumo"}</button>`}</span></div>`}).join("")}).join("")}</div></details>`}).join("")}`;
+ const app=$("#app");
+ $("#tf").value=TF;$("#tf").onchange=e=>{TF=e.target.value;render()};
+ $("#abrir").onclick=()=>{ORDER.forEach(a=>OPEN.add(a));render()};
+ app.querySelectorAll("details.area").forEach(d=>d.ontoggle=()=>{d.open?OPEN.add(d.dataset.a):OPEN.delete(d.dataset.a)});
+ app.querySelectorAll(".ck input").forEach(c=>c.onchange=()=>{marcar(c.dataset.id,c.checked?1:0);render()});
+ app.querySelectorAll("[data-dom]").forEach(b=>b.onclick=()=>{const id=b.dataset.dom;marcar(id,stOf(id)==2?1:2);render()});
+ app.querySelectorAll("[data-all]").forEach(b=>b.onclick=()=>{const[a,s]=b.dataset.all.split("|"),ids=AREAS[a].sub[s].map(t=>a+":"+t),all=ids.every(id=>stOf(id));ids.forEach(id=>{if(all)delete S.prog[id];else if(!S.prog[id])S.prog[id]={d:today(),r:0}});save();render()});
+ app.querySelectorAll("[data-fq]").forEach(x=>x.onclick=()=>{F.tema=x.dataset.fq;F.area=""});
+ app.querySelectorAll("[data-fct]").forEach(x=>x.onclick=()=>{FC.area="";FC.tema=x.dataset.fct;FC.sess=null});
+ app.querySelectorAll("[data-res]").forEach(b=>b.onclick=()=>resumo(b.dataset.res,AREAS[b.dataset.a].n));
+ $("#busca").oninput=e=>{const v=e.target.value.toLowerCase();app.querySelectorAll(".tp").forEach(r=>r.style.display=r.dataset.t.includes(v)?"":"none");if(v)app.querySelectorAll("details").forEach(d=>d.open=true)};
+}
+
+function modal(t,html,wide){$("#mt").textContent=t;$("#mb").innerHTML=html;$("#modal").classList.toggle("wide",!!wide);$("#modal").classList.add("on");$("#modal .card").scrollTop=0}
+$("#mx").onclick=()=>$("#modal").classList.remove("on");
+const arr=v=>Array.isArray(v)?v:(v?[v]:[]);
+function resFix(r){
+ if(!r.blocos)return`<div class="rd">${(r.secoes||[]).map(s=>`<h3>${esc(s.t)}</h3><ul>${arr(s.itens).map(i=>`<li>${esc(i)}</li>`).join("")}</ul>`).join("")}<p class="mut small">Versão curta — o resumo completo deste tema ainda vai ser escrito.</p></div>`;
+ const B=r.blocos,pal=JSON.stringify(B).split(/\s+/).length,cores={atencao:"var(--red)",dica:"var(--ok)",chave:"var(--blue)",mnemonico:"var(--go)"},rot={atencao:"Pegadinha",dica:"Dica de prova",chave:"Ponto-chave",mnemonico:"Mnemônico"};
+ return`<div class="rd"><p class="mut small">Leitura de ~${Math.max(3,Math.round(pal/180))} min${r.atualizado?" · revisado em "+esc(r.atualizado):""}</p>
+ <nav class="toc" aria-label="Seções">${B.map((b,i)=>`<a href="#" data-go="s${i}">${esc(b.t)}</a>`).join("")}</nav>
+ ${B.map((b,i)=>`<section><h3 id="s${i}">${esc(b.t)}</h3>${arr(b.texto).map(p=>`<p>${esc(p)}</p>`).join("")}${arr(b.itens).length?`<ul>${arr(b.itens).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
+ ${b.tabela?`<div class="scroll"><table class="stack"><thead><tr>${arr(b.tabela.cab).map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${arr(b.tabela.linhas).map(l=>`<tr>${arr(l).map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`:""}
+ ${arr(b.caixas).map(c=>`<div class="box" style="--c:${cores[c.tipo]||"var(--blue)"}"><b>${esc(rot[c.tipo]||"Destaque")}</b>${esc(c.texto)}</div>`).join("")}</section>`).join("")}
+ ${arr(r.refs).length?`<h3>Para aprofundar</h3><ul class="small">${arr(r.refs).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}</div>`}
+function bindToc(){$("#mb").querySelectorAll("[data-go]").forEach(a=>a.onclick=e=>{e.preventDefault();$("#"+a.dataset.go)?.scrollIntoView({behavior:"smooth"})})}
+async function resumo(t,area){
+ const R=RES[t],tid=(TOPICS.find(x=>x.t==t)||{}).id,ph=pdfHref(t),acts=`<div class="row" style="margin-top:20px">${ph?`<a class="btn pri" style="background:var(--deep);color:#fff" href="${esc(ph)}" target="_blank" rel="noopener">Abrir PDF</a>`:""}${tid?`<label class="btn"><input type="checkbox" id="rmk" style="min-height:0;width:20px;height:20px;accent-color:var(--ok)" ${stOf(tid)?"checked":""}> Estudei este tema</label>`:""}<a class="btn" href="${yt(t)}" target="_blank" rel="noopener">Aulas sobre o tema</a><a class="btn" href="#questoes" id="rq">Questões do tema</a>${sample&&(!R||!R.blocos)?`<button class="pri" id="rgen">${R?"Gerar versão completa com IA":"Gerar resumo completo com IA"}</button>`:""}</div><div id="rout"></div>`;
+ modal(t,(R?`<p class="mut small">${esc(area)}${R.fonte=="IA"?" · gerado por IA — revise":""}</p>${resFix(R)}`:`<p class="mut">${esc(area)} · este tema ainda não tem resumo fixo.</p>`)+acts,true);bindToc();
+ const rq=$("#rq");if(rq)rq.onclick=()=>{F.tema=t;F.area="";$("#modal").classList.remove("on")};
+ const g=$("#rgen");if(g)g.onclick=()=>gerarResumo(t,area,R);
+ const mk=$("#rmk");if(mk)mk.onchange=()=>{marcar(tid,mk.checked?1:0);if(cur()=="trilha")render()};
+}
+async function gerarResumo(t,area,R){
+ const out=$("#rout");$("#rgen").disabled=true;out.innerHTML=`<p class="mut">Escrevendo o resumo completo — pode levar cerca de um minuto…</p>`;
+ const p=`Você é professor de cursinho preparatório para residência médica no Brasil. Escreva um RESUMO COMPLETO E APROFUNDADO, em português, sobre "${t}" (${area}), para servir como material de estudo principal junto com videoaulas. Siga diretrizes brasileiras atuais (Ministério da Saúde, PCDTs, sociedades brasileiras) e destaque o que mais cai em SUS-BA, ENARE/Enamed e SUS-SP.
+Responda SOMENTE com JSON válido neste formato:
+{"blocos":[{"t":"título da seção","texto":["parágrafo explicativo", "..."],"itens":["tópico", "..."],"tabela":{"cab":["col1","col2"],"linhas":[["a","b"]]},"caixas":[{"tipo":"chave|atencao|dica|mnemonico","texto":"..."}]}],"refs":["diretriz ou livro para aprofundar"]}
+Use de 7 a 10 seções, nesta lógica quando fizer sentido: Visão geral e epidemiologia; Fisiopatologia; Quadro clínico; Diagnóstico; Tratamento (com doses e esquemas usados no Brasil); Complicações; Situações especiais; Como cai na prova (com pegadinhas). Cada seção deve ter parágrafos de explicação (não só tópicos). Inclua pelo menos uma tabela comparativa e caixas de pegadinha. Campos opcionais podem ser omitidos. Entre 1.200 e 1.800 palavras no total.`;
+ try{let v;try{v=await sample.json(p,{modelTier:"complex"})}catch(e){const r=await sample(p,{modelTier:"complex"});v=JSON.parse(r.text.slice(r.text.indexOf("{"),r.text.lastIndexOf("}")+1))}
+  if(!v||!Array.isArray(v.blocos))throw 0;const doc={tema:t,area,fonte:"IA",blocos:v.blocos,refs:arr(v.refs),atualizado:today()};
+  out.innerHTML=`<hr style="margin:24px 0;border:0;border-top:1px solid var(--line)"><p class="note">Gerado por IA agora. Confira doses e condutas antes de confiar.</p>${resFix(doc)}${owner&&db?`<button class="pri" id="rsave" style="margin-top:12px">Salvar como resumo fixo</button>`:""}`;
+  const b=$("#rsave");if(b)b.onclick=async()=>{b.disabled=true;try{await db.collection("resumos").doc(R&&R._id?R._id:undefined).set(doc);b.textContent="Salvo na trilha"}catch(e){b.textContent="Não consegui salvar"}}}
+ catch(e){out.innerHTML=`<p>Não consegui gerar agora${e&&e.code?" ("+esc(e.code)+")":""}. Tente de novo em instantes.</p>`;$("#rgen").disabled=false}}
+
+const F={area:"",tema:"",so:"todas"};let QV=[];
+function filtra(){return QS.filter(q=>(!F.area||q.area==F.area)&&(!F.tema||q.tema==F.tema)&&(F.so=="todas"||(F.so=="nao"&&!S.hist[q.id])||(F.so=="erradas"&&S.hist[q.id]&&!S.hist[q.id].ok)))}
+function qCard(q,i,opt={}){const h=S.hist[q.id],A=AREAS[q.area]||{n:q.area,c:"var(--blue)"};
+ return`<div class="q" data-q="${esc(q.id)}"><div class="row small"><span class="pill" style="--c:${A.c}">${esc(A.n)}</span><span class="mut">${esc(q.tema)}</span>${q.estilo?`<span class="mut">· estilo ${esc(q.estilo)}</span>`:""}${q.fonte=="IA"?`<span class="pill" style="--c:var(--warn)">gerada por IA</span>`:""}${h&&!opt.sim?`<span class="pill" style="--c:${h.ok?"var(--ok)":"var(--red)"}">${h.ok?"acertou":"errou"} antes</span>`:""}</div>
+ ${q.caso?`<div class="caso">${esc(q.caso)}</div>`:""}<p><b>${i+1}.</b> ${esc(q.enunciado)}</p>
+ ${q.tipo=="curta"?`<textarea placeholder="Sua resposta curta…"></textarea><div class="row" style="margin-top:8px"><button class="pri" data-ver>${opt.sim?"Salvar resposta":"Ver resposta esperada"}</button></div>`:
+ (q.alternativas||[]).map((a,j)=>`<button class="alt" data-j="${j}"><b>${"ABCDE"[j]})</b><span>${esc(a)}</span></button>`).join("")}<div class="com" hidden></div></div>`}
+function bindQ(root,opt={}){root.querySelectorAll(".q").forEach(el=>{const q=QS.find(x=>x.id==el.dataset.q)||QV.find(x=>x.id==el.dataset.q);if(!q)return;const com=el.querySelector(".com");
+ const mostrar=(ok)=>{com.hidden=false;com.innerHTML=`${q.tipo=="curta"?`<p><b>Resposta esperada:</b> ${esc(q.resposta)}</p>`:""}<p><b>Comentário:</b> ${esc(q.comentario)}</p>${sample?`<button data-exp>Explicar mais</button><div class="exp"></div>`:""}`;
+  const be=com.querySelector("[data-exp]");if(be)be.onclick=async()=>{const o=com.querySelector(".exp");o.textContent="Pensando…";try{await sample(`Explique de forma didática, em português, para um estudante se preparando para residência médica, a questão abaixo: por que a resposta correta está certa e por que cada alternativa errada está errada, citando a diretriz brasileira pertinente. Até 300 palavras, texto puro.\n\nCaso: ${q.caso||""}\nPergunta: ${q.enunciado}\nAlternativas: ${(q.alternativas||[]).map((a,j)=>"ABCDE"[j]+") "+a).join(" | ")}\nGabarito: ${q.tipo=="curta"?q.resposta:"ABCDE"[q.correta]}\nComentário: ${q.comentario}`,{onText:({text})=>o.textContent=text})}catch(e){o.textContent="Não deu para explicar agora."}}};
+ if(q.tipo=="curta"){el.querySelector("[data-ver]").onclick=()=>{const txt=el.querySelector("textarea").value;if(opt.sim){opt.sim[q.id]={txt};el.querySelector("[data-ver]").textContent="Resposta salva";return}
+  mostrar();if(!com.querySelector("[data-self]")){com.insertAdjacentHTML("beforeend",`<div class="row" style="margin-top:8px" data-self><span>Compare com a esperada:</span><button data-k="1">Acertei</button><button data-k="0">Errei</button></div>`);com.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{S.hist[q.id]={ok:b.dataset.k=="1",at:new Date().toISOString(),txt};save();b.parentNode.innerHTML=`<span class="pill" style="--c:${b.dataset.k=="1"?"var(--ok)":"var(--red)"}">registrado</span>`})}}}
+ else el.querySelectorAll(".alt").forEach(b=>b.onclick=()=>{const j=+b.dataset.j;
+  if(opt.sim){opt.sim[q.id]={j};el.querySelectorAll(".alt").forEach(x=>x.classList.toggle("pick",x==b));return}
+  if(!com.hidden)return;const ok=j==q.correta;el.querySelectorAll(".alt").forEach((x,k)=>{if(k==q.correta)x.classList.add("ok");else if(k==j)x.classList.add("bad")});
+  if(!q._tmp){S.hist[q.id]={ok,at:new Date().toISOString(),j};save()}mostrar(ok)})})}
+
+function vQuestoes(){
+ const L=filtra();const temas=[...new Set(QS.filter(q=>!F.area||q.area==F.area).map(q=>q.tema))].sort();
+ $("#app").innerHTML=`<h1>Banco de questões</h1><p class="mut">${QS.length} questões autorais no banco, no formato das provas da Bahia (situação-problema, múltipla escolha e resposta curta). Faltou tema? Gere mais com IA logo abaixo.</p>
+ <div class="row" style="margin:12px 0"><select id="fa"><option value="">Todas as áreas</option>${ORDER.map(a=>`<option value="${a}" ${F.area==a?"selected":""}>${AREAS[a].n}</option>`).join("")}</select>
+ <select id="ft"><option value="">Todos os temas</option>${(F.tema&&!temas.includes(F.tema)?[F.tema,...temas]:temas).map(t=>`<option ${F.tema==t?"selected":""}>${esc(t)}</option>`).join("")}</select>
+ <select id="fs"><option value="todas">Todas</option><option value="nao" ${F.so=="nao"?"selected":""}>Não resolvidas</option><option value="erradas" ${F.so=="erradas"?"selected":""}>Só as que errei</option></select></div>
+ <div id="ql">${L.length?L.map((q,i)=>qCard(q,i)).join(""):`<div class="card"><p>${QS.length?"Nenhuma questão com esse filtro ainda.":"O banco ainda está carregando ou vazio."}</p></div>`}</div>
+ <div class="card" style="margin-top:20px"><h2>Gerar questões com IA</h2><p class="mut small">Questões inéditas sobre qualquer tema da trilha. Úteis para treinar, mas revise o comentário — IA pode errar.</p>
+ <div class="row"><select id="ga">${ORDER.map(a=>`<option value="${a}" ${F.area==a?"selected":""}>${AREAS[a].n}</option>`).join("")}</select><input id="gt" placeholder="Tema (ex.: pré-eclâmpsia)" value="${esc(F.tema)}" style="flex:1"><select id="gn"><option>3</option><option selected>5</option><option>10</option></select><button class="pri" id="gb">Gerar</button></div><div id="gout"></div></div>`;
+ bindQ($("#ql"));
+ $("#fa").onchange=e=>{F.area=e.target.value;F.tema="";render()};$("#ft").onchange=e=>{F.tema=e.target.value;render()};$("#fs").onchange=e=>{F.so=e.target.value;render()};
+ $("#gb").onclick=gerar;if(!sample){$("#gb").disabled=true;$("#gout").innerHTML=`<p class="mut small">Disponível quando a página tiver permissão de IA.</p>`}
+}
+async function gerar(){const a=$("#ga").value,t=$("#gt").value.trim()||"tema livre",n=+$("#gn").value,out=$("#gout");out.innerHTML=`<p class="mut">Gerando ${n} questões…</p>`;
+ const p=`Crie ${n} questões INÉDITAS de prova de residência médica brasileira, área ${AREAS[a].n}, tema "${t}", no estilo do SUS-BA (situação-problema clínica realista seguida de pergunta). Use diretrizes brasileiras atuais. Misture: a maioria múltipla escolha com 5 alternativas (A–E) e uma ou duas de resposta curta. Responda SOMENTE com um array JSON, sem texto fora dele, cada item: {"tipo":"mc"|"curta","caso":"...","enunciado":"...","alternativas":["..."x5] (só mc),"correta":0-4 (só mc),"resposta":"resposta esperada curta" (só curta),"comentario":"explicação de 2-4 frases"}`;
+ try{let v;try{v=await sample.json(p,{modelTier:"default"})}catch(e){const r=await sample(p,{modelTier:"default"});v=JSON.parse(r.text.slice(r.text.indexOf("["),r.text.lastIndexOf("]")+1))}
+  if(!Array.isArray(v))throw 0;const novas=v.filter(x=>x&&x.enunciado).map((x,i)=>({...x,id:"ia"+Date.now()+i,area:a,tema:t,fonte:"IA",estilo:"SUS-BA",_tmp:1,correta:+x.correta||0}));
+  QV=novas;out.innerHTML=novas.map((q,i)=>qCard(q,i)).join("")+(owner&&db?`<button class="pri" id="gs">Salvar estas no banco</button>`:"");bindQ(out);
+  const gs=$("#gs");if(gs)gs.onclick=async()=>{gs.disabled=true;gs.textContent="Salvando…";try{for(const q of novas){const{_tmp,...c}=q;await db.collection("questoes").doc(q.id).set(c)}gs.textContent="Salvas no banco"}catch(e){gs.textContent="Não consegui salvar"}}}
+ catch(e){out.innerHTML=`<p>Não consegui gerar agora${e&&e.code?" ("+esc(e.code)+")":""}. Tente de novo.</p>`}}
+
+let SIM=null,tick=null;
+function vSimulado(){
+ clearInterval(tick);
+ if(SIM&&!SIM.fim){const qs=SIM.qs.map(id=>QS.find(q=>q.id==id)).filter(Boolean);
+  $("#app").innerHTML=`<div class="row" style="justify-content:space-between;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2"><h2 style="margin:0">Simulado · ${qs.length} questões</h2><span class="timer" id="tm"></span><button class="pri" id="fim">Entregar</button></div><div id="sl">${qs.map((q,i)=>qCard(q,i,{sim:1})).join("")}</div>`;
+  bindQ($("#sl"),{sim:SIM.resp});qs.forEach(q=>{const r=SIM.resp[q.id];if(r&&r.j!=null)$(`[data-q="${q.id}"] [data-j="${r.j}"]`)?.classList.add("pick")});
+  const up=()=>{const s=Math.max(0,Math.round((SIM.ate-Date.now())/1000));$("#tm").textContent=`${Math.floor(s/3600)}:${String(Math.floor(s%3600/60)).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`;if(!s)entregar()};up();tick=setInterval(up,1000);
+  $("#fim").onclick=entregar;return}
+ const last=S.sims.slice(-8).reverse();
+ $("#app").innerHTML=`<h1>Simulados</h1><p class="mut">Modo prova: cronômetro, sem gabarito até entregar. O modo SUS-BA distribui igualmente entre as cinco áreas, com 3,2 min por questão (4 h para 75).</p>
+ <div class="grid g2"><div class="card"><h2>Montar simulado</h2><div class="row"><label>Questões <select id="sn"><option>10</option><option selected>25</option><option>50</option><option>75</option></select></label>
+ <label>Área <select id="sa"><option value="">SUS-BA (5 áreas iguais)</option>${ORDER.map(a=>`<option value="${a}">${AREAS[a].n}</option>`).join("")}</select></label>
+ <label><input type="checkbox" id="snr" style="min-height:auto"> priorizar não resolvidas</label></div><div class="row" style="margin-top:12px"><button class="pri" id="sgo">Começar</button></div><p class="mut small" id="sinfo"></p></div>
+ <div class="card"><h2>Histórico</h2>${last.length?`<table class="stack"><thead><tr><th>Data</th><th>Questões</th><th>Acerto</th><th>Pior área</th></tr></thead><tbody>${last.map(s=>`<tr><td>${esc(s.data)}</td><td>${s.n}</td><td>${s.pct}%</td><td>${esc(s.pior||"—")}</td></tr>`).join("")}</tbody></table>`:`<p class="mut">Nenhum simulado feito ainda.</p>`}</div></div><div id="sres"></div>`;
+ if(SIM&&SIM.fim)$("#sres").innerHTML=SIM.html;
+ $("#sgo").onclick=()=>{const n=+$("#sn").value,a=$("#sa").value,nr=$("#snr").checked;let pool=a?QS.filter(q=>q.area==a):QS.slice();const sh=x=>x.map(v=>[Math.random(),v]).sort((p,q)=>p[0]-q[0]).map(v=>v[1]);
+  const pick=arr=>{arr=sh(arr);if(nr)arr.sort((p,q)=>(S.hist[p.id]?1:0)-(S.hist[q.id]?1:0));return arr};let sel=[];
+  if(a)sel=pick(pool).slice(0,n);else{const per=Math.ceil(n/5);for(const x of ORDER)sel.push(...pick(pool.filter(q=>q.area==x)).slice(0,per));sel=sel.slice(0,n)}
+  if(!sel.length){$("#sinfo").textContent="Ainda não há questões suficientes no banco.";return}
+  SIM={qs:sel.map(q=>q.id),resp:{},ate:Date.now()+sel.length*192e3,ini:Date.now()};render()}}
+function entregar(){clearInterval(tick);const qs=SIM.qs.map(id=>QS.find(q=>q.id==id)).filter(Boolean);let ok=0;const por={};
+ const rows=qs.map((q,i)=>{const r=SIM.resp[q.id]||{};let c;if(q.tipo=="curta")c=null;else{c=r.j===q.correta;S.hist[q.id]={ok:c,at:new Date().toISOString(),j:r.j}}
+  const k=AREAS[q.area].n;por[k]=por[k]||{ok:0,n:0};if(c!==null){por[k].n++;if(c){por[k].ok++;ok++}}
+  return`<tr><td>${i+1}</td><td>${esc(q.tema)}</td><td>${q.tipo=="curta"?"Resposta curta — confira: "+esc(q.resposta):(r.j==null?"em branco":"ABCDE"[r.j])+" / gab. "+"ABCDE"[q.correta]}</td><td>${c===null?"autoavaliar":c?"✓":"✗"}</td></tr>`}).join("");
+ const nmc=qs.filter(q=>q.tipo!="curta").length,pct=nmc?Math.round(ok/nmc*100):0;const pior=Object.entries(por).filter(([,v])=>v.n).sort((a,b)=>a[1].ok/a[1].n-b[1].ok/b[1].n)[0];
+ S.sims.push({data:today(),n:qs.length,pct,pior:pior?pior[0]:""});save();
+ SIM={fim:1,html:`<div class="card" style="margin-top:20px"><h2>Resultado: ${pct}% nas objetivas (${ok}/${nmc})</h2>${Object.entries(por).map(([k,v])=>`<div class="arearow"><span>${esc(k)}</span><div class="bar"><i style="width:${v.n?v.ok/v.n*100:0}%"></i></div><b>${v.ok}/${v.n}</b></div>`).join("")}
+ <table class="stack" style="margin-top:12px"><thead><tr><th>#</th><th>Tema</th><th>Sua resposta</th><th>Status</th></tr></thead><tbody>${rows}</tbody></table><p class="mut small">Revise os erros em Questões → "Só as que errei".</p></div>`};render()}
+
+function vPlano(){const P=S.plano,sem=Math.max(1,Math.round((new Date(P.data)-new Date())/6048e5)),rest=TOPICS.filter(t=>!S.prog[t.id]).length;
+ const dias=["Seg","Ter","Qua","Qui","Sex","Sáb","Dom"],rot=["cm","cir","go","ped","prev","cm","rev"];
+ $("#app").innerHTML=`<h1>Plano e cronograma</h1><div class="grid g2"><div class="card"><h2>Seu alvo</h2>
+ <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))"><label>Prova principal<br><select id="pp">${["SUS-BA","ENARE/Enamed","SUS-SP","USP","UNIFESP","Outra"].map(x=>`<option ${P.prova==x?"selected":""}>${x}</option>`).join("")}</select></label>
+ <label>Data estimada da prova<br><input type="date" id="pd" value="${esc(P.data)}"></label><label>Horas de estudo por semana<br><input type="number" id="ph" min="2" max="80" value="${P.horas}"></label><label>Meta de questões por dia<br><input type="number" id="pm" min="5" max="300" value="${P.meta}"></label></div>
+ <p class="mut small">A data vem preenchida como estimativa para quem se forma em 2029 — ajuste para a sua.</p></div>
+ <div class="card"><h2>O ritmo necessário</h2><p><span class="big">${Math.ceil(rest/sem*10)/10}</span> temas novos por semana</p><p class="mut">${rest} temas ainda não estudados, ${sem} semanas até a prova. Com ${P.horas} h/semana: cerca de ${Math.round(P.horas*.6)} h de teoria e ${Math.round(P.horas*.4)} h de questões e revisão.</p>
+ <p class="note">Recomendação de ritmo: até o 6º ano, um tema por semana de cada área já cobre a trilha toda com folga; no último ano, a proporção vira 70% questões e simulados.</p></div></div>
+ <h2 style="margin-top:28px">Ciclo semanal sugerido</h2><div class="week">${dias.map((d,i)=>{const a=rot[i];return`<div class="day" style="border-top:4px solid ${a=="rev"?"var(--ink)":AREAS[a].c}"><b>${d}</b>${a=="rev"?"Revisões da semana + simulado curto":AREAS[a].n+": 1 tema novo + "+P.meta+" questões"}</div>`}).join("")}</div>
+ <h2 style="margin-top:28px">Próximos temas</h2><p class="mut small">Os primeiros não estudados de cada área, na ordem da trilha.</p><div class="grid g3">${ORDER.map(a=>`<div class="card" style="border-top:4px solid ${AREAS[a].c}"><h3>${AREAS[a].n}</h3>${TOPICS.filter(t=>t.a==a&&!S.prog[t.id]).slice(0,4).map(t=>`<div class="small">· ${esc(t.t)}</div>`).join("")||"<p class='mut'>Tudo estudado!</p>"}</div>`).join("")}</div>`;
+ const up=()=>{P.prova=$("#pp").value;P.data=$("#pd").value||P.data;P.horas=+$("#ph").value||P.horas;P.meta=+$("#pm").value||P.meta;save();render()};["#pp","#pd","#ph","#pm"].forEach(s=>$(s).onchange=up)}
+
+function vEditais(){$("#app").innerHTML=`<h1>Editais</h1><p class="mut">Bahia primeiro, depois as seleções nacionais. Dados de nov/2026 — confirme sempre no edital oficial, porque mudam a cada ano.</p>
+ ${EDITAIS.map(e=>`<div class="card" style="margin:14px 0;${e.foco?"border-left:6px solid var(--red)":""}"><div class="row"><h2 style="margin:0">${esc(e.n)}</h2><span class="pill">${esc(e.uf)}</span></div>
+ <p class="mut small" style="margin:.3em 0">${esc(e.banca)} · ${esc(e.quando)}</p>${e.formato?`<p><b>Prova:</b> ${esc(e.formato)}</p>`:""}${e.regras?`<p><b>Regras importantes:</b> ${esc(e.regras)}</p>`:""}${e.extra?`<p>${esc(e.extra)}</p>`:""}${e.link?`<a href="${esc(e.link)}" target="_blank" rel="noopener">Página oficial</a>`:""}</div>`).join("")}
+ <h2 style="margin-top:32px" id="notas">Notas de corte na Bahia</h2>
+ <p class="mut">1ª chamada, ampla concorrência. Use como referência de nível — as notas sobem e descem a cada ano.</p>
+ <div class="card" style="margin:14px 0"><h3>SUS-BA — notas de 2025 e 2026</h3><p class="mut small">Escala da prova de acesso direto: até 30 pontos. A nota mínima para não ser eliminado é 15 (50%). Concorrência (candidatos por vaga) de 2026, quando divulgada.</p>
+ <div class="scroll"><table class="stack"><thead><tr><th>Programa</th><th style="text-align:right">2025</th><th style="text-align:right">2026</th><th style="text-align:right">% da prova (2026)</th><th style="text-align:right">Cand./vaga 2026</th></tr></thead><tbody>
+ ${CORTE_SUSBA.map(r=>`<tr><td>${r[0]}</td><td style="text-align:right">${String(r[1]).replace(".",",")}</td><td style="text-align:right"><b>${String(r[2]).replace(".",",")}</b></td><td style="text-align:right">${Math.round(r[2]/30*100)}%</td><td style="text-align:right">${r[3]==null?"—":String(r[3]).replace(".",",")}</td></tr>`).join("")}</tbody></table></div>
+ <p class="mut small">Alguns programas saíram do SUS-BA porque os hospitais migraram para o ENARE.</p></div>
+ <div class="card" style="margin:14px 0"><h3>ENARE 2026 — vagas na Bahia</h3><p class="mut small">Escala de 0 a 1000. Mostra a menor e a maior nota de corte entre os hospitais baianos, e a da UFBA (HUPES).</p>
+ <div class="scroll"><table class="stack"><thead><tr><th>Programa</th><th style="text-align:right">Menor</th><th style="text-align:right">Maior</th><th style="text-align:right">UFBA</th><th>Destaques</th></tr></thead><tbody>
+ ${CORTE_ENARE.map(r=>`<tr><td>${r[0]}</td><td style="text-align:right">${r[1]}</td><td style="text-align:right">${r[2]}</td><td style="text-align:right"><b>${r[3]??"—"}</b></td><td class="small">${esc(r[4])}</td></tr>`).join("")}</tbody></table></div></div>
+ <p class="note">O que isso diz: no SUS-BA de 2026, as mais disputadas exigiram por volta de 83 a 90% de acerto (Dermato, Psiquiatria, Neuro, Anestesio), e as de entrada mais ampla, por volta de 57 a 70%. A meta de treino é 80% nas questões da plataforma.</p>`}
+
+function vEspec(){const tipos={AD:"Acesso direto",PR:"Pré-requisito"};
+ $("#app").innerHTML=`<h1>Especialidades</h1><p class="mut">Toda especialidade de acesso direto cobra as mesmas cinco grandes áreas — por isso a trilha serve para qualquer escolha. As de pré-requisito exigem residência anterior e prova própria da especialidade-base. Marque as que te interessam.</p>
+ <div class="row" style="margin:10px 0"><select id="et"><option value="">Todas</option><option value="AD">Acesso direto</option><option value="PR">Pré-requisito</option><option value="fav">Minhas favoritas</option></select></div>
+ <table class="stack"><thead><tr><th></th><th>Especialidade</th><th>Entrada</th><th>Duração</th></tr></thead><tbody id="eb"></tbody></table><p class="mut small">Durações e pré-requisitos seguem a CNRM; algumas mudaram nos últimos anos (ex.: cirurgia vascular), então confira no edital de cada ano.</p>`;
+ const draw=()=>{const f=$("#et").value;$("#eb").innerHTML=ESPEC.filter(e=>!f||(f=="fav"?S.espec[e[0]]:e[1].startsWith(f))).map(e=>`<tr><td><button data-e="${esc(e[0])}" aria-label="Favoritar" style="min-height:36px">${S.espec[e[0]]?"★":"☆"}</button></td><td>${esc(e[0])}</td><td>${esc(e[1].replace(/^AD\/PR/,"Acesso direto ou pré-requisito").replace(/^AD$/,"Acesso direto").replace(/^PR/,"Pré-requisito"))}</td><td>${e[2]} anos</td></tr>`).join("");
+  $("#eb").querySelectorAll("[data-e]").forEach(b=>b.onclick=()=>{const k=b.dataset.e;if(S.espec[k])delete S.espec[k];else S.espec[k]=1;save();draw()})};$("#et").onchange=draw;draw()}
+
+try{const l=localStorage.getItem("rr_estado");if(l)S={...S,...JSON.parse(l)}}catch(e){}
+render();
+if(OFFLINE){QS=DADOS.qs||[];DECKF=DADOS.deckf||[];RES={};for(const[t,R]of Object.entries(DADOS.res||{}))RES[t]=R;
+ try{if(!localStorage.getItem("rr_estado")&&DADOS.prog)S={...S,...DADOS.prog}}catch(e){S={...S,...DADOS.prog}}
+ sync(`Versão offline · ${QS.length} questões · gerada em ${DADOS.gerado||""}`);render()}
+else if(NOCLAUDE){STATIC=true;sync("Carregando conteúdo…");carregarConteudo().then(ok=>sync(ok?`${QS.length} questões · progresso salvo neste navegador`:"Não consegui carregar o conteúdo — abra pelo site ou pelo Claude"))}
+else (async()=>{
+ carregarConteudo();
+ const to=setTimeout(()=>sync("Sem conexão com o banco — usando só este navegador"),10000);
+ db=await claude.use("db");sample=await claude.use("sample");try{downloads=await claude.use("downloads")}catch(e){}const user=await claude.use("user");
+ if(!db){clearTimeout(to);sync("Banco indisponível nesta visualização");render();return}
+ try{uid=user?await user.id():null;owner=user?!!(await user.isOwner()):false}catch(e){}
+ db.collection("resumos").onSnapshot(s=>{RESD={};s.docs.forEach(d=>{const x=d.data();if(x&&x.tema&&(!RESD[x.tema]||x.blocos))RESD[x.tema]={...x,_id:d.id}});mesclar();if(cur()=="trilha")render()},()=>{});
+ db.collection("questoes").onSnapshot(s=>{clearTimeout(to);QSD=s.docs.map(d=>({...d.data(),id:d.id}));mesclar();sync(`${QS.length} questões no banco`);if(!SIM||SIM.fim)render()},e=>{clearTimeout(to);sync("Não consegui ler o banco de questões")});
+ if(uid){stateRef=db.doc("data/users/"+uid+"/estado");try{const g=await stateRef.get();if(g.exists){S={...S,...g.data()};render()}else save()}catch(e){}}
+})();
+}
+</script>
+</body>
+</html>
