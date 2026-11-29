@@ -1,0 +1,1605 @@
+{
+ "resumos": [
+  {
+   "tema": "Valvopatias e endocardite",
+   "area": "Clínica Médica",
+   "atualizado": "29/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "No Brasil, a febre reumática ainda é a principal causa de valvopatia em adultos jovens, sobretudo da valva mitral. Isso contrasta com os países ricos, onde predomina a doença degenerativa do idoso (estenose aórtica calcífica e insuficiência mitral degenerativa). Na Bahia, como em todo o Nordeste, a cardiopatia reumática crônica é cenário frequente nos ambulatórios do SUS e nas questões de prova: mulher jovem, dispneia progressiva, fibrilação atrial e sopro diastólico em foco mitral.",
+      "A ecocardiografia transtorácica é o exame central: confirma a lesão, quantifica a gravidade, mede a função ventricular e a pressão pulmonar. A regra geral das diretrizes é que valvopatia grave com sintomas ou com repercussão (disfunção ventricular, hipertensão pulmonar, fibrilação atrial nova) tem indicação de intervenção, cirúrgica ou percutânea, decidida pelo Heart Team."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "O que define a intervenção é a combinação gravidade anatômica (eco) + sintomas ou repercussão. Valvopatia leve assintomática só precisa de seguimento."
+      }
+     ]
+    },
+    {
+     "t": "Estenose aórtica",
+     "texto": [
+      "A estenose aórtica (EAo) do idoso é degenerativa e calcífica; no jovem, pense em valva bicúspide; na mulher com lesão mitral associada, em origem reumática. A tríade clássica de sintomas é angina, síncope e dispneia (insuficiência cardíaca), e o aparecimento de qualquer um deles muda o prognóstico: sem tratamento, a sobrevida cai drasticamente.",
+      "Ao exame, o sopro é sistólico ejetivo, em crescendo-decrescendo, no foco aórtico, irradiando para carótidas, com pulso parvus et tardus e B2 hipofonética nos casos graves. A EAo grave é definida por área valvar menor que 1,0 cm², gradiente médio igual ou maior que 40 mmHg ou velocidade máxima igual ou maior que 4 m/s."
+     ],
+     "itens": [
+      "Tratamento definitivo: troca valvar cirúrgica ou implante transcateter (TAVI). A escolha considera idade, risco cirúrgico, anatomia e expectativa de vida, com decisão do Heart Team; o corte de idade varia entre diretrizes.",
+      "Não existe tratamento clínico que altere a história natural.",
+      "Cuidado com vasodilatadores e diuréticos em excesso: o débito depende da pré-carga."
+     ]
+    },
+    {
+     "t": "Estenose mitral",
+     "texto": [
+      "Quase sempre reumática. A fusão das comissuras reduz a área valvar e eleva a pressão no átrio esquerdo, que se dilata e fibrila. O quadro típico é dispneia que piora com taquicardia (esforço, gestação, febre, fibrilação atrial), pois a diástole mais curta reduz o tempo de enchimento do ventrículo. Pode haver hemoptise e rouquidão por compressão do nervo laríngeo recorrente (síndrome de Ortner).",
+      "Ausculta: B1 hiperfonética, estalido de abertura e ruflar diastólico em foco mitral, com reforço pré-sistólico se em ritmo sinusal. A forma grave tem área menor ou igual a 1,5 cm²."
+     ],
+     "itens": [
+      "Controle de frequência (betabloqueador) alivia sintomas.",
+      "Valvotomia mitral percutânea por balão é a primeira escolha quando a anatomia é favorável (escore de Wilkins baixo), sem trombo em átrio esquerdo e sem insuficiência mitral moderada a importante.",
+      "Fibrilação atrial com estenose mitral moderada ou grave: anticoagular com varfarina. Os anticoagulantes orais diretos não estão indicados nesse cenário."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Na estenose mitral reumática com FA, o anticoagulante é a varfarina, independentemente do CHA2DS2-VASc. DOAC é pegadinha."
+      }
+     ]
+    },
+    {
+     "t": "Insuficiências valvares",
+     "tabela": {
+      "cab": [
+       "Lesão",
+       "Sopro",
+       "Achados",
+       "Intervenção (resumo)"
+      ],
+      "linhas": [
+       [
+        "Estenose aórtica",
+        "Sistólico ejetivo, foco aórtico, irradia para carótidas",
+        "Pulso parvus et tardus, B2 hipofonética",
+        "Grave sintomática ou FE < 50%: troca cirúrgica ou TAVI"
+       ],
+       [
+        "Insuficiência aórtica",
+        "Diastólico aspirativo, borda esternal esquerda",
+        "Pulso em martelo d'água, PA divergente, sinais periféricos",
+        "Grave sintomática ou com disfunção/dilatação do VE"
+       ],
+       [
+        "Estenose mitral",
+        "Ruflar diastólico com estalido de abertura",
+        "B1 hiperfonética, FA, hipertensão pulmonar",
+        "Área ≤ 1,5 cm² sintomática: valvotomia por balão se anatomia favorável"
+       ],
+       [
+        "Insuficiência mitral",
+        "Sistólico regurgitativo (holossistólico), irradia para axila",
+        "B3, ictus desviado",
+        "Grave primária sintomática ou com disfunção/dilatação do VE: plástica preferível à troca"
+       ]
+      ]
+     },
+     "texto": [
+      "Na insuficiência aórtica crônica, o ventrículo se dilata e tolera o volume por anos; a intervenção é indicada nos sintomas ou quando aparecem sinais de disfunção ou dilatação importante do ventrículo esquerdo. Na insuficiência mitral, distinguir a primária (doença do aparelho valvar: prolapso, reumática) da secundária (dilatação ventricular na miocardiopatia), cujo tratamento inicial é o da insuficiência cardíaca."
+     ]
+    },
+    {
+     "t": "Febre reumática e profilaxia secundária",
+     "texto": [
+      "A profilaxia secundária com penicilina benzatina é a medida de maior impacto para evitar progressão da cardiopatia reumática. As Diretrizes Brasileiras de Febre Reumática (SBC) recomendam aplicação a cada 21 dias, com duração conforme o acometimento cardíaco."
+     ],
+     "itens": [
+      "Sem cardite: até 21 anos ou 5 anos após o último surto (o que for mais longo).",
+      "Cardite prévia com lesão residual leve ou resolvida: até 25 anos ou 10 anos após o último surto.",
+      "Lesão valvar moderada a grave ou após cirurgia valvar: até 40 anos ou por toda a vida."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Profilaxia primária é tratar a faringoamigdalite estreptocócica; secundária é evitar novos surtos em quem já teve febre reumática."
+      }
+     ]
+    },
+    {
+     "t": "Endocardite infecciosa: diagnóstico",
+     "texto": [
+      "A endocardite deve ser lembrada em todo paciente com febre e sopro novo, febre em portador de prótese valvar, febre em usuário de drogas injetáveis ou embolia sem causa clara. O diagnóstico se apoia nos critérios de Duke, atualizados pela ESC em 2023, que passaram a incluir exames de imagem como a tomografia e o PET-CT com FDG.",
+      "Critérios maiores: hemoculturas positivas para microrganismos típicos (Streptococcus do grupo viridans, S. gallolyticus, grupo HACEK, S. aureus, Enterococcus faecalis) em amostras separadas, ou persistentemente positivas; e evidência de imagem de acometimento endocárdico (vegetação, abscesso, pseudoaneurisma, fístula, nova deiscência de prótese). Critérios menores: predisposição (lesão cardíaca ou uso de drogas IV), febre ≥ 38 °C, fenômenos vasculares (embolia, aneurisma micótico, lesões de Janeway), fenômenos imunológicos (nódulos de Osler, manchas de Roth, glomerulonefrite) e evidência microbiológica que não preencha o critério maior."
+     ],
+     "itens": [
+      "Endocardite definida: 2 maiores, ou 1 maior + 3 menores, ou 5 menores.",
+      "Colher três pares de hemoculturas, de punções diferentes, antes do antibiótico.",
+      "Ecocardiograma transtorácico primeiro; transesofágico se o transtorácico for negativo com suspeita alta, se houver prótese ou para pesquisar complicações."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Osler é dOloroso (nódulo doloroso na polpa digital, imunológico); Janeway é indolor e vascular (máculas em palmas e plantas)."
+      }
+     ]
+    },
+    {
+     "t": "Endocardite: tratamento e profilaxia",
+     "texto": [
+      "O tratamento é com antibiótico bactericida, intravenoso, em dose alta e por tempo prolongado: em geral 4 semanas na valva nativa e 6 semanas na prótese. A ESC 2023 aceita completar o tratamento por via oral em pacientes estáveis, selecionados e após a fase inicial intravenosa. O esquema empírico depende de valva nativa ou protética, tempo desde a cirurgia e uso de drogas, e deve seguir a diretriz e o protocolo local.",
+      "A cirurgia é indicada em três grupos: insuficiência cardíaca por disfunção valvar (emergência se edema pulmonar refratário ou choque), infecção não controlada (abscesso, fístula, bloqueio AV novo, fungos ou germe multirresistente) e prevenção de embolia (vegetação ≥ 10 mm com embolia prévia, ou com outra indicação cirúrgica)."
+     ],
+     "itens": [
+      "Profilaxia antes de procedimento odontológico que manipule gengiva ou região periapical apenas em alto risco: endocardite prévia, prótese valvar ou material protético de reparo (inclusive transcateter), cardiopatia congênita cianótica não corrigida ou corrigida com material protético, e dispositivo de assistência ventricular.",
+      "Esquema clássico: amoxicilina 2 g por via oral 30 a 60 minutos antes. A clindamicina deixou de ser recomendada (risco de C. difficile); em alérgicos, conferir a alternativa na diretriz vigente.",
+      "Prolapso mitral, sopro inocente, valvopatia reumática sem prótese e marca-passo não têm indicação de profilaxia."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As questões cobram a ausculta (associar sopro à lesão), a etiologia reumática da estenose mitral com FA e a escolha do anticoagulante, a definição de gravidade da estenose aórtica, a duração da profilaxia com penicilina benzatina e os critérios de Duke em um caso de febre com sopro. Também aparece a indicação ou não de profilaxia antes de extração dentária."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "S. gallolyticus (antigo S. bovis) na hemocultura obriga colonoscopia para pesquisar neoplasia de cólon."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Usuário de drogas IV com febre, embolias pulmonares sépticas e sopro sistólico que aumenta na inspiração: endocardite de tricúspide por S. aureus."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Valvopatia reumática sem prótese não indica profilaxia de endocardite, mas indica profilaxia secundária de febre reumática com penicilina benzatina."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "SBC — Atualização das Diretrizes Brasileiras de Valvopatias (2020)",
+    "ESC/EACTS — Guidelines for the management of valvular heart disease (2025)",
+    "ESC — Guidelines for the management of endocarditis (2023)",
+    "SBC — Diretrizes Brasileiras para o Diagnóstico, Tratamento e Prevenção da Febre Reumática (2009)",
+    "AHA — Prevention of Viridans Group Streptococcal Infective Endocarditis, scientific statement (2021)"
+   ]
+  },
+  {
+   "tema": "Dislipidemia e risco cardiovascular",
+   "area": "Clínica Médica",
+   "atualizado": "29/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "A doença cardiovascular aterosclerótica é a principal causa de morte no Brasil, e o LDL-colesterol é um fator causal comprovado: quanto menor e por mais tempo, menor o risco. Por isso, a lógica do tratamento é estratificar o risco do paciente e reduzir o LDL até uma meta proporcional a esse risco.",
+      "Em setembro de 2025, a Sociedade Brasileira de Cardiologia publicou a Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose. As mudanças que mais caem em prova: o escore PREVENT passa a ser a ferramenta recomendada para estimar o risco em 10 anos (adultos de 30 a 79 anos sem doença cardiovascular), surge a categoria de risco extremo e as metas ficaram mais rígidas, com o não-HDL-colesterol como meta co-primária."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Raciocínio da prova: 1) classificar o risco; 2) definir a meta de LDL e não-HDL; 3) escolher a intensidade da terapia; 4) reavaliar e intensificar."
+      }
+     ]
+    },
+    {
+     "t": "Avaliação laboratorial",
+     "texto": [
+      "O perfil lipídico inclui colesterol total, HDL, triglicerídeos e LDL (calculado ou medido). O não-HDL é o colesterol total menos o HDL e reflete todas as partículas aterogênicas; é especialmente útil quando os triglicerídeos estão altos, situação em que a fórmula de Friedewald perde precisão.",
+      "Na maioria das situações, o perfil pode ser colhido sem jejum. Se os triglicerídeos vierem muito altos na amostra sem jejum, repete-se com jejum de 12 horas. O laudo deve informar se a amostra foi com ou sem jejum."
+     ],
+     "itens": [
+      "Triglicerídeos alterados: ≥ 150 mg/dL em jejum ou ≥ 175 mg/dL sem jejum.",
+      "Lipoproteína(a): dosar ao menos uma vez na vida em todos os adultos; valores ≥ 50 mg/dL (≥ 125 nmol/L) agravam o risco. Não há meta terapêutica definida para ela.",
+      "LDL ≥ 190 mg/dL: pensar em hipercolesterolemia familiar e rastrear familiares (rastreamento em cascata).",
+      "Excluir causas secundárias: hipotireoidismo, síndrome nefrótica, diabetes descompensado, colestase, álcool e drogas (corticoide, antirretrovirais, isotretinoína)."
+     ]
+    },
+    {
+     "t": "Estratificação de risco",
+     "texto": [
+      "A diretriz trata o risco como um contínuo, em cinco categorias: baixo, intermediário, alto, muito alto e extremo. Quem já teve evento aterosclerótico (infarto, AVC isquêmico, doença arterial periférica) fica em muito alto ou extremo. Em prevenção primária, o PREVENT estima o risco em 10 anos, e fatores agravantes podem reclassificar o paciente para cima: história familiar de doença cardiovascular precoce, Lp(a) elevada, PCR ultrassensível ≥ 2 mg/L, doença inflamatória crônica, doença renal crônica e condições próprias da mulher (como pré-eclâmpsia prévia e menopausa precoce).",
+      "No diabetes tipo 2, a classificação vai de intermediário a extremo, conforme idade, tempo de doença, estratificadores de risco e lesão de órgão-alvo. O escore de cálcio coronariano é útil para reclassificar quem está em risco intermediário. Os pontos de corte exatos de cada categoria estão nas tabelas da diretriz e devem ser conferidos nela."
+     ]
+    },
+    {
+     "t": "Metas terapêuticas (SBC 2025)",
+     "tabela": {
+      "cab": [
+       "Categoria",
+       "LDL-c (mg/dL)",
+       "Não-HDL-c (mg/dL)",
+       "Redução mínima do LDL"
+      ],
+      "linhas": [
+       [
+        "Baixo",
+        "< 115",
+        "< 145",
+        "≥ 30%"
+       ],
+       [
+        "Intermediário",
+        "< 100",
+        "< 130",
+        "≥ 30%"
+       ],
+       [
+        "Alto",
+        "< 70",
+        "< 100",
+        "≥ 50%"
+       ],
+       [
+        "Muito alto",
+        "< 50",
+        "< 80",
+        "≥ 50%"
+       ],
+       [
+        "Extremo",
+        "< 40",
+        "< 70",
+        "≥ 50%"
+       ]
+      ]
+     },
+     "texto": [
+      "A meta de não-HDL é sempre 30 mg/dL acima da meta de LDL. Quando ambos estiverem na meta, a apolipoproteína B pode ser usada como alvo adicional. No risco baixo, o tratamento medicamentoso é indicado se o LDL persistir ≥ 145 mg/dL apesar das mudanças de estilo de vida."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Metas de LDL de cima para baixo: 115 – 100 – 70 – 50 – 40. Para o não-HDL, some 30."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento medicamentoso",
+     "texto": [
+      "Mudança de estilo de vida é a base para todos: dieta com pouca gordura saturada e trans, atividade física, perda de peso e cessação do tabagismo. As estatinas são a primeira escolha, e a intensidade é escolhida pela redução necessária de LDL.",
+      "Se a meta não for atingida com estatina na dose máxima tolerada, acrescenta-se ezetimiba. A combinação estatina + ezetimiba pode ser usada já de início no alto e no muito alto risco. Se ainda fora da meta, entram os inibidores de PCSK9 (anticorpos monoclonais ou inclisirana) e, em intolerantes à estatina, o ácido bempedoico. O perfil lipídico é reavaliado cerca de 4 semanas após iniciar ou ajustar a terapia."
+     ],
+     "tabela": {
+      "cab": [
+       "Intensidade",
+       "Redução de LDL",
+       "Exemplos (dose diária)"
+      ],
+      "linhas": [
+       [
+        "Alta",
+        "≥ 50%",
+        "Atorvastatina 40–80 mg; rosuvastatina 20–40 mg"
+       ],
+       [
+        "Moderada",
+        "30–49%",
+        "Atorvastatina 10–20 mg; rosuvastatina 5–10 mg; sinvastatina 20–40 mg"
+       ],
+       [
+        "Baixa",
+        "< 30%",
+        "Sinvastatina 10 mg; pravastatina 10–20 mg"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Estatina é contraindicada na gestação e na amamentação. Mulher em idade fértil em uso de estatina precisa de anticoncepção."
+      }
+     ]
+    },
+    {
+     "t": "Efeitos adversos e monitorização",
+     "itens": [
+      "Sintomas musculares são a principal queixa; a maioria dos pacientes tolera nova tentativa com outra estatina ou dose menor.",
+      "Suspender se CK > 10 vezes o limite superior ou rabdomiólise; avaliar hipotireoidismo, deficiência de vitamina D e interações.",
+      "Aumento de transaminases > 3 vezes o limite superior: reavaliar a dose ou suspender. Não é preciso dosar transaminases de rotina se a basal for normal.",
+      "Interações: fibrato (sobretudo genfibrozila), macrolídeos, azólicos, inibidores de protease, ciclosporina e amiodarona aumentam o risco de miopatia.",
+      "Pequeno aumento do risco de diabetes, superado pelo benefício cardiovascular."
+     ]
+    },
+    {
+     "t": "Hipertrigliceridemia",
+     "texto": [
+      "Na hipertrigliceridemia leve a moderada, o foco continua sendo LDL e não-HDL, e a estatina é a primeira linha quando há risco cardiovascular. Investigue e corrija álcool, obesidade, diabetes descompensado, hipotireoidismo e drogas.",
+      "Com triglicerídeos ≥ 500 mg/dL, o objetivo passa a ser prevenir pancreatite aguda: dieta com muito pouca gordura, abstinência de álcool e fibrato, com meta abaixo de 500 mg/dL. Fibratos não são formalmente indicados para reduzir eventos cardiovasculares em quem já usa estatina."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As questões costumam dar um caso de prevenção secundária e pedir a meta de LDL e a estatina adequada, ou um paciente com LDL ≥ 190 mg/dL para reconhecer hipercolesterolemia familiar e tratar sem calcular escore. Também é comum a pergunta sobre a conduta com triglicerídeos acima de 500 e sobre o efeito adverso que obriga suspender a estatina."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "LDL ≥ 190 mg/dL já classifica o paciente como no mínimo alto risco: não se usa escore para decidir tratar."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Diretrizes mais antigas usavam o Escore de Risco Global e metas diferentes. Na prova de 2026 em diante, confira se a questão segue a diretriz SBC de 2025."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Triglicerídeos ≥ 500 mg/dL: a prioridade é prevenir pancreatite, com fibrato e dieta, e não atingir meta de LDL."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "SBC — Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (2025), Arq Bras Cardiol 2025;122(9):e20250640",
+    "SBC — Atualização da Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (2017)",
+    "Ministério da Saúde — Caderno de Atenção Básica nº 37: Hipertensão e risco cardiovascular (2013)"
+   ]
+  },
+  {
+   "tema": "Pneumonia adquirida na comunidade",
+   "area": "Clínica Médica",
+   "atualizado": "29/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "A pneumonia adquirida na comunidade (PAC) é a infecção aguda do parênquima pulmonar adquirida fora do hospital ou nas primeiras 48 horas de internação. Está entre as principais causas de internação e de morte por doença infecciosa no Brasil, com maior gravidade nos idosos, em portadores de DPOC, insuficiência cardíaca, diabetes, etilismo e imunossupressão.",
+      "O Streptococcus pneumoniae continua o agente mais comum em todos os cenários. Outros agentes: Haemophilus influenzae (DPOC), Mycoplasma pneumoniae e Chlamydophila pneumoniae (jovens, quadro arrastado), Legionella (formas graves), Staphylococcus aureus (pós-influenza, usuário de drogas) e vírus respiratórios (influenza, SARS-CoV-2)."
+     ]
+    },
+    {
+     "t": "Diagnóstico",
+     "texto": [
+      "O diagnóstico exige quadro clínico compatível (tosse, febre, expectoração, dor torácica pleurítica, dispneia, crepitações ou sopro tubário) e um infiltrado novo em exame de imagem. A radiografia de tórax em PA e perfil é o exame padrão; a tomografia fica para dúvidas e complicações, e a ultrassonografia à beira do leito é alternativa útil. No idoso, o quadro pode ser atípico: confusão, queda do estado geral e taquipneia, às vezes sem febre."
+     ],
+     "itens": [
+      "Ambulatório: em geral não precisa de exames microbiológicos.",
+      "Internados: hemograma, função renal, eletrólitos, glicemia, gasometria se SpO2 baixa, hemoculturas (sobretudo nos graves) e escarro com Gram e cultura.",
+      "Antígeno urinário para pneumococo e Legionella nos casos graves; pesquisa de influenza e SARS-CoV-2 conforme a época.",
+      "Procalcitonina pode ajudar a decidir a suspensão do antibiótico, mas não para decidir iniciá-lo."
+     ]
+    },
+    {
+     "t": "Gravidade e local de tratamento",
+     "texto": [
+      "A decisão sobre onde tratar combina julgamento clínico, comorbidades, condições sociais e escores. O CURB-65 dá 1 ponto para cada item; o CRB-65 dispensa a ureia e serve na atenção primária."
+     ],
+     "tabela": {
+      "cab": [
+       "Item (CURB-65)",
+       "Critério"
+      ],
+      "linhas": [
+       [
+        "C — Confusão",
+        "Confusão mental nova"
+       ],
+       [
+        "U — Ureia",
+        "> 50 mg/dL (≈ 7 mmol/L)"
+       ],
+       [
+        "R — Respiração",
+        "FR ≥ 30 irpm"
+       ],
+       [
+        "B — Pressão (blood pressure)",
+        "PAS < 90 ou PAD ≤ 60 mmHg"
+       ],
+       [
+        "65",
+        "Idade ≥ 65 anos"
+       ]
+      ]
+     },
+     "itens": [
+      "CURB-65 0–1: tratamento ambulatorial.",
+      "CURB-65 2: considerar internação (enfermaria ou observação).",
+      "CURB-65 ≥ 3: internação, avaliar UTI, sobretudo com 4–5 pontos.",
+      "Critérios ATS/IDSA para UTI: 1 maior (choque com vasopressor ou ventilação mecânica) ou ≥ 3 menores (FR ≥ 30, PaO2/FiO2 ≤ 250, infiltrado multilobar, confusão, ureia elevada, leucopenia, plaquetopenia, hipotermia, hipotensão com necessidade de volume)."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "SpO2 < 90% em ar ambiente indica internação independentemente do escore."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento empírico",
+     "tabela": {
+      "cab": [
+       "Cenário",
+       "Esquema preferencial",
+       "Alternativa"
+      ],
+      "linhas": [
+       [
+        "Ambulatório, previamente hígido",
+        "Amoxicilina ou macrolídeo (azitromicina, claritromicina)",
+        "Doxiciclina"
+       ],
+       [
+        "Ambulatório com comorbidades ou antibiótico nos últimos 3 meses",
+        "Betalactâmico (amoxicilina-clavulanato) + macrolídeo",
+        "Quinolona respiratória (levofloxacino, moxifloxacino)"
+       ],
+       [
+        "Enfermaria",
+        "Betalactâmico IV (ceftriaxona, ampicilina-sulbactam) + macrolídeo",
+        "Quinolona respiratória"
+       ],
+       [
+        "UTI",
+        "Betalactâmico IV + macrolídeo",
+        "Betalactâmico IV + quinolona respiratória"
+       ]
+      ]
+     },
+     "texto": [
+      "Cobertura para Pseudomonas ou MRSA só se justifica quando há fatores de risco (isolamento prévio, internação com antibiótico IV recente, bronquiectasias). O antibiótico deve começar o mais cedo possível nos casos graves, idealmente na primeira hora se houver choque séptico."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Quinolona não é primeira escolha para o paciente hígido ambulatorial: reservar pelos efeitos adversos e pelo risco de mascarar tuberculose."
+      }
+     ]
+    },
+    {
+     "t": "Duração e resposta",
+     "itens": [
+      "Duração mínima de 5 dias, desde que o paciente esteja afebril há 48–72 horas e clinicamente estável; em geral 5 a 7 dias.",
+      "Resposta esperada em 48–72 horas. A radiografia demora semanas para normalizar e não deve ser repetida precocemente se houver melhora clínica.",
+      "Troca para via oral quando estável, tolerando dieta, sem febre.",
+      "Corticoide sistêmico pode ser considerado na PAC grave, segundo estudos e diretrizes mais recentes; não é rotina nos casos leves e moderados."
+     ]
+    },
+    {
+     "t": "Falha terapêutica e complicações",
+     "texto": [
+      "Se não houver melhora em 72 horas, pense em: germe não coberto ou resistente, complicação local (derrame parapneumônico complicado, empiema, abscesso), diagnóstico alternativo (tuberculose, embolia pulmonar, insuficiência cardíaca, neoplasia obstrutiva) ou infecção em outro sítio. No Brasil, e particularmente na Bahia, a tuberculose deve sempre entrar no diagnóstico diferencial de pneumonia arrastada."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Derrame pleural associado à pneumonia deve ser puncionado quando tiver volume relevante: pH < 7,2 ou glicose baixa indicam drenagem."
+      }
+     ]
+    },
+    {
+     "t": "Situações especiais",
+     "texto": [
+      "Pneumonia aspirativa deve ser lembrada em pacientes com rebaixamento de consciência, etilismo, disfagia (AVC, doenças neurológicas), convulsões e má dentição. Acomete os segmentos dependentes: segmentos posteriores dos lobos superiores e superiores dos lobos inferiores quando o paciente aspira deitado, e os lobos inferiores quando aspira em pé, com predomínio à direita pela anatomia do brônquio principal. A cobertura de anaeróbios com amoxicilina-clavulanato ou clindamicina é reservada aos casos com abscesso pulmonar ou empiema; a pneumonite química (aspiração de conteúdo gástrico estéril) nem sempre precisa de antibiótico.",
+      "O antigo conceito de pneumonia associada a cuidados de saúde, que levava a cobrir Pseudomonas e MRSA em todo idoso institucionalizado ou em diálise, foi abandonado pelas diretrizes mais recentes por promover uso excessivo de antibióticos de amplo espectro. Hoje, a decisão de ampliar a cobertura se baseia em fatores de risco específicos e em culturas prévias.",
+      "Na época de circulação de influenza, o oseltamivir deve ser iniciado precocemente, sem aguardar exame, nos pacientes com síndrome respiratória aguda grave e nos que têm fatores de risco para complicações, conforme o protocolo de tratamento de influenza do Ministério da Saúde. A coinfecção bacteriana após a gripe, sobretudo por pneumococo e S. aureus, é causa importante de morte."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Abscesso pulmonar com nível hidroaéreo em etilista com dentes em mau estado: pensar em aspiração com anaeróbios e diferenciar de tuberculose cavitária."
+      }
+     ]
+    },
+    {
+     "t": "Prevenção",
+     "itens": [
+      "Vacina influenza anual para os grupos prioritários do PNI (idosos, gestantes, crianças, doentes crônicos, profissionais de saúde, entre outros).",
+      "Vacinas pneumocócicas: no SUS, conjugadas no calendário infantil e, para adultos, conforme indicações dos Centros de Referência para Imunobiológicos Especiais (CRIE) e do calendário vigente; conferir a versão atual do PNI.",
+      "Cessação do tabagismo e controle de comorbidades."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "O formato mais comum é um caso com sinais vitais para calcular o CURB-65 e decidir local de tratamento e antibiótico. Também aparecem a pneumonia que não responde (pensar em derrame complicado ou tuberculose) e os agentes associados a situações específicas."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Agentes especiais: pós-gripe → S. aureus; alcoólatra com aspiração e lobo superior direito → Klebsiella e anaeróbios; ar-condicionado com diarreia e hiponatremia → Legionella."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Paciente hígido, CURB-65 zero e boa condição social: tratamento ambulatorial com amoxicilina ou macrolídeo. Internar por causa de infiltrado na radiografia é erro."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "SBPT — Recomendações para o manejo da pneumonia adquirida na comunidade (2018), J Bras Pneumol 2018;44(5):405-23",
+    "ATS/IDSA — Diagnosis and Treatment of Adults with Community-acquired Pneumonia (2019)",
+    "Ministério da Saúde — Calendário Nacional de Vacinação e Manual dos CRIE (versões vigentes)",
+    "Ministério da Saúde — Protocolo de Tratamento de Influenza (versão vigente)"
+   ]
+  },
+  {
+   "tema": "Tromboembolismo pulmonar",
+   "area": "Clínica Médica",
+   "atualizado": "29/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "O tromboembolismo pulmonar (TEP) e a trombose venosa profunda (TVP) são manifestações da mesma doença, o tromboembolismo venoso. A maioria dos êmbolos se origina nas veias profundas dos membros inferiores. A tríade de Virchow resume os mecanismos: estase (imobilização, viagem longa, insuficiência cardíaca), lesão endotelial (cirurgia, trauma) e hipercoagulabilidade (câncer, gestação e puerpério, estrogênio, trombofilias, síndrome antifosfolípide).",
+      "O quadro é inespecífico: dispneia súbita, dor torácica pleurítica, taquicardia, hemoptise, síncope. Por isso a abordagem é guiada pela probabilidade clínica pré-teste, e não pelo exame isolado."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Dispneia súbita + taquicardia + fator de risco + pulmões limpos na ausculta e radiografia quase normal: pense em TEP."
+      }
+     ]
+    },
+    {
+     "t": "Exames iniciais",
+     "itens": [
+      "ECG: o achado mais comum é taquicardia sinusal. O padrão S1Q3T3 e o bloqueio de ramo direito sugerem sobrecarga de VD, mas são pouco sensíveis.",
+      "Radiografia: frequentemente normal; sinais clássicos (Westermark, corcova de Hampton) são raros.",
+      "Gasometria: hipoxemia com hipocapnia e alcalose respiratória; pode ser normal.",
+      "Troponina e BNP: não diagnosticam, mas estratificam o risco.",
+      "Ecocardiograma: disfunção de VD; na instabilidade hemodinâmica, permite decidir tratamento quando a angiotomografia não é viável."
+     ]
+    },
+    {
+     "t": "Probabilidade clínica e algoritmo",
+     "texto": [
+      "No paciente estável, calcula-se a probabilidade pelo escore de Wells (ou Genebra). Com probabilidade baixa, o critério PERC pode excluir TEP sem exames quando todos os itens são negativos. Se a probabilidade for baixa ou intermediária (ou TEP improvável), dosa-se o D-dímero: se normal, exclui; se alto, faz-se angiotomografia. Se a probabilidade for alta (TEP provável), vai-se direto à angiotomografia, sem D-dímero.",
+      "Após os 50 anos, usa-se o D-dímero ajustado para a idade (idade × 10 µg/L), que aumenta a especificidade sem perder segurança. A cintilografia de ventilação-perfusão é a alternativa na gestação, na insuficiência renal e na alergia a contraste."
+     ],
+     "tabela": {
+      "cab": [
+       "Escore de Wells (TEP)",
+       "Pontos"
+      ],
+      "linhas": [
+       [
+        "Sinais clínicos de TVP",
+        "3"
+       ],
+       [
+        "Diagnóstico alternativo menos provável que TEP",
+        "3"
+       ],
+       [
+        "FC > 100 bpm",
+        "1,5"
+       ],
+       [
+        "Imobilização ≥ 3 dias ou cirurgia nas últimas 4 semanas",
+        "1,5"
+       ],
+       [
+        "TVP ou TEP prévios",
+        "1,5"
+       ],
+       [
+        "Hemoptise",
+        "1"
+       ],
+       [
+        "Câncer ativo",
+        "1"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Wells > 4 = TEP provável (angiotomografia direto). Wells ≤ 4 = TEP improvável (D-dímero primeiro)."
+      }
+     ]
+    },
+    {
+     "t": "Estratificação de risco",
+     "texto": [
+      "A ESC classifica o TEP pelo risco de morte precoce, e é essa classificação que define o tratamento."
+     ],
+     "tabela": {
+      "cab": [
+       "Risco",
+       "Critérios",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Alto (maciço)",
+        "Instabilidade hemodinâmica: PAS < 90 mmHg por > 15 min, necessidade de vasopressor, choque ou PCR",
+        "Anticoagulação + trombólise sistêmica (embolectomia ou terapia por cateter se contraindicada)"
+       ],
+       [
+        "Intermediário-alto",
+        "Estável, PESI III–V ou sPESI ≥ 1, com disfunção de VD na imagem E troponina elevada",
+        "Internar, anticoagular, monitorar; trombólise de resgate se descompensar"
+       ],
+       [
+        "Intermediário-baixo",
+        "Estável, PESI III–V ou sPESI ≥ 1, com no máximo um dos dois (VD ou troponina)",
+        "Internar e anticoagular"
+       ],
+       [
+        "Baixo",
+        "PESI I–II ou sPESI 0, sem disfunção de VD",
+        "Considerar alta precoce com anticoagulante oral"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Anticoagulação",
+     "texto": [
+      "Com probabilidade alta ou intermediária, inicia-se a anticoagulação enquanto se aguarda a confirmação, se não houver contraindicação. Os anticoagulantes orais diretos (rivaroxabana, apixabana, dabigatrana e edoxabana) são preferidos à varfarina na maioria dos pacientes; a dabigatrana e a edoxabana exigem heparina parenteral nos primeiros dias, enquanto rivaroxabana e apixabana começam com dose de ataque oral."
+     ],
+     "itens": [
+      "Heparina de baixo peso molecular ou fondaparinux: alternativas iniciais; heparina não fracionada quando pode haver trombólise ou na insuficiência renal grave.",
+      "Varfarina: iniciar junto com heparina e manter a heparina por no mínimo 5 dias e até INR entre 2 e 3 por 24 horas. Indicada na síndrome antifosfolípide e em próteses mecânicas.",
+      "Gestação: heparina de baixo peso molecular (varfarina e DOAC contraindicados).",
+      "Câncer: DOAC (com cautela em tumores do trato gastrointestinal e geniturinário pelo risco de sangramento) ou heparina de baixo peso molecular.",
+      "Filtro de veia cava: apenas se houver contraindicação absoluta à anticoagulação ou recorrência apesar de anticoagulação adequada."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "DOAC não deve ser usado na síndrome antifosfolípide (sobretudo triplo positivo), na gestação e com prótese valvar mecânica."
+      }
+     ]
+    },
+    {
+     "t": "Duração do tratamento",
+     "itens": [
+      "Mínimo de 3 meses para todos.",
+      "Fator de risco transitório maior (cirurgia, trauma): 3 meses e suspender.",
+      "TEP sem fator desencadeante ou com fator persistente: considerar anticoagulação estendida, pesando o risco de sangramento.",
+      "Câncer ativo: manter enquanto o câncer estiver ativo.",
+      "Na trombólise: alteplase 100 mg IV em 2 horas é o esquema clássico; as contraindicações absolutas incluem AVC hemorrágico prévio, AVC isquêmico nos últimos 6 meses, neoplasia do SNC, trauma ou cirurgia maior recente e sangramento ativo."
+     ]
+    },
+    {
+     "t": "Trombose venosa profunda",
+     "texto": [
+      "A TVP dos membros inferiores se manifesta com edema assimétrico, dor na panturrilha, empastamento e aumento da temperatura local; o sinal de Homans tem baixa acurácia. A abordagem é semelhante à do TEP: escore de Wells para TVP, D-dímero quando a probabilidade é baixa e ultrassonografia com Doppler (compressão venosa) quando o D-dímero é elevado ou a probabilidade é alta. A não compressibilidade da veia ao ultrassom confirma o diagnóstico.",
+      "O tratamento da TVP proximal é o mesmo do TEP, com os mesmos anticoagulantes e a mesma duração. Na TVP distal isolada (veias da panturrilha) sem sintomas importantes e sem fatores de risco de extensão, pode-se optar por repetir o ultrassom em uma a duas semanas em vez de anticoagular. A phlegmasia cerulea dolens, com membro cianótico, edema maciço e risco de gangrena, é emergência e pode exigir trombólise por cateter ou trombectomia.",
+      "Na suspeita de TEP em paciente com sintomas de TVP, encontrar trombose proximal no Doppler já autoriza o tratamento, sem necessidade de angiotomografia, o que é útil quando o contraste é contraindicado."
+     ]
+    },
+    {
+     "t": "Profilaxia",
+     "texto": [
+      "A profilaxia de tromboembolismo em pacientes internados é uma das medidas de segurança mais eficazes do hospital. Avalia-se o risco (escore de Padua no clínico, Caprini no cirúrgico) e o risco de sangramento. Usam-se heparina de baixo peso molecular ou heparina não fracionada em dose profilática, e métodos mecânicos (compressão pneumática) quando há contraindicação à profilaxia farmacológica."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "O formato clássico é um caso de pós-operatório ou imobilização com dispneia súbita, no qual se pede o próximo exame (seguindo Wells e D-dímero) ou a conduta conforme a estabilidade hemodinâmica. Também caem a escolha do anticoagulante na gestação e no câncer e a duração do tratamento."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Paciente com TEP provável não precisa de D-dímero: um resultado normal não exclui e só atrasa o diagnóstico."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Trombólise sistêmica é para TEP de alto risco (instável). No intermediário-alto, não se trombolisa de rotina."
+      },
+      {
+       "tipo": "mnemonico",
+       "texto": "Virchow = EHL: Estase, Hipercoagulabilidade e Lesão endotelial."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "ESC/ERS — Guidelines for the diagnosis and management of acute pulmonary embolism (2019)",
+    "SBPT — Recomendações para o manejo da tromboembolia pulmonar (2010)",
+    "ASH — Guidelines for management of venous thromboembolism (2020)",
+    "ACCP/CHEST — Antithrombotic Therapy for VTE Disease, 2nd update (2021)"
+   ]
+  },
+  {
+   "tema": "Tuberculose",
+   "area": "Clínica Médica",
+   "atualizado": "29/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "O Brasil está entre os países com maior carga de tuberculose no mundo e registra dezenas de milhares de casos novos por ano. A doença concentra-se nas populações mais vulneráveis: pessoas privadas de liberdade, em situação de rua, vivendo com HIV, indígenas e contatos de casos. Salvador e a Bahia têm carga importante, e a tuberculose é tema obrigatório nas provas do SUS-BA.",
+      "A transmissão é aérea, por aerossóis eliminados pelo doente com a forma pulmonar ou laríngea. A maioria dos infectados desenvolve infecção latente (ILTB); o risco de adoecer é maior nos primeiros dois anos e na imunossupressão. A tuberculose é de notificação compulsória."
+     ]
+    },
+    {
+     "t": "Diagnóstico",
+     "texto": [
+      "Deve-se investigar todo sintomático respiratório, isto é, quem tem tosse por 3 semanas ou mais na população geral. Em populações vulneráveis (pessoas privadas de liberdade, em situação de rua, vivendo com HIV, indígenas), a tosse de qualquer duração já justifica investigar. Os sintomas sistêmicos típicos são febre vespertina, sudorese noturna e emagrecimento."
+     ],
+     "itens": [
+      "Teste rápido molecular (TRM-TB): exame de escolha inicial onde disponível; detecta o M. tuberculosis e a resistência à rifampicina em cerca de 2 horas.",
+      "Baciloscopia de escarro: duas amostras; é usada no diagnóstico onde não há TRM e no controle mensal do tratamento.",
+      "Cultura com teste de sensibilidade: indicada para todo caso com TRM positivo, retratamento, populações vulneráveis, suspeita de resistência e formas extrapulmonares.",
+      "Radiografia: infiltrados e cavitações em lobos superiores e segmentos posteriores; ajuda, mas não confirma.",
+      "Testagem para HIV em todos os casos de tuberculose."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "TRM-TB não serve para controle de tratamento: ele detecta DNA de bacilos mortos e pode continuar positivo. O controle é feito com baciloscopia mensal."
+      }
+     ]
+    },
+    {
+     "t": "Formas extrapulmonares",
+     "texto": [
+      "A tuberculose pleural é a forma extrapulmonar mais comum em adultos HIV negativos: derrame exsudativo, linfocitário, com adenosina deaminase (ADA) acima de 40 U/L, quase sem bacilos no líquido. A ganglionar é a mais comum em pessoas vivendo com HIV. A meningoencefalite tem líquor com predomínio linfocitário, glicose baixa e proteína alta, e evolução subaguda com acometimento de pares cranianos. A forma osteoarticular mais clássica é o mal de Pott (espondilite)."
+     ]
+    },
+    {
+     "t": "Tratamento da tuberculose sensível",
+     "texto": [
+      "O esquema básico para adultos e adolescentes a partir de 10 anos tem fase intensiva de 2 meses com rifampicina, isoniazida, pirazinamida e etambutol (RHZE), em comprimidos de dose fixa combinada por faixa de peso, seguida de fase de manutenção de 4 meses com rifampicina e isoniazida (RH). O tratamento diretamente observado é recomendado para todos.",
+      "Em crianças menores de 10 anos, usa-se RHZ (sem etambutol). Desde 2024, o Ministério da Saúde permite encurtar o tratamento para 4 meses (2RHZ/2RH) em crianças e adolescentes com tuberculose não grave, com critérios clínicos, bacteriológicos e radiológicos definidos; os casos graves mantêm 6 meses."
+     ],
+     "tabela": {
+      "cab": [
+       "Situação",
+       "Esquema",
+       "Duração"
+      ],
+      "linhas": [
+       [
+        "Adulto e ≥ 10 anos (pulmonar e extrapulmonar)",
+        "2RHZE / 4RH",
+        "6 meses"
+       ],
+       [
+        "< 10 anos, TB não grave",
+        "2RHZ / 2RH",
+        "4 meses"
+       ],
+       [
+        "< 10 anos, TB grave",
+        "2RHZ / 4RH",
+        "6 meses"
+       ],
+       [
+        "Meningoencefálica ou osteoarticular",
+        "2RHZE / 10RH (+ corticoide na meningite)",
+        "12 meses"
+       ],
+       [
+        "Resistência à rifampicina no TRM",
+        "Encaminhar à referência terciária, esquema para TB resistente",
+        "Conforme esquema"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Efeitos adversos",
+     "itens": [
+      "Hepatotoxicidade (isoniazida, rifampicina e pirazinamida): suspender o esquema se transaminases > 5 vezes o limite superior sem sintomas, > 3 vezes com sintomas ou se houver icterícia; reintroduzir as drogas uma a uma após normalização (conferir a sequência no Manual do MS).",
+      "Rifampicina: urina e secreções alaranjadas (esperado) e muitas interações; reduz a eficácia do anticoncepcional hormonal.",
+      "Isoniazida: neuropatia periférica, prevenida com piridoxina nos grupos de risco.",
+      "Etambutol: neurite óptica (alteração da acuidade visual e da visão de cores).",
+      "Pirazinamida: hiperuricemia e artralgia."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Efeitos menores (náusea, artralgia, prurido leve) não justificam suspender o esquema: trate os sintomas e mantenha."
+      }
+     ]
+    },
+    {
+     "t": "Infecção latente e controle de contatos",
+     "texto": [
+      "Todo contato de caso de tuberculose pulmonar deve ser avaliado. Primeiro exclui-se doença ativa; só depois se pensa em ILTB, investigada com prova tuberculínica (PT) ou IGRA. Contatos com PT ≥ 5 mm ou IGRA positivo devem tratar, independentemente da vacina BCG. Pessoas vivendo com HIV com CD4 ≤ 350 ou contato de caso confirmado tratam sem necessidade de PT ou IGRA."
+     ],
+     "tabela": {
+      "cab": [
+       "Esquema de ILTB",
+       "Drogas",
+       "Duração"
+      ],
+      "linhas": [
+       [
+        "3HP",
+        "Isoniazida + rifapentina, semanal",
+        "12 doses (3 meses)"
+       ],
+       [
+        "4R",
+        "Rifampicina, diária",
+        "120 doses (4 meses)"
+       ],
+       [
+        "6H ou 9H",
+        "Isoniazida, diária",
+        "180 ou 270 doses"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "O 3HP tornou-se o esquema mais usado no Brasil pela curta duração e melhor adesão. Na gestante sem HIV, o tratamento da ILTB é adiado para após o parto."
+      }
+     ]
+    },
+    {
+     "t": "Coinfecção TB-HIV e acompanhamento",
+     "texto": [
+      "A tuberculose é a principal causa de morte entre pessoas vivendo com HIV que têm causa definida. Toda pessoa com HIV deve ser rastreada para TB em cada consulta, perguntando por tosse, febre, sudorese noturna e emagrecimento. Nesse grupo, as formas extrapulmonares e disseminadas são mais frequentes, a radiografia pode ser atípica (sem cavitação) e a baciloscopia é negativa com mais frequência. O teste de lipoarabinomanano na urina (LF-LAM) ajuda no diagnóstico de PVHIV com imunossupressão avançada ou gravemente doentes.",
+      "A terapia antirretroviral deve ser iniciada precocemente, em geral nas primeiras semanas após o início do tratamento da TB, pois isso reduz mortalidade. Na meningite tuberculosa, o início da TARV é adiado pelo risco de síndrome inflamatória de reconstituição imune grave. A rifampicina é indutora enzimática potente: com dolutegravir, a dose de dolutegravir passa para 50 mg de 12 em 12 horas; com inibidores de protease, troca-se rifampicina por rifabutina. Conferir o PCDT de HIV vigente para prazos e ajustes.",
+      "O acompanhamento do tratamento inclui consulta mensal, baciloscopia de controle mensal nos casos pulmonares, avaliação de adesão e de efeitos adversos e exame dos contatos. Considera-se abandono a interrupção do tratamento por 30 dias consecutivos ou mais. Em retratamento (recidiva ou retorno após abandono), deve-se pedir TRM, cultura e teste de sensibilidade antes de reiniciar."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Na meningite tuberculosa, associar corticoide e não iniciar a TARV imediatamente: risco de reconstituição imune grave no sistema nervoso central."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "Os temas mais cobrados são: o conceito de sintomático respiratório e a investigação inicial com TRM, o esquema básico e suas durações, a conduta na hepatotoxicidade, a investigação de contatos com os pontos de corte da prova tuberculínica e o tratamento da ILTB. Notificação compulsória e tratamento diretamente observado aparecem em questões de Preventiva."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Criança menor de 10 anos não recebe etambutol no esquema básico."
+      },
+      {
+       "tipo": "mnemonico",
+       "texto": "Cores da toxicidade: Rifampicina deixa tudo laRanja; Etambutol afeta os olhos (Enxergar); Isoniazida afeta os nervos (piridoxina)."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde — Manual de Recomendações para o Controle da Tuberculose no Brasil, 2ª ed. atualizada (2019)",
+    "Ministério da Saúde — Protocolo de Vigilância da Infecção Latente pelo M. tuberculosis no Brasil, 2ª ed. (2022)",
+    "Ministério da Saúde — Nota Informativa nº 5/2024-CGTM/DATHI/SVSA (tratamento encurtado em crianças e adolescentes) e Nota Informativa nº 25/2025",
+    "SBP — Documento Científico: Tuberculose na infância e adolescência no Brasil, atualização (2026)",
+    "Ministério da Saúde — Guia de Vigilância em Saúde, 6ª ed. (2024)",
+    "Ministério da Saúde — PCDT para Manejo da Infecção pelo HIV em Adultos (versão vigente)"
+   ]
+  },
+  {
+   "tema": "Derrame pleural e nódulo pulmonar",
+   "area": "Clínica Médica",
+   "atualizado": "29/11/2026",
+   "blocos": [
+    {
+     "t": "Derrame pleural: visão geral",
+     "texto": [
+      "O derrame pleural é o acúmulo anormal de líquido no espaço pleural. As causas mais frequentes são insuficiência cardíaca, pneumonia (derrame parapneumônico), neoplasias e tuberculose; esta última tem grande peso no Brasil. O paciente refere dispneia e dor pleurítica, e o exame mostra redução do murmúrio vesicular, macicez à percussão e redução do frêmito toracovocal.",
+      "A radiografia mostra velamento do seio costofrênico (necessários cerca de 200 mL na incidência PA, menos no perfil). A ultrassonografia é mais sensível, quantifica e guia a punção. Todo derrame novo sem causa evidente deve ser puncionado (toracocentese diagnóstica)."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Derrame bilateral em paciente com insuficiência cardíaca descompensada e quadro típico pode ser tratado com diurético sem punção. Puncionar se unilateral, febre, dor pleurítica ou falta de resposta."
+      }
+     ]
+    },
+    {
+     "t": "Transudato x exsudato",
+     "texto": [
+      "Os critérios de Light separam transudatos (desequilíbrio de pressões: insuficiência cardíaca, cirrose, síndrome nefrótica, hipoalbuminemia) de exsudatos (doença da pleura: infecção, neoplasia, tuberculose, embolia pulmonar, colagenoses, pancreatite). Basta um critério para classificar como exsudato."
+     ],
+     "tabela": {
+      "cab": [
+       "Critério de Light (exsudato se ≥ 1)",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Proteína do líquido / proteína sérica",
+        "> 0,5"
+       ],
+       [
+        "LDH do líquido / LDH sérica",
+        "> 0,6"
+       ],
+       [
+        "LDH do líquido",
+        "> 2/3 do limite superior da LDH sérica"
+       ]
+      ]
+     },
+     "itens": [
+      "Os critérios de Light podem classificar como exsudato o transudato de pacientes em uso de diurético. Nesses casos, gradiente de albumina soro-líquido > 1,2 g/dL favorece transudato.",
+      "No líquido, pedir também: citologia diferencial, glicose, pH, Gram e cultura, ADA, citologia oncótica e, conforme o caso, amilase e triglicerídeos."
+     ]
+    },
+    {
+     "t": "Exsudatos: pistas no líquido",
+     "tabela": {
+      "cab": [
+       "Achado",
+       "Pensar em"
+      ],
+      "linhas": [
+       [
+        "Linfócitos + ADA > 40 U/L",
+        "Tuberculose pleural"
+       ],
+       [
+        "Neutrófilos, pH < 7,2, glicose < 60 mg/dL",
+        "Parapneumônico complicado ou empiema"
+       ],
+       [
+        "Pus franco",
+        "Empiema"
+       ],
+       [
+        "Hemorrágico (hematócrito > 50% do sérico = hemotórax)",
+        "Trauma, neoplasia, embolia pulmonar"
+       ],
+       [
+        "Triglicerídeos > 110 mg/dL, aspecto leitoso",
+        "Quilotórax (lesão do ducto torácico, linfoma)"
+       ],
+       [
+        "Amilase elevada",
+        "Pancreatite, ruptura de esôfago"
+       ],
+       [
+        "Glicose muito baixa",
+        "Empiema, artrite reumatoide, tuberculose, neoplasia"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Derrame parapneumônico e empiema",
+     "texto": [
+      "Cerca de 40% das pneumonias bacterianas cursam com derrame. O derrame simples resolve com antibiótico. O derrame complicado e o empiema exigem drenagem torácica, além do antibiótico. Indicam drenagem: pus, Gram ou cultura positivos, pH < 7,2, glicose < 60 mg/dL, derrame loculado ou volumoso (mais da metade do hemitórax). LDH muito alta também sugere complicação.",
+      "Se a drenagem com dreno não resolver, por loculações e septos, podem-se usar fibrinolítico com DNase intrapleural ou cirurgia por videotoracoscopia (decorticação)."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "pH < 7,2 no líquido pleural de paciente com pneumonia = dreno de tórax."
+      }
+     ]
+    },
+    {
+     "t": "Derrame neoplásico",
+     "texto": [
+      "Pulmão, mama e linfoma são as causas mais comuns. A citologia oncótica tem sensibilidade moderada, que aumenta com amostras repetidas; se negativa com suspeita alta, indica-se biópsia pleural, de preferência por toracoscopia. No derrame maligno recorrente sintomático, as opções são pleurodese (com talco) ou cateter pleural de longa permanência, sobretudo se o pulmão não reexpande."
+     ]
+    },
+    {
+     "t": "Nódulo pulmonar solitário",
+     "texto": [
+      "Nódulo é a opacidade arredondada de até 3 cm, circundada por parênquima pulmonar; acima de 3 cm chama-se massa e é maligna até prova em contrário. O objetivo é distinguir os nódulos benignos (granulomas de tuberculose e de micoses, hamartomas) dos malignos, com base em fatores clínicos e radiológicos.",
+      "Sugerem malignidade: idade mais avançada, tabagismo, câncer prévio, tamanho maior, contornos espiculados, localização em lobo superior e crescimento. Sugerem benignidade: calcificação central, difusa, laminada ou em pipoca (hamartoma), presença de gordura e estabilidade por 2 anos no nódulo sólido."
+     ],
+     "tabela": {
+      "cab": [
+       "Nódulo sólido único (Fleischner 2017)",
+       "Baixo risco",
+       "Alto risco"
+      ],
+      "linhas": [
+       [
+        "< 6 mm",
+        "Sem seguimento de rotina",
+        "TC opcional em 12 meses"
+       ],
+       [
+        "6–8 mm",
+        "TC em 6–12 meses e considerar 18–24 meses",
+        "TC em 6–12 meses e repetir em 18–24 meses"
+       ],
+       [
+        "> 8 mm",
+        "Considerar TC em 3 meses, PET-CT ou biópsia",
+        "Considerar TC em 3 meses, PET-CT ou biópsia"
+       ]
+      ]
+     },
+     "itens": [
+      "As recomendações de Fleischner valem para nódulos achados incidentalmente em adultos a partir de 35 anos; não se aplicam a rastreamento, a pacientes com câncer conhecido nem a imunossuprimidos.",
+      "Nódulos subsólidos (vidro fosco) crescem devagar e têm seguimento mais longo, de até 5 anos.",
+      "Rastreamento de câncer de pulmão com TC de baixa dose: a USPSTF (2021) recomenda de 50 a 80 anos, carga ≥ 20 maços-ano, fumantes atuais ou que pararam há menos de 15 anos. Não há programa nacional organizado no SUS; conferir recomendações brasileiras vigentes."
+     ]
+    },
+    {
+     "t": "Investigação do nódulo e outras causas de derrame",
+     "texto": [
+      "O PET-CT com FDG avalia a atividade metabólica do nódulo sólido acima de 8 mm e estadia o câncer. No Brasil, ele tem limitação importante: granulomas ativos de tuberculose, paracoccidioidomicose e histoplasmose captam FDG e geram falso-positivos. Também há falso-negativos em nódulos pequenos (abaixo de 8 a 10 mm), em adenocarcinomas de crescimento lento (lesões em vidro fosco) e em tumores carcinoides. Por isso, a decisão entre biópsia percutânea guiada por TC, broncoscopia e ressecção cirúrgica leva em conta a probabilidade pré-teste, a localização e o risco do procedimento.",
+      "Entre as outras causas de derrame pleural, vale lembrar: embolia pulmonar (exsudato, às vezes hemorrágico, em geral pequeno), lúpus (glicose normal e anticorpos antinucleares no líquido), artrite reumatoide (glicose muito baixa, pH baixo, predomínio em homens), pancreatite (à esquerda, com amilase alta), ruptura esofágica após vômitos (amilase salivar alta, pH muito baixo, emergência cirúrgica) e síndrome de Meigs (tumor ovariano benigno, ascite e derrame pleural, que regridem com a retirada do tumor).",
+      "A toracocentese deve ser guiada por ultrassom sempre que possível. As complicações mais comuns são pneumotórax e sangramento; o edema pulmonar de reexpansão é raro, e o risco aumenta quando se retiram grandes volumes de uma só vez, em geral acima de 1,5 litro."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "Em derrame pleural, as questões trazem a análise do líquido para aplicar os critérios de Light e reconhecer tuberculose (linfócitos e ADA alta) ou empiema com indicação de dreno. Em nódulo, pede-se a conduta conforme tamanho e risco, ou o significado de um padrão de calcificação."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Derrame linfocítico com ADA alta em adulto jovem de área endêmica = tuberculose pleural; a baciloscopia do líquido costuma ser negativa e não exclui."
+      },
+      {
+       "tipo": "mnemonico",
+       "texto": "Light = 0,5 / 0,6 / 2/3: proteína, LDH e LDH absoluta."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Nódulo sólido estável por 2 anos é considerado benigno; o subsólido não segue essa regra."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "SBPT — Diretrizes brasileiras para manejo de derrame pleural, J Bras Pneumol (2006) e atualizações",
+    "BTS — Guideline for pleural disease (2023)",
+    "Fleischner Society — Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images (2017)",
+    "USPSTF — Lung Cancer: Screening (2021)",
+    "Ministério da Saúde — Manual de Recomendações para o Controle da Tuberculose no Brasil (2019)"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-valv01",
+   "area": "cm",
+   "tema": "Valvopatias e endocardite",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 32 anos, natural do interior da Bahia, com dispneia progressiva há 1 ano, piora recente com palpitações. ECG: fibrilação atrial. Ausculta: B1 hiperfonética, estalido de abertura e ruflar diastólico em foco mitral. Eco: estenose mitral com área de 1,1 cm², escore de Wilkins 7, sem trombo atrial e com insuficiência mitral discreta.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Anticoagulação com apixabana e seguimento clínico",
+    "Varfarina, controle de frequência e valvotomia mitral percutânea por balão",
+    "Troca valvar mitral imediata com prótese mecânica",
+    "Apenas penicilina benzatina a cada 21 dias",
+    "Cardioversão elétrica imediata sem anticoagulação"
+   ],
+   "correta": 1,
+   "comentario": "Estenose mitral reumática grave (área ≤ 1,5 cm²) e sintomática, com anatomia favorável (Wilkins ≤ 8), sem trombo e sem insuficiência mitral importante: valvotomia por balão é a primeira escolha (SBC, Atualização das Diretrizes de Valvopatias 2020). Com FA e estenose mitral moderada ou grave, anticoagula-se com varfarina; DOAC não está indicado. A profilaxia secundária deve ser mantida, mas isoladamente não resolve."
+  },
+  {
+   "id": "f-valv02",
+   "area": "cm",
+   "tema": "Valvopatias e endocardite",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 45 anos com prótese valvar aórtica mecânica há 3 anos vai extrair um dente molar. Não tem alergias.",
+   "enunciado": "Sobre a profilaxia de endocardite infecciosa, é correto:",
+   "alternativas": [
+    "Não está indicada, pois a prótese tem mais de 1 ano",
+    "Amoxicilina 2 g VO 30 a 60 minutos antes do procedimento",
+    "Clindamicina 600 mg como primeira escolha",
+    "Amoxicilina por 7 dias após o procedimento",
+    "Só é indicada se houver febre após a extração"
+   ],
+   "correta": 1,
+   "comentario": "Prótese valvar é condição de alto risco, e a extração dentária manipula gengiva: a profilaxia está indicada em dose única, amoxicilina 2 g 30–60 minutos antes (ESC 2023; AHA 2021). A clindamicina deixou de ser recomendada pelo risco de colite por C. difficile."
+  },
+  {
+   "id": "f-valv03",
+   "area": "cm",
+   "tema": "Valvopatias e endocardite",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 60 anos com febre há 3 semanas, sopro regurgitativo mitral novo e nódulos dolorosos em polpas digitais. Três hemoculturas positivas para Streptococcus gallolyticus.",
+   "enunciado": "Cite o diagnóstico provável e o exame que deve ser solicitado por causa do agente isolado.",
+   "resposta": "Endocardite infecciosa (critérios de Duke: hemoculturas típicas + febre + nódulos de Osler + sopro novo, com eco para confirmar) e colonoscopia para investigar neoplasia colorretal.",
+   "comentario": "S. gallolyticus (antigo S. bovis biotipo I) tem forte associação com lesões neoplásicas do cólon. Os critérios de Duke atualizados pela ESC 2023 consideram hemoculturas com germe típico como critério maior; o ecocardiograma deve ser feito para documentar vegetação."
+  },
+  {
+   "id": "f-dlp01",
+   "area": "cm",
+   "tema": "Dislipidemia e risco cardiovascular",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 58 anos, 2 meses após infarto agudo do miocárdio, em uso de atorvastatina 80 mg. LDL-c atual: 82 mg/dL; não-HDL-c 110 mg/dL. Sem eventos recorrentes ou doença polivascular.",
+   "enunciado": "Segundo a Diretriz Brasileira de Dislipidemias de 2025, qual a conduta?",
+   "alternativas": [
+    "Manter, pois LDL < 100 mg/dL",
+    "Trocar atorvastatina por sinvastatina 40 mg",
+    "Acrescentar ezetimiba, visando LDL-c < 50 mg/dL e não-HDL-c < 80 mg/dL",
+    "Acrescentar fibrato",
+    "Suspender a estatina e iniciar inibidor de PCSK9 isolado"
+   ],
+   "correta": 2,
+   "comentario": "Infarto prévio coloca o paciente em risco no mínimo muito alto, com metas de LDL-c < 50 e não-HDL-c < 80 mg/dL (SBC 2025). Fora da meta com estatina de alta intensidade, o próximo passo é a ezetimiba; persistindo fora, inibidor de PCSK9. Fibrato não reduz eventos em quem já usa estatina."
+  },
+  {
+   "id": "f-dlp02",
+   "area": "cm",
+   "tema": "Dislipidemia e risco cardiovascular",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 44 anos, etilista, com dor abdominal recorrente. Triglicerídeos de 1.250 mg/dL, LDL-c não calculável.",
+   "enunciado": "Qual a prioridade terapêutica?",
+   "alternativas": [
+    "Estatina de alta intensidade para atingir meta de LDL",
+    "Fibrato, abstinência de álcool e dieta com muito pouca gordura, para prevenir pancreatite",
+    "Ezetimiba isolada",
+    "Apenas repetir o exame em 6 meses",
+    "Ácido nicotínico como primeira escolha"
+   ],
+   "correta": 1,
+   "comentario": "Com triglicerídeos ≥ 500 mg/dL o objetivo principal é prevenir pancreatite aguda: fibrato, dieta pobre em gordura e suspensão do álcool, com meta abaixo de 500 mg/dL (SBC 2025)."
+  },
+  {
+   "id": "f-dlp03",
+   "area": "cm",
+   "tema": "Dislipidemia e risco cardiovascular",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 30 anos com LDL-c de 240 mg/dL, xantomas tendíneos no tendão de Aquiles e pai com infarto aos 42 anos.",
+   "enunciado": "Qual o diagnóstico mais provável e qual medida deve ser estendida aos familiares?",
+   "resposta": "Hipercolesterolemia familiar; rastreamento em cascata do perfil lipídico nos familiares de primeiro grau (e tratamento com estatina de alta intensidade no paciente, sem necessidade de escore).",
+   "comentario": "LDL-c ≥ 190 mg/dL com xantomas e história familiar precoce sugere hipercolesterolemia familiar. A diretriz SBC 2025 classifica LDL ≥ 190 como no mínimo alto risco, dispensando o cálculo do escore, e recomenda rastrear os familiares."
+  },
+  {
+   "id": "f-pac01",
+   "area": "cm",
+   "tema": "Pneumonia adquirida na comunidade",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 72 anos com tosse produtiva e febre há 3 dias. Está confuso, FR 32 irpm, PA 100x58 mmHg, SpO2 91%. Ureia 68 mg/dL. Radiografia: consolidação em lobo inferior direito.",
+   "enunciado": "Qual o CURB-65 e a conduta?",
+   "alternativas": [
+    "2; tratamento ambulatorial com amoxicilina",
+    "3; enfermaria com ceftriaxona",
+    "5; internação com avaliação de UTI e betalactâmico IV associado a macrolídeo",
+    "4; tratamento ambulatorial com levofloxacino",
+    "1; observação por 24 horas sem antibiótico"
+   ],
+   "correta": 2,
+   "comentario": "Confusão (1), ureia > 50 mg/dL (1), FR ≥ 30 (1), PAD ≤ 60 (1) e idade ≥ 65 (1): CURB-65 = 5. Pneumonia grave, internar e avaliar UTI, com betalactâmico IV + macrolídeo (ou + quinolona respiratória), conforme SBPT 2018 e ATS/IDSA 2019."
+  },
+  {
+   "id": "f-pac02",
+   "area": "cm",
+   "tema": "Pneumonia adquirida na comunidade",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Estudante de 22 anos, sem comorbidades, com febre, tosse e consolidação em base esquerda. FR 20 irpm, PA 120x80 mmHg, SpO2 97%, lúcida. Não usou antibiótico recentemente.",
+   "enunciado": "Qual o tratamento recomendado?",
+   "alternativas": [
+    "Internação com ceftriaxona e azitromicina",
+    "Levofloxacino oral por 14 dias",
+    "Amoxicilina oral (ou macrolídeo) em tratamento ambulatorial",
+    "Vancomicina e piperacilina-tazobactam",
+    "Oseltamivir isolado"
+   ],
+   "correta": 2,
+   "comentario": "CRB-65 = 0, hígida, sem antibiótico recente: tratamento ambulatorial com amoxicilina ou macrolídeo por 5 a 7 dias (SBPT 2018). Quinolona fica como alternativa e não como primeira escolha no hígido."
+  },
+  {
+   "id": "f-pac03",
+   "area": "cm",
+   "tema": "Pneumonia adquirida na comunidade",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Paciente internado com pneumonia, em ceftriaxona e azitromicina há 4 dias, mantém febre. Radiografia: derrame pleural à direita. Toracocentese: líquido turvo, pH 6,9, glicose 35 mg/dL.",
+   "enunciado": "Qual a complicação e qual a conduta?",
+   "resposta": "Derrame parapneumônico complicado (ou empiema); drenagem torácica, mantendo o antibiótico.",
+   "comentario": "pH < 7,2 e glicose < 60 mg/dL no líquido pleural indicam derrame complicado com necessidade de drenagem (BTS 2023; SBPT). Falha de resposta em 72 horas deve levar à busca de complicação."
+  },
+  {
+   "id": "f-tep01",
+   "area": "cm",
+   "tema": "Tromboembolismo pulmonar",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 38 anos, 10 dias após artroplastia de joelho, com dispneia súbita e dor pleurítica. FC 112 bpm, PA 122x78 mmHg, SpO2 92%. Panturrilha direita edemaciada e dolorosa. Sem diagnóstico alternativo mais provável.",
+   "enunciado": "Qual o próximo passo?",
+   "alternativas": [
+    "Dosar D-dímero e, se elevado, angiotomografia",
+    "Angiotomografia de tórax, iniciando anticoagulação se não houver contraindicação",
+    "Trombólise com alteplase",
+    "Radiografia de tórax e alta se normal",
+    "Aplicar o PERC e liberar se negativo"
+   ],
+   "correta": 1,
+   "comentario": "Wells: sinais de TVP (3) + diagnóstico alternativo menos provável (3) + FC > 100 (1,5) + cirurgia recente (1,5) = 9: TEP provável. Vai-se direto à angiotomografia, sem D-dímero, iniciando anticoagulação enquanto se aguarda (ESC 2019). Estável, não há indicação de trombólise."
+  },
+  {
+   "id": "f-tep02",
+   "area": "cm",
+   "tema": "Tromboembolismo pulmonar",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 64 anos com TEP confirmado na angiotomografia evolui com PA 78x40 mmHg mantida por 30 minutos, sem resposta a volume. Sem contraindicações a trombolítico.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Apixabana oral e observação",
+    "Filtro de veia cava",
+    "Heparina não fracionada e trombólise sistêmica com alteplase",
+    "Heparina de baixo peso molecular e alta em 48 horas",
+    "Varfarina com alvo de INR 2–3"
+   ],
+   "correta": 2,
+   "comentario": "TEP de alto risco (instabilidade hemodinâmica): anticoagulação com heparina não fracionada e trombólise sistêmica (alteplase 100 mg em 2 horas), segundo ESC 2019. Filtro de cava só se a anticoagulação for contraindicada."
+  },
+  {
+   "id": "f-tep03",
+   "area": "cm",
+   "tema": "Tromboembolismo pulmonar",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Gestante de 28 semanas com TEP confirmado, hemodinamicamente estável.",
+   "enunciado": "Qual o anticoagulante de escolha e quais devem ser evitados?",
+   "resposta": "Heparina de baixo peso molecular em dose terapêutica; evitar varfarina (teratogênica) e anticoagulantes orais diretos.",
+   "comentario": "A HBPM não atravessa a placenta e é a escolha na gestação (ESC 2019; ASH 2018 para gestação). A anticoagulação deve continuar no puerpério, por no mínimo 6 semanas após o parto e 3 meses de tratamento total."
+  },
+  {
+   "id": "f-tb01",
+   "area": "cm",
+   "tema": "Tuberculose",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 34 anos, em situação de rua em Salvador, com tosse há 10 dias, febre vespertina e emagrecimento.",
+   "enunciado": "Qual a conduta inicial adequada?",
+   "alternativas": [
+    "Aguardar completar 3 semanas de tosse para investigar",
+    "Solicitar teste rápido molecular para TB no escarro (com cultura e TSA), além de teste para HIV",
+    "Iniciar RHZE empiricamente sem exames",
+    "Prova tuberculínica como exame diagnóstico",
+    "Tratar como pneumonia com amoxicilina e reavaliar em 30 dias"
+   ],
+   "correta": 1,
+   "comentario": "Em populações vulneráveis, como pessoas em situação de rua, investiga-se tosse de qualquer duração. O TRM-TB é o exame inicial; a cultura com teste de sensibilidade é indicada nesse grupo; todo caso de TB deve testar HIV (Manual de Recomendações do MS, 2019). A prova tuberculínica não diagnostica doença ativa."
+  },
+  {
+   "id": "f-tb02",
+   "area": "cm",
+   "tema": "Tuberculose",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 40 anos, no 2º mês de RHZE, refere náuseas e icterícia. TGO 320 U/L e TGP 410 U/L (limite superior 40).",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Manter o esquema e prescrever antiemético",
+    "Suspender apenas a pirazinamida",
+    "Suspender o esquema e reintroduzir as drogas uma a uma após normalização das enzimas",
+    "Trocar definitivamente para esquema com estreptomicina",
+    "Reduzir as doses pela metade"
+   ],
+   "correta": 2,
+   "comentario": "Hepatotoxicidade com icterícia (ou transaminases > 3 vezes com sintomas, > 5 vezes sem sintomas) obriga suspender o esquema e reintroduzir os fármacos sequencialmente após normalização, conforme o Manual do MS (2019). Se não houver normalização ou o quadro for grave, considerar esquema alternativo."
+  },
+  {
+   "id": "f-tb03",
+   "area": "cm",
+   "tema": "Tuberculose",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 28 anos, assintomático, radiografia de tórax normal, convive com o irmão que tem tuberculose pulmonar com TRM positivo. Prova tuberculínica: 8 mm. Vacinado com BCG.",
+   "enunciado": "Qual a conduta e cite um esquema possível?",
+   "resposta": "Tratar infecção latente (contato com PT ≥ 5 mm, independentemente de BCG), por exemplo 3HP (isoniazida + rifapentina semanal, 12 doses) ou 4R (rifampicina por 4 meses) ou isoniazida 6–9 meses.",
+   "comentario": "Excluída TB ativa (assintomático e radiografia normal), contato com PT ≥ 5 mm tem indicação de tratamento da ILTB, conforme o Protocolo de Vigilância da ILTB (MS, 2022). A BCG não altera esse ponto de corte em contatos."
+  },
+  {
+   "id": "f-derr01",
+   "area": "cm",
+   "tema": "Derrame pleural e nódulo pulmonar",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 26 anos com febre baixa, dor pleurítica e emagrecimento há 1 mês. Derrame pleural à esquerda. Líquido: proteína 5,0 g/dL (sérica 7,0), LDH 520 U/L (sérica 250; limite superior 240), 85% de linfócitos, ADA 78 U/L, baciloscopia negativa.",
+   "enunciado": "Qual o diagnóstico mais provável?",
+   "alternativas": [
+    "Transudato por insuficiência cardíaca",
+    "Derrame parapneumônico complicado",
+    "Tuberculose pleural",
+    "Quilotórax",
+    "Derrame por síndrome nefrótica"
+   ],
+   "correta": 2,
+   "comentario": "Exsudato pelos critérios de Light (proteína 0,71; LDH 2,1), linfocítico e com ADA > 40 U/L em adulto jovem: tuberculose pleural. A baciloscopia do líquido é quase sempre negativa e não exclui (Manual de TB do MS, 2019)."
+  },
+  {
+   "id": "f-derr02",
+   "area": "cm",
+   "tema": "Derrame pleural e nódulo pulmonar",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 55 anos, nunca fumou, faz TC de abdome que mostra nódulo pulmonar sólido único de 4 mm em base direita, de contornos regulares.",
+   "enunciado": "Segundo a Sociedade Fleischner, qual a conduta?",
+   "alternativas": [
+    "PET-CT",
+    "Biópsia percutânea",
+    "TC em 3 meses",
+    "Nenhum seguimento de rotina",
+    "Lobectomia"
+   ],
+   "correta": 3,
+   "comentario": "Nódulo sólido único < 6 mm em paciente de baixo risco não exige seguimento de rotina (Fleischner 2017). No alto risco, a TC em 12 meses é opcional."
+  },
+  {
+   "id": "f-derr03",
+   "area": "cm",
+   "tema": "Derrame pleural e nódulo pulmonar",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Líquido pleural: proteína 2,0 g/dL (sérica 7,0); LDH 90 U/L (sérica 200; limite superior 240).",
+   "enunciado": "Classifique o derrame e cite duas causas prováveis.",
+   "resposta": "Transudato (nenhum critério de Light presente: 0,29; 0,45; LDH < 2/3 de 240). Causas: insuficiência cardíaca, cirrose, síndrome nefrótica, hipoalbuminemia.",
+   "comentario": "Basta um critério de Light para exsudato; aqui nenhum está presente. Em uso de diurético, um gradiente de albumina soro-líquido > 1,2 g/dL ajuda a confirmar transudato (BTS 2023)."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-valv01",
+   "a": "cm",
+   "tema": "Valvopatias e endocardite",
+   "f": "Critérios de gravidade da estenose aórtica?",
+   "v": "Área < 1,0 cm², gradiente médio ≥ 40 mmHg ou velocidade ≥ 4 m/s."
+  },
+  {
+   "id": "c-valv02",
+   "a": "cm",
+   "tema": "Valvopatias e endocardite",
+   "f": "Anticoagulante na FA com estenose mitral moderada/grave?",
+   "v": "Varfarina (DOAC não indicado)."
+  },
+  {
+   "id": "c-valv03",
+   "a": "cm",
+   "tema": "Valvopatias e endocardite",
+   "f": "Primeira escolha na estenose mitral grave sintomática com anatomia favorável?",
+   "v": "Valvotomia mitral percutânea por balão (sem trombo em AE e sem IM moderada/grave)."
+  },
+  {
+   "id": "c-valv04",
+   "a": "cm",
+   "tema": "Valvopatias e endocardite",
+   "f": "Profilaxia secundária de febre reumática: droga e intervalo?",
+   "v": "Penicilina benzatina a cada 21 dias."
+  },
+  {
+   "id": "c-valv05",
+   "a": "cm",
+   "tema": "Valvopatias e endocardite",
+   "f": "Profilaxia de endocardite antes de extração dentária em alto risco?",
+   "v": "Amoxicilina 2 g VO 30–60 min antes (dose única)."
+  },
+  {
+   "id": "c-valv06",
+   "a": "cm",
+   "tema": "Valvopatias e endocardite",
+   "f": "Endocardite definida por Duke?",
+   "v": "2 maiores, ou 1 maior + 3 menores, ou 5 menores."
+  },
+  {
+   "id": "c-dlp01",
+   "a": "cm",
+   "tema": "Dislipidemia e risco cardiovascular",
+   "f": "Metas de LDL-c da SBC 2025 (baixo → extremo)?",
+   "v": "< 115, < 100, < 70, < 50, < 40 mg/dL."
+  },
+  {
+   "id": "c-dlp02",
+   "a": "cm",
+   "tema": "Dislipidemia e risco cardiovascular",
+   "f": "Como se calcula a meta de não-HDL-c?",
+   "v": "Meta de LDL-c + 30 mg/dL."
+  },
+  {
+   "id": "c-dlp03",
+   "a": "cm",
+   "tema": "Dislipidemia e risco cardiovascular",
+   "f": "Escore recomendado pela SBC 2025 para risco em 10 anos?",
+   "v": "PREVENT (30 a 79 anos, sem doença cardiovascular)."
+  },
+  {
+   "id": "c-dlp04",
+   "a": "cm",
+   "tema": "Dislipidemia e risco cardiovascular",
+   "f": "Estatinas de alta intensidade?",
+   "v": "Atorvastatina 40–80 mg; rosuvastatina 20–40 mg."
+  },
+  {
+   "id": "c-dlp05",
+   "a": "cm",
+   "tema": "Dislipidemia e risco cardiovascular",
+   "f": "Quando dosar lipoproteína(a)?",
+   "v": "Ao menos uma vez na vida em todos os adultos."
+  },
+  {
+   "id": "c-dlp06",
+   "a": "cm",
+   "tema": "Dislipidemia e risco cardiovascular",
+   "f": "Triglicerídeos ≥ 500 mg/dL: objetivo e droga?",
+   "v": "Prevenir pancreatite; fibrato + dieta pobre em gordura + zero álcool."
+  },
+  {
+   "id": "c-pac01",
+   "a": "cm",
+   "tema": "Pneumonia adquirida na comunidade",
+   "f": "Itens do CURB-65?",
+   "v": "Confusão, ureia > 50, FR ≥ 30, PAS < 90 ou PAD ≤ 60, idade ≥ 65."
+  },
+  {
+   "id": "c-pac02",
+   "a": "cm",
+   "tema": "Pneumonia adquirida na comunidade",
+   "f": "Agente mais comum da PAC?",
+   "v": "Streptococcus pneumoniae."
+  },
+  {
+   "id": "c-pac03",
+   "a": "cm",
+   "tema": "Pneumonia adquirida na comunidade",
+   "f": "PAC ambulatorial em hígido: antibiótico?",
+   "v": "Amoxicilina ou macrolídeo (azitromicina/claritromicina)."
+  },
+  {
+   "id": "c-pac04",
+   "a": "cm",
+   "tema": "Pneumonia adquirida na comunidade",
+   "f": "PAC em enfermaria: esquema?",
+   "v": "Betalactâmico IV (ceftriaxona) + macrolídeo, ou quinolona respiratória."
+  },
+  {
+   "id": "c-pac05",
+   "a": "cm",
+   "tema": "Pneumonia adquirida na comunidade",
+   "f": "Duração usual do antibiótico na PAC?",
+   "v": "5 a 7 dias (mínimo 5, afebril 48–72 h e estável)."
+  },
+  {
+   "id": "c-pac06",
+   "a": "cm",
+   "tema": "Pneumonia adquirida na comunidade",
+   "f": "Pneumonia após influenza: agente a cobrir?",
+   "v": "Staphylococcus aureus."
+  },
+  {
+   "id": "c-tep01",
+   "a": "cm",
+   "tema": "Tromboembolismo pulmonar",
+   "f": "Wells > 4 (TEP provável): próximo exame?",
+   "v": "Angiotomografia direto, sem D-dímero."
+  },
+  {
+   "id": "c-tep02",
+   "a": "cm",
+   "tema": "Tromboembolismo pulmonar",
+   "f": "D-dímero ajustado para idade?",
+   "v": "Idade × 10 µg/L, acima dos 50 anos."
+  },
+  {
+   "id": "c-tep03",
+   "a": "cm",
+   "tema": "Tromboembolismo pulmonar",
+   "f": "Indicação de trombólise sistêmica no TEP?",
+   "v": "TEP de alto risco: instabilidade hemodinâmica (PAS < 90 por > 15 min, vasopressor, choque)."
+  },
+  {
+   "id": "c-tep04",
+   "a": "cm",
+   "tema": "Tromboembolismo pulmonar",
+   "f": "Anticoagulante do TEP na gestação?",
+   "v": "Heparina de baixo peso molecular."
+  },
+  {
+   "id": "c-tep05",
+   "a": "cm",
+   "tema": "Tromboembolismo pulmonar",
+   "f": "Duração mínima da anticoagulação no TEP?",
+   "v": "3 meses; estendida se não provocado ou fator persistente."
+  },
+  {
+   "id": "c-tep06",
+   "a": "cm",
+   "tema": "Tromboembolismo pulmonar",
+   "f": "Achado mais comum no ECG do TEP?",
+   "v": "Taquicardia sinusal."
+  },
+  {
+   "id": "c-tb01",
+   "a": "cm",
+   "tema": "Tuberculose",
+   "f": "Esquema básico da TB em adultos?",
+   "v": "2RHZE / 4RH (6 meses)."
+  },
+  {
+   "id": "c-tb02",
+   "a": "cm",
+   "tema": "Tuberculose",
+   "f": "Exame inicial de escolha para diagnóstico de TB pulmonar?",
+   "v": "Teste rápido molecular (TRM-TB), que também detecta resistência à rifampicina."
+  },
+  {
+   "id": "c-tb03",
+   "a": "cm",
+   "tema": "Tuberculose",
+   "f": "Duração do tratamento na TB meningoencefálica ou osteoarticular?",
+   "v": "12 meses (2RHZE / 10RH)."
+  },
+  {
+   "id": "c-tb04",
+   "a": "cm",
+   "tema": "Tuberculose",
+   "f": "Esquema encurtado em < 10 anos com TB não grave?",
+   "v": "2RHZ / 2RH (4 meses), sem etambutol."
+  },
+  {
+   "id": "c-tb05",
+   "a": "cm",
+   "tema": "Tuberculose",
+   "f": "Ponto de corte da PT para tratar ILTB em contatos?",
+   "v": "≥ 5 mm (ou IGRA positivo), independentemente de BCG."
+  },
+  {
+   "id": "c-tb06",
+   "a": "cm",
+   "tema": "Tuberculose",
+   "f": "Como é o esquema 3HP?",
+   "v": "Isoniazida + rifapentina, uma vez por semana, 12 doses."
+  },
+  {
+   "id": "c-derr01",
+   "a": "cm",
+   "tema": "Derrame pleural e nódulo pulmonar",
+   "f": "Critérios de Light para exsudato?",
+   "v": "Proteína L/S > 0,5; LDH L/S > 0,6; LDH > 2/3 do limite superior sérico (basta 1)."
+  },
+  {
+   "id": "c-derr02",
+   "a": "cm",
+   "tema": "Derrame pleural e nódulo pulmonar",
+   "f": "Indicações de drenagem no derrame parapneumônico?",
+   "v": "Pus, Gram/cultura positivos, pH < 7,2, glicose < 60, loculação ou volume grande."
+  },
+  {
+   "id": "c-derr03",
+   "a": "cm",
+   "tema": "Derrame pleural e nódulo pulmonar",
+   "f": "Derrame linfocítico com ADA > 40 U/L?",
+   "v": "Tuberculose pleural."
+  },
+  {
+   "id": "c-derr04",
+   "a": "cm",
+   "tema": "Derrame pleural e nódulo pulmonar",
+   "f": "Triglicerídeos > 110 mg/dL no líquido pleural?",
+   "v": "Quilotórax."
+  },
+  {
+   "id": "c-derr05",
+   "a": "cm",
+   "tema": "Derrame pleural e nódulo pulmonar",
+   "f": "Nódulo sólido < 6 mm, baixo risco (Fleischner)?",
+   "v": "Sem seguimento de rotina."
+  },
+  {
+   "id": "c-derr06",
+   "a": "cm",
+   "tema": "Derrame pleural e nódulo pulmonar",
+   "f": "Calcificação em pipoca no nódulo pulmonar sugere?",
+   "v": "Hamartoma (benigno)."
+  }
+ ]
+}
