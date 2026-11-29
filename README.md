@@ -21,3 +21,8 @@ O progresso fica salvo no navegador. Use **Exportar/Importar progresso** (aba In
 - `ferramentas/gera_pdf.py` — gera os PDFs a partir de `content/resumos.json`
 
 Conteúdo autoral para estudo. Confira sempre doses e condutas na diretriz vigente.
+
+## Como adicionar conteúdo
+1. Escreva um lote em `lotes/lote-NN.json` (`resumos`, `questoes`, `flashcards`).
+2. Rode `python3 ferramentas/integra_lote.py lotes/lote-NN.json` — atualiza `content/` e gera os PDFs em `pdf/`.
+3. Faça commit e push: o GitHub Pages publica sozinho.
