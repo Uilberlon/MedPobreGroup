@@ -1,0 +1,1519 @@
+{
+ "resumos": [
+  {
+   "tema": "Intoxicações exógenas",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Epidemiologia e abordagem inicial",
+     "texto": [
+      "Intoxicação exógena é o conjunto de efeitos nocivos causados pela exposição a uma substância química — medicamento, agrotóxico, produto domiciliar, droga de abuso, planta ou metal. No Brasil, os medicamentos são o principal agente, seguidos por produtos de limpeza, agrotóxicos e drogas de abuso. Em adultos jovens predomina a tentativa de suicídio; em crianças de 1 a 4 anos, a exposição acidental domiciliar.",
+      "A abordagem segue a lógica de qualquer emergência: estabilizar antes de investigar. O ABCDE vem primeiro, com atenção especial a três medidas que salvam vidas e não podem esperar o diagnóstico do agente: glicemia capilar em todo paciente com rebaixamento, naloxona se houver síndrome opioide com hipoventilação e proteção da via aérea quando o paciente não protege a própria via aérea.",
+      "Depois da estabilização vem a história dirigida (o quê, quanto, quando, por qual via, se foi intencional), a busca por embalagens e o exame físico orientado para reconhecer a síndrome tóxica (toxíndrome). O Centro de Informação e Assistência Toxicológica (CIATox) deve ser acionado precocemente; na Bahia, o CIATox-BA (antigo CIAVE), em Salvador, dá suporte 24 h à rede e faz dosagens séricas de alguns medicamentos. Há também o Disque-Intoxicação nacional (0800 722 6001)."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Intoxicação exógena é agravo de notificação compulsória no Sinan (ficha própria). Se a intoxicação foi autoprovocada, notifica-se também como violência autoprovocada, de notificação imediata ao município — conferir a lista nacional vigente."
+      }
+     ]
+    },
+    {
+     "t": "Toxíndromes",
+     "texto": [
+      "Reconhecer a toxíndrome é a competência mais cobrada. Ela orienta o antídoto antes de qualquer exame. O segredo está em quatro achados: pupila, pele (seca ou úmida), frequência cardíaca e ruídos hidroaéreos. A pele seca com midríase sugere anticolinérgico; a pele úmida com midríase sugere simpaticomimético; a miose com secreção abundante sugere colinérgico; a miose com pele normal e bradipneia sugere opioide."
+     ],
+     "tabela": {
+      "cab": [
+       "Toxíndrome",
+       "Exemplos",
+       "Achados-chave",
+       "Conduta específica"
+      ],
+      "linhas": [
+       [
+        "Anticolinérgica",
+        "Antidepressivo tricíclico, anti-histamínico, atropina, escopolamina",
+        "Midríase, pele seca e quente, retenção urinária, íleo, delirium ('seco como osso, vermelho como beterraba, louco como chapeleiro')",
+        "Benzodiazepínico para agitação; bicarbonato se QRS largo (tricíclico)"
+       ],
+       [
+        "Colinérgica",
+        "Organofosforados, carbamatos ('chumbinho')",
+        "Miose, sialorreia, broncorreia, broncoespasmo, bradicardia, diarreia, fasciculações (nicotínico)",
+        "Atropina em doses crescentes; pralidoxima no organofosforado"
+       ],
+       [
+        "Simpaticomimética",
+        "Cocaína, anfetaminas",
+        "Midríase, sudorese, taquicardia, hipertensão, hipertermia, agitação",
+        "Benzodiazepínico, resfriamento; evitar betabloqueador isolado"
+       ],
+       [
+        "Opioide",
+        "Morfina, fentanil, codeína, tramadol",
+        "Miose puntiforme, bradipneia, rebaixamento",
+        "Ventilação + naloxona"
+       ],
+       [
+        "Sedativo-hipnótica",
+        "Benzodiazepínicos, barbitúricos, álcool",
+        "Rebaixamento com sinais vitais relativamente preservados, pupila normal",
+        "Suporte; flumazenil quase nunca"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Colinérgica muscarínica — DUMBELS: Diarreia, Urina, Miose, Broncorreia/Bradicardia, Emese, Lacrimejamento, Salivação."
+      }
+     ]
+    },
+    {
+     "t": "Descontaminação",
+     "texto": [
+      "A descontaminação gastrointestinal perdeu espaço. O carvão ativado em dose única (1 g/kg, máximo cerca de 50 g no adulto) é considerado quando a ingestão é potencialmente grave e ocorreu há até 1 hora, desde que a via aérea esteja protegida. Ele não adsorve álcoois, metais (ferro, lítio), ácidos, álcalis nem hidrocarbonetos.",
+      "A lavagem gástrica não é rotina: só se considera em ingestão potencialmente letal muito recente de substância não adsorvida pelo carvão, em serviço experiente. Indução de vômito com xarope de ipeca está abandonada. Em cáusticos, é contraindicado induzir vômito, lavar ou neutralizar; a endoscopia nas primeiras 12–24 horas estratifica a lesão.",
+      "A descontaminação cutânea (retirar roupas e lavar a pele com água e sabão) é essencial nos agrotóxicos, e a equipe deve usar luvas."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Carvão ativado em paciente rebaixado sem via aérea protegida causa pneumonite aspirativa grave. Primeiro a via aérea, depois o carvão."
+      }
+     ]
+    },
+    {
+     "t": "Paracetamol",
+     "texto": [
+      "A intoxicação por paracetamol é a principal causa de hepatite fulminante medicamentosa em vários países. O metabólito tóxico (NAPQI) é neutralizado pela glutationa; quando ele se esgota, ocorre necrose centrolobular. A evolução tem quatro fases: nas primeiras 24 horas o paciente está quase assintomático (náuseas), entre 24 e 72 horas sobem as transaminases, entre 72 e 96 horas ocorre o pico de lesão hepática (insuficiência hepática, encefalopatia, coagulopatia) e depois recuperação ou óbito.",
+      "A decisão é feita pelo nível sérico colhido a partir de 4 horas da ingestão, plotado no nomograma de Rumack-Matthew (linha de tratamento de 150 µg/mL na 4ª hora, usada nos EUA e em boa parte das referências). Se não houver dosagem disponível em até 8 horas e a dose ingerida for potencialmente tóxica (em geral ≥ 150 mg/kg ou ≥ 7,5–10 g no adulto), inicia-se o antídoto sem esperar.",
+      "A N-acetilcisteína (NAC) é quase 100% eficaz quando iniciada nas primeiras 8 horas. O esquema IV clássico de 21 horas usa 150 mg/kg em 1 hora, 50 mg/kg em 4 horas e 100 mg/kg em 16 horas; existem esquemas simplificados em duas bolsas. Mesmo tardia, a NAC ainda reduz mortalidade na insuficiência hepática estabelecida."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "O nomograma não vale para ingestão em horário desconhecido, ingestão repetida ao longo de dias ou formulação de liberação prolongada: nessas situações, tratar com NAC se houver nível detectável ou transaminases alteradas."
+      }
+     ]
+    },
+    {
+     "t": "Agrotóxicos: organofosforados, carbamatos e 'chumbinho'",
+     "texto": [
+      "Organofosforados e carbamatos inibem a acetilcolinesterase, produzindo excesso de acetilcolina em receptores muscarínicos (secreções, miose, broncoespasmo, bradicardia), nicotínicos (fasciculações, fraqueza, paralisia respiratória) e no sistema nervoso central (convulsões, coma). O 'chumbinho', vendido ilegalmente como raticida, frequentemente contém o carbamato aldicarbe e é causa comum de tentativa de suicídio no Nordeste.",
+      "O tratamento tem como pilar a atropina IV em doses crescentes (no adulto, começa com 1–2 mg e dobra a dose a cada 5 minutos) até a atropinização, cujo alvo é secar as secreções brônquicas e manter a ausculta limpa — não a midríase nem a taquicardia. A pralidoxima reativa a enzima nos organofosforados se dada precocemente, antes do 'envelhecimento' da ligação. Nos carbamatos a ligação é reversível e a oxima geralmente não é necessária.",
+      "Após 24 a 96 horas, alguns pacientes desenvolvem a síndrome intermediária, com fraqueza de musculatura proximal, de pescoço e respiratória, que pode exigir ventilação mecânica mesmo depois do controle muscarínico."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Na intoxicação colinérgica, a causa de morte é respiratória (broncorreia + broncoespasmo + paralisia). Taquicardia não contraindica atropina: ela pode ser causada pela hipóxia."
+      }
+     ]
+    },
+    {
+     "t": "Outros agentes e antídotos que caem",
+     "tabela": {
+      "cab": [
+       "Agente",
+       "Pista clínica",
+       "Antídoto / medida"
+      ],
+      "linhas": [
+       [
+        "Opioides",
+        "Miose, bradipneia",
+        "Naloxona IV titulada (0,04–0,4 mg, repetir); infusão se meia-vida longa"
+       ],
+       [
+        "Benzodiazepínicos",
+        "Sono profundo com sinais vitais estáveis",
+        "Suporte; flumazenil só em casos selecionados (risco de convulsão em usuário crônico ou coingestão de tricíclico)"
+       ],
+       [
+        "Antidepressivo tricíclico",
+        "Anticolinérgico + QRS > 100 ms, convulsões, arritmia",
+        "Bicarbonato de sódio IV (1–2 mEq/kg) até estreitar QRS"
+       ],
+       [
+        "Metanol / etilenoglicol",
+        "Acidose metabólica com ânion gap e gap osmolar elevados; visão turva (metanol)",
+        "Fomepizol ou etanol; hemodiálise"
+       ],
+       [
+        "Ferro",
+        "Vômitos, hematêmese, choque, acidose",
+        "Deferoxamina"
+       ],
+       [
+        "Betabloqueador / bloqueador de canal de cálcio",
+        "Bradicardia, hipotensão (hiperglicemia no BCC)",
+        "Glucagon, cálcio, insulina em altas doses"
+       ],
+       [
+        "Monóxido de carbono",
+        "Cefaleia, rebaixamento, várias pessoas no mesmo ambiente",
+        "Oxigênio a 100%; câmara hiperbárica em casos graves"
+       ],
+       [
+        "Cumarínicos (raticidas, varfarina)",
+        "Sangramento, INR alargado",
+        "Vitamina K; complexo protrombínico se grave"
+       ]
+      ]
+     },
+     "texto": [
+      "Em 2025, a série de intoxicações por metanol em bebidas adulteradas levou o Ministério da Saúde e a Anvisa a emitir notas técnicas. A pista é acidose grave com ânion gap elevado e sintomas visuais horas após consumo de destilados; o tratamento envolve bloquear a álcool desidrogenase (fomepizol ou etanol) e dialisar."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As questões apresentam um caso com pistas de exame físico e pedem a toxíndrome, o antídoto ou o critério de gravidade. Também caem a conduta frente ao paracetamol (quando colher o nível, até quando a NAC funciona), o alvo da atropinização e as contraindicações de descontaminação. Na SUS-BA, o contexto de tentativa de suicídio com chumbinho em área rural e a notificação são recorrentes."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Midríase + pele seca = anticolinérgico. Midríase + sudorese = simpaticomimético. Miose + secreções = colinérgico. Miose + bradipneia = opioide."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "O alvo da atropina é secar o pulmão, não dilatar a pupila."
+      },
+      {
+       "tipo": "chave",
+       "texto": "Todo paciente com intoxicação intencional precisa de avaliação de risco de suicídio antes da alta."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde — Guia de Vigilância em Saúde, 6ª ed. revisada (2024): intoxicação exógena e violência autoprovocada",
+    "Ministério da Saúde/Anvisa — Nota Técnica nº 38/2025: intoxicações por metanol",
+    "Goldfrank's Toxicologic Emergencies, 11ª ed. (2019)",
+    "Harrison's Principles of Internal Medicine, 21ª ed. (2022) — Poisoning and drug overdosage",
+    "American Heart Association — 2025 Guidelines for CPR and ECC (parte de toxicologia: naloxona)",
+    "AACT/EAPCCT — Position paper on single-dose activated charcoal (2005) e gastric lavage (2013)"
+   ]
+  },
+  {
+   "tema": "Insuficiência respiratória e ventilação",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Definição e tipos",
+     "texto": [
+      "Insuficiência respiratória aguda é a incapacidade do sistema respiratório de manter trocas gasosas adequadas. Classicamente, define-se por PaO2 < 60 mmHg em ar ambiente (hipoxêmica, tipo 1) e/ou PaCO2 > 45–50 mmHg com acidose respiratória (hipercápnica, tipo 2). O quadro clínico é de dispneia, taquipneia, uso de musculatura acessória, cianose, sudorese, confusão e, na hipercapnia, sonolência e flapping.",
+      "O gradiente alvéolo-arterial de O2 (P(A-a)O2) separa os mecanismos. Na hipoventilação pura (sedação, doença neuromuscular), o gradiente é normal; nos distúrbios de troca (shunt, alteração V/Q, distúrbio de difusão), está aumentado. O shunt verdadeiro, típico da SDRA e da pneumonia lobar, responde pouco ao aumento da FiO2, enquanto a alteração V/Q responde bem.",
+      "A gasometria arterial é o exame central. A relação PaO2/FiO2 (P/F) quantifica a hipoxemia: o normal é acima de 400, e valores ≤ 300 definem lesão pulmonar relevante."
+     ],
+     "tabela": {
+      "cab": [
+       "",
+       "Tipo 1 — hipoxêmica",
+       "Tipo 2 — hipercápnica"
+      ],
+      "linhas": [
+       [
+        "Gasometria",
+        "PaO2 < 60, PaCO2 normal ou baixa",
+        "PaCO2 > 45–50 com pH < 7,35"
+       ],
+       [
+        "Gradiente A-a",
+        "Aumentado",
+        "Normal (hipoventilação pura) ou aumentado (DPOC)"
+       ],
+       [
+        "Mecanismos",
+        "Shunt, alteração V/Q, difusão",
+        "Hipoventilação: centro respiratório, neuromuscular, caixa torácica, fadiga, DPOC"
+       ],
+       [
+        "Exemplos",
+        "Pneumonia, SDRA, edema pulmonar, TEP",
+        "Exacerbação de DPOC, intoxicação por opioide, miastenia, Guillain-Barré"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Oxigenoterapia e cânula nasal de alto fluxo",
+     "texto": [
+      "O alvo de saturação na maioria dos pacientes agudos é SpO2 entre 92% e 96%; no paciente com risco de hipercapnia (DPOC, obesidade-hipoventilação, doença neuromuscular), o alvo é 88–92%, porque oxigênio em excesso piora a retenção de CO2 por alteração V/Q e efeito Haldane.",
+      "Os dispositivos de baixo fluxo (cateter nasal até cerca de 5–6 L/min) oferecem FiO2 variável. A máscara de Venturi oferece FiO2 fixa e é preferida no DPOC. A máscara com reservatório chega a FiO2 próxima de 60–80%.",
+      "A cânula nasal de alto fluxo (CNAF) oferece até 60 L/min de gás aquecido e umidificado com FiO2 controlada, gera pequeno PEEP e lava o espaço morto. É a primeira escolha na insuficiência hipoxêmica não hipercápnica. O índice ROX (SpO2/FiO2 dividido pela frequência respiratória) ajuda a prever falha: valores ≥ 4,88 após 2, 6 ou 12 horas indicam menor risco de intubação."
+     ]
+    },
+    {
+     "t": "Ventilação não invasiva",
+     "texto": [
+      "A ventilação não invasiva (VNI) com dois níveis de pressão (IPAP/EPAP) tem as indicações mais sólidas na exacerbação de DPOC com acidose respiratória (pH < 7,35 e PaCO2 > 45 mmHg) e no edema agudo de pulmão cardiogênico, em que reduz intubação e mortalidade. Também é usada em imunossuprimidos, na extubação de risco e na obesidade-hipoventilação.",
+      "O sucesso depende de reavaliação precoce: se em 1 a 2 horas não houver melhora do pH, da frequência respiratória e do conforto, a intubação não deve ser adiada, porque atrasá-la aumenta a mortalidade."
+     ],
+     "itens": [
+      "Contraindicações: parada respiratória ou necessidade de intubação imediata, rebaixamento sem proteção de via aérea, vômitos ou hemorragia digestiva alta, instabilidade hemodinâmica grave, trauma ou cirurgia facial, obstrução de via aérea superior, incapacidade de colaborar.",
+      "Pneumotórax não drenado é contraindicação relativa importante."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Na insuficiência hipoxêmica 'de novo' (pneumonia, SDRA), a VNI tem benefício incerto e pode mascarar a piora; a CNAF é preferida e a intubação não deve ser atrasada."
+      }
+     ]
+    },
+    {
+     "t": "Intubação e ventilação mecânica: parâmetros iniciais",
+     "texto": [
+      "A intubação é indicada por falha de proteção da via aérea, falência ventilatória ou de oxigenação refratária, esforço respiratório insustentável ou instabilidade grave. A sequência rápida usa pré-oxigenação, um indutor (etomidato, cetamina ou propofol) e um bloqueador neuromuscular (succinilcolina ou rocurônio).",
+      "Os parâmetros iniciais seguem as Diretrizes Brasileiras de Ventilação Mecânica (AMIB/SBPT): modo assistido-controlado (volume ou pressão), volume corrente de 6 mL/kg de peso predito, FiO2 para SpO2 entre 93% e 97%, PEEP de 5 cmH2O inicialmente e frequência entre 12 e 16 ipm, ajustando pela gasometria. O peso predito depende da altura e do sexo: homens 50 + 0,91 × (altura em cm − 152,4); mulheres 45,5 + 0,91 × (altura em cm − 152,4).",
+      "Na monitorização, a pressão de platô (medida com pausa inspiratória) reflete a distensão alveolar e deve ficar ≤ 30 cmH2O. A pressão de distensão (driving pressure = platô − PEEP) idealmente ≤ 15 cmH2O. Pressão de pico alta com platô normal indica problema de resistência (broncoespasmo, secreção, tubo dobrado); pico e platô altos indicam baixa complacência (SDRA, pneumotórax, intubação seletiva)."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Na asma e na DPOC ventiladas, o risco é o auto-PEEP (hiperinsuflação dinâmica): usar frequência baixa, tempo expiratório longo e aceitar hipercapnia permissiva."
+      }
+     ]
+    },
+    {
+     "t": "Síndrome do desconforto respiratório agudo (SDRA)",
+     "texto": [
+      "A definição de Berlim (2012) exige início em até 1 semana de um insulto conhecido, opacidades bilaterais não explicadas por derrame, colapso ou nódulo, insuficiência respiratória não explicada totalmente por insuficiência cardíaca ou hipervolemia e P/F ≤ 300 com PEEP ≥ 5 cmH2O. A gravidade é leve (P/F 201–300), moderada (101–200) ou grave (≤ 100).",
+      "A nova definição global (2023, publicada em 2024) amplia o conceito: inclui pacientes em CNAF com fluxo ≥ 30 L/min, aceita SpO2/FiO2 ≤ 315 (com SpO2 ≤ 97%) em vez da gasometria e admite ultrassonografia pulmonar em locais com poucos recursos.",
+      "As causas mais comuns são pneumonia, sepse, aspiração, pancreatite, trauma grave e transfusão maciça."
+     ]
+    },
+    {
+     "t": "Tratamento da SDRA",
+     "itens": [
+      "Ventilação protetora: volume corrente 4–8 mL/kg de peso predito (alvo 6), platô ≤ 30 cmH2O — recomendação forte.",
+      "PEEP mais alta nas formas moderadas e graves; a diretriz da ATS (2024) recomenda não fazer manobras de recrutamento prolongadas (alta pressão sustentada).",
+      "Posição prona por pelo menos 12 horas por dia na SDRA moderada a grave (P/F < 150) — reduz mortalidade.",
+      "Bloqueador neuromuscular precoce, de forma condicional, na SDRA grave com dessincronia.",
+      "Corticoide: a ATS 2024 sugere corticosteroide na SDRA (recomendação condicional).",
+      "ECMO venovenosa em casos graves selecionados, refratários às medidas acima, em centro de referência.",
+      "Estratégia conservadora de fluidos após a fase de choque."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Prona é a intervenção com maior impacto em mortalidade na SDRA grave depois da ventilação protetora — e é barata."
+      }
+     ]
+    },
+    {
+     "t": "Desmame",
+     "texto": [
+      "O desmame começa pela triagem diária: causa da insuficiência em resolução, oxigenação adequada (P/F > 150–200 com PEEP ≤ 5–8 e FiO2 ≤ 0,4), estabilidade hemodinâmica sem vasopressor em dose alta e drive respiratório presente. Associar a interrupção diária da sedação ao teste de respiração espontânea encurta o tempo de ventilação.",
+      "O teste de respiração espontânea dura de 30 a 120 minutos, em tubo T ou pressão de suporte baixa (5–7 cmH2O). O índice de respiração rápida e superficial (frequência/volume corrente em litros) < 105 sugere sucesso. Em pacientes de alto risco de falha, extubar diretamente para VNI ou CNAF reduz reintubação."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As provas pedem para classificar a insuficiência pela gasometria, indicar ou contraindicar VNI, calcular o volume corrente pelo peso predito, interpretar pressão de pico e platô e reconhecer SDRA pela relação P/F. A prona e o volume de 6 mL/kg são as respostas mais frequentes."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "O volume corrente é calculado pelo peso PREDITO (altura e sexo), nunca pelo peso real — o obeso não tem pulmão maior."
+      },
+      {
+       "tipo": "mnemonico",
+       "texto": "SDRA de Berlim — '1-2-3': 1 semana de início, 2 pulmões (opacidade bilateral), 300 de P/F (com PEEP ≥ 5)."
+      },
+      {
+       "tipo": "dica",
+       "texto": "DPOC com pH 7,28 e PaCO2 68, consciente e colaborativo: VNI. Se rebaixado ou vomitando: intubação."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "AMIB/SBPT — Diretrizes Brasileiras de Ventilação Mecânica (2013)",
+    "ARDS Definition Task Force — Definição de Berlim, JAMA (2012)",
+    "Matthay MA et al. — A New Global Definition of ARDS, Am J Respir Crit Care Med (2024)",
+    "American Thoracic Society — Update on Management of Adult Patients with ARDS, Am J Respir Crit Care Med (2024)",
+    "ERS/ATS — Clinical Practice Guidelines: Noninvasive ventilation for acute respiratory failure (2017)",
+    "GOLD Report 2025 — exacerbações e VNI",
+    "Harrison's Principles of Internal Medicine, 21ª ed. (2022)"
+   ]
+  },
+  {
+   "tema": "Depressão e transtorno bipolar",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Depressão: diagnóstico",
+     "texto": [
+      "O episódio depressivo maior, pelo DSM-5-TR, exige pelo menos 5 de 9 sintomas por no mínimo 2 semanas, quase todos os dias, sendo obrigatório humor deprimido ou anedonia (perda de interesse ou prazer). Os outros sintomas são alteração de apetite ou peso, insônia ou hipersonia, agitação ou lentificação psicomotora, fadiga, culpa excessiva ou sentimento de inutilidade, dificuldade de concentração e pensamentos de morte ou ideação suicida. É preciso haver sofrimento ou prejuízo funcional e excluir efeito de substância ou condição médica.",
+      "Na atenção primária, o rastreamento é feito com o PHQ-2 (duas perguntas: humor deprimido e anedonia nas últimas 2 semanas); se positivo, aplica-se o PHQ-9, em que 10 ou mais pontos sugerem depressão moderada. Antes de fechar o diagnóstico, sempre perguntar sobre episódios prévios de euforia ou energia aumentada, porque tratar um bipolar como unipolar é um erro grave.",
+      "O diagnóstico diferencial inclui hipotireoidismo, anemia, uso de álcool e outras drogas, medicamentos (corticoide, betabloqueador em alguns casos, isotretinoína) e luto. No luto, a tristeza vem em ondas ligadas à lembrança do falecido e a autoestima se preserva; quando há critérios completos, o DSM-5-TR permite o diagnóstico de depressão mesmo no contexto de perda."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Toda pessoa com depressão deve ser perguntada diretamente sobre ideação suicida. Perguntar não induz o comportamento — e a resposta muda a conduta."
+      }
+     ]
+    },
+    {
+     "t": "Depressão: tratamento",
+     "texto": [
+      "Na depressão leve, psicoterapia (terapia cognitivo-comportamental, terapia interpessoal, ativação comportamental) e intervenções psicossociais são suficientes como primeira opção. Na moderada a grave, combina-se psicoterapia e antidepressivo. Pela diretriz canadense CANMAT 2023, inibidores seletivos da recaptação de serotonina (ISRS), inibidores da recaptação de serotonina e noradrenalina (IRSN), bupropiona, mirtazapina e vortioxetina estão entre as opções de primeira linha.",
+      "No SUS, a RENAME traz no componente básico fluoxetina e os tricíclicos amitriptilina, nortriptilina e clomipramina (conferir a edição vigente, pois alguns municípios acrescentam sertralina ou escitalopram). Os tricíclicos são eficazes, mas têm efeitos anticolinérgicos, hipotensão postural, alteram a condução cardíaca e são letais em superdosagem — cuidado ao prescrever grandes quantidades para quem tem risco de suicídio.",
+      "A resposta começa em 2 a 4 semanas e deve ser avaliada em 4 a 8 semanas com dose adequada. Sem resposta, ajusta-se a dose, troca-se o antidepressivo ou potencializa-se (lítio, antipsicótico atípico). Após a remissão, mantém-se o antidepressivo por 6 a 12 meses no primeiro episódio; nos recorrentes ou graves, por 2 anos ou mais. A eletroconvulsoterapia é indicada na depressão grave com sintomas psicóticos, risco iminente de suicídio, recusa alimentar ou refratariedade."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Síndrome serotoninérgica: agitação, hipertermia, diaforese, clônus (principalmente induzível e de membros inferiores) e hiper-reflexia, horas após associar serotoninérgicos. Diferente da síndrome neuroléptica maligna, que tem rigidez em 'cano de chumbo' e evolui em dias."
+      }
+     ]
+    },
+    {
+     "t": "Transtorno bipolar: diagnóstico",
+     "texto": [
+      "No transtorno bipolar tipo I basta um episódio maníaco: humor elevado, expansivo ou irritável com aumento de energia por pelo menos 1 semana (ou qualquer duração se houver internação), com 3 ou mais sintomas — grandiosidade, redução da necessidade de sono, pressão para falar, fuga de ideias, distraibilidade, aumento de atividade dirigida e envolvimento em atividades de risco (gastos, sexo, negócios). Na mania pode haver sintomas psicóticos.",
+      "No tipo II há pelo menos um episódio hipomaníaco (mínimo de 4 dias, sem prejuízo grave, sem psicose e sem internação) e pelo menos um episódio depressivo maior. A ciclotimia tem oscilações subliminares por 2 anos ou mais.",
+      "Pistas de bipolaridade em quem chega deprimido: início precoce, depressão pós-parto, sintomas atípicos (hipersonia, hiperfagia), muitos episódios, história familiar de bipolar e virada maníaca com antidepressivo."
+     ],
+     "tabela": {
+      "cab": [
+       "",
+       "Mania",
+       "Hipomania"
+      ],
+      "linhas": [
+       [
+        "Duração mínima",
+        "7 dias (ou qualquer duração se internação)",
+        "4 dias"
+       ],
+       [
+        "Prejuízo funcional",
+        "Acentuado",
+        "Sem prejuízo acentuado"
+       ],
+       [
+        "Sintomas psicóticos",
+        "Podem ocorrer",
+        "Não ocorrem (se houver, é mania)"
+       ],
+       [
+        "Internação",
+        "Pode ser necessária",
+        "Não"
+       ],
+       [
+        "Define",
+        "Bipolar tipo I",
+        "Bipolar tipo II (com depressão maior)"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Transtorno bipolar: tratamento",
+     "texto": [
+      "Na mania aguda, as opções de primeira linha pela diretriz CANMAT/ISBD são lítio, valproato e antipsicóticos atípicos (quetiapina, risperidona, olanzapina, aripiprazol, entre outros), em monoterapia ou combinação. Antidepressivos devem ser suspensos. Na depressão bipolar, as opções de primeira linha incluem quetiapina, lurasidona, lítio e lamotrigina; antidepressivo em monoterapia é contraindicado no tipo I pelo risco de virada maníaca e ciclagem rápida.",
+      "Na manutenção, o lítio é o padrão-ouro: previne episódios dos dois polos e é o único com efeito antissuicida consistente. O PCDT do Transtorno Afetivo Bipolar do tipo I (Portaria SAS/MS nº 315/2016) segue vigente; um novo PCDT do Transtorno Bipolar passou pela Consulta Pública nº 100/2025 da Conitec, ainda sem portaria final localizada em novembro de 2026. Em setembro de 2026, a Portaria SCTIE/MS nº 56 incorporou ao SUS o carbonato de lítio de liberação prolongada 450 mg.",
+      "Na Bahia, o componente especializado (CEAF/SESAB) dispensa lamotrigina, quetiapina, olanzapina, risperidona e clozapina para o bipolar tipo I, com acesso em Salvador pelo Hospital Especializado Mário Leal e pelo Hospital Juliano Moreira e, no interior, pelos Núcleos Regionais de Saúde. Lítio, valproato e carbamazepina estão no componente básico."
+     ]
+    },
+    {
+     "t": "Lítio na prática",
+     "texto": [
+      "A janela terapêutica é estreita. A litemia é colhida 12 horas após a última dose, cerca de 5 dias após início ou ajuste. Os alvos usuais são 0,6–0,8 mEq/L na manutenção e 0,8–1,2 mEq/L na fase aguda; acima de 1,5 mEq/L há risco de toxicidade, e acima de 2,5 mEq/L a intoxicação é grave."
+     ],
+     "itens": [
+      "Antes de iniciar: função renal, TSH, cálcio, ECG em maiores de 40 anos ou cardiopatas e beta-hCG em mulheres em idade fértil.",
+      "Seguimento: litemia periódica, creatinina e TSH a cada 6 a 12 meses.",
+      "Efeitos adversos: tremor fino, poliúria (diabetes insípido nefrogênico), hipotireoidismo, hiperparatireoidismo, ganho de peso, acne, nefropatia crônica.",
+      "Aumentam a litemia: tiazídicos, IECA/BRA, AINEs, desidratação e dieta pobre em sal.",
+      "Intoxicação: vômitos, diarreia, tremor grosseiro, ataxia, disartria, confusão, convulsão. Tratamento: suspender, hidratar com soro fisiológico e hemodiálise nos casos graves (o carvão ativado não adsorve lítio).",
+      "Gestação: associado a anomalia de Ebstein (risco absoluto baixo); a decisão é individualizada. O valproato deve ser evitado em mulheres em idade fértil (teratogênico, defeitos de tubo neural)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Bipolar em uso de lítio que começa hidroclorotiazida para hipertensão e passa a ter tremor grosseiro e confusão: intoxicação por lítio."
+      }
+     ]
+    },
+    {
+     "t": "Rede de atenção psicossocial",
+     "texto": [
+      "A Rede de Atenção Psicossocial (RAPS, Portaria GM/MS nº 3.088/2011, hoje na Portaria de Consolidação nº 3/2017) organiza o cuidado. A atenção primária acompanha casos leves a moderados com apoio matricial; os Centros de Atenção Psicossocial (CAPS) acolhem casos graves e persistentes; leitos em hospital geral e serviços de urgência atendem crises. A Lei nº 10.216/2001 garante o tratamento preferencialmente em serviços comunitários e regula a internação psiquiátrica voluntária, involuntária (comunicada ao Ministério Público em 72 horas) e compulsória (determinada pela Justiça)."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As questões pedem o diagnóstico pelos critérios (número de sintomas, duração), a distinção entre mania e hipomania, o tratamento inicial da depressão na atenção primária, o manejo do lítio (litemia, interações, intoxicação) e a contraindicação de antidepressivo isolado no bipolar."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Sintomas de depressão — SIG E CAPS: Sono, Interesse, Guilt (culpa), Energia, Concentração, Apetite, Psicomotricidade, Suicídio — mais humor deprimido."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Paciente 'deprimido' que virou eufórico, sem dormir e gastando muito após iniciar fluoxetina: bipolar. Suspender o antidepressivo e iniciar estabilizador."
+      },
+      {
+       "tipo": "chave",
+       "texto": "Hipomania tem pelo menos 4 dias; mania, 7 dias. Psicose ou internação = mania, independentemente da duração."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "American Psychiatric Association — DSM-5-TR (2022)",
+    "CANMAT — Clinical Guidelines for the Management of Major Depressive Disorder in Adults (2023)",
+    "CANMAT/ISBD — Guidelines for the management of patients with bipolar disorder (2018)",
+    "Ministério da Saúde — PCDT do Transtorno Afetivo Bipolar do tipo I, Portaria SAS/MS nº 315/2016",
+    "Conitec — Consulta Pública nº 100/2025 (PCDT do Transtorno Bipolar) e Portaria SCTIE/MS nº 56, de 14/09/2026 (lítio de liberação prolongada 450 mg)",
+    "SESAB — Fluxo de Acesso: Transtorno Afetivo Bipolar do Tipo I (atualizado em 14/09/2026)",
+    "Ministério da Saúde — Cadernos de Atenção Básica nº 34: Saúde Mental (2013); Lei nº 10.216/2001; Portaria GM/MS nº 3.088/2011"
+   ]
+  },
+  {
+   "tema": "Ansiedade",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Ansiedade é uma resposta normal de alerta diante de ameaça. Torna-se transtorno quando é desproporcional, persistente e causa sofrimento ou prejuízo. Os transtornos ansiosos são os transtornos mentais mais prevalentes, mais frequentes em mulheres, e muito associados a depressão e uso de álcool. O Brasil aparece em levantamentos da OMS entre os países com maior prevalência de ansiedade.",
+      "No DSM-5-TR, o grupo dos transtornos de ansiedade inclui transtorno de ansiedade generalizada (TAG), transtorno de pânico, agorafobia, fobias específicas, ansiedade social, ansiedade de separação e mutismo seletivo. O transtorno obsessivo-compulsivo (TOC) e o transtorno de estresse pós-traumático (TEPT) foram separados em capítulos próprios, mas continuam cobrados junto com o tema.",
+      "Antes do diagnóstico psiquiátrico, é obrigatório excluir causas orgânicas e substâncias: hipertireoidismo, arritmias, hipoglicemia, feocromocitoma, DPOC e asma, cafeína, descongestionantes, broncodilatadores e abstinência de álcool ou benzodiazepínicos."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Primeiro episódio de 'pânico' depois dos 45 anos, ou com dor torácica típica, exige descartar síndrome coronariana, arritmia, TEP e tireotoxicose antes de rotular como ansiedade."
+      }
+     ]
+    },
+    {
+     "t": "Os principais quadros",
+     "tabela": {
+      "cab": [
+       "Transtorno",
+       "Característica central",
+       "Duração"
+      ],
+      "linhas": [
+       [
+        "Ansiedade generalizada (TAG)",
+        "Preocupação excessiva e difícil de controlar com várias coisas + ≥ 3 sintomas (inquietação, fadiga, dificuldade de concentração, irritabilidade, tensão muscular, insônia)",
+        "≥ 6 meses"
+       ],
+       [
+        "Transtorno de pânico",
+        "Ataques de pânico recorrentes e inesperados + preocupação com novos ataques ou mudança de comportamento",
+        "≥ 1 mês de preocupação após o ataque"
+       ],
+       [
+        "Agorafobia",
+        "Medo de lugares de onde seria difícil escapar (transporte, multidão, filas) em ≥ 2 situações",
+        "≥ 6 meses"
+       ],
+       [
+        "Ansiedade social",
+        "Medo de avaliação negativa em situações sociais ou de desempenho",
+        "≥ 6 meses"
+       ],
+       [
+        "Fobia específica",
+        "Medo desproporcional de objeto ou situação (animais, altura, sangue)",
+        "≥ 6 meses"
+       ],
+       [
+        "TOC",
+        "Obsessões (pensamentos intrusivos) e/ou compulsões (rituais para aliviar a ansiedade)",
+        "Consomem > 1 h/dia ou causam prejuízo"
+       ],
+       [
+        "TEPT",
+        "Trauma + revivência, evitação, alterações negativas de humor/cognição e hiperexcitação",
+        "> 1 mês (até 1 mês = estresse agudo)"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Ataque de pânico",
+     "texto": [
+      "O ataque de pânico é um surto abrupto de medo intenso que atinge o pico em minutos, com pelo menos 4 sintomas: palpitação, sudorese, tremor, falta de ar, sensação de sufocação, dor torácica, náusea, tontura, calafrios ou ondas de calor, parestesias, desrealização ou despersonalização, medo de perder o controle e medo de morrer. Ataques isolados podem ocorrer em outros transtornos; o transtorno de pânico exige ataques recorrentes e inesperados.",
+      "No pronto-atendimento, depois de excluir causa orgânica, a conduta é acolher, explicar a natureza benigna dos sintomas, orientar respiração lenta e encaminhar ao seguimento. Um benzodiazepínico em dose única pode ser usado na crise intensa, mas não deve ser a base do tratamento."
+     ]
+    },
+    {
+     "t": "Tratamento",
+     "texto": [
+      "O tratamento de primeira linha para TAG, pânico, ansiedade social, TOC e TEPT combina psicoterapia — especialmente terapia cognitivo-comportamental com exposição — e antidepressivos ISRS ou IRSN (sertralina, escitalopram, paroxetina, fluoxetina, venlafaxina, duloxetina). Começa-se com dose baixa, porque pacientes ansiosos toleram mal a piora inicial ('ativação'), e aumenta-se gradualmente. A resposta é mais lenta que na depressão: avaliar em 8 a 12 semanas e manter por pelo menos 12 meses após a resposta.",
+      "O TOC costuma exigir doses mais altas de ISRS e mais tempo; a clomipramina é alternativa eficaz. No TEPT, a psicoterapia focada no trauma é central. Na ansiedade de desempenho (falar em público), o propranolol antes do evento controla sintomas adrenérgicos.",
+      "Outras opções incluem pregabalina e buspirona no TAG. Os benzodiazepínicos têm efeito rápido, mas causam tolerância, dependência, sedação, quedas e prejuízo cognitivo; devem ser reservados para curto prazo (poucas semanas), como ponte até o antidepressivo agir, e evitados em idosos (critérios de Beers) e em quem usa álcool."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Retirada de benzodiazepínico após uso prolongado deve ser gradual (por exemplo, 10–25% da dose a cada 2 a 4 semanas): a suspensão abrupta causa rebote de ansiedade, insônia e até convulsões."
+      }
+     ]
+    },
+    {
+     "t": "Ansiedade na atenção primária e no SUS",
+     "texto": [
+      "A maioria dos casos é manejável na atenção primária, que pode usar o GAD-7 (≥ 10 sugere TAG moderado) para triagem e seguimento. O Caderno de Atenção Básica nº 34 (Saúde Mental) recomenda acolhimento, escuta qualificada, intervenções psicossociais, grupos e práticas integrativas, com apoio matricial do CAPS ou da equipe multiprofissional nos casos mais complexos.",
+      "Um problema frequente nas unidades é a prescrição crônica de benzodiazepínicos, principalmente diazepam e clonazepam. O médico de família deve evitar iniciar uso prolongado e planejar o desmame dos usuários crônicos, com substituição por ISRS quando há transtorno de base. Na RENAME, os ISRS disponíveis no componente básico se limitam em geral à fluoxetina — conferir a lista municipal."
+     ]
+    },
+    {
+     "t": "Situações especiais",
+     "itens": [
+      "Gestação: psicoterapia primeiro; se necessário, sertralina é uma das opções mais estudadas. Evitar benzodiazepínico no fim da gestação (síndrome do bebê hipotônico e abstinência neonatal).",
+      "Idosos: ISRS em dose baixa; atenção à hiponatremia e às quedas; evitar benzodiazepínicos e tricíclicos.",
+      "Crianças e adolescentes: TCC é a primeira escolha; ISRS em casos moderados a graves, com monitorização de ideação suicida no início.",
+      "Comorbidade com álcool: tratar as duas condições; não usar benzodiazepínico como ansiolítico de manutenção."
+     ]
+    },
+    {
+     "t": "TOC e TEPT em mais detalhe",
+     "texto": [
+      "No transtorno obsessivo-compulsivo, as obsessões são pensamentos, imagens ou impulsos intrusivos e indesejados (contaminação, dúvida, simetria, pensamentos agressivos ou sexuais) que geram ansiedade; as compulsões são comportamentos ou atos mentais repetitivos (lavar, checar, contar, ordenar) feitos para neutralizá-la. O paciente geralmente reconhece o caráter excessivo, mas o 'insight' pode ser pobre. O tratamento combina TCC com exposição e prevenção de resposta e ISRS em doses mais altas que as usadas na depressão, com resposta lenta (8 a 12 semanas); a clomipramina é alternativa, e a potencialização com antipsicótico em dose baixa é opção nos refratários.",
+      "No transtorno de estresse pós-traumático, a exposição a morte, ferimento grave ou violência sexual (vivida, testemunhada ou por exposição profissional repetida) é seguida de revivência (flashbacks, pesadelos), evitação, alterações negativas de cognição e humor e hiperexcitação (hipervigilância, sobressalto, insônia). Na Bahia, a violência urbana torna o tema relevante na atenção primária. A primeira linha é a psicoterapia focada no trauma (TCC focada no trauma, EMDR); entre os medicamentos, sertralina, paroxetina e venlafaxina. Benzodiazepínicos devem ser evitados no TEPT, porque não previnem o quadro e podem piorar a evolução."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Benzodiazepínico logo após o trauma não previne TEPT e pode piorar o prognóstico; o primeiro cuidado é suporte psicológico e acompanhamento."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As provas pedem para diferenciar TAG de pânico pela duração e pelo padrão dos sintomas, reconhecer agorafobia associada, escolher o tratamento de primeira linha (ISRS + TCC) e identificar o uso inadequado de benzodiazepínicos. Também caem os diagnósticos diferenciais orgânicos, sobretudo hipertireoidismo e arritmias."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "TAG = '6 meses, 6 sintomas, basta 3': inquietação, fadiga, dificuldade de concentração, irritabilidade, tensão muscular e alteração do sono (em criança, basta 1)."
+      },
+      {
+       "tipo": "chave",
+       "texto": "Base do tratamento dos transtornos ansiosos: ISRS/IRSN + TCC. Benzodiazepínico é ponte de curto prazo, não tratamento."
+      },
+      {
+       "tipo": "dica",
+       "texto": "TEPT exige mais de 1 mês após o trauma; antes disso, é transtorno de estresse agudo."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "American Psychiatric Association — DSM-5-TR (2022)",
+    "Ministério da Saúde — Cadernos de Atenção Básica nº 34: Saúde Mental (2013)",
+    "NICE — Generalised anxiety disorder and panic disorder in adults: management (CG113, atualizada em 2020)",
+    "Katzman MA et al. — Canadian clinical practice guidelines for the management of anxiety, posttraumatic stress and obsessive-compulsive disorders (2014)",
+    "American Geriatrics Society — Beers Criteria (2023)",
+    "Gusso G, Lopes JMC — Tratado de Medicina de Família e Comunidade, 2ª ed. (2019)"
+   ]
+  },
+  {
+   "tema": "Psicoses e esquizofrenia",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Psicose: conceito e primeiro passo",
+     "texto": [
+      "Psicose é a perda do juízo de realidade, que se manifesta por delírios (crenças falsas e inabaláveis), alucinações (percepções sem objeto, mais comumente auditivas), pensamento e discurso desorganizados e comportamento desorganizado ou catatônico. É uma síndrome, não um diagnóstico: pode ser primária (esquizofrenia e transtornos relacionados, transtornos do humor com psicose) ou secundária a condição médica ou substância.",
+      "Diante de um primeiro episódio psicótico, a primeira tarefa é excluir causas orgânicas, principalmente quando o início é agudo, após os 40 anos, com flutuação do nível de consciência, alucinações visuais ou alterações neurológicas. Os exames mínimos incluem glicemia, eletrólitos, função renal e hepática, TSH, hemograma, sorologias para sífilis e HIV, rastreio toxicológico e, quando indicado, neuroimagem, líquor e EEG.",
+      "Delirium é o principal diagnóstico diferencial no hospital: tem início agudo, flutuação, desatenção e rebaixamento do nível de consciência. Outras causas: abuso ou abstinência de substâncias (cocaína, anfetaminas, cannabis, álcool), corticoides, encefalite autoimune (anti-NMDA), epilepsia do lobo temporal, lúpus, neurossífilis e tumores."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Alucinação visual e flutuação da consciência apontam para causa orgânica ou delirium; alucinação auditiva com consciência clara aponta para psicose primária."
+      }
+     ]
+    },
+    {
+     "t": "Esquizofrenia: diagnóstico",
+     "texto": [
+      "Pelo DSM-5-TR, a esquizofrenia exige pelo menos 2 dos seguintes sintomas, presentes por uma parte significativa de 1 mês, sendo ao menos um dos três primeiros: delírios, alucinações, discurso desorganizado, comportamento grosseiramente desorganizado ou catatônico e sintomas negativos. Os sinais contínuos de perturbação devem persistir por pelo menos 6 meses (incluindo pródromo e fase residual), com prejuízo funcional, após excluir transtorno do humor, substância e condição médica.",
+      "Os sintomas são agrupados em positivos (delírios, alucinações, desorganização), negativos (embotamento afetivo, alogia, avolição, anedonia, isolamento social) e cognitivos (atenção, memória de trabalho, funções executivas). Os negativos e cognitivos respondem pior aos antipsicóticos e são os que mais determinam a incapacidade.",
+      "A doença começa tipicamente entre o fim da adolescência e os 30 anos, mais cedo nos homens. Fatores de risco incluem história familiar, complicações obstétricas, migração, urbanicidade e uso de cannabis na adolescência. A mortalidade é aumentada, principalmente por doença cardiovascular e suicídio (cerca de 5% ao longo da vida)."
+     ],
+     "tabela": {
+      "cab": [
+       "Quadro",
+       "Duração",
+       "Particularidade"
+      ],
+      "linhas": [
+       [
+        "Transtorno psicótico breve",
+        "1 dia a < 1 mês",
+        "Retorno completo ao funcionamento prévio; pode seguir estressor ou o parto"
+       ],
+       [
+        "Transtorno esquizofreniforme",
+        "1 a < 6 meses",
+        "Mesmos sintomas da esquizofrenia, sem completar 6 meses"
+       ],
+       [
+        "Esquizofrenia",
+        "≥ 6 meses",
+        "Prejuízo funcional"
+       ],
+       [
+        "Transtorno esquizoafetivo",
+        "Variável",
+        "Episódios de humor + ≥ 2 semanas de psicose sem sintomas de humor"
+       ],
+       [
+        "Transtorno delirante",
+        "≥ 1 mês",
+        "Delírio não bizarro, funcionamento relativamente preservado, sem outros sintomas"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Antipsicóticos",
+     "texto": [
+      "Os antipsicóticos típicos (primeira geração, como haloperidol e clorpromazina) bloqueiam fortemente os receptores D2 e causam mais efeitos extrapiramidais e hiperprolactinemia. Os atípicos (segunda geração: risperidona, olanzapina, quetiapina, ziprasidona, aripiprazol, clozapina) causam menos efeitos extrapiramidais, mas vários provocam síndrome metabólica (ganho de peso, diabetes, dislipidemia), principalmente olanzapina e clozapina.",
+      "A escolha é guiada pelo perfil de efeitos adversos e pela preferência do paciente. Inicia-se monoterapia em dose eficaz e avalia-se a resposta em 4 a 6 semanas. Depois do primeiro episódio, mantém-se o tratamento por pelo menos 1 a 2 anos; após múltiplos episódios, por tempo prolongado. A má adesão é a principal causa de recaída, e os antipsicóticos de depósito (haloperidol decanoato, por exemplo) são uma alternativa.",
+      "No SUS, haloperidol e clorpromazina estão no componente básico. O PCDT da Esquizofrenia (Portaria SAS/MS nº 364/2013, ainda citado como vigente pela SESAB em 2026) garante pelo componente especializado risperidona, quetiapina, ziprasidona, olanzapina e clozapina. Na Bahia, o acesso é feito no Hospital Especializado Mário Leal e no Hospital Juliano Moreira, em Salvador, ou nos Núcleos Regionais de Saúde no interior, com exames metabólicos no início e no seguimento e escala BPRS-A a cada 3 meses."
+     ],
+     "tabela": {
+      "cab": [
+       "Efeito adverso",
+       "Quadro",
+       "Manejo"
+      ],
+      "linhas": [
+       [
+        "Distonia aguda",
+        "Contração muscular sustentada (torcicolo, crise oculógira) em horas a dias",
+        "Anticolinérgico (biperideno) ou anti-histamínico IM"
+       ],
+       [
+        "Acatisia",
+        "Inquietação motora subjetiva e objetiva",
+        "Reduzir dose, propranolol, benzodiazepínico"
+       ],
+       [
+        "Parkinsonismo",
+        "Bradicinesia, rigidez, tremor em semanas",
+        "Reduzir dose, trocar para atípico, biperideno"
+       ],
+       [
+        "Discinesia tardia",
+        "Movimentos involuntários orofaciais após meses a anos",
+        "Trocar para clozapina ou quetiapina; pode ser irreversível"
+       ],
+       [
+        "Síndrome neuroléptica maligna",
+        "Febre, rigidez em cano de chumbo, rebaixamento, instabilidade autonômica, CPK muito elevada",
+        "Suspender o antipsicótico, UTI, resfriamento, hidratação; dantrolene ou bromocriptina"
+       ],
+       [
+        "Metabólicos",
+        "Ganho de peso, diabetes, dislipidemia",
+        "Monitorizar peso, PA, glicemia e lipídios; preferir agentes neutros"
+       ],
+       [
+        "QT longo",
+        "Risco de torsades (ziprasidona, haloperidol IV)",
+        "ECG e eletrólitos"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Clozapina e esquizofrenia resistente",
+     "texto": [
+      "Considera-se resistente o paciente que não respondeu a pelo menos dois antipsicóticos diferentes em dose e tempo adequados (cerca de 6 semanas cada), com boa adesão. Nesses casos, a clozapina é o único antipsicótico com superioridade demonstrada e também reduz o risco de suicídio.",
+      "Seu risco mais temido é a agranulocitose (cerca de 1%), concentrada nos primeiros meses. Por isso exige hemograma semanal nas primeiras 18 semanas e mensal enquanto durar o uso, conforme o fluxo do componente especializado da SESAB. Outros efeitos: sialorreia, constipação grave (íleo), convulsões dose-dependentes, miocardite nas primeiras semanas, sedação e síndrome metabólica importante."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Paciente em clozapina com febre e dor de garganta: hemograma urgente para excluir agranulocitose."
+      }
+     ]
+    },
+    {
+     "t": "Agitação psicomotora na emergência",
+     "texto": [
+      "O manejo segue uma escada: abordagem verbal (desescalada) primeiro, oferta de medicação oral, e só então medicação intramuscular e, em último caso, contenção mecânica, que deve ser feita por equipe treinada, registrada em prontuário e mantida pelo menor tempo possível, com monitorização.",
+      "No Brasil, o esquema IM clássico é haloperidol 5 mg associado a prometazina 50 mg, citado pelo consenso brasileiro de agitação psicomotora (ABP, 2019); outras opções são midazolam IM e olanzapina IM. Em agitação por intoxicação por estimulantes ou abstinência alcoólica, o benzodiazepínico é preferido. É obrigatório investigar causa orgânica, incluindo hipoglicemia, hipóxia e delirium."
+     ]
+    },
+    {
+     "t": "Cuidado em rede e aspectos legais",
+     "texto": [
+      "A Lei nº 10.216/2001 (Reforma Psiquiátrica) determina que o tratamento ocorra preferencialmente em serviços comunitários, com internação apenas quando os recursos extra-hospitalares forem insuficientes. A internação involuntária, sem consentimento e a pedido de terceiro, requer laudo médico e deve ser comunicada ao Ministério Público em até 72 horas, tanto na admissão quanto na alta. A compulsória é determinada pela Justiça.",
+      "O cuidado longitudinal ocorre nos CAPS, com projeto terapêutico singular, apoio à família e reabilitação psicossocial. O Programa de Volta para Casa e os Serviços Residenciais Terapêuticos apoiam egressos de longas internações — a Bahia tem histórico de desinstitucionalização a partir dos antigos hospitais psiquiátricos estaduais."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "Caem os critérios temporais (psicose breve, esquizofreniforme, esquizofrenia), a investigação orgânica do primeiro episódio, efeitos adversos de antipsicóticos — especialmente distonia aguda e síndrome neuroléptica maligna —, a indicação e monitorização da clozapina e os tipos de internação da Lei nº 10.216."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Tempos da psicose: '1 dia — 1 mês — 6 meses' separam psicose breve, esquizofreniforme e esquizofrenia."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Jovem que recebeu haloperidol no PA e horas depois tem torcicolo e desvio do olhar para cima: distonia aguda — biperideno IM."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Síndrome neuroléptica maligna × serotoninérgica: rigidez em cano de chumbo e bradicinesia na primeira; clônus e hiper-reflexia na segunda."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "American Psychiatric Association — DSM-5-TR (2022)",
+    "Ministério da Saúde — PCDT da Esquizofrenia, Portaria SAS/MS nº 364/2013",
+    "SESAB — Fluxo de Acesso: Esquizofrenia (atualizado em 14/09/2026)",
+    "Associação Brasileira de Psiquiatria — Consenso Brasileiro sobre Agitação Psicomotora (Baldaçara et al., Braz J Psychiatry, 2019)",
+    "American Psychiatric Association — Practice Guideline for the Treatment of Patients With Schizophrenia, 3ª ed. (2020)",
+    "Lei nº 10.216/2001 (proteção e direitos das pessoas com transtornos mentais)"
+   ]
+  },
+  {
+   "tema": "Álcool e outras drogas",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Conceitos e rastreamento",
+     "texto": [
+      "O DSM-5-TR substituiu os termos abuso e dependência por 'transtorno por uso de substância', classificado pelo número de 11 critérios presentes em 12 meses: leve (2–3), moderado (4–5) e grave (6 ou mais). Os critérios envolvem perda de controle (usar mais do que o planejado, desejo persistente de parar, tempo gasto, fissura), prejuízo social (fracasso em obrigações, problemas interpessoais, abandono de atividades), uso arriscado (em situações perigosas, apesar de problemas) e critérios farmacológicos (tolerância e abstinência).",
+      "Na atenção primária, o rastreamento do uso de álcool é feito com o AUDIT (10 perguntas): 0–7 indica baixo risco, 8–15 uso de risco, 16–19 uso nocivo e 20 ou mais provável dependência. O AUDIT-C (3 perguntas) é a versão curta. O CAGE (quatro perguntas, positivo com 2 ou mais) é rápido, mas avalia dependência, não uso de risco. Para outras drogas, usa-se o ASSIST.",
+      "A intervenção breve (feedback, responsabilidade, aconselhamento, menu de opções, empatia e autoeficácia) é eficaz para o uso de risco e pode ser feita em poucos minutos pelo médico de família. A entrevista motivacional ajuda a mover o paciente pelos estágios de mudança de Prochaska e DiClemente (pré-contemplação, contemplação, preparação, ação, manutenção)."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "CAGE: Cut down (já pensou em diminuir?), Annoyed (se irrita com críticas?), Guilty (culpa?), Eye-opener (bebe ao acordar?)."
+      }
+     ]
+    },
+    {
+     "t": "Intoxicação e abstinência alcoólica",
+     "texto": [
+      "A síndrome de abstinência começa de 6 a 24 horas após a última dose, com tremor, ansiedade, sudorese, taquicardia, hipertensão, náuseas e insônia. Convulsões tônico-clônicas generalizadas podem ocorrer entre 12 e 48 horas e alucinose alcoólica (alucinações, geralmente visuais, com consciência preservada) também nessa janela. O delirium tremens surge entre 48 e 96 horas: confusão, desorientação, alucinações, agitação e hiperatividade autonômica grave, com mortalidade relevante se não tratado.",
+      "A gravidade é medida pela escala CIWA-Ar: até 8–10 pontos, abstinência leve, em geral tratável ambulatorialmente se houver suporte; 10 a 15 ou mais, moderada a grave, que exige benzodiazepínico e, conforme o contexto, internação.",
+      "Os benzodiazepínicos são o tratamento de escolha. O diazepam (meia-vida longa) é o mais usado, em doses fixas ou guiadas por sintomas. Na hepatopatia grave e no idoso, prefere-se lorazepam ou oxazepam, que não dependem de metabolização hepática oxidativa. Antipsicóticos não devem ser usados isoladamente, porque baixam o limiar convulsivo."
+     ],
+     "tabela": {
+      "cab": [
+       "Quadro",
+       "Início após a última dose",
+       "Característica"
+      ],
+      "linhas": [
+       [
+        "Abstinência leve",
+        "6–24 h",
+        "Tremor, ansiedade, sudorese, taquicardia"
+       ],
+       [
+        "Convulsão",
+        "12–48 h",
+        "Tônico-clônica generalizada, geralmente única"
+       ],
+       [
+        "Alucinose alcoólica",
+        "12–48 h",
+        "Alucinações com consciência clara e sinais vitais pouco alterados"
+       ],
+       [
+        "Delirium tremens",
+        "48–96 h",
+        "Confusão, desatenção, alucinações, hiperatividade autonômica, febre"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tiamina, Wernicke e Korsakoff",
+     "texto": [
+      "A encefalopatia de Wernicke é causada por deficiência de tiamina (vitamina B1) e se manifesta pela tríade confusão mental, oftalmoparesia (nistagmo, paralisia do VI nervo) e ataxia — a tríade completa aparece em minoria dos casos, por isso basta a suspeita para tratar. Se não tratada, evolui para a síndrome de Korsakoff, com amnésia anterógrada e confabulação, em geral irreversível.",
+      "Todo paciente etilista que chega ao pronto-socorro deve receber tiamina parenteral antes ou junto com a glicose, porque a oferta de glicose consome tiamina e pode precipitar o quadro. A dose profilática é de 100 mg; na suspeita de Wernicke, usam-se doses altas (por exemplo, 500 mg IV 3 vezes ao dia por alguns dias, conforme protocolos internacionais)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Etilista hipoglicêmico: tiamina antes ou junto da glicose, nunca deixar a glicose esperando — mas a hipoglicemia é tratada imediatamente."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento de manutenção do álcool",
+     "itens": [
+      "Naltrexona: antagonista opioide que reduz fissura e recaída em beber pesado; contraindicada em uso de opioides e hepatite aguda.",
+      "Acamprosato: reduz recaídas; pode ser usado na hepatopatia, ajustar na insuficiência renal.",
+      "Dissulfiram: bloqueia a aldeído desidrogenase, provoca reação aversiva com álcool; exige consentimento e abstinência de pelo menos 12 horas; nunca dar sem o paciente saber.",
+      "Topiramato e baclofeno: alternativas off-label.",
+      "Psicossocial: entrevista motivacional, TCC, grupos de mútua ajuda (Alcoólicos Anônimos), CAPS AD."
+     ]
+    },
+    {
+     "t": "Outras drogas",
+     "tabela": {
+      "cab": [
+       "Substância",
+       "Intoxicação",
+       "Abstinência / manejo"
+      ],
+      "linhas": [
+       [
+        "Cocaína / crack",
+        "Agitação, midríase, taquicardia, hipertensão, hipertermia, dor torácica (vasoespasmo, IAM), convulsões",
+        "Benzodiazepínico; na dor torácica, nitrato e BZD; evitar betabloqueador isolado. Abstinência: disforia, hipersonia, fissura"
+       ],
+       [
+        "Opioides",
+        "Miose, bradipneia, rebaixamento",
+        "Naloxona. Abstinência: midríase, bocejos, rinorreia, piloereção, diarreia, cólicas (desagradável, raramente fatal); manutenção com metadona ou buprenorfina"
+       ],
+       [
+        "Cannabis",
+        "Hiperemia conjuntival, taquicardia, aumento do apetite, ansiedade, psicose em vulneráveis",
+        "Suporte; síndrome de hiperêmese canabinoide em uso crônico (melhora com banho quente)"
+       ],
+       [
+        "Benzodiazepínicos",
+        "Sedação, ataxia",
+        "Abstinência pode convulsionar: retirada gradual"
+       ],
+       [
+        "Tabaco",
+        "—",
+        "Abstinência: irritabilidade, ansiedade, aumento do apetite; ver bloco seguinte"
+       ]
+      ]
+     },
+     "texto": [
+      "Em Salvador e em outras cidades baianas, o uso de crack por pessoas em situação de rua é atendido pelos Consultórios na Rua e pelos CAPS AD, com estratégia de redução de danos, prevista nas políticas do SUS. A Lei nº 11.343/2006 (Sisnad) diferencia usuário de traficante e prevê para o usuário medidas educativas, não prisão."
+     ]
+    },
+    {
+     "t": "Tabagismo",
+     "texto": [
+      "O tratamento do tabagismo no SUS segue o PCDT do Tabagismo (Portaria Conjunta SCTIE/SAES nº 10/2020): abordagem cognitivo-comportamental (individual ou em grupo) associada, quando indicado, à farmacoterapia com terapia de reposição de nicotina (adesivo associado a goma ou pastilha) e/ou bupropiona. A vareniclina não foi incorporada ao SUS. O teste de Fagerström avalia o grau de dependência; fumar nos primeiros 5 minutos após acordar é o item de maior peso.",
+      "A bupropiona é contraindicada em pacientes com convulsões, bulimia ou anorexia e uso de IMAO. Os cigarros eletrônicos têm comercialização proibida no Brasil pela Anvisa (RDC nº 855/2024) e não são recomendados como método de cessação."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Abordagem mínima (PAAP): Perguntar, Avaliar, Aconselhar, Preparar — deve ser feita por qualquer profissional em toda consulta."
+      }
+     ]
+    },
+    {
+     "t": "Aspectos legais e como cai na prova",
+     "texto": [
+      "A Lei nº 13.840/2019 alterou a Lei de Drogas e regulamentou a internação involuntária de dependentes químicos: pedido de familiar ou responsável legal (ou, na falta, de servidor da saúde, assistência social ou Sisnad), formalizada por médico, apenas quando outras alternativas falharem, pelo tempo necessário à desintoxicação, com prazo máximo de 90 dias, e comunicada ao Ministério Público e à Defensoria em até 72 horas.",
+      "As provas cobram a cronologia da abstinência alcoólica, o benzodiazepínico como escolha, a tiamina antes da glicose, a interpretação do AUDIT e do CAGE, o manejo da dor torácica por cocaína e o tratamento do tabagismo no SUS."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Delirium tremens começa em 48–96 h; convulsão e alucinose, em 12–48 h. Confusão + alucinação + febre e taquicardia no 3º dia de internação de um etilista = delirium tremens."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Na dor torácica por cocaína, betabloqueador isolado é evitado (estímulo alfa sem oposição); use benzodiazepínico e nitrato."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "American Psychiatric Association — DSM-5-TR (2022)",
+    "Ministério da Saúde/INCA — PCDT do Tabagismo, Portaria Conjunta SCTIE/SAES nº 10/2020",
+    "Ministério da Saúde — Cadernos de Atenção Básica nº 34: Saúde Mental (2013)",
+    "OMS — AUDIT: The Alcohol Use Disorders Identification Test, 2ª ed. (2001)",
+    "ASAM — Clinical Practice Guideline on Alcohol Withdrawal Management (2020)",
+    "Lei nº 11.343/2006 e Lei nº 13.840/2019",
+    "Anvisa — RDC nº 855/2024 (dispositivos eletrônicos para fumar)"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-intox01",
+   "area": "cm",
+   "tema": "Intoxicações exógenas",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Agricultor de 34 anos, de município do semiárido baiano, é trazido 40 minutos após ingerir 'chumbinho' após briga familiar. Está sonolento, com sialorreia intensa, roncos e sibilos difusos, pupilas puntiformes, FC 48 bpm, SpO2 86% e fasciculações em membros.",
+   "enunciado": "Além de garantir a via aérea e descontaminar a pele, qual a conduta farmacológica prioritária e seu alvo terapêutico?",
+   "alternativas": [
+    "Naloxona IV até reverter a miose",
+    "Atropina IV em doses crescentes até secar as secreções brônquicas",
+    "Flumazenil IV até o paciente despertar",
+    "Atropina IV até obter midríase e FC acima de 120 bpm",
+    "Bicarbonato de sódio IV até estreitar o QRS"
+   ],
+   "correta": 1,
+   "comentario": "Síndrome colinérgica (muscarínica + nicotínica) por inibidor de colinesterase — o chumbinho costuma conter o carbamato aldicarbe. A atropina é dada em doses crescentes (dobrando a cada 5 min) e o alvo é a atropinização pulmonar (ausculta limpa, sem broncorreia), não a midríase nem a taquicardia (Goldfrank's Toxicologic Emergencies; Guia de Vigilância em Saúde/MS 2024). A conduta é notificar como intoxicação exógena e violência autoprovocada."
+  },
+  {
+   "id": "f-intox02",
+   "area": "cm",
+   "tema": "Intoxicações exógenas",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 19 anos relata ter ingerido 30 comprimidos de paracetamol 750 mg há 3 horas. Peso 55 kg. Está assintomática, com exame físico normal. O hospital dosa paracetamol sérico com resultado em 2 horas.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Alta com orientação, pois está assintomática",
+    "Colher nível sérico agora e iniciar NAC só se as transaminases subirem",
+    "Colher nível sérico a partir da 4ª hora, plotar no nomograma e iniciar NAC se acima da linha de tratamento, sem ultrapassar 8 h da ingestão",
+    "Lavagem gástrica seguida de alta",
+    "Aguardar 24 horas e repetir transaminases antes de decidir"
+   ],
+   "correta": 2,
+   "comentario": "Dose ≈ 22,5 g (~409 mg/kg), potencialmente tóxica. O nível só é interpretável a partir de 4 h (nomograma de Rumack-Matthew). Como o resultado sai antes de 8 h, é possível aguardar; se não saísse a tempo, iniciaria NAC empiricamente. A NAC é quase totalmente eficaz até 8 h. Fase inicial assintomática não exclui toxicidade (Goldfrank's; Harrison 21ª ed.). Carvão ativado ainda seria razoável, mas a lavagem não é rotina."
+  },
+  {
+   "id": "f-intox03",
+   "area": "cm",
+   "tema": "Intoxicações exógenas",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 45 anos, em tratamento de depressão com amitriptilina, chega rebaixado após ingestão de grande quantidade do medicamento. Pupilas midriáticas, pele seca e quente, retenção urinária. ECG: taquicardia sinusal com QRS de 140 ms.",
+   "enunciado": "Cite a medicação indicada para o achado eletrocardiográfico e o mecanismo pelo qual ela atua.",
+   "resposta": "Bicarbonato de sódio IV (1–2 mEq/kg em bolus, repetindo até estreitar o QRS): a alcalinização e a carga de sódio reduzem o bloqueio dos canais de sódio rápidos cardíacos causado pelo tricíclico.",
+   "comentario": "Intoxicação por antidepressivo tricíclico: toxíndrome anticolinérgica + bloqueio de canais de sódio (QRS > 100 ms prediz convulsão; > 160 ms, arritmia ventricular). O bicarbonato é o antídoto funcional (Goldfrank's Toxicologic Emergencies). Convulsões são tratadas com benzodiazepínico. Por isso a RENAME e o CAB 34 alertam para cuidado ao dispensar tricíclicos a pacientes com risco de suicídio."
+  },
+  {
+   "id": "f-irpa01",
+   "area": "cm",
+   "tema": "Insuficiência respiratória e ventilação",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 70 anos com DPOC grave chega com piora da dispneia e escarro purulento há 3 dias. Está lúcido, colaborativo, FR 30 irpm, uso de musculatura acessória. Gasometria em O2 2 L/min: pH 7,27; PaCO2 70 mmHg; PaO2 58 mmHg; HCO3 31 mEq/L.",
+   "enunciado": "Qual a melhor conduta ventilatória?",
+   "alternativas": [
+    "Máscara com reservatório a 15 L/min",
+    "Intubação orotraqueal imediata",
+    "Ventilação não invasiva com dois níveis de pressão e reavaliação em 1–2 horas",
+    "Cânula nasal de alto fluxo com FiO2 100%",
+    "Manter cateter nasal e aguardar efeito de corticoide e antibiótico"
+   ],
+   "correta": 2,
+   "comentario": "Exacerbação de DPOC com acidose respiratória (pH < 7,35, PaCO2 > 45) em paciente consciente e colaborativo é a indicação clássica de VNI, que reduz intubação e mortalidade (ERS/ATS 2017; GOLD 2025). Alvo de SpO2 88–92%. Sem melhora em 1–2 h, intubar."
+  },
+  {
+   "id": "f-irpa02",
+   "area": "cm",
+   "tema": "Insuficiência respiratória e ventilação",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 40 anos, 1,60 m de altura e 95 kg, intubada por pneumonia grave com opacidades bilaterais. Com PEEP de 10 cmH2O e FiO2 0,8, a PaO2 é 96 mmHg. Ecocardiograma normal.",
+   "enunciado": "Qual a classificação e a estratégia ventilatória inicial mais adequada?",
+   "alternativas": [
+    "SDRA leve; volume corrente de 8 mL/kg de peso real",
+    "SDRA moderada; volume corrente de 6 mL/kg de peso real (570 mL)",
+    "SDRA moderada; volume corrente de cerca de 6 mL/kg de peso predito (~315 mL), platô ≤ 30 cmH2O e considerar posição prona",
+    "SDRA grave; volume corrente de 10 mL/kg de peso predito",
+    "Edema pulmonar cardiogênico; furosemida e reduzir PEEP"
+   ],
+   "correta": 2,
+   "comentario": "P/F = 96/0,8 = 120 → SDRA moderada (101–200) pela definição de Berlim. Peso predito (mulher) = 45,5 + 0,91 × (160 − 152,4) ≈ 52 kg → 6 mL/kg ≈ 315 mL. Com P/F < 150, prona ≥ 12 h/dia reduz mortalidade (AMIB/SBPT 2013; ATS 2024). O volume nunca é calculado pelo peso real."
+  },
+  {
+   "id": "f-irpa03",
+   "area": "cm",
+   "tema": "Insuficiência respiratória e ventilação",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Paciente em ventilação mecânica controlada a volume (VC 450 mL) apresenta subitamente alarme de pressão. Pressão de pico subiu de 28 para 50 cmH2O; pressão de platô permaneceu em 20 cmH2O.",
+   "enunciado": "Qual o tipo de problema mecânico indicado por esse padrão? Cite duas causas.",
+   "resposta": "Aumento de resistência de via aérea (pico alto com platô normal). Causas: broncoespasmo, secreção ou rolha no tubo, tubo dobrado ou mordido.",
+   "comentario": "A diferença pico − platô reflete a resistência; o platô reflete a complacência. Pico e platô altos indicariam queda de complacência (pneumotórax, intubação seletiva, SDRA, distensão abdominal) (AMIB/SBPT — Diretrizes Brasileiras de Ventilação Mecânica, 2013). Conduta: aspirar o tubo, checar posição e tratar broncoespasmo."
+  },
+  {
+   "id": "f-dep01",
+   "area": "cm",
+   "tema": "Depressão e transtorno bipolar",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 28 anos foi tratado na USF com fluoxetina por episódio depressivo. Após 3 semanas, a família relata que ele dorme 2 horas por noite sem cansaço, fala sem parar, fez dívidas comprando carros e diz ter sido escolhido para 'salvar a Bahia'. Há 8 dias está assim.",
+   "enunciado": "Qual o diagnóstico e a conduta mais adequada?",
+   "alternativas": [
+    "Episódio hipomaníaco; manter fluoxetina e associar clonazepam",
+    "Episódio maníaco com sintomas psicóticos (transtorno bipolar tipo I); suspender o antidepressivo e iniciar estabilizador do humor e/ou antipsicótico",
+    "Esquizofrenia; iniciar haloperidol de depósito",
+    "Depressão com resposta excelente; manter o tratamento",
+    "Ciclotimia; apenas psicoterapia"
+   ],
+   "correta": 1,
+   "comentario": "Mais de 7 dias de humor expansivo, redução da necessidade de sono, pressão para falar, gastos e delírio de grandeza = mania com psicose (DSM-5-TR); psicose define mania, não hipomania. Virada induzida por antidepressivo que persiste além do efeito fisiológico conta para o diagnóstico de bipolar I. Conduta: suspender o antidepressivo e iniciar lítio, valproato ou antipsicótico atípico (CANMAT/ISBD 2018; PCDT TAB tipo I, Portaria SAS/MS 315/2016)."
+  },
+  {
+   "id": "f-dep02",
+   "area": "cm",
+   "tema": "Depressão e transtorno bipolar",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 50 anos, bipolar tipo I estável com carbonato de lítio há 6 anos (litemia prévia 0,7 mEq/L), iniciou hidroclorotiazida para hipertensão há 10 dias. Agora tem diarreia, tremor grosseiro, ataxia e sonolência.",
+   "enunciado": "Qual a hipótese e a conduta inicial?",
+   "alternativas": [
+    "AVC de fossa posterior; trombólise",
+    "Intoxicação por lítio favorecida pelo tiazídico; suspender lítio e tiazídico, dosar litemia, hidratar com soro fisiológico e considerar hemodiálise se grave",
+    "Hiponatremia por tiazídico; restrição hídrica",
+    "Episódio depressivo; associar antidepressivo",
+    "Intoxicação por lítio; carvão ativado em dose múltipla"
+   ],
+   "correta": 1,
+   "comentario": "Tiazídicos (assim como IECA, BRA e AINEs) reduzem a excreção renal de lítio e elevam a litemia. Sintomas gastrointestinais + neurológicos (tremor grosseiro, ataxia, sonolência) sugerem toxicidade. Tratamento: suspender, hidratar com SF 0,9% e hemodiálise nos casos graves; carvão ativado não adsorve lítio (CANMAT/ISBD 2018; Goldfrank's)."
+  },
+  {
+   "id": "f-dep03",
+   "area": "cm",
+   "tema": "Depressão e transtorno bipolar",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Na USF, mulher de 35 anos tem PHQ-9 de 16, com humor deprimido, anedonia, insônia, fadiga e culpa há 2 meses. Nega ideação suicida e nunca teve episódios de euforia. Primeiro episódio.",
+   "enunciado": "Cite uma opção farmacológica disponível no componente básico do SUS e por quanto tempo o tratamento deve ser mantido após a remissão.",
+   "resposta": "Fluoxetina (ISRS da RENAME) — ou um tricíclico como amitriptilina/nortriptilina —, associada a psicoterapia; manter por 6 a 12 meses após a remissão do primeiro episódio.",
+   "comentario": "Depressão moderada a moderadamente grave (PHQ-9 15–19): antidepressivo + psicoterapia (CANMAT 2023). Avaliar resposta em 4–8 semanas. Manutenção de 6–12 meses após remissão no primeiro episódio; 2 anos ou mais se recorrente. Sempre perguntar sobre hipomania antes de iniciar o antidepressivo (CAB 34/MS)."
+  },
+  {
+   "id": "f-ans01",
+   "area": "cm",
+   "tema": "Ansiedade",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 32 anos procura a USF com preocupação constante e difícil de controlar com o trabalho, os filhos e as finanças há 1 ano, além de tensão muscular, irritabilidade e insônia. Usa diazepam 10 mg à noite há 8 meses, prescrito na UPA. TSH normal.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Manter diazepam indefinidamente e aumentar a dose",
+    "Trocar diazepam por clonazepam",
+    "Iniciar ISRS em dose baixa com aumento gradual, oferecer TCC e planejar retirada gradual do benzodiazepínico",
+    "Suspender o diazepam imediatamente e iniciar buspirona",
+    "Encaminhar para internação psiquiátrica"
+   ],
+   "correta": 2,
+   "comentario": "Transtorno de ansiedade generalizada (≥ 6 meses, preocupação excessiva + ≥ 3 sintomas). Primeira linha: ISRS/IRSN + TCC (NICE CG113; CAB 34). Benzodiazepínico é de curto prazo; a retirada após uso prolongado deve ser gradual, pois a suspensão abrupta causa rebote e até convulsões."
+  },
+  {
+   "id": "f-ans02",
+   "area": "cm",
+   "tema": "Ansiedade",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 26 anos teve 4 episódios no último mês de palpitação, falta de ar, formigamento nas mãos, medo de morrer, com pico em 10 minutos e resolução em 30 minutos, sem gatilho. Desde então evita ônibus e shoppings por medo de ter crise e não conseguir sair. ECG, glicemia e TSH normais.",
+   "enunciado": "Qual o diagnóstico mais provável?",
+   "alternativas": [
+    "Transtorno de ansiedade generalizada",
+    "Transtorno de pânico com agorafobia",
+    "Fobia específica",
+    "Transtorno de estresse pós-traumático",
+    "Hipertireoidismo"
+   ],
+   "correta": 1,
+   "comentario": "Ataques de pânico recorrentes e inesperados + preocupação persistente/mudança de comportamento por ≥ 1 mês = transtorno de pânico; o medo de lugares de difícil escape (transporte, multidões) caracteriza agorafobia associada (DSM-5-TR). Causas orgânicas foram excluídas. Tratamento: ISRS + TCC com exposição."
+  },
+  {
+   "id": "f-ans03",
+   "area": "cm",
+   "tema": "Ansiedade",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Professor de 38 anos, sem comorbidades, tem tremor, taquicardia e voz trêmula apenas quando precisa apresentar trabalhos em congressos. Fora dessas situações, não tem sintomas.",
+   "enunciado": "Cite um medicamento útil para uso pontual antes das apresentações e uma contraindicação a ele.",
+   "resposta": "Propranolol (betabloqueador) 30–60 minutos antes do evento; contraindicado na asma (ou bradicardia/bloqueio AV).",
+   "comentario": "Ansiedade de desempenho (forma restrita de ansiedade social): o propranolol bloqueia os sintomas adrenérgicos periféricos. Se houver ansiedade social generalizada, o tratamento de base é ISRS + TCC (NICE; Katzman et al., 2014)."
+  },
+  {
+   "id": "f-psic01",
+   "area": "cm",
+   "tema": "Psicoses e esquizofrenia",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Jovem de 20 anos agitado na UPA recebeu haloperidol 5 mg IM. Quatro horas depois, apresenta pescoço torcido para a direita, olhos desviados para cima e dificuldade para falar. Está lúcido, afebril, sinais vitais normais.",
+   "enunciado": "Qual o diagnóstico e o tratamento?",
+   "alternativas": [
+    "Síndrome neuroléptica maligna; dantrolene",
+    "Distonia aguda; biperideno IM",
+    "Crise epiléptica focal; fenitoína",
+    "Discinesia tardia; clozapina",
+    "Acatisia; propranolol"
+   ],
+   "correta": 1,
+   "comentario": "Distonia aguda: efeito extrapiramidal precoce (horas a dias) de antipsicóticos de alta potência, mais comum em homens jovens. Tratamento com anticolinérgico (biperideno) ou anti-histamínico IM — por isso o esquema brasileiro associa prometazina ao haloperidol (Consenso ABP de Agitação Psicomotora, 2019). SNM teria febre, rigidez generalizada e rebaixamento."
+  },
+  {
+   "id": "f-psic02",
+   "area": "cm",
+   "tema": "Psicoses e esquizofrenia",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 27 anos com esquizofrenia há 6 anos persiste com alucinações auditivas e delírios persecutórios apesar de risperidona 6 mg/dia por 8 semanas e, antes, olanzapina 20 mg/dia por 8 semanas, com boa adesão confirmada.",
+   "enunciado": "Qual a conduta mais indicada?",
+   "alternativas": [
+    "Associar risperidona e olanzapina",
+    "Iniciar clozapina com hemograma semanal nas primeiras 18 semanas e depois mensal",
+    "Trocar para haloperidol oral",
+    "Eletroconvulsoterapia como primeira opção",
+    "Suspender antipsicóticos e manter só psicoterapia"
+   ],
+   "correta": 1,
+   "comentario": "Esquizofrenia resistente: falha de ≥ 2 antipsicóticos em dose e tempo adequados. A clozapina é a única com eficácia superior nesse cenário (APA 2020; PCDT Esquizofrenia, Portaria SAS/MS 364/2013). Pelo risco de agranulocitose, o fluxo da SESAB exige hemograma semanal nas 18 primeiras semanas e mensal depois."
+  },
+  {
+   "id": "f-psic03",
+   "area": "cm",
+   "tema": "Psicoses e esquizofrenia",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 24 anos apresenta, há 3 meses, delírios de que vizinhos a vigiam pela TV, vozes que comentam suas ações e isolamento social, com queda do rendimento no trabalho. Exames clínicos e toxicológico normais. Nunca teve episódio de humor.",
+   "enunciado": "Qual o diagnóstico pelo DSM-5-TR? Justifique pelo critério temporal.",
+   "resposta": "Transtorno esquizofreniforme: sintomas psicóticos de esquizofrenia com duração entre 1 e menos de 6 meses (aqui, 3 meses). Se persistirem por 6 meses ou mais, passa a esquizofrenia.",
+   "comentario": "Psicose breve: 1 dia a < 1 mês; esquizofreniforme: 1 a < 6 meses; esquizofrenia: ≥ 6 meses (DSM-5-TR). Exclusão de causas orgânicas e de transtorno do humor é obrigatória no primeiro episódio."
+  },
+  {
+   "id": "f-alc01",
+   "area": "cm",
+   "tema": "Álcool e outras drogas",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 52 anos, etilista pesado, internado há 3 dias por fratura de fêmur. Evolui com desorientação, agitação, alucinações visuais com insetos, sudorese, FC 128 bpm, PA 170x100 mmHg e Tax 38,2 °C.",
+   "enunciado": "Qual o diagnóstico mais provável e a conduta?",
+   "alternativas": [
+    "Alucinose alcoólica; haloperidol isolado",
+    "Delirium tremens; benzodiazepínico em doses tituladas, tiamina parenteral, hidratação e correção de eletrólitos, em ambiente monitorizado",
+    "Encefalopatia hepática; lactulose",
+    "Esquizofrenia de início tardio; risperidona",
+    "Embolia gordurosa; heparina plena"
+   ],
+   "correta": 1,
+   "comentario": "Delirium tremens surge 48–96 h após a última dose: confusão, alucinações e hiperatividade autonômica com febre. Benzodiazepínico é a base (ASAM 2020); tiamina antes da glicose; antipsicótico isolado baixa o limiar convulsivo. Alucinose tem consciência clara e sinais vitais pouco alterados. Diferencial importante no pós-trauma: infecção e embolia gordurosa — investigar."
+  },
+  {
+   "id": "f-alc02",
+   "area": "cm",
+   "tema": "Álcool e outras drogas",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 30 anos chega ao PA com dor torácica opressiva 1 hora após usar cocaína. PA 180x110 mmHg, FC 120 bpm, agitado, sudoreico. ECG sem supradesnivelamento de ST.",
+   "enunciado": "Qual medicação deve ser evitada na fase aguda?",
+   "alternativas": [
+    "Diazepam IV",
+    "Nitroglicerina",
+    "AAS",
+    "Metoprolol isolado",
+    "Bloqueador de canal de cálcio"
+   ],
+   "correta": 3,
+   "comentario": "Na síndrome coronariana associada à cocaína, o betabloqueador isolado pode deixar o estímulo alfa-adrenérgico sem oposição, piorando vasoespasmo e hipertensão. Usam-se benzodiazepínico, nitrato, AAS e, se necessário, BCC (AHA — Scientific Statement on cocaine-associated chest pain; Goldfrank's)."
+  },
+  {
+   "id": "f-alc03",
+   "area": "cm",
+   "tema": "Álcool e outras drogas",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Na USF, homem de 45 anos, fumante de 30 cigarros/dia, fuma o primeiro cigarro logo ao acordar e deseja parar. Tem epilepsia em uso de carbamazepina.",
+   "enunciado": "Segundo o PCDT do Tabagismo do SUS, qual a farmacoterapia adequada para ele e qual medicamento do protocolo deve ser evitado? Por quê?",
+   "resposta": "Terapia de reposição de nicotina (adesivo associado a goma ou pastilha), junto com abordagem cognitivo-comportamental; evitar bupropiona, porque reduz o limiar convulsivo e é contraindicada em quem tem epilepsia/convulsões.",
+   "comentario": "PCDT do Tabagismo (Portaria Conjunta SCTIE/SAES nº 10/2020): abordagem cognitivo-comportamental + farmacoterapia com TRN e/ou bupropiona; vareniclina não incorporada. Alta dependência (Fagerström elevado: primeiro cigarro nos 5 min após acordar) favorece a combinação de adesivo com forma de liberação rápida."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-intox01",
+   "a": "cm",
+   "tema": "Intoxicações exógenas",
+   "f": "Alvo da atropinização na intoxicação por organofosforado?",
+   "v": "Secar as secreções brônquicas (ausculta limpa), não a midríase nem a taquicardia."
+  },
+  {
+   "id": "c-intox02",
+   "a": "cm",
+   "tema": "Intoxicações exógenas",
+   "f": "A partir de quando o nível de paracetamol é interpretável no nomograma?",
+   "v": "A partir de 4 horas da ingestão (Rumack-Matthew)."
+  },
+  {
+   "id": "c-intox03",
+   "a": "cm",
+   "tema": "Intoxicações exógenas",
+   "f": "Esquema IV clássico de NAC (21 h)?",
+   "v": "150 mg/kg em 1 h, 50 mg/kg em 4 h e 100 mg/kg em 16 h."
+  },
+  {
+   "id": "c-intox04",
+   "a": "cm",
+   "tema": "Intoxicações exógenas",
+   "f": "Substâncias não adsorvidas pelo carvão ativado?",
+   "v": "Álcoois, metais (ferro, lítio), ácidos, álcalis e hidrocarbonetos."
+  },
+  {
+   "id": "c-intox05",
+   "a": "cm",
+   "tema": "Intoxicações exógenas",
+   "f": "Antídoto funcional do tricíclico com QRS > 100 ms?",
+   "v": "Bicarbonato de sódio IV."
+  },
+  {
+   "id": "c-intox06",
+   "a": "cm",
+   "tema": "Intoxicações exógenas",
+   "f": "Midríase + pele seca × midríase + sudorese?",
+   "v": "Anticolinérgico × simpaticomimético."
+  },
+  {
+   "id": "c-irpa01",
+   "a": "cm",
+   "tema": "Insuficiência respiratória e ventilação",
+   "f": "Critérios gasométricos de insuficiência respiratória tipo 1 e tipo 2?",
+   "v": "Tipo 1: PaO2 < 60 mmHg. Tipo 2: PaCO2 > 45–50 com pH < 7,35."
+  },
+  {
+   "id": "c-irpa02",
+   "a": "cm",
+   "tema": "Insuficiência respiratória e ventilação",
+   "f": "Indicações mais sólidas de VNI?",
+   "v": "Exacerbação de DPOC com acidose respiratória e edema agudo de pulmão cardiogênico."
+  },
+  {
+   "id": "c-irpa03",
+   "a": "cm",
+   "tema": "Insuficiência respiratória e ventilação",
+   "f": "Gravidade da SDRA (Berlim) pela P/F?",
+   "v": "Leve 201–300; moderada 101–200; grave ≤ 100 (com PEEP ≥ 5)."
+  },
+  {
+   "id": "c-irpa04",
+   "a": "cm",
+   "tema": "Insuficiência respiratória e ventilação",
+   "f": "Metas da ventilação protetora?",
+   "v": "VC 6 mL/kg de peso predito (4–8), platô ≤ 30 e driving pressure ≤ 15 cmH2O."
+  },
+  {
+   "id": "c-irpa05",
+   "a": "cm",
+   "tema": "Insuficiência respiratória e ventilação",
+   "f": "Quando indicar posição prona na SDRA?",
+   "v": "SDRA moderada a grave com P/F < 150, por ≥ 12 h/dia."
+  },
+  {
+   "id": "c-irpa06",
+   "a": "cm",
+   "tema": "Insuficiência respiratória e ventilação",
+   "f": "Índice ROX e ponto de corte?",
+   "v": "(SpO2/FiO2) ÷ FR; ≥ 4,88 indica menor risco de falha da cânula de alto fluxo."
+  },
+  {
+   "id": "c-dep01",
+   "a": "cm",
+   "tema": "Depressão e transtorno bipolar",
+   "f": "Critério de episódio depressivo maior (DSM-5-TR)?",
+   "v": "≥ 5 de 9 sintomas por ≥ 2 semanas, com humor deprimido ou anedonia obrigatórios."
+  },
+  {
+   "id": "c-dep02",
+   "a": "cm",
+   "tema": "Depressão e transtorno bipolar",
+   "f": "Duração mínima de mania e de hipomania?",
+   "v": "Mania: 7 dias (ou internação). Hipomania: 4 dias."
+  },
+  {
+   "id": "c-dep03",
+   "a": "cm",
+   "tema": "Depressão e transtorno bipolar",
+   "f": "Litemia alvo na manutenção e limiar de toxicidade?",
+   "v": "0,6–0,8 mEq/L (aguda 0,8–1,2); toxicidade acima de 1,5 mEq/L."
+  },
+  {
+   "id": "c-dep04",
+   "a": "cm",
+   "tema": "Depressão e transtorno bipolar",
+   "f": "Fármacos que aumentam a litemia?",
+   "v": "Tiazídicos, IECA/BRA, AINEs; também desidratação e dieta pobre em sal."
+  },
+  {
+   "id": "c-dep05",
+   "a": "cm",
+   "tema": "Depressão e transtorno bipolar",
+   "f": "Tempo de manutenção do antidepressivo após remissão do 1º episódio?",
+   "v": "6 a 12 meses (2 anos ou mais se recorrente)."
+  },
+  {
+   "id": "c-dep06",
+   "a": "cm",
+   "tema": "Depressão e transtorno bipolar",
+   "f": "PCDT do transtorno bipolar tipo I vigente?",
+   "v": "Portaria SAS/MS nº 315/2016 (novo PCDT em CP 100/2025); lítio LP 450 mg incorporado em 2026."
+  },
+  {
+   "id": "c-ans01",
+   "a": "cm",
+   "tema": "Ansiedade",
+   "f": "Critério temporal do TAG?",
+   "v": "≥ 6 meses de preocupação excessiva com ≥ 3 sintomas associados."
+  },
+  {
+   "id": "c-ans02",
+   "a": "cm",
+   "tema": "Ansiedade",
+   "f": "O que define transtorno de pânico?",
+   "v": "Ataques recorrentes e inesperados + ≥ 1 mês de preocupação com novos ataques ou mudança de comportamento."
+  },
+  {
+   "id": "c-ans03",
+   "a": "cm",
+   "tema": "Ansiedade",
+   "f": "Primeira linha dos transtornos ansiosos?",
+   "v": "ISRS/IRSN + terapia cognitivo-comportamental."
+  },
+  {
+   "id": "c-ans04",
+   "a": "cm",
+   "tema": "Ansiedade",
+   "f": "Papel do benzodiazepínico na ansiedade?",
+   "v": "Curto prazo (poucas semanas), como ponte; evitar em idosos e usuários de álcool."
+  },
+  {
+   "id": "c-ans05",
+   "a": "cm",
+   "tema": "Ansiedade",
+   "f": "TEPT × estresse agudo?",
+   "v": "Sintomas > 1 mês após o trauma = TEPT; até 1 mês = transtorno de estresse agudo."
+  },
+  {
+   "id": "c-ans06",
+   "a": "cm",
+   "tema": "Ansiedade",
+   "f": "GAD-7: ponto de corte de TAG moderado?",
+   "v": "≥ 10 pontos."
+  },
+  {
+   "id": "c-psic01",
+   "a": "cm",
+   "tema": "Psicoses e esquizofrenia",
+   "f": "Tempos: psicose breve, esquizofreniforme, esquizofrenia?",
+   "v": "1 dia a < 1 mês; 1 a < 6 meses; ≥ 6 meses."
+  },
+  {
+   "id": "c-psic02",
+   "a": "cm",
+   "tema": "Psicoses e esquizofrenia",
+   "f": "Definição de esquizofrenia resistente?",
+   "v": "Falha de ≥ 2 antipsicóticos em dose e tempo adequados (≈ 6 semanas), com adesão."
+  },
+  {
+   "id": "c-psic03",
+   "a": "cm",
+   "tema": "Psicoses e esquizofrenia",
+   "f": "Monitorização hematológica da clozapina (SESAB)?",
+   "v": "Hemograma semanal nas 18 primeiras semanas e mensal depois."
+  },
+  {
+   "id": "c-psic04",
+   "a": "cm",
+   "tema": "Psicoses e esquizofrenia",
+   "f": "Quadro da síndrome neuroléptica maligna?",
+   "v": "Febre, rigidez em cano de chumbo, rebaixamento, instabilidade autonômica e CPK muito elevada."
+  },
+  {
+   "id": "c-psic05",
+   "a": "cm",
+   "tema": "Psicoses e esquizofrenia",
+   "f": "Esquema IM clássico para agitação psicótica no Brasil?",
+   "v": "Haloperidol 5 mg + prometazina 50 mg IM."
+  },
+  {
+   "id": "c-psic06",
+   "a": "cm",
+   "tema": "Psicoses e esquizofrenia",
+   "f": "Prazo de comunicação da internação involuntária ao MP (Lei 10.216)?",
+   "v": "72 horas (na admissão e na alta)."
+  },
+  {
+   "id": "c-alc01",
+   "a": "cm",
+   "tema": "Álcool e outras drogas",
+   "f": "Janela do delirium tremens?",
+   "v": "48–96 h após a última dose."
+  },
+  {
+   "id": "c-alc02",
+   "a": "cm",
+   "tema": "Álcool e outras drogas",
+   "f": "Tríade de Wernicke?",
+   "v": "Confusão mental, oftalmoparesia/nistagmo e ataxia — tratar com tiamina parenteral."
+  },
+  {
+   "id": "c-alc03",
+   "a": "cm",
+   "tema": "Álcool e outras drogas",
+   "f": "Faixas do AUDIT?",
+   "v": "0–7 baixo risco; 8–15 risco; 16–19 nocivo; ≥ 20 provável dependência."
+  },
+  {
+   "id": "c-alc04",
+   "a": "cm",
+   "tema": "Álcool e outras drogas",
+   "f": "Benzodiazepínico preferido na abstinência com hepatopatia grave?",
+   "v": "Lorazepam (ou oxazepam)."
+  },
+  {
+   "id": "c-alc05",
+   "a": "cm",
+   "tema": "Álcool e outras drogas",
+   "f": "Farmacoterapia do tabagismo no SUS?",
+   "v": "Reposição de nicotina (adesivo + goma/pastilha) e bupropiona; vareniclina não incorporada."
+  },
+  {
+   "id": "c-alc06",
+   "a": "cm",
+   "tema": "Álcool e outras drogas",
+   "f": "Prazo máximo da internação involuntária pela Lei 13.840/2019?",
+   "v": "90 dias, com comunicação ao MP e à Defensoria em 72 h."
+  }
+ ]
+}
