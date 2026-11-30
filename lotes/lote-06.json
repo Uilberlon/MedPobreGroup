@@ -1,0 +1,1447 @@
+{
+ "resumos": [
+  {
+   "tema": "Sepse",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral e definições",
+     "texto": [
+      "Sepse é a disfunção orgânica ameaçadora à vida causada por uma resposta desregulada do hospedeiro à infecção (Sepsis-3, 2016). A disfunção orgânica é operacionalizada por aumento agudo de 2 ou mais pontos no escore SOFA. Choque séptico é o subgrupo com anormalidades circulatórias e metabólicas profundas: necessidade de vasopressor para manter PAM ≥ 65 mmHg e lactato > 2 mmol/L apesar de reposição volêmica adequada. O termo 'sepse grave' foi abandonado.",
+      "No Brasil, a sepse é uma das principais causas de morte em UTI, com letalidade mais alta em hospitais públicos, como mostraram os estudos do Instituto Latino-Americano de Sepse (ILAS). Por isso as provas da Bahia insistem no reconhecimento precoce e no 'pacote da primeira hora'. A diretriz mais recente é a Surviving Sepsis Campaign (SSC) 2026, publicada em março de 2026 na Critical Care Medicine, que revisou ou criou 46 das 129 recomendações."
+     ]
+    },
+    {
+     "t": "Triagem e reconhecimento",
+     "texto": [
+      "O qSOFA (FR ≥ 22, alteração do nível de consciência, PAS ≤ 100 mmHg) é útil como marcador prognóstico, mas é pouco sensível. A SSC 2026 mantém a recomendação forte de não usar o qSOFA isolado como ferramenta de triagem, preferindo NEWS/NEWS2, MEWS ou SIRS. Sepse é diagnóstico clínico: nenhum biomarcador isolado confirma ou descarta o quadro.",
+      "O protocolo do ILAS, adotado em muitos hospitais baianos, dispara a avaliação diante de suspeita de infecção com sinais de SIRS ou de disfunção orgânica (hipotensão, rebaixamento, oligúria, hipoxemia, plaquetopenia, hiperbilirrubinemia, lactato elevado)."
+     ],
+     "tabela": {
+      "cab": [
+       "Ferramenta",
+       "Componentes",
+       "Uso"
+      ],
+      "linhas": [
+       [
+        "SIRS",
+        "T > 38 ou < 36 °C; FC > 90; FR > 20 ou PaCO2 < 32; leucócitos > 12 mil, < 4 mil ou > 10% bastões",
+        "Triagem sensível, pouco específica"
+       ],
+       [
+        "qSOFA",
+        "FR ≥ 22, alteração mental, PAS ≤ 100",
+        "Prognóstico; não usar isolado na triagem"
+       ],
+       [
+        "SOFA",
+        "PaO2/FiO2, plaquetas, bilirrubina, PAM/vasopressor, Glasgow, creatinina/diurese",
+        "Define disfunção orgânica (Δ ≥ 2)"
+       ],
+       [
+        "NEWS2",
+        "FR, SpO2, O2 suplementar, PAS, FC, consciência, temperatura",
+        "Triagem hospitalar recomendada"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "qSOFA positivo não define sepse e qSOFA negativo não a exclui. A definição de sepse é pelo SOFA (aumento ≥ 2 pontos)."
+      }
+     ]
+    },
+    {
+     "t": "Pacote da primeira hora",
+     "texto": [
+      "A conduta inicial é um conjunto de medidas iniciadas em paralelo. A SSC 2026 recomenda antimicrobiano imediatamente, idealmente em até 1 hora, tanto no choque séptico quanto na sepse provável ou definida sem choque. Na sepse apenas possível e sem choque, pode-se usar até 3 horas para investigar, reavaliando a suspeita, antes de decidir."
+     ],
+     "itens": [
+      "Lactato sérico (repetir se > 2 mmol/L); o tempo de enchimento capilar ajuda como medida de perfusão, sobretudo onde não há lactato.",
+      "Hemoculturas (2 pares) antes do antimicrobiano, desde que não atrasem a dose.",
+      "Antimicrobiano de amplo espectro conforme o foco provável e a epidemiologia local.",
+      "Cristaloide: pelo menos 30 mL/kg nas primeiras 3 horas se houver hipotensão ou hipoperfusão (recomendação condicional), com reavaliação frequente.",
+      "Vasopressor se a hipotensão persistir durante ou após a reposição, para PAM de 65 mmHg."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Na SSC 2026, o prazo de 1 hora para o antibiótico vale para choque séptico E para sepse provável/definida sem choque. As 3 horas são só para a sepse 'possível' sem choque."
+      }
+     ]
+    },
+    {
+     "t": "Fluidos e vasopressores",
+     "texto": [
+      "Cristaloide é o fluido de escolha, e a SSC 2026 sugere solução balanceada (Ringer lactato, Plasma-Lyte) em vez de soro fisiológico 0,9%, exceto no TCE. Amidos são contraindicados (recomendação forte) e gelatina não é sugerida; a albumina fica para situações específicas, como grande volume de cristaloide. Após a fase inicial, guiar novos bolus por medidas dinâmicas de fluidorresponsividade (elevação passiva das pernas, variação de volume sistólico ou de pressão de pulso) e, na fase de estabilização, considerar remoção ativa de líquido.",
+      "A noradrenalina é o vasopressor de primeira linha. A SSC 2026 sugere iniciá-la por acesso venoso periférico, sem esperar o cateter central. A meta inicial de PAM é 65 mmHg (recomendação forte); em idosos de 65 anos ou mais, sugere-se faixa de 60–65 mmHg. Com doses crescentes de noradrenalina, acrescenta-se vasopressina; a dobutamina entra quando há disfunção miocárdica com hipoperfusão persistente."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Choque refratário com necessidade de vasopressor: a SSC sugere corticoide IV. A dose clássica (SSC 2021) é hidrocortisona 200 mg/dia; confira detalhes no texto integral da SSC 2026."
+      }
+     ]
+    },
+    {
+     "t": "Antimicrobianos e controle do foco",
+     "texto": [
+      "A escolha depende do foco e do risco de resistência. Cobertura para MRSA só com fatores de risco; cobertura empírica de anaeróbios não deve ser rotina em focos de baixo risco (pneumonia comunitária, infecção urinária) e fica para perfuração intestinal ou fasciíte necrosante. Antifúngico empírico não é rotina. Após a dose de ataque, a SSC 2026 recomenda infusão prolongada de betalactâmico na manutenção, e o descalonamento é obrigatório quando chegam cultura e antibiograma.",
+      "Controle do foco (drenagem de abscesso, desbridamento, retirada de cateter infectado, desobstrução de via biliar ou urinária) deve ser feito o mais cedo possível, idealmente nas primeiras 6–12 horas."
+     ]
+    },
+    {
+     "t": "Suporte e medidas que não funcionam",
+     "itens": [
+      "Admissão na UTI em até 6 horas para quem precisa de terapia intensiva.",
+      "Ventilação protetora na SDRA (volume corrente 6 mL/kg de peso predito, pressão de platô < 30 cmH2O).",
+      "Glicemia: insulina se ≥ 180 mg/dL, com alvo de 144–180 mg/dL (SSC 2021).",
+      "Transfusão restritiva: hemoglobina < 7 g/dL na maioria dos pacientes.",
+      "Profilaxia de tromboembolismo venoso e de úlcera de estresse nos pacientes de risco.",
+      "Não usar: vitamina C, bicarbonato para lactato com pH ≥ 7,2, imunoglobulina, hemoperfusão com polimixina B, amidos."
+     ]
+    },
+    {
+     "t": "Sepse em pediatria e na gestante",
+     "texto": [
+      "Em crianças, a Society of Critical Care Medicine publicou em 2024 os critérios de Phoenix: sepse é infecção suspeita com escore de Phoenix ≥ 2 (disfunção respiratória, cardiovascular, de coagulação ou neurológica); choque séptico é sepse com pelo menos 1 ponto cardiovascular. Na criança, a hipotensão é sinal tardio; taquicardia, enchimento capilar lentificado e alteração do estado mental vêm antes.",
+      "Na gestante e na puérpera, os focos mais comuns são endometrite, corioamnionite, pielonefrite e infecção de ferida. Os princípios são os mesmos, com atenção ao deslocamento uterino para a esquerda e à avaliação fetal."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As questões trazem um paciente com foco infeccioso, hipotensão e lactato elevado e pedem a sequência do pacote, a definição de choque séptico, a meta de PAM e o momento de iniciar noradrenalina. Também cobram por que o qSOFA não deve ser usado isoladamente e a escolha do fluido balanceado."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Primeira hora: 'LACTA-CULTURA-ANTIBIÓTICO-VOLUME-VASO' — lactato, hemocultura, antibiótico, 30 mL/kg, vasopressor se PAM < 65."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Choque séptico exige vasopressor para PAM ≥ 65 E lactato > 2 mmol/L após volume. Hipotensão que responde a volume não é choque séptico pela Sepsis-3."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Não esperar o acesso central para começar a noradrenalina: a SSC sugere iniciar por veia periférica."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026 (Prescott HC et al., Crit Care Med, 2026)",
+    "Surviving Sepsis Campaign: International Guidelines 2021 (Evans L et al., Crit Care Med, 2021) — glicemia, transfusão e dose de hidrocortisona",
+    "Singer M et al. Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3), JAMA, 2016",
+    "Schlapbach LJ et al. International Consensus Criteria for Pediatric Sepsis and Septic Shock (Phoenix), JAMA, 2024",
+    "Instituto Latino-Americano de Sepse (ILAS) — Roteiro de implementação de protocolo assistencial gerenciado de sepse",
+    "Harrison's Principles of Internal Medicine, 21ª ed."
+   ]
+  },
+  {
+   "tema": "Meningites e encefalites",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Meningite é a inflamação das meninges e do espaço subaracnóideo; encefalite é a inflamação do parênquima cerebral, que se manifesta com alteração do comportamento, rebaixamento, crises convulsivas e déficits focais. As duas podem coexistir (meningoencefalite). As meningites bacterianas são emergências médicas de notificação compulsória e imediata: a suspeita já obriga a notificar, coletar material e iniciar tratamento.",
+      "Na Bahia, a doença meningocócica tem peso histórico: Salvador viveu surto pelo sorogrupo C no início da década de 2010, o que motivou vacinação ampliada. A tuberculose e o criptococo também são causas importantes em pessoas vivendo com HIV, e a leptospirose e as arboviroses entram no diagnóstico diferencial de febre com sinais neurológicos."
+     ]
+    },
+    {
+     "t": "Etiologia por faixa etária",
+     "tabela": {
+      "cab": [
+       "Grupo",
+       "Agentes mais comuns",
+       "Esquema empírico clássico"
+      ],
+      "linhas": [
+       [
+        "Recém-nascido (< 1 mês)",
+        "Streptococcus agalactiae, E. coli, Listeria",
+        "Ampicilina + cefotaxima (ou + aminoglicosídeo)"
+       ],
+       [
+        "1 mês a 50 anos",
+        "Pneumococo, meningococo (Hib em não vacinados)",
+        "Ceftriaxona (adulto: 2 g 12/12 h) ± vancomicina onde há pneumococo resistente"
+       ],
+       [
+        "> 50 anos, etilista, imunossuprimido, gestante",
+        "Pneumococo, meningococo, Listeria, bacilos Gram-negativos",
+        "Ceftriaxona + ampicilina (± vancomicina)"
+       ],
+       [
+        "Pós-neurocirurgia ou derivação",
+        "Estafilococos, Gram-negativos hospitalares",
+        "Vancomicina + cefepima ou meropeném"
+       ]
+      ]
+     },
+     "texto": [
+      "O pneumococo é hoje o principal agente no adulto e o de maior letalidade. A Listeria não é coberta por cefalosporinas: por isso a ampicilina entra nos extremos de idade, na gestação e na imunossupressão."
+     ]
+    },
+    {
+     "t": "Quadro clínico e definição de caso",
+     "texto": [
+      "A tríade clássica (febre, rigidez de nuca e alteração do nível de consciência) está presente em menos da metade dos adultos, mas quase todos têm pelo menos dois de quatro sinais quando se inclui a cefaleia. Petéquias e púrpura de evolução rápida sugerem meningococcemia, que pode levar a choque e coagulação intravascular disseminada em horas (síndrome de Waterhouse-Friderichsen).",
+      "Para a vigilância, o Ministério da Saúde define como caso suspeito o paciente com febre e pelo menos dois sinais entre cefaleia intensa, vômitos, confusão, fotofobia, torpor e convulsão; ou febre com um sinal de irritação meníngea (rigidez de nuca, Kernig, Brudzinski); ou febre súbita com petéquias ou sufusões hemorrágicas. No lactente, os sinais meníngeos podem faltar: irritabilidade, choro persistente, recusa alimentar e abaulamento de fontanela.",
+      "Os sinais de Kernig (dor e resistência à extensão do joelho com o quadril fletido) e de Brudzinski (flexão involuntária dos quadris ao fletir o pescoço) são específicos, mas pouco sensíveis; sua ausência não afasta meningite. Diante da suspeita, a notificação deve ser imediata à vigilância municipal, e o material (líquor e sangue) deve ser enviado ao laboratório de referência — na Bahia, o LACEN — para cultura, sorogrupagem e PCR, que orientam a investigação de surtos e as estratégias vacinais."
+     ]
+    },
+    {
+     "t": "Líquor: como interpretar",
+     "tabela": {
+      "cab": [
+       "Parâmetro",
+       "Bacteriana",
+       "Viral",
+       "Tuberculosa/fúngica"
+      ],
+      "linhas": [
+       [
+        "Aspecto",
+        "Turvo",
+        "Límpido",
+        "Límpido ou xantocrômico"
+       ],
+       [
+        "Células",
+        "Centenas a milhares, neutrófilos",
+        "Dezenas a centenas, linfócitos",
+        "Dezenas a centenas, linfócitos"
+       ],
+       [
+        "Proteína",
+        "Muito elevada",
+        "Normal ou pouco elevada",
+        "Muito elevada"
+       ],
+       [
+        "Glicose",
+        "Baixa (relação LCR/sangue < 0,4)",
+        "Normal",
+        "Baixa"
+       ],
+       [
+        "Exames específicos",
+        "Gram, látex, cultura, PCR",
+        "PCR (enterovírus, HSV)",
+        "ADA, GeneXpert, tinta da China, antígeno criptocócico"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "TC de crânio antes da punção só se houver imunossupressão, déficit focal, papiledema, crise convulsiva recente, rebaixamento importante ou história de lesão do SNC. Nesses casos, colher hemoculturas e iniciar antibiótico e dexametasona ANTES da TC."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento da meningite bacteriana",
+     "texto": [
+      "O antibiótico não pode esperar o líquor quando houver atraso: colhem-se hemoculturas e inicia-se ceftriaxona. A dexametasona (0,15 mg/kg de 6/6 h por 2 a 4 dias) deve ser dada antes ou junto da primeira dose do antibiótico; reduz sequelas neurológicas e perda auditiva, com benefício comprovado sobretudo no pneumococo e no Hib. Se a etiologia for meningocócica ou não bacteriana, suspende-se.",
+      "Duração usual: meningococo 7 dias; Hib 7 dias; pneumococo 10–14 dias; Listeria e Gram-negativos 21 dias ou mais. O paciente com doença meningocócica ou por Hib fica em isolamento respiratório para gotículas até completar 24 horas de antibiótico eficaz."
+     ]
+    },
+    {
+     "t": "Quimioprofilaxia e vacinação",
+     "texto": [
+      "A Nota Técnica Conjunta nº 154/2024 (DPNI/SVSA/MS) atualizou os critérios. Na doença meningocócica, recebem quimioprofilaxia os contatos próximos (domiciliares, instituições fechadas, contato direto com secreções, viagem ou ambiente fechado ≥ 4 horas a até 1 metro, contatos escolares com exposição em pelo menos 5 dias), idealmente nas primeiras 24 horas e até 10 dias após a exposição, independentemente do estado vacinal. Profissional de saúde só recebe se fez procedimento gerador de aerossol sem proteção antes de 24 h de tratamento do caso."
+     ],
+     "itens": [
+      "Meningococo: rifampicina 10 mg/kg/dose (máx. 600 mg) 12/12 h por 2 dias (< 1 mês: 5 mg/kg/dose); ceftriaxona IM dose única (125 mg < 12 anos; 250 mg ≥ 12 anos) é a escolha na gestante; ciprofloxacino 500 mg dose única em adultos é alternativa.",
+      "Hib: rifampicina 20 mg/kg/dia (máx. 600 mg) 1x/dia por 4 dias, para contatos de domicílio com criança < 4 anos não vacinada ou parcialmente vacinada, ou com criança imunocomprometida; creches conforme a nota.",
+      "Pneumococo: não há quimioprofilaxia de contatos.",
+      "PNI 2026: meningocócica C aos 3 e 5 meses; reforço aos 12 meses com meningocócica ACWY (substituiu a MenC); ACWY também na adolescência (11 a 14 anos)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "O próprio caso índice tratado só com penicilina ou ampicilina precisa de quimioprofilaxia na alta, pois esses antibióticos não erradicam o portador de nasofaringe. Com ceftriaxona, não precisa."
+      }
+     ]
+    },
+    {
+     "t": "Encefalites e meningites virais",
+     "texto": [
+      "A meningite viral (enterovírus, sobretudo) é a mais comum e costuma ser benigna. Já a encefalite pelo herpes simples tipo 1 é a encefalite esporádica grave mais frequente: febre, alteração de comportamento, afasia e crises, com acometimento de lobos temporais na ressonância e PCR para HSV no líquor. O aciclovir IV (10 mg/kg de 8/8 h por 14 a 21 dias) deve começar na suspeita, sem esperar o resultado.",
+      "Diferenciais importantes: encefalite autoimune (anti-NMDA, em mulheres jovens, às vezes com teratoma de ovário), encefalites por arbovírus (dengue, zika, chikungunya, febre do Nilo Ocidental) e, em HIV avançado, criptococose (pressão de abertura alta, tinta da China, antígeno), toxoplasmose e LEMP.",
+      "Na meningite tuberculosa, o quadro é subagudo (semanas), com cefaleia, febre baixa, paralisia de nervos cranianos (sobretudo o VI) e hidrocefalia; o líquor mostra linfócitos, proteína muito alta, glicose baixa e ADA elevada. O tratamento segue o esquema da tuberculose com 12 meses de duração e corticoide associado, conforme o Manual de Recomendações para o Controle da Tuberculose do MS."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "O padrão é um caso clínico com líquor para interpretar e a pergunta sobre agente, antibiótico empírico, momento da dexametasona e quem recebe quimioprofilaxia."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Listeria = 'LIS': Lactente pequeno (RN), Idoso (> 50), Suprimido (imunossupressão, gestação, etilismo) → somar ampicilina."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Febre + alteração de comportamento + lobo temporal na RM = herpes até prova em contrário: aciclovir já."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Colegas de trabalho e de faculdade sem contato com secreções não recebem quimioprofilaxia na doença meningocócica."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde — Guia de Vigilância em Saúde, 6ª ed. revisada (2024), capítulo Meningites",
+    "Ministério da Saúde — Nota Técnica Conjunta nº 154/2024-DPNI/SVSA/MS (quimioprofilaxia e definição de caso), consultada via fluxograma SMS-SP versão 6 (2026)",
+    "Ministério da Saúde — Instrução Normativa do Calendário Nacional de Vacinação 2026",
+    "Ministério da Saúde — Diretrizes para enfrentamento das meningites até 2030 (2024)",
+    "IDSA Practice Guidelines for Bacterial Meningitis (Tunkel, 2004) e ESCMID guideline (2016)",
+    "SESAB — Meningite: medicamentos estratégicos e fluxos de quimioprofilaxia (2026)",
+    "Harrison's Principles of Internal Medicine, 21ª ed."
+   ]
+  },
+  {
+   "tema": "Doenças tropicais (Chagas, esquistossomose, leishmanioses)",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Por que importam na Bahia",
+     "texto": [
+      "Doença de Chagas, esquistossomose mansônica e leishmanioses são doenças tropicais negligenciadas com forte presença na Bahia. O estado concentra áreas históricas de transmissão vetorial de Chagas no sertão, tem o Recôncavo e parte do litoral como regiões endêmicas de esquistossomose e registra leishmaniose tegumentar em zonas de mata (como o sul e o baixo sul) e leishmaniose visceral em áreas do semiárido e periferias urbanas. São temas frequentes nas provas do SUS-BA, quase sempre em casos clínicos com dado epidemiológico decisivo.",
+      "Todas são de notificação compulsória (Chagas aguda é imediata; a crônica passou a ser notificável em 2020). O tratamento é fornecido pelo SUS por meio do Componente Estratégico da Assistência Farmacêutica."
+     ]
+    },
+    {
+     "t": "Doença de Chagas: transmissão e fases",
+     "texto": [
+      "O Trypanosoma cruzi é transmitido pelas fezes do triatomíneo (barbeiro), por via oral (alimentos contaminados, como açaí e caldo de cana — hoje a principal forma de casos agudos, sobretudo na Amazônia), transfusional, congênita, por transplante e acidental. O Brasil recebeu em 2006 a certificação de interrupção da transmissão pelo Triatoma infestans, mas outras espécies nativas mantêm risco.",
+      "A fase aguda costuma ser oligossintomática: febre, sinal de Romaña (edema bipalpebral unilateral) ou chagoma de inoculação, hepatoesplenomegalia e, na forma oral, miocardite e quadros graves. O diagnóstico é parasitológico direto (gota espessa, esfregaço, Strout). Na fase crônica, o diagnóstico é sorológico, com dois testes de princípios diferentes (por exemplo, ELISA e imunofluorescência)."
+     ],
+     "itens": [
+      "Forma indeterminada (maioria): sorologia positiva, sem sintomas, ECG e radiografia normais.",
+      "Forma cardíaca (20–30%): bloqueio de ramo direito com bloqueio divisional anterossuperior esquerdo, extrassístoles, aneurisma apical, insuficiência cardíaca, morte súbita e tromboembolismo.",
+      "Forma digestiva: megaesôfago (disfagia, regurgitação) e megacólon (constipação, fecaloma, volvo de sigmoide).",
+      "Reativação em imunossuprimidos (HIV com CD4 baixo): meningoencefalite e miocardite."
+     ]
+    },
+    {
+     "t": "Doença de Chagas: tratamento",
+     "texto": [
+      "O fármaco de escolha é o benznidazol, 5 mg/kg/dia para adultos (5–10 mg/kg/dia em crianças), em 2 a 3 tomadas, por 60 dias; o nifurtimox é a alternativa. O tratamento antiparasitário está indicado na fase aguda (inclusive congênita), em crianças e adolescentes com forma crônica, em mulheres em idade fértil (para reduzir transmissão congênita), na reativação e em acidentes. Na forma cardíaca avançada não muda o prognóstico, e o foco é tratar a insuficiência cardíaca e as arritmias.",
+      "Efeitos adversos do benznidazol: dermatite (o mais comum), neuropatia periférica, intolerância digestiva e mielossupressão. É contraindicado na gestação."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "BRD + BDASE em paciente do interior com insuficiência cardíaca = cardiopatia chagásica até prova em contrário. Peça sorologia."
+      }
+     ]
+    },
+    {
+     "t": "Esquistossomose mansônica",
+     "texto": [
+      "O Schistosoma mansoni tem o caramujo Biomphalaria como hospedeiro intermediário; a infecção ocorre pela penetração de cercárias na pele durante contato com água doce contaminada (rios, lagoas, valas). Na fase aguda podem ocorrer dermatite cercariana e a febre de Katayama (febre, eosinofilia, hepatoesplenomegalia, tosse). Na fase crônica, os ovos retidos no fígado causam fibrose periportal (fibrose de Symmers) e hipertensão portal pré-sinusoidal: esplenomegalia volumosa, varizes de esôfago e hemorragia digestiva, com função hepática preservada.",
+      "O diagnóstico de rotina é o exame parasitológico de fezes pelo método de Kato-Katz; a ultrassonografia mostra a fibrose periportal. Formas graves incluem a neuroesquistossomose (mielorradiculopatia) e a hipertensão pulmonar."
+     ],
+     "itens": [
+      "Praziquantel em dose única: 50 mg/kg em adultos e 60 mg/kg em crianças (Ministério da Saúde).",
+      "Controle de cura: parasitológico de fezes (Kato-Katz) em 3 amostras no 4º mês após o tratamento.",
+      "Hemorragia varicosa esquistossomótica: tratamento endoscópico; nos casos refratários, a cirurgia clássica é a desconexão ázigo-portal com esplenectomia."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Na esquistossomose hepatoesplênica a hipertensão portal é pré-sinusoidal: ascite e encefalopatia são raras e as transaminases costumam ser normais. Ascite volumosa sugere outra causa ou doença avançada associada."
+      }
+     ]
+    },
+    {
+     "t": "Leishmaniose visceral (calazar)",
+     "texto": [
+      "Causada pela Leishmania infantum, transmitida pelo flebotomíneo Lutzomyia longipalpis, tem o cão como principal reservatório urbano. O quadro é febre prolongada, emagrecimento, hepatoesplenomegalia volumosa (esplenomegalia maior que a hepatomegalia), pancitopenia e hipergamaglobulinemia. O caso suspeito para a vigilância é febre com esplenomegalia em área de transmissão.",
+      "A confirmação é por parasitológico (aspirado de medula óssea é o mais usado), teste rápido imunocromatográfico rK39 reagente ou imunofluorescência ≥ 1:80. Sangramentos, icterícia, infecções bacterianas e desnutrição grave aumentam o risco de óbito."
+     ],
+     "tabela": {
+      "cab": [
+       "Droga",
+       "Esquema (Guia de Vigilância 2024)",
+       "Quando usar"
+      ],
+      "linhas": [
+       [
+        "Antimoniato de meglumina",
+        "20 mg Sb+5/kg/dia EV ou IM por 20 a 40 dias (máx. 3 ampolas/dia)",
+        "Primeira escolha nos demais pacientes"
+       ],
+       [
+        "Anfotericina B lipossomal",
+        "3 mg/kg/dia por 7 dias ou 4 mg/kg/dia por 5 dias",
+        "< 1 ano, > 50 anos, gestantes, HIV, insuficiência renal/hepática/cardíaca, QTc > 450 ms, falha ao antimonial, escores de gravidade elevados"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Antimonial é cardiotóxico (alarga QT) e contraindicado na gestação: na gestante, a opção é a anfotericina B lipossomal. Em 2026 a Conitec avaliou ampliar as formulações lipídicas de anfotericina e a associação com miltefosina em coinfectados por HIV — confira a portaria vigente."
+      }
+     ]
+    },
+    {
+     "t": "Leishmaniose tegumentar",
+     "texto": [
+      "Na Bahia predomina a Leishmania braziliensis. A forma cutânea localizada é uma úlcera indolor, de bordas elevadas 'em moldura' e fundo granuloso, em área exposta, semanas após a picada. A forma mucosa acomete septo nasal, palato e faringe, anos depois, e pode destruir o septo ('nariz de anta'). Há ainda as formas disseminada e difusa (anérgica).",
+      "O diagnóstico é feito por pesquisa direta do parasito em raspado ou biópsia da borda, histopatologia, PCR e intradermorreação de Montenegro (não diferencia doença ativa de antiga). O antimoniato de meglumina sistêmico continua como tratamento clássico; a miltefosina oral foi incorporada ao SUS em 2018 como primeira linha para a forma cutânea (2,5 mg/kg/dia por 28 dias, com limite diário conforme a nota técnica vigente), sendo teratogênica e proibida na gestação. Antimonial intralesional, anfotericina B lipossomal e pentamidina são alternativas em situações específicas."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As questões dão a pista epidemiológica (morador do interior, contato com rio, casa de taipa, cão doente) e pedem o diagnóstico e o tratamento. Também cobram o ECG da cardiopatia chagásica e as indicações de anfotericina lipossomal no calazar."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Baço gigante + pancitopenia + febre longa + cão na vizinhança = calazar. Baço gigante + varizes + função hepática boa + banho de rio = esquistossomose."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Gestante: Chagas não se trata durante a gestação (benznidazol contraindicado); calazar trata com anfotericina lipossomal; miltefosina é proibida."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Montenegro positivo não confirma leishmaniose ativa; reforça o diagnóstico junto com a clínica e a pesquisa do parasito."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde — Guia de Vigilância em Saúde, 6ª ed. revisada (2024): leishmaniose visceral, leishmaniose tegumentar, doença de Chagas e esquistossomose",
+    "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas da Doença de Chagas (2018)",
+    "II Consenso Brasileiro em Doença de Chagas (Epidemiol Serv Saúde, 2016)",
+    "Ministério da Saúde — Vigilância da Esquistossomose Mansoni: diretrizes técnicas, 4ª ed. (2014)",
+    "Ministério da Saúde — Nota Técnica Conjunta nº 110/2025-CGZV/DEDT/SVSA e CGAFME/DAF/SECTICS (miltefosina na leishmaniose tegumentar) e Nota Informativa nº 13/2020",
+    "Conitec — Relatórios de Recomendação nº 1.120 e 1.121 (2026), anfotericina B na leishmaniose visceral",
+    "Harrison's Principles of Internal Medicine, 21ª ed."
+   ]
+  },
+  {
+   "tema": "Infecções sexualmente transmissíveis",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral e abordagem sindrômica",
+     "texto": [
+      "As infecções sexualmente transmissíveis (IST) são um tema obrigatório nas provas do SUS-BA, quase sempre ancorado no Protocolo Clínico e Diretrizes Terapêuticas para Atenção Integral às Pessoas com IST do Ministério da Saúde (edição de 2022, aprovada pela Portaria SCTIE/MS nº 12/2021; o MS anunciou em 2026 que o documento está em atualização). O protocolo combina a abordagem sindrômica — tratar na mesma consulta, com base no quadro clínico, sem esperar exame — com testagem rápida para HIV, sífilis e hepatites B e C.",
+      "A sífilis é a IST de maior peso epidemiológico no Brasil, e a sífilis congênita continua sendo um indicador sensível da qualidade do pré-natal, com taxas elevadas também na Bahia. Toda pessoa com uma IST deve ser testada para as demais, ter as parcerias sexuais convocadas e tratadas e receber orientação sobre prevenção combinada (preservativo, PrEP, PEP, vacinação para HPV e hepatite B)."
+     ]
+    },
+    {
+     "t": "Sífilis: diagnóstico",
+     "texto": [
+      "A sífilis primária é o cancro duro: úlcera única, indolor, de base endurecida e fundo limpo, com adenopatia regional. A secundária, semanas depois, traz roséola, lesões palmoplantares, condiloma plano, alopecia em clareira e sintomas sistêmicos. A latente não tem sinais; é recente com até 1 ano de evolução e tardia depois disso. A terciária causa gomas, aortite e neurossífilis (tabes dorsalis, paralisia geral, pupila de Argyll Robertson).",
+      "O diagnóstico combina um teste treponêmico (teste rápido, FTA-Abs, ELISA) e um não treponêmico (VDRL, RPR). O MS recomenda iniciar pelo teste treponêmico (teste rápido) e confirmar com o não treponêmico, que também serve para monitorar a resposta. O treponêmico costuma ficar positivo por toda a vida ('cicatriz sorológica').",
+      "Na sífilis congênita, o recém-nascido de mãe não tratada ou tratada inadequadamente deve ser avaliado com VDRL de sangue periférico (não de cordão), hemograma, radiografia de ossos longos e líquor, e tratado com penicilina cristalina ou procaína por 10 dias, conforme o PCDT. Por isso o pré-natal prevê testagem na primeira consulta, no 3º trimestre e na admissão para o parto, além de testagem após exposição de risco."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Em gestante, um teste rápido reagente já autoriza tratar na mesma consulta, sem esperar o VDRL, pelo risco de sífilis congênita."
+      }
+     ]
+    },
+    {
+     "t": "Sífilis: tratamento e seguimento",
+     "tabela": {
+      "cab": [
+       "Estágio",
+       "Esquema preferencial",
+       "Alternativa (exceto gestante)"
+      ],
+      "linhas": [
+       [
+        "Recente (primária, secundária, latente ≤ 1 ano)",
+        "Benzilpenicilina benzatina 2,4 milhões UI IM, dose única (1,2 milhão em cada glúteo)",
+        "Doxiciclina 100 mg 12/12 h por 15 dias"
+       ],
+       [
+        "Latente tardia, duração ignorada ou terciária",
+        "Benzilpenicilina benzatina 2,4 milhões UI IM semanal por 3 semanas (7,2 milhões UI)",
+        "Doxiciclina 100 mg 12/12 h por 30 dias"
+       ],
+       [
+        "Neurossífilis",
+        "Penicilina cristalina 18–24 milhões UI/dia IV (3–4 milhões 4/4 h) por 14 dias",
+        "Ceftriaxona 2 g IV 1x/dia por 10–14 dias"
+       ]
+      ]
+     },
+     "texto": [
+      "Na gestante, a benzilpenicilina benzatina é a única opção segura e eficaz; intervalos entre doses maiores que 7 dias obrigam a reiniciar o esquema. Considera-se tratamento adequado da gestante o esquema completo com benzatina, adequado ao estágio, iniciado até 30 dias antes do parto. Parcerias expostas nos últimos 90 dias recebem 2,4 milhões UI mesmo com teste negativo.",
+      "O seguimento é feito com VDRL trimestral (mensal na gestante). Resposta adequada é a queda de 2 diluições em até 6 meses na sífilis recente (até 12 meses na tardia). Elevação de 2 diluições indica reinfecção ou reativação e exige retratamento."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Reação de Jarisch-Herxheimer: febre, mialgia e piora das lesões nas primeiras 24 h após a penicilina. Não é alergia e não contraindica as doses seguintes."
+      }
+     ]
+    },
+    {
+     "t": "Uretrites e cervicites",
+     "texto": [
+      "Corrimento uretral com disúria no homem e cervicite mucopurulenta na mulher são causados principalmente por Neisseria gonorrhoeae e Chlamydia trachomatis. Como a coinfecção é comum e o diagnóstico etiológico nem sempre está disponível, o PCDT orienta tratar as duas na abordagem sindrômica. O monitoramento brasileiro de resistência (SenGono) mostrou alta resistência a penicilina, tetraciclina e ciprofloxacino, emergência de resistência à azitromicina e sensibilidade preservada às cefalosporinas de 3ª geração.",
+      "Os corrimentos vaginais completam o quadro: a vaginose bacteriana (corrimento acinzentado, odor de peixe, pH > 4,5, teste das aminas positivo e clue cells) e a candidíase (corrimento grumoso, prurido, pH normal) não são consideradas IST e não exigem tratamento da parceria; já a tricomoníase (corrimento amarelo-esverdeado bolhoso, colo em framboesa) é IST e exige tratar a parceria. O HPV causa verrugas anogenitais (condiloma acuminado), tratadas com métodos destrutivos (ácido tricloroacético, crioterapia, eletrocauterização) ou imunomoduladores, e é prevenido pela vacina do PNI."
+     ],
+     "itens": [
+      "Gonorreia não complicada: ceftriaxona 500 mg IM dose única + azitromicina 1 g VO dose única.",
+      "Clamídia: azitromicina 1 g VO dose única ou doxiciclina 100 mg 12/12 h por 7 dias (doxiciclina não na gestante).",
+      "Gonorreia disseminada: ceftriaxona 1 g IM/IV por pelo menos 7 dias + azitromicina 1 g.",
+      "Tricomoníase: metronidazol 2 g VO dose única ou 250 mg 2 comprimidos 12/12 h por 7 dias; tratar a parceria.",
+      "Doença inflamatória pélvica ambulatorial: ceftriaxona 500 mg IM + doxiciclina 100 mg 12/12 h por 14 dias + metronidazol 500 mg 12/12 h por 14 dias."
+     ]
+    },
+    {
+     "t": "Úlceras genitais",
+     "tabela": {
+      "cab": [
+       "Doença",
+       "Agente",
+       "Lesão típica",
+       "Tratamento (PCDT IST)"
+      ],
+      "linhas": [
+       [
+        "Sífilis primária",
+        "Treponema pallidum",
+        "Úlcera única, indolor, endurecida",
+        "Benzatina 2,4 milhões UI"
+       ],
+       [
+        "Herpes genital",
+        "HSV-2 (e HSV-1)",
+        "Vesículas agrupadas que ulceram, dolorosas",
+        "Aciclovir 400 mg 8/8 h por 7–10 dias (1º episódio)"
+       ],
+       [
+        "Cancroide",
+        "Haemophilus ducreyi",
+        "Múltiplas, dolorosas, fundo sujo, bubão que fistuliza por orifício único",
+        "Azitromicina 1 g dose única"
+       ],
+       [
+        "Linfogranuloma venéreo",
+        "C. trachomatis L1–L3",
+        "Úlcera fugaz, bubão que fistuliza por vários orifícios ('bico de regador'), proctite",
+        "Doxiciclina 100 mg 12/12 h por 21 dias"
+       ],
+       [
+        "Donovanose",
+        "Klebsiella granulomatis",
+        "Úlcera indolor, vermelho-vivo, sangra fácil",
+        "Azitromicina 1 g semanal por pelo menos 3 semanas"
+       ]
+      ]
+     },
+     "texto": [
+      "Na abordagem sindrômica da úlcera genital sem diagnóstico etiológico, o PCDT orienta tratar sífilis e cancroide; se houver vesículas ou história de lesões recorrentes, tratar herpes."
+     ]
+    },
+    {
+     "t": "Prevenção: PrEP, PEP e doxi-PEP",
+     "texto": [
+      "A prevenção combinada inclui preservativo, testagem regular, tratamento como prevenção (indetectável = intransmissível), PrEP e PEP para HIV e vacinação contra HPV e hepatite B. Em março de 2026, a Portaria SCTIE/MS nº 16 incorporou ao SUS a doxiciclina como profilaxia pós-exposição para IST bacterianas (doxi-PEP): 200 mg em dose única até 72 horas após a relação sexual sem preservativo, para homens gays, bissexuais e outros HSH e mulheres trans com IST bacteriana recente, com oferta inicial na rede especializada. Confira os critérios finais no protocolo de implementação."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Doxi-PEP reduz principalmente sífilis e clamídia; o efeito sobre gonorreia é menor, pela resistência às tetraciclinas."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "O clássico é a gestante com teste rápido reagente, perguntando conduta, esquema e critério de tratamento adequado; ou a úlcera genital com bubão, para diferenciar cancroide de LGV."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Cancroide 'C' de 'chato e doloroso': múltiplas úlceras dolorosas, bubão com UM orifício. LGV: bubão com VÁRIOS orifícios, 'bico de regador'."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Gestante alérgica à penicilina: dessensibilização e benzatina; não existe alternativa adequada na gestação para prevenir sífilis congênita."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Uretrite: tratar gonococo E clamídia na mesma consulta (ceftriaxona 500 mg IM + azitromicina 1 g VO) e convocar parcerias."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas para Atenção Integral às Pessoas com Infecções Sexualmente Transmissíveis (PCDT-IST), ed. 2022 (Portaria SCTIE/MS nº 12/2021)",
+    "Ministério da Saúde — Portaria SCTIE/MS nº 16, de 10/03/2026 (incorpora doxiciclina como PEP de IST) e Relatório Conitec CP nº 104 (2025)",
+    "Ministério da Saúde/Dathi — Notícia 'Brasil avança na busca por novas tecnologias para o manejo da gonorreia' (03/2026)",
+    "Ministério da Saúde — Guia de Vigilância em Saúde, 6ª ed. revisada (2024), sífilis adquirida, em gestante e congênita",
+    "CDC — Sexually Transmitted Infections Treatment Guidelines (2021)"
+   ]
+  },
+  {
+   "tema": "Anemias",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Definição e abordagem inicial",
+     "texto": [
+      "Anemia é a redução da hemoglobina abaixo do valor esperado para idade, sexo e estado fisiológico. Os pontos de corte clássicos da OMS são Hb < 13 g/dL em homens, < 12 g/dL em mulheres não gestantes e < 11 g/dL em gestantes e em crianças de 6 meses a 5 anos. Em 2024 a OMS publicou nova diretriz que refina os cortes por faixa etária e por trimestre da gestação (por exemplo, < 10,5 g/dL no 2º trimestre e entre 6 e 23 meses) — confira os valores na diretriz quando a questão exigir.",
+      "A anemia é um sinal, não um diagnóstico: a investigação parte do volume corpuscular médio (VCM) e da contagem de reticulócitos, que separa a produção insuficiente (reticulócitos baixos) da destruição ou perda (reticulócitos altos). A anemia ferropriva é a mais comum no mundo e no Brasil, especialmente em crianças, gestantes e mulheres em idade fértil.",
+      "Na prática da Atenção Básica, o hemograma com índices hematimétricos, a contagem de reticulócitos e a ferritina resolvem a maior parte dos casos, e a história clínica (dieta, sangramentos, medicamentos, etilismo, origem familiar) orienta a investigação."
+     ]
+    },
+    {
+     "t": "Classificação morfológica",
+     "tabela": {
+      "cab": [
+       "Tipo",
+       "VCM",
+       "Principais causas"
+      ],
+      "linhas": [
+       [
+        "Microcítica",
+        "< 80 fL",
+        "Ferropriva, talassemias, anemia de doença crônica (às vezes), sideroblástica"
+       ],
+       [
+        "Normocítica",
+        "80–100 fL",
+        "Doença crônica/inflamação, doença renal crônica, perda aguda, hemólise, aplasia"
+       ],
+       [
+        "Macrocítica",
+        "> 100 fL",
+        "Deficiência de B12 ou folato, álcool, hepatopatia, hipotireoidismo, mielodisplasia, reticulocitose"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Índice de Mentzer (VCM/hemácias em milhões): < 13 sugere talassemia minor; > 13 sugere ferropenia. RDW alto favorece ferropenia."
+      }
+     ]
+    },
+    {
+     "t": "Anemia ferropriva",
+     "texto": [
+      "A causa no adulto é perda sanguínea até prova em contrário: menorragia na mulher em idade fértil e sangramento gastrointestinal oculto em homens e mulheres na pós-menopausa, o que obriga a investigar com endoscopia e colonoscopia. Outras causas: dieta pobre, gestação, doença celíaca, gastrectomia, cirurgia bariátrica, infecção por H. pylori e parasitoses (ancilostomíase, ainda comum no interior da Bahia).",
+      "A ferritina baixa é o exame mais específico (< 15 ng/mL confirma; < 30 ng/mL é usado como corte prático em muitos serviços). Ferro sérico baixo, transferrina (TIBC) alta e saturação de transferrina < 20% completam o perfil. Na inflamação, a ferritina sobe como proteína de fase aguda e pode mascarar a ferropenia.",
+      "Os sinais clínicos clássicos incluem palidez, astenia, glossite, queilite angular, coiloníquia (unhas em colher) e pica — especialmente a pagofagia, o desejo de comer gelo. A síndrome de Plummer-Vinson associa anemia ferropriva, disfagia por membranas esofágicas e glossite, e aumenta o risco de carcinoma epidermoide de esôfago. A transfusão fica reservada para instabilidade hemodinâmica ou sintomas graves, não para corrigir números."
+     ],
+     "itens": [
+      "Tratamento oral: sulfato ferroso, cerca de 60 a 120 mg de ferro elementar/dia no adulto; doses em dias alternados são uma opção com melhor absorção e tolerância.",
+      "Crianças: 3 a 5 mg/kg/dia de ferro elementar (SBP), por 3 a 6 meses ou até repor os estoques.",
+      "Resposta esperada: reticulocitose em 7 a 10 dias e aumento de cerca de 1–2 g/dL de Hb em 2 a 4 semanas; manter 3 meses após normalizar para repor estoques.",
+      "Ferro parenteral: intolerância ou falha ao oral, má absorção, perdas contínuas, DRC, 2º/3º trimestre com anemia importante."
+     ]
+    },
+    {
+     "t": "Prevenção no SUS",
+     "texto": [
+      "O Programa Nacional de Suplementação de Ferro do Ministério da Saúde prevê suplementação profilática para crianças de 6 a 24 meses (1 mg/kg/dia de ferro elementar) e para gestantes (40 mg de ferro elementar ao dia) com ácido fólico (400 mcg/dia), mantido o ferro até o 3º mês pós-parto. A Sociedade Brasileira de Pediatria recomenda iniciar mais cedo, a partir dos 3 meses em lactentes a termo, e antes em prematuros e de baixo peso. Confira a recomendação vigente na prova, pois os documentos do MS e da SBP diferem nas idades."
+     ]
+    },
+    {
+     "t": "Anemias macrocíticas",
+     "texto": [
+      "A deficiência de vitamina B12 causa anemia megaloblástica com neutrófilos hipersegmentados e pode causar alterações neurológicas (degeneração combinada subaguda da medula: perda da sensibilidade vibratória e proprioceptiva, ataxia, demência) mesmo sem anemia. As causas são anemia perniciosa (autoimune, com anticorpo antifator intrínseco), gastrectomia, bariátrica, metformina, inibidores de bomba de prótons por longo prazo e dieta vegana estrita. O ácido metilmalônico e a homocisteína ficam elevados.",
+      "A deficiência de folato tem quadro hematológico idêntico, sem dano neurológico, e eleva só a homocisteína. Ocorre em etilistas, gestantes, hemólise crônica e uso de metotrexato, fenitoína e sulfametoxazol-trimetoprima.",
+      "O tratamento da deficiência de B12 é a reposição parenteral (cianocobalamina intramuscular em ataque, seguida de manutenção) ou oral em altas doses quando a absorção passiva é suficiente; na anemia perniciosa, a reposição é por toda a vida. Na primeira semana de tratamento, a reticulocitose e a queda do potássio (pela produção de novas células) são esperadas e exigem monitorização em anemias graves."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Nunca tratar anemia megaloblástica só com ácido fólico sem afastar deficiência de B12: o folato corrige a anemia, mas o dano neurológico progride."
+      }
+     ]
+    },
+    {
+     "t": "Anemias hemolíticas e de doença crônica",
+     "texto": [
+      "Hemólise se reconhece por reticulocitose, LDH e bilirrubina indireta elevadas e haptoglobina baixa. O teste de Coombs direto separa as imunes (autoimune por anticorpo quente, frio, induzida por droga, reação transfusional) das não imunes: hemoglobinopatias (doença falciforme, muito prevalente na Bahia, e talassemias), defeitos de membrana (esferocitose), enzimopatias (deficiência de G6PD, desencadeada por infecções, primaquina, sulfas e fava) e microangiopatias (PTT, SHU, CIVD).",
+      "A anemia de doença crônica ou da inflamação resulta do aumento da hepcidina, que sequestra o ferro nos macrófagos: ferro sérico baixo, transferrina normal ou baixa e ferritina normal ou alta. É comum em artrite reumatoide, infecções crônicas, neoplasias e doença renal crônica (onde se soma a deficiência de eritropoetina)."
+     ],
+     "tabela": {
+      "cab": [
+       "Exame",
+       "Ferropriva",
+       "Doença crônica",
+       "Talassemia minor"
+      ],
+      "linhas": [
+       [
+        "Ferritina",
+        "Baixa",
+        "Normal ou alta",
+        "Normal"
+       ],
+       [
+        "Transferrina (TIBC)",
+        "Alta",
+        "Baixa ou normal",
+        "Normal"
+       ],
+       [
+        "Saturação de transferrina",
+        "Baixa",
+        "Baixa ou normal",
+        "Normal"
+       ],
+       [
+        "RDW",
+        "Alto",
+        "Normal",
+        "Normal"
+       ],
+       [
+        "Hemácias",
+        "Baixas",
+        "Baixas",
+        "Normais ou altas"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As questões trazem hemograma e cinética do ferro para classificar, ou pedem a investigação de anemia ferropriva no homem idoso (colonoscopia) e o diagnóstico de B12 com sintomas neurológicos em usuário de metformina ou pós-bariátrica."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Ferropriva: 'ferritina foge, transferrina chega' — ferritina baixa, transferrina alta. Doença crônica: o ferro fica 'preso' (hepcidina), ferritina alta."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Homem ou mulher pós-menopausa com ferropenia: investigar trato digestivo (endoscopia + colonoscopia) antes de atribuir à dieta."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Reticulócitos altos com anemia = perda ou hemólise. Reticulócitos baixos = problema de produção."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "World Health Organization — Guideline on haemoglobin cutoffs to define anaemia in individuals and populations (2024)",
+    "Ministério da Saúde — Programa Nacional de Suplementação de Ferro: manual de condutas gerais (2013)",
+    "Sociedade Brasileira de Pediatria — Consenso sobre anemia ferropriva: atualização (2021)",
+    "Associação Brasileira de Hematologia, Hemoterapia e Terapia Celular (ABHH) — materiais de diagnóstico de anemias",
+    "Harrison's Principles of Internal Medicine, 21ª ed.; Goldman-Cecil Medicine, 27ª ed."
+   ]
+  },
+  {
+   "tema": "Leucemias e linfomas",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Leucemias são neoplasias de células hematopoéticas que infiltram a medula e aparecem no sangue; linfomas são neoplasias de linfócitos que se apresentam principalmente em linfonodos e tecidos linfoides. A divisão entre agudas e crônicas é clínica e citológica: nas agudas há acúmulo de blastos (≥ 20% na medula ou no sangue pela OMS) e falência medular rápida; nas crônicas há proliferação de células maduras, com evolução mais arrastada.",
+      "Para a prova, o essencial é reconhecer o quadro típico de cada doença, saber os exames que confirmam (mielograma, imunofenotipagem, citogenética, biópsia de linfonodo) e identificar as emergências oncológicas. Na Bahia, vale lembrar que o HTLV-1 é endêmico em Salvador, uma das cidades com maior prevalência no país, e causa a leucemia/linfoma de células T do adulto.",
+      "Diante de suspeita de neoplasia hematológica, o encaminhamento ao centro de referência em onco-hematologia deve ser rápido, porque as leucemias agudas podem matar em dias por sangramento ou infecção."
+     ]
+    },
+    {
+     "t": "Leucemias agudas",
+     "texto": [
+      "O quadro é a falência medular: anemia (palidez, cansaço), plaquetopenia (petéquias, sangramentos) e neutropenia (infecções e febre), às vezes com hiperleucocitose, dor óssea, hepatoesplenomegalia e linfonodomegalia. A leucemia linfoblástica aguda (LLA) é o câncer mais comum da infância, com pico entre 2 e 5 anos; a leucemia mieloide aguda (LMA) predomina em adultos e idosos.",
+      "O diagnóstico é feito por mielograma com imunofenotipagem por citometria de fluxo e citogenética/biologia molecular, que definem prognóstico e tratamento. Bastonetes de Auer e mieloperoxidase positiva indicam linhagem mieloide.",
+      "O tratamento da LLA infantil é longo (cerca de 2 a 3 anos), em fases de indução, consolidação, intensificação e manutenção, com profilaxia do sistema nervoso central por quimioterapia intratecal. Na LMA, a indução clássica combina citarabina e uma antraciclina ('7+3'), e o transplante alogênico de células-tronco hematopoéticas é considerado nos pacientes de risco intermediário ou alto que alcançam remissão."
+     ],
+     "tabela": {
+      "cab": [
+       "Característica",
+       "LLA",
+       "LMA"
+      ],
+      "linhas": [
+       [
+        "Idade típica",
+        "Crianças (2–5 anos)",
+        "Adultos, idosos"
+       ],
+       [
+        "Achados",
+        "Linfonodos, baço, massa mediastinal (T), infiltração do SNC e testículo",
+        "Hiperplasia gengival e pele (M4/M5), CIVD (M3)"
+       ],
+       [
+        "Marcadores",
+        "TdT, CD19/CD10 (B) ou CD3 (T)",
+        "Mieloperoxidase, CD13, CD33, bastonetes de Auer"
+       ],
+       [
+        "Prognóstico",
+        "Cura > 85% em crianças",
+        "Pior, sobretudo em idosos"
+       ],
+       [
+        "Particularidade",
+        "Profilaxia do SNC obrigatória; Ph+ usa inibidor de tirosinoquinase",
+        "LPA t(15;17): ATRA + trióxido de arsênio"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Leucemia promielocítica aguda (LPA, t(15;17), PML-RARA) é emergência hematológica: CIVD com sangramento grave. Iniciar ácido transretinoico (ATRA) já na suspeita morfológica, sem esperar a confirmação molecular, e corrigir a coagulopatia."
+      }
+     ]
+    },
+    {
+     "t": "Leucemias crônicas",
+     "texto": [
+      "A leucemia mieloide crônica (LMC) é definida pelo cromossomo Philadelphia, t(9;22), que forma o gene BCR-ABL1. Cursa com leucocitose importante com desvio escalonado até mielócitos, basofilia, esplenomegalia volumosa e fosfatase alcalina leucocitária baixa. Tem fases crônica, acelerada e blástica. O tratamento é com inibidores de tirosinoquinase (imatinibe na primeira linha no SUS; dasatinibe e nilotinibe na resistência ou intolerância), e a resposta é monitorada por PCR quantitativo do BCR-ABL1.",
+      "A leucemia linfocítica crônica (LLC) é a leucemia mais comum do adulto em países ocidentais: idoso com linfocitose madura persistente (≥ 5.000 linfócitos B clonais/mm³), manchas de Gumprecht (células 'borradas') no esfregaço e imunofenótipo CD5+ CD23+. Muitos pacientes são assintomáticos e só observados; trata-se quando há doença ativa (sintomas B, citopenias por infiltração, linfonodos ou baço volumosos e progressivos). Complicações: hipogamaglobulinemia com infecções, anemia hemolítica autoimune e transformação de Richter."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Leucocitose acentuada com basofilia e baço enorme = LMC. Diferencial com reação leucemoide: nesta, a fosfatase alcalina leucocitária é alta e não há BCR-ABL1."
+      }
+     ]
+    },
+    {
+     "t": "Linfoma de Hodgkin",
+     "texto": [
+      "Tem distribuição bimodal (adultos jovens e idosos), apresenta-se com linfonodomegalia cervical ou supraclavicular indolor, frequentemente com massa mediastinal, e se dissemina por contiguidade. Sintomas B (febre, sudorese noturna, perda > 10% do peso em 6 meses), prurido e dor no linfonodo após álcool podem ocorrer. O diagnóstico é por biópsia excisional, que mostra células de Reed-Sternberg (CD15+, CD30+) em meio a infiltrado inflamatório; o subtipo mais comum é a esclerose nodular. Associa-se ao vírus Epstein-Barr.",
+      "O estadiamento é feito pelo sistema de Ann Arbor/Lugano com PET-CT. O tratamento clássico é a quimioterapia ABVD (doxorrubicina, bleomicina, vimblastina, dacarbazina), com ou sem radioterapia nos estádios iniciais; a cura passa de 80% na maioria dos cenários."
+     ]
+    },
+    {
+     "t": "Linfomas não Hodgkin",
+     "texto": [
+      "São um grupo heterogêneo, mais comuns em idosos e imunossuprimidos, com disseminação não contígua e acometimento extranodal frequente (trato gastrointestinal, pele, SNC, medula). Os indolentes (folicular, t(14;18)) evoluem em anos e são pouco curáveis; os agressivos (difuso de grandes células B, o mais comum) crescem rápido e são curáveis com R-CHOP (rituximabe, ciclofosfamida, doxorrubicina, vincristina, prednisona). O linfoma de Burkitt, com t(8;14) e c-MYC, tem padrão em 'céu estrelado' e altíssimo risco de síndrome de lise tumoral.",
+      "A investigação de linfonodomegalia deve considerar a idade, o tempo de evolução, o tamanho, a consistência e a localização. Linfonodos supraclaviculares têm alto risco de malignidade: o esquerdo (de Virchow) sugere neoplasia abdominal, e o direito, neoplasia torácica. A confirmação de qualquer linfoma exige biópsia excisional com imuno-histoquímica, pois a punção aspirativa não mostra a arquitetura do linfonodo."
+     ],
+     "itens": [
+      "MALT gástrico: associado ao H. pylori; nos estádios iniciais pode regredir com a erradicação.",
+      "Linfoma primário do SNC: associado a HIV com CD4 muito baixo e EBV.",
+      "Leucemia/linfoma de células T do adulto (ATLL): HTLV-1, hipercalcemia, lesões de pele, linfócitos em 'flor' — importante em Salvador."
+     ]
+    },
+    {
+     "t": "Emergências oncológicas",
+     "itens": [
+      "Síndrome de lise tumoral: hiperuricemia, hipercalemia, hiperfosfatemia, hipocalcemia e lesão renal; prevenção com hidratação vigorosa e alopurinol (rasburicase no alto risco).",
+      "Neutropenia febril: neutrófilos < 500/mm³ e febre; hemoculturas e betalactâmico antipseudomonas (cefepima, piperacilina-tazobactam) em até 1 hora.",
+      "Leucostase: leucócitos muito elevados (geralmente > 100 mil) com sintomas pulmonares e neurológicos; citorredução (hidroxiureia, leucaférese) e evitar transfusão de hemácias desnecessária.",
+      "Síndrome da veia cava superior e compressão medular por massas linfomatosas."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As questões descrevem o hemograma e o exame físico e pedem o diagnóstico (LLA em criança, LMC com basofilia, LLC em idoso, Hodgkin no jovem com massa mediastinal) ou a conduta numa emergência (LPA com CIVD, lise tumoral, neutropenia febril)."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Translocações: t(9;22) LMC (e LLA Ph+); t(15;17) LPA; t(14;18) folicular; t(8;14) Burkitt; t(11;14) manto."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Criança com pancitopenia, dor óssea e linfonodomegalia não deve receber corticoide antes do mielograma: pode mascarar a LLA e dificultar o diagnóstico."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Linfonodo > 2 cm, endurecido, indolor, persistente por mais de 4 semanas ou supraclavicular: biópsia excisional, não punção aspirativa."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "WHO Classification of Haematolymphoid Tumours, 5ª ed. (2022)",
+    "Ministério da Saúde/INCA — Diretrizes Diagnósticas e Terapêuticas da Leucemia Mieloide Crônica do Adulto e materiais do INCA sobre leucemias e linfomas",
+    "European LeukemiaNet — recomendações para LMA (2022) e LMC (2020)",
+    "iwCLL guidelines for chronic lymphocytic leukemia (2018)",
+    "Lugano classification for lymphoma staging (Cheson, 2014)",
+    "Harrison's Principles of Internal Medicine, 21ª ed."
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-sep01",
+   "area": "cm",
+   "tema": "Sepse",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 68 anos, diabético, chega à emergência de um hospital em Feira de Santana com febre, disúria e confusão há 1 dia. PA 82/48 mmHg, FC 118 bpm, FR 26 irpm. Lactato 4,6 mmol/L. Após 2.000 mL de Ringer lactato (peso 70 kg), a PA está 84/50 mmHg.",
+   "enunciado": "Qual a conduta mais adequada neste momento?",
+   "alternativas": [
+    "Repetir mais 2.000 mL de cristaloide antes de qualquer vasopressor",
+    "Aguardar a passagem de cateter venoso central para iniciar noradrenalina",
+    "Iniciar noradrenalina por acesso periférico, com meta inicial de PAM de 60–65 mmHg, mantendo o antimicrobiano já iniciado",
+    "Iniciar dobutamina como primeira droga",
+    "Administrar albumina 20% e reavaliar em 6 horas"
+   ],
+   "correta": 2,
+   "comentario": "Hipotensão persistente após cerca de 30 mL/kg define necessidade de vasopressor. A SSC 2026 recomenda noradrenalina como primeira linha, sugere iniciar por acesso periférico sem esperar o central e sugere PAM de 60–65 mmHg em pacientes com 65 anos ou mais (meta geral de 65 mmHg). Dobutamina é para disfunção miocárdica."
+  },
+  {
+   "id": "f-sep02",
+   "area": "cm",
+   "tema": "Sepse",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Mulher de 45 anos com pneumonia, internada na enfermaria, tem PA 100/60 mmHg, FR 24 irpm e está orientada. Plaquetas 85 mil, creatinina 2,1 mg/dL (basal 0,8) e bilirrubina normal.",
+   "enunciado": "Sobre as definições atuais (Sepsis-3) e a triagem, é correto afirmar:",
+   "alternativas": [
+    "Não há sepse, pois o qSOFA é de apenas 1 ponto",
+    "Há sepse, definida por aumento agudo de 2 ou mais pontos no SOFA atribuível à infecção",
+    "Há choque séptico, pois a PAS é ≤ 100 mmHg",
+    "O diagnóstico depende de procalcitonina elevada",
+    "Trata-se de 'sepse grave', que exige UTI"
+   ],
+   "correta": 1,
+   "comentario": "A Sepsis-3 define sepse como disfunção orgânica (Δ SOFA ≥ 2) por infecção: plaquetopenia e lesão renal já somam pontos. O qSOFA não exclui sepse, e a SSC 2026 recomenda não usá-lo isoladamente como triagem. Não há choque sem vasopressor e lactato > 2. Nenhum biomarcador isolado define sepse, e o termo 'sepse grave' foi abolido."
+  },
+  {
+   "id": "f-sep03",
+   "area": "cm",
+   "tema": "Sepse",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Paciente com peritonite secundária a perfuração de cólon evolui em uso de noradrenalina 0,3 mcg/kg/min para manter PAM de 65 mmHg, já com 3 L de cristaloide. Lactato 3,8 mmol/L.",
+   "enunciado": "Cite o diagnóstico sindrômico pela Sepsis-3 e duas medidas terapêuticas adicionais indicadas, além do antimicrobiano.",
+   "resposta": "Choque séptico (vasopressor para PAM ≥ 65 e lactato > 2 após volume). Medidas: controle cirúrgico do foco o mais rápido possível e associar vasopressina e/ou corticoide IV (hidrocortisona) diante de vasopressor em dose crescente.",
+   "comentario": "A Sepsis-3 define choque séptico por vasopressor + lactato > 2 mmol/L apesar de volume adequado. A SSC 2026 reforça o controle precoce do foco, sugere vasopressina quando a noradrenalina está em dose crescente e sugere corticoide IV no choque séptico (dose clássica de hidrocortisona 200 mg/dia, SSC 2021)."
+  },
+  {
+   "id": "f-men01",
+   "area": "cm",
+   "tema": "Meningites e encefalites",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Estudante de 19 anos, que mora em república em Salvador com outros 4 colegas, é internada com febre, cefaleia, vômitos e petéquias em membros. O líquor mostra diplococos Gram-negativos. Ela inicia ceftriaxona.",
+   "enunciado": "Quanto à quimioprofilaxia, é correto indicar:",
+   "alternativas": [
+    "Rifampicina apenas para os colegas não vacinados contra meningococo",
+    "Rifampicina 600 mg de 12/12 h por 2 dias para os colegas da república, idealmente em até 24 h",
+    "Rifampicina para todos os alunos da mesma faculdade",
+    "Quimioprofilaxia para a equipe de enfermagem que a atendeu com máscara",
+    "Não há indicação, pois o caso recebeu ceftriaxona"
+   ],
+   "correta": 1,
+   "comentario": "Pela Nota Técnica 154/2024 do MS, moradores do mesmo domicílio/alojamento são contatos próximos e recebem quimioprofilaxia independentemente da vacina: rifampicina 10 mg/kg (máx. 600 mg) 12/12 h por 2 dias, idealmente nas primeiras 24 h. Colegas sem contato com secreções e profissionais com EPI não recebem. O tratamento do caso com ceftriaxona dispensa a profilaxia do próprio caso, não dos contatos."
+  },
+  {
+   "id": "f-men02",
+   "area": "cm",
+   "tema": "Meningites e encefalites",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Homem de 72 anos, etilista, chega com febre, rigidez de nuca e confusão. Sem déficit focal ou papiledema. Líquor turvo, 1.800 células (85% neutrófilos), proteína 260 mg/dL e glicose 18 mg/dL (glicemia 120).",
+   "enunciado": "O esquema inicial mais adequado é:",
+   "alternativas": [
+    "Ceftriaxona isolada",
+    "Ceftriaxona + ampicilina + dexametasona antes ou junto da primeira dose do antibiótico",
+    "Aciclovir + ceftriaxona, sem corticoide",
+    "Penicilina cristalina isolada",
+    "Vancomicina + meropeném + anfotericina B"
+   ],
+   "correta": 1,
+   "comentario": "Líquor bacteriano em paciente > 50 anos e etilista: cobrir pneumococo, meningococo e Listeria, que não é sensível às cefalosporinas — ceftriaxona + ampicilina (IDSA 2004; Guia de Vigilância em Saúde 2024). A dexametasona deve ser dada antes ou com a primeira dose para reduzir sequelas, sobretudo na meningite pneumocócica."
+  },
+  {
+   "id": "f-men03",
+   "area": "cm",
+   "tema": "Meningites e encefalites",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Mulher de 34 anos apresenta há 3 dias febre, comportamento bizarro, afasia e uma crise convulsiva. RM com hipersinal em lobo temporal esquerdo. Líquor: 90 células (linfócitos), hemácias, proteína discretamente elevada e glicose normal.",
+   "enunciado": "Qual a principal hipótese e o tratamento que deve ser iniciado de imediato (com dose)?",
+   "resposta": "Encefalite herpética (HSV-1); aciclovir IV 10 mg/kg de 8/8 h, por 14 a 21 dias, iniciado já na suspeita, sem aguardar a PCR.",
+   "comentario": "Encefalite com acometimento temporal e líquor linfocítico com hemácias é o quadro clássico do HSV-1. O atraso do aciclovir aumenta a mortalidade e as sequelas; o diagnóstico é confirmado por PCR no líquor (Harrison, 21ª ed.; IDSA 2008 para encefalites)."
+  },
+  {
+   "id": "f-trop01",
+   "area": "cm",
+   "tema": "Doenças tropicais (Chagas, esquistossomose, leishmanioses)",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Criança de 4 anos, de Jequié (BA), tem febre há 6 semanas, emagrecimento e baço palpável a 10 cm do rebordo costal. Hemograma: Hb 7,1 g/dL, leucócitos 2.100/mm³, plaquetas 68 mil. Teste rápido rK39 reagente. ECG normal.",
+   "enunciado": "Qual o tratamento recomendado pelo Ministério da Saúde para essa criança?",
+   "alternativas": [
+    "Praziquantel 60 mg/kg dose única",
+    "Antimoniato de meglumina 20 mg Sb+5/kg/dia por 20 a 40 dias",
+    "Benznidazol 7,5 mg/kg/dia por 60 dias",
+    "Miltefosina por 28 dias",
+    "Anfotericina B lipossomal obrigatoriamente, pela idade"
+   ],
+   "correta": 1,
+   "comentario": "Febre prolongada, esplenomegalia volumosa, pancitopenia e rK39 reagente confirmam leishmaniose visceral. Pelo Guia de Vigilância em Saúde (2024), o antimoniato de meglumina é a primeira escolha; a anfotericina lipossomal é indicada em < 1 ano, > 50 anos, gestantes, HIV, disfunção orgânica, QTc > 450 ms, falha ou escores de gravidade elevados — nenhum presente aqui."
+  },
+  {
+   "id": "f-trop02",
+   "area": "cm",
+   "tema": "Doenças tropicais (Chagas, esquistossomose, leishmanioses)",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Lavrador de 52 anos, natural do sertão baiano, que viveu na infância em casa de taipa, procura a UBS por dispneia aos esforços e palpitações. ECG: bloqueio de ramo direito, bloqueio divisional anterossuperior esquerdo e extrassístoles ventriculares.",
+   "enunciado": "Sobre a principal hipótese, assinale a correta:",
+   "alternativas": [
+    "O diagnóstico é confirmado por gota espessa",
+    "O diagnóstico exige dois testes sorológicos de princípios diferentes",
+    "O benznidazol reverte a miocardiopatia dilatada estabelecida",
+    "A transmissão oral é rara e não tem importância epidemiológica atual",
+    "A forma indeterminada cursa com ECG alterado"
+   ],
+   "correta": 1,
+   "comentario": "Na fase crônica da doença de Chagas, a parasitemia é baixa e o diagnóstico é sorológico, com dois métodos distintos (PCDT de Chagas, 2018; II Consenso Brasileiro, 2016). O antiparasitário não muda o prognóstico da cardiopatia avançada. A transmissão oral é hoje a principal fonte de casos agudos. A forma indeterminada tem ECG e radiografia normais."
+  },
+  {
+   "id": "f-trop03",
+   "area": "cm",
+   "tema": "Doenças tropicais (Chagas, esquistossomose, leishmanioses)",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 30 anos, do Recôncavo baiano, que toma banho de rio desde criança, chega com hematêmese. Tem esplenomegalia volumosa, sem ascite, sem icterícia; transaminases e albumina normais. Endoscopia: varizes de esôfago de grosso calibre.",
+   "enunciado": "Qual a hipótese diagnóstica, o tipo de hipertensão portal e o tratamento antiparasitário (com dose)?",
+   "resposta": "Esquistossomose mansônica hepatoesplênica; hipertensão portal pré-sinusoidal (fibrose periportal de Symmers); praziquantel 50 mg/kg em dose única (adulto).",
+   "comentario": "Hipertensão portal com função hepática preservada em área endêmica sugere esquistossomose. O Ministério da Saúde (Vigilância da Esquistossomose Mansoni, 2014) recomenda praziquantel 50 mg/kg (adulto) ou 60 mg/kg (criança) em dose única, além do manejo endoscópico das varizes."
+  },
+  {
+   "id": "f-ist01",
+   "area": "cm",
+   "tema": "Infecções sexualmente transmissíveis",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Gestante de 22 semanas, na primeira consulta de pré-natal em uma UBS de Camaçari, tem teste rápido treponêmico reagente. Nega tratamento anterior e não sabe há quanto tempo foi infectada. Sem lesões.",
+   "enunciado": "Qual a conduta correta?",
+   "alternativas": [
+    "Aguardar o VDRL para decidir o tratamento",
+    "Benzilpenicilina benzatina 2,4 milhões UI IM em dose única",
+    "Benzilpenicilina benzatina 2,4 milhões UI IM semanal por 3 semanas, iniciando hoje, colher VDRL e convocar a parceria",
+    "Doxiciclina 100 mg 12/12 h por 30 dias",
+    "Ceftriaxona 1 g IM por 10 dias"
+   ],
+   "correta": 2,
+   "comentario": "Pelo PCDT-IST do MS, na gestante o teste rápido reagente autoriza tratar na hora, colhendo o VDRL para seguimento. Sífilis latente de duração ignorada recebe 3 doses semanais de 2,4 milhões UI (7,2 milhões). Doxiciclina é contraindicada na gestação e a benzatina é a única opção adequada. Parcerias são convocadas e tratadas."
+  },
+  {
+   "id": "f-ist02",
+   "area": "cm",
+   "tema": "Infecções sexualmente transmissíveis",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Homem de 28 anos apresenta há 4 dias corrimento uretral purulento e disúria. Não há laboratório disponível no serviço.",
+   "enunciado": "Pela abordagem sindrômica do Ministério da Saúde, o tratamento indicado é:",
+   "alternativas": [
+    "Ciprofloxacino 500 mg dose única",
+    "Ceftriaxona 500 mg IM dose única + azitromicina 1 g VO dose única",
+    "Penicilina benzatina 2,4 milhões UI",
+    "Azitromicina 1 g isolada",
+    "Metronidazol 2 g dose única"
+   ],
+   "correta": 1,
+   "comentario": "O PCDT-IST recomenda tratar gonococo e clamídia juntos: ceftriaxona 500 mg IM + azitromicina 1 g VO. O ciprofloxacino não é mais usado pela alta resistência gonocócica documentada no SenGono. Parcerias devem ser tratadas."
+  },
+  {
+   "id": "f-ist03",
+   "area": "cm",
+   "tema": "Infecções sexualmente transmissíveis",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 35 anos refere úlcera genital que surgiu e sumiu há 3 semanas; agora tem linfonodomegalia inguinal dolorosa unilateral, que começou a drenar por vários orifícios.",
+   "enunciado": "Qual o diagnóstico mais provável e o tratamento recomendado (droga, dose e duração)?",
+   "resposta": "Linfogranuloma venéreo (C. trachomatis sorotipos L1–L3); doxiciclina 100 mg VO 12/12 h por 21 dias.",
+   "comentario": "Úlcera fugaz seguida de bubão que fistuliza por múltiplos orifícios ('bico de regador') é típica do LGV. O PCDT-IST indica doxiciclina 100 mg 12/12 h por 21 dias (na gestante, azitromicina semanal por 3 semanas). O cancroide fistuliza por orifício único."
+  },
+  {
+   "id": "f-anem01",
+   "area": "cm",
+   "tema": "Anemias",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 64 anos, assintomático, faz exames de rotina na UBS: Hb 10,2 g/dL, VCM 72 fL, RDW 18%, ferritina 8 ng/mL. Nega sangramentos visíveis. Alimentação variada.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Iniciar sulfato ferroso e repetir hemograma em 6 meses, sem outros exames",
+    "Solicitar eletroforese de hemoglobina",
+    "Iniciar sulfato ferroso e encaminhar para endoscopia digestiva alta e colonoscopia",
+    "Prescrever vitamina B12 intramuscular",
+    "Solicitar mielograma"
+   ],
+   "correta": 2,
+   "comentario": "Anemia microcítica com RDW alto e ferritina < 15 ng/mL confirma ferropenia. Em homem idoso, a causa é perda gastrointestinal oculta até prova em contrário, com risco de câncer colorretal: repor ferro e investigar com endoscopia e colonoscopia (Harrison, 21ª ed.). Eletroforese seria para suspeita de talassemia, com ferritina normal."
+  },
+  {
+   "id": "f-anem02",
+   "area": "cm",
+   "tema": "Anemias",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Mulher de 58 anos, diabética em uso de metformina há 12 anos, refere formigamento nos pés e quedas. Hb 10,8 g/dL, VCM 112 fL, neutrófilos hipersegmentados. Exame: redução da sensibilidade vibratória e Romberg positivo.",
+   "enunciado": "Sobre o caso, é correto afirmar:",
+   "alternativas": [
+    "O ácido fólico isolado é o tratamento de escolha",
+    "O ácido metilmalônico deve estar normal",
+    "Trata-se provavelmente de deficiência de vitamina B12, e o tratamento é a reposição de B12, que pode ser feita mesmo antes da confirmação laboratorial completa",
+    "A neuropatia exclui causa hematológica e deve ser atribuída ao diabetes",
+    "Reticulocitose intensa é esperada antes do tratamento"
+   ],
+   "correta": 2,
+   "comentario": "Macrocitose com hipersegmentação e lesão de cordão posterior em usuária crônica de metformina sugere deficiência de B12. O ácido metilmalônico fica elevado (no folato, é normal). Tratar só com folato corrige a anemia e deixa o dano neurológico avançar. Antes do tratamento os reticulócitos são baixos (Harrison, 21ª ed.)."
+  },
+  {
+   "id": "f-anem03",
+   "area": "cm",
+   "tema": "Anemias",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Paciente com artrite reumatoide ativa tem Hb 10,5 g/dL, VCM 82 fL, ferro sérico baixo, transferrina baixa, saturação de 15% e ferritina de 420 ng/mL.",
+   "enunciado": "Qual o tipo de anemia e qual o mecanismo fisiopatológico central?",
+   "resposta": "Anemia de doença crônica (da inflamação); aumento da hepcidina induzido por citocinas (IL-6), que bloqueia a ferroportina e retém o ferro nos macrófagos e enterócitos.",
+   "comentario": "Ferro baixo com transferrina baixa e ferritina alta é o padrão da anemia inflamatória. A IL-6 estimula a hepcidina, que degrada a ferroportina (Harrison, 21ª ed.). Na ferropriva, a transferrina estaria alta e a ferritina baixa."
+  },
+  {
+   "id": "f-leu01",
+   "area": "cm",
+   "tema": "Leucemias e linfomas",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Mulher de 32 anos chega com gengivorragia e equimoses extensas. Hb 8 g/dL, leucócitos 2.800/mm³, plaquetas 18 mil, fibrinogênio 90 mg/dL, D-dímero muito elevado. O esfregaço mostra promielócitos anômalos com múltiplos bastonetes de Auer.",
+   "enunciado": "Qual a conduta imediata mais adequada?",
+   "alternativas": [
+    "Aguardar o resultado do PML-RARA para iniciar qualquer tratamento",
+    "Iniciar ácido transretinoico (ATRA) imediatamente e corrigir a coagulopatia com crioprecipitado e plaquetas",
+    "Iniciar heparina plena",
+    "Prescrever corticoide e reavaliar em 48 h",
+    "Indicar transplante de medula óssea de urgência"
+   ],
+   "correta": 1,
+   "comentario": "Promielócitos com bastonetes de Auer e CIVD sugerem leucemia promielocítica aguda. As recomendações (European LeukemiaNet 2022; Harrison, 21ª ed.) mandam iniciar ATRA já na suspeita morfológica, pois a hemorragia é a principal causa de morte precoce, com suporte de fibrinogênio e plaquetas. O tratamento padrão associa ATRA e trióxido de arsênio."
+  },
+  {
+   "id": "f-leu02",
+   "area": "cm",
+   "tema": "Leucemias e linfomas",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Homem de 50 anos com saciedade precoce. Baço a 12 cm do rebordo. Leucócitos 180.000/mm³ com mielócitos, metamielócitos e basofilia; plaquetas 520 mil; Hb 11 g/dL.",
+   "enunciado": "Qual exame confirma o diagnóstico mais provável e qual o tratamento de primeira linha?",
+   "alternativas": [
+    "Eletroforese de hemoglobina; hidroxiureia isolada",
+    "Pesquisa de BCR-ABL1/cromossomo Philadelphia; inibidor de tirosinoquinase (imatinibe)",
+    "Imunofenotipagem com CD5/CD23; observação",
+    "Biópsia de linfonodo; ABVD",
+    "Fosfatase alcalina leucocitária alta; antibiótico"
+   ],
+   "correta": 1,
+   "comentario": "Leucocitose com desvio escalonado, basofilia e esplenomegalia volumosa sugerem LMC, confirmada pela t(9;22)/BCR-ABL1. O tratamento é com inibidor de tirosinoquinase, imatinibe na primeira linha no SUS (Diretrizes do MS para LMC; ELN 2020). A fosfatase alcalina leucocitária é baixa na LMC."
+  },
+  {
+   "id": "f-leu03",
+   "area": "cm",
+   "tema": "Leucemias e linfomas",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Criança de 8 anos com linfoma de Burkitt inicia quimioterapia. Em 36 horas apresenta oligúria. Exames: K 6,8 mEq/L, fósforo 9 mg/dL, cálcio 6,5 mg/dL, ácido úrico 14 mg/dL, creatinina 2,4 mg/dL.",
+   "enunciado": "Qual a complicação e quais as duas medidas preventivas que deveriam ter sido adotadas antes da quimioterapia?",
+   "resposta": "Síndrome de lise tumoral; hidratação venosa vigorosa e hipouricemiante (rasburicase no alto risco, como no Burkitt, ou alopurinol).",
+   "comentario": "Hipercalemia, hiperfosfatemia, hipocalcemia, hiperuricemia e lesão renal após quimioterapia definem lise tumoral (critérios de Cairo-Bishop). Burkitt e leucemias com alta carga são de alto risco e devem receber hidratação e rasburicase profilática (Harrison, 21ª ed.)."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-sep01",
+   "a": "cm",
+   "tema": "Sepse",
+   "f": "Definição de sepse (Sepsis-3)?",
+   "v": "Disfunção orgânica ameaçadora à vida por resposta desregulada à infecção: Δ SOFA ≥ 2."
+  },
+  {
+   "id": "c-sep02",
+   "a": "cm",
+   "tema": "Sepse",
+   "f": "Definição de choque séptico?",
+   "v": "Vasopressor para PAM ≥ 65 mmHg + lactato > 2 mmol/L apesar de volume adequado."
+  },
+  {
+   "id": "c-sep03",
+   "a": "cm",
+   "tema": "Sepse",
+   "f": "Prazo do antibiótico na SSC 2026?",
+   "v": "Até 1 h no choque e na sepse provável/definida; até 3 h na sepse só possível sem choque."
+  },
+  {
+   "id": "c-sep04",
+   "a": "cm",
+   "tema": "Sepse",
+   "f": "Volume inicial na hipoperfusão por sepse?",
+   "v": "Pelo menos 30 mL/kg de cristaloide (preferir balanceado) nas primeiras 3 h, reavaliando."
+  },
+  {
+   "id": "c-sep05",
+   "a": "cm",
+   "tema": "Sepse",
+   "f": "Vasopressor de escolha e meta?",
+   "v": "Noradrenalina, pode iniciar em veia periférica; PAM 65 mmHg (60–65 se ≥ 65 anos)."
+  },
+  {
+   "id": "c-sep06",
+   "a": "cm",
+   "tema": "Sepse",
+   "f": "O qSOFA serve para triagem isolada?",
+   "v": "Não. SSC recomenda NEWS/NEWS2, MEWS ou SIRS em vez de qSOFA isolado."
+  },
+  {
+   "id": "c-men01",
+   "a": "cm",
+   "tema": "Meningites e encefalites",
+   "f": "Quando somar ampicilina na meningite?",
+   "v": "RN, > 50 anos, gestante, etilista ou imunossuprimido (cobrir Listeria)."
+  },
+  {
+   "id": "c-men02",
+   "a": "cm",
+   "tema": "Meningites e encefalites",
+   "f": "Dexametasona na meningite: dose e momento?",
+   "v": "0,15 mg/kg 6/6 h por 2–4 dias, antes ou junto da 1ª dose do antibiótico."
+  },
+  {
+   "id": "c-men03",
+   "a": "cm",
+   "tema": "Meningites e encefalites",
+   "f": "Quimioprofilaxia meningococo (adulto)?",
+   "v": "Rifampicina 600 mg 12/12 h por 2 dias; gestante: ceftriaxona 250 mg IM dose única."
+  },
+  {
+   "id": "c-men04",
+   "a": "cm",
+   "tema": "Meningites e encefalites",
+   "f": "Prazo para quimioprofilaxia de contatos (meningococo)?",
+   "v": "Idealmente nas primeiras 24 h; até 10 dias após a exposição."
+  },
+  {
+   "id": "c-men05",
+   "a": "cm",
+   "tema": "Meningites e encefalites",
+   "f": "Líquor bacteriano típico?",
+   "v": "Turvo, neutrófilos, proteína alta, glicose baixa (LCR/sangue < 0,4)."
+  },
+  {
+   "id": "c-men06",
+   "a": "cm",
+   "tema": "Meningites e encefalites",
+   "f": "Meningocócicas no PNI 2026?",
+   "v": "MenC aos 3 e 5 meses; ACWY aos 12 meses (substituiu MenC) e na adolescência (11–14 anos)."
+  },
+  {
+   "id": "c-trop01",
+   "a": "cm",
+   "tema": "Doenças tropicais (Chagas, esquistossomose, leishmanioses)",
+   "f": "ECG típico da cardiopatia chagásica?",
+   "v": "Bloqueio de ramo direito + bloqueio divisional anterossuperior esquerdo, extrassístoles."
+  },
+  {
+   "id": "c-trop02",
+   "a": "cm",
+   "tema": "Doenças tropicais (Chagas, esquistossomose, leishmanioses)",
+   "f": "Tratamento da doença de Chagas?",
+   "v": "Benznidazol 5 mg/kg/dia (adulto) por 60 dias; nifurtimox alternativo; não usar na gestação."
+  },
+  {
+   "id": "c-trop03",
+   "a": "cm",
+   "tema": "Doenças tropicais (Chagas, esquistossomose, leishmanioses)",
+   "f": "Praziquantel na esquistossomose?",
+   "v": "Dose única: 50 mg/kg (adulto) ou 60 mg/kg (criança)."
+  },
+  {
+   "id": "c-trop04",
+   "a": "cm",
+   "tema": "Doenças tropicais (Chagas, esquistossomose, leishmanioses)",
+   "f": "1ª escolha no calazar (MS)?",
+   "v": "Antimoniato de meglumina 20 mg Sb+5/kg/dia por 20–40 dias."
+  },
+  {
+   "id": "c-trop05",
+   "a": "cm",
+   "tema": "Doenças tropicais (Chagas, esquistossomose, leishmanioses)",
+   "f": "Anfotericina lipossomal no calazar: esquema?",
+   "v": "3 mg/kg/dia por 7 dias ou 4 mg/kg/dia por 5 dias."
+  },
+  {
+   "id": "c-trop06",
+   "a": "cm",
+   "tema": "Doenças tropicais (Chagas, esquistossomose, leishmanioses)",
+   "f": "Úlcera indolor de bordas em moldura após mata?",
+   "v": "Leishmaniose tegumentar (L. braziliensis); miltefosina VO ou antimonial."
+  },
+  {
+   "id": "c-ist01",
+   "a": "cm",
+   "tema": "Infecções sexualmente transmissíveis",
+   "f": "Sífilis recente: tratamento?",
+   "v": "Benzatina 2,4 milhões UI IM dose única (alternativa: doxiciclina 15 dias, exceto gestante)."
+  },
+  {
+   "id": "c-ist02",
+   "a": "cm",
+   "tema": "Infecções sexualmente transmissíveis",
+   "f": "Sífilis latente tardia ou ignorada?",
+   "v": "Benzatina 2,4 milhões UI semanal × 3 (7,2 milhões UI)."
+  },
+  {
+   "id": "c-ist03",
+   "a": "cm",
+   "tema": "Infecções sexualmente transmissíveis",
+   "f": "Tratamento adequado da sífilis na gestante?",
+   "v": "Benzatina completa para o estágio, iniciada até 30 dias antes do parto, intervalos ≤ 7 dias."
+  },
+  {
+   "id": "c-ist04",
+   "a": "cm",
+   "tema": "Infecções sexualmente transmissíveis",
+   "f": "Uretrite sindrômica (PCDT)?",
+   "v": "Ceftriaxona 500 mg IM + azitromicina 1 g VO, dose única."
+  },
+  {
+   "id": "c-ist05",
+   "a": "cm",
+   "tema": "Infecções sexualmente transmissíveis",
+   "f": "Resposta adequada ao tratamento da sífilis?",
+   "v": "Queda de 2 diluições do VDRL em até 6 meses (recente) ou 12 meses (tardia)."
+  },
+  {
+   "id": "c-ist06",
+   "a": "cm",
+   "tema": "Infecções sexualmente transmissíveis",
+   "f": "Doxi-PEP no SUS?",
+   "v": "Doxiciclina 200 mg dose única até 72 h após sexo sem preservativo (HSH e mulheres trans com IST recente; Portaria 16/2026)."
+  },
+  {
+   "id": "c-anem01",
+   "a": "cm",
+   "tema": "Anemias",
+   "f": "Exame mais específico para ferropenia?",
+   "v": "Ferritina baixa (< 15 ng/mL confirma; < 30 como corte prático)."
+  },
+  {
+   "id": "c-anem02",
+   "a": "cm",
+   "tema": "Anemias",
+   "f": "Ferropenia em homem ou mulher pós-menopausa?",
+   "v": "Investigar perda GI: endoscopia alta + colonoscopia."
+  },
+  {
+   "id": "c-anem03",
+   "a": "cm",
+   "tema": "Anemias",
+   "f": "B12 vs folato: exame que diferencia?",
+   "v": "Ácido metilmalônico elevado só na deficiência de B12 (homocisteína sobe nas duas)."
+  },
+  {
+   "id": "c-anem04",
+   "a": "cm",
+   "tema": "Anemias",
+   "f": "Cinética do ferro na doença crônica?",
+   "v": "Ferro baixo, transferrina baixa/normal, ferritina normal/alta (hepcidina alta)."
+  },
+  {
+   "id": "c-anem05",
+   "a": "cm",
+   "tema": "Anemias",
+   "f": "Suplementação de ferro na gestante (MS)?",
+   "v": "40 mg de ferro elementar/dia + ácido fólico 400 mcg/dia."
+  },
+  {
+   "id": "c-anem06",
+   "a": "cm",
+   "tema": "Anemias",
+   "f": "Marcadores laboratoriais de hemólise?",
+   "v": "Reticulocitose, LDH e bilirrubina indireta altos, haptoglobina baixa."
+  },
+  {
+   "id": "c-leu01",
+   "a": "cm",
+   "tema": "Leucemias e linfomas",
+   "f": "Câncer mais comum da infância?",
+   "v": "Leucemia linfoblástica aguda (pico 2–5 anos)."
+  },
+  {
+   "id": "c-leu02",
+   "a": "cm",
+   "tema": "Leucemias e linfomas",
+   "f": "LPA: translocação e tratamento?",
+   "v": "t(15;17) PML-RARA; ATRA imediato + trióxido de arsênio; risco de CIVD."
+  },
+  {
+   "id": "c-leu03",
+   "a": "cm",
+   "tema": "Leucemias e linfomas",
+   "f": "LMC: alteração genética e tratamento?",
+   "v": "t(9;22) BCR-ABL1 (Philadelphia); imatinibe (inibidor de tirosinoquinase)."
+  },
+  {
+   "id": "c-leu04",
+   "a": "cm",
+   "tema": "Leucemias e linfomas",
+   "f": "Imunofenótipo da LLC?",
+   "v": "Linfócitos B clonais CD5+ CD23+; manchas de Gumprecht."
+  },
+  {
+   "id": "c-leu05",
+   "a": "cm",
+   "tema": "Leucemias e linfomas",
+   "f": "Célula do linfoma de Hodgkin?",
+   "v": "Reed-Sternberg, CD15+ CD30+; tratamento clássico ABVD."
+  },
+  {
+   "id": "c-leu06",
+   "a": "cm",
+   "tema": "Leucemias e linfomas",
+   "f": "HTLV-1 causa qual neoplasia?",
+   "v": "Leucemia/linfoma de células T do adulto (hipercalcemia, lesões de pele)."
+  }
+ ]
+}
