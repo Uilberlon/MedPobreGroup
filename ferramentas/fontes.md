@@ -31,3 +31,9 @@ Conclusão: sem bibliografia oficial, usar a hierarquia abaixo e conferir a vers
 - Hiperaldosteronismo primário: Endocrine Society 2025 (rastrear todos os hipertensos).
 - LRA: KDIGO 2012 vigente; KDIGO 2026 AKI/AKD ainda em rascunho (consulta pública até maio/2026; versão final não publicada em 30/11/2026).
 - DRC: KDIGO 2024 (iSGLT2 com TFG ≥ 20; finerenona TFG ≥ 25; PAS < 120).
+
+### Confirmadas em 30/11/2026 (lote 05)
+- H. pylori: **V Consenso Brasileiro sobre Infecção por H. pylori** — Arq Gastroenterol 2026;63:e26043 (reunião em out/2025; substitui o IV Consenso de 2018). Erradicar todos os infectados; test-and-treat até 45 anos sem alarme; quádrupla com bismuto (IBP ou vonoprazana 20 mg 12/12h + bismuto 240 mg 12/12h + metronidazol 400–500 mg 6/6h + tetraciclina 500 mg 6/6h, 10–14 dias) em destaque; tripla com claritromicina 14 dias e dupla com amoxicilina em dose alta como alternativas; controle com teste respiratório ou antígeno fecal após suspender IBP 14 dias e antibiótico/bismuto 4 semanas. https://www.scielo.br/j/ag/a/G9BpZdBB8tHTKdF9b5nmSbp/ (esquemas de 2ª linha/resgate lidos só em resumo — conferir no texto integral).
+- Nefropatia por IgA: KDIGO 2025 IgAN/IgAV (publicada em set/2025, Kidney Int) — risco com proteinúria ≥ 0,5 g/d; meta < 0,5 g/d, ideal < 0,3; PA ≤ 120/70; IECA/BRA otimizado ± iSGLT2; sparsentan substitui o IECA/BRA onde aprovado; Nefecon 9 meses. https://kdigo.org/kdigo-announces-publication-of-igan-v-guideline/
+- Demais referências do lote (estáveis): diretriz europeia de hiponatremia 2014; UKKA hipercalemia 2023; KDIGO GD 2021, nefrite lúpica 2024, vasculite ANCA 2024; Baveno VII 2022; EASL 2018 e AASLD 2021 (ascite/PBE/SHR); ACG 2021 (HDA) e 2023 (HDB); Lyon 2.0; Roma IV.
+- Alocação de fígado no Brasil por MELD: regra vigente não confirmada neste lote (resumo orienta conferir portaria do SNT).

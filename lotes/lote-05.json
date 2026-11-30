@@ -1,0 +1,1514 @@
+{
+ "resumos": [
+  {
+   "tema": "Distúrbios do sódio e potássio",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Os distúrbios do sódio são, na verdade, distúrbios da água: a natremia reflete a relação entre o sódio e a água corporal total, e não o estoque de sódio. Por isso, o raciocínio começa pela osmolalidade plasmática e pelo volume extracelular, e não pela quantidade de sal que o paciente ingeriu. Já o potássio é o principal cátion intracelular; pequenas variações no plasma alteram o potencial de repouso da membrana e podem causar arritmias fatais.",
+      "Na prova, o examinador cobra três coisas: classificar a hiponatremia, saber o limite seguro de correção (para evitar a síndrome de desmielinização osmótica) e conduzir a hipercalemia com alteração eletrocardiográfica na ordem certa. Na Bahia, vale lembrar da leptospirose, comum em Salvador nas épocas de chuva, que cursa com lesão renal aguda não oligúrica e hipocalemia — um padrão que ajuda no diagnóstico diferencial."
+     ]
+    },
+    {
+     "t": "Hiponatremia: classificação e investigação",
+     "texto": [
+      "Hiponatremia é sódio sérico < 135 mEq/L; é grave quando < 125 mEq/L. O primeiro passo é medir a osmolalidade plasmática para afastar a pseudo-hiponatremia (hiperlipidemia, hiperproteinemia, com osmolalidade normal) e a hiponatremia hipertônica (hiperglicemia, manitol). Na hiperglicemia, corrige-se o sódio somando cerca de 1,6 a 2,4 mEq/L para cada 100 mg/dL de glicose acima de 100.",
+      "Confirmada a hiponatremia hipotônica (osmolalidade < 275 mOsm/kg), avalia-se a osmolalidade urinária (< 100 mOsm/kg sugere polidipsia primária ou baixa ingestão de solutos, como na potomania do cervejeiro) e o sódio urinário, junto com o estado volêmico."
+     ],
+     "tabela": {
+      "cab": [
+       "Volemia",
+       "Sódio urinário",
+       "Causas principais"
+      ],
+      "linhas": [
+       [
+        "Hipovolemia",
+        "< 30 mEq/L",
+        "Vômitos, diarreia, perdas para terceiro espaço"
+       ],
+       [
+        "Hipovolemia",
+        "> 30 mEq/L",
+        "Diuréticos (sobretudo tiazídicos), insuficiência adrenal, perda cerebral de sal"
+       ],
+       [
+        "Euvolemia",
+        "> 30 mEq/L",
+        "SIADH, hipotireoidismo, insuficiência adrenal secundária, tiazídicos"
+       ],
+       [
+        "Hipervolemia",
+        "< 30 mEq/L",
+        "Insuficiência cardíaca, cirrose, síndrome nefrótica"
+       ],
+       [
+        "Hipervolemia",
+        "> 30 mEq/L",
+        "Doença renal avançada"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "SIADH é diagnóstico de exclusão: hiponatremia hipotônica, urina inapropriadamente concentrada (> 100 mOsm/kg), sódio urinário > 30 mEq/L, euvolemia e função tireoidiana e adrenal normais. Ácido úrico baixo reforça."
+      }
+     ]
+    },
+    {
+     "t": "Hiponatremia: tratamento e limites de correção",
+     "texto": [
+      "A conduta depende dos sintomas, não só do número. Com sintomas graves (convulsão, rebaixamento, vômitos, sinais de herniação), a diretriz europeia (2014) recomenda bolus de 150 mL de NaCl 3% em 20 minutos, repetível até duas vezes, com meta de elevar 5 mEq/L na primeira hora. Na hiponatremia crônica e assintomática, trata-se a causa: soro fisiológico na hipovolemia, restrição hídrica na SIADH e no hipervolêmico, suspensão do tiazídico."
+     ],
+     "itens": [
+      "Limite de correção: não ultrapassar 10 mEq/L nas primeiras 24 h e 8 mEq/L em cada 24 h seguintes.",
+      "Pacientes de alto risco para desmielinização (alcoolismo, desnutrição, hipocalemia, cirrose, Na < 120): manter-se perto de 8 mEq/L em 24 h.",
+      "Na SIADH refratária à restrição hídrica: ureia oral ou, em casos selecionados, tolvaptana.",
+      "Se houver correção excessiva: soro glicosado 5% e desmopressina para trazer o sódio de volta ao alvo."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "A síndrome de desmielinização osmótica aparece 2 a 6 dias após a correção rápida: disartria, disfagia, tetraparesia e síndrome do encarcerado. Soro fisiológico em SIADH pode piorar o sódio, porque o rim excreta o sal e retém a água."
+      }
+     ]
+    },
+    {
+     "t": "Hipernatremia",
+     "texto": [
+      "Hipernatremia (Na > 145 mEq/L) sempre indica déficit relativo de água e quase sempre acontece em quem não tem acesso livre à água ou não sente sede: idosos acamados, pacientes intubados, lactentes. A osmolalidade urinária separa as causas: urina concentrada sugere perdas extrarrenais ou insensíveis; urina diluída sugere diabetes insípido (central, que responde à desmopressina, ou nefrogênico, como no uso de lítio e na hipercalcemia).",
+      "O tratamento é repor água livre (via oral ou SG 5%). Na hipernatremia crônica, reduzir no máximo cerca de 10 mEq/L em 24 h para evitar edema cerebral. Com choque, primeiro restaurar a volemia com cristaloide isotônico."
+     ]
+    },
+    {
+     "t": "Hipocalemia",
+     "texto": [
+      "Hipocalemia é K < 3,5 mEq/L. As causas mais comuns são perdas gastrointestinais, diuréticos, alcalose e o deslocamento para dentro da célula (insulina, beta-2-agonistas). Fraqueza muscular, íleo, rabdomiólise e alterações no ECG (onda U, achatamento de T, infradesnivelamento de ST) aparecem nos casos mais graves."
+     ],
+     "itens": [
+      "Potássio urinário < 20 mEq/dia sugere perda extrarrenal; > 30 mEq/dia sugere perda renal.",
+      "Perda renal com hipertensão: hiperaldosteronismo primário, estenose de artéria renal, Cushing.",
+      "Perda renal sem hipertensão: diuréticos, vômitos (bicarbonatúria), síndromes de Bartter e Gitelman, acidose tubular renal.",
+      "Reposição oral é preferível; IV em veia periférica até cerca de 10 mEq/h (mais em acesso central com monitorização), conforme o protocolo institucional.",
+      "Corrigir o magnésio: hipomagnesemia mantém a perda renal de potássio e torna a hipocalemia refratária."
+     ]
+    },
+    {
+     "t": "Hipercalemia",
+     "texto": [
+      "Hipercalemia é K > 5,0–5,5 mEq/L. Antes de tratar, afaste a pseudo-hipercalemia (hemólise da amostra, garrote prolongado, leucocitose ou plaquetose extremas). As causas verdadeiras são principalmente lesão renal aguda e doença renal crônica, medicamentos (IECA, BRA, espironolactona, AINE, trimetoprima, heparina), acidose, rabdomiólise, lise tumoral e insuficiência adrenal.",
+      "O ECG mostra a progressão: onda T apiculada, alargamento do PR e perda da onda P, QRS alargado e, por fim, padrão sinusoidal e assistolia. A diretriz da UK Kidney Association (2023) organiza a conduta em etapas."
+     ],
+     "tabela": {
+      "cab": [
+       "Etapa",
+       "Medida",
+       "Início / observação"
+      ],
+      "linhas": [
+       [
+        "1. Estabilizar a membrana",
+        "Gluconato de cálcio 10% IV (30 mL na UKKA 2023; repetir se o ECG não melhorar)",
+        "1–3 min; não reduz o potássio"
+       ],
+       [
+        "2. Desviar para dentro da célula",
+        "Insulina regular 10 UI + 25 g de glicose IV; salbutamol nebulizado como adjuvante",
+        "15–30 min; monitorar glicemia"
+       ],
+       [
+        "3. Remover do corpo",
+        "Quelantes (ciclossilicato de zircônio sódico, poliestirenossulfonato), diurético de alça, diálise",
+        "Horas; diálise se refratária ou com LRA oligúrica"
+       ],
+       [
+        "Bicarbonato",
+        "Só se houver acidose metabólica associada",
+        "Efeito modesto isoladamente"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "\"C BIG K Drop\": Cálcio, Beta-2-agonista, Insulina com Glicose, Kayexalate/quelante, Diurético ou Diálise."
+      }
+     ]
+    },
+    {
+     "t": "Contexto clínico e pegadinhas",
+     "itens": [
+      "Hipocalemia + alcalose metabólica + hipertensão: pense em hiperaldosteronismo primário (relação aldosterona/renina).",
+      "Tiazídico causa hiponatremia; diurético de alça raramente, porque prejudica a concentração da urina.",
+      "Insuficiência adrenal primária: hiponatremia com hipercalemia; secundária: hiponatremia sem hipercalemia.",
+      "Leptospirose: LRA não oligúrica com hipocalemia (perda tubular de potássio) — atenção na Bahia após enchentes."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Cálcio vem primeiro quando há alteração no ECG, mas não baixa o potássio. Sem a etapa 2 e 3, a hipercalemia volta."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "O caso típico do SUS-BA traz um idoso com hiponatremia em uso de tiazídico ou um paciente com câncer de pulmão de pequenas células e SIADH, pedindo a classificação e a conduta. Outra situação frequente é a convulsão por hiponatremia grave, em que a resposta é NaCl 3% em bolus, e não restrição hídrica. Na hipercalemia, a questão costuma mostrar um ECG com T apiculada num renal crônico usando IECA e pede a primeira medida: gluconato de cálcio.",
+      "Questões de resposta curta pedem o limite de correção (10 mEq/L nas primeiras 24 h; 8 mEq/L em pacientes de alto risco) e o nome da complicação da correção rápida (síndrome de desmielinização osmótica)."
+     ]
+    }
+   ],
+   "refs": [
+    "Spasovski G et al. — Clinical practice guideline on diagnosis and treatment of hyponatraemia (ESE/ESICM/ERBP, 2014)",
+    "UK Kidney Association — Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults (2023)",
+    "Harrison — Medicina Interna, 21ª ed. (2022): distúrbios hidroeletrolíticos",
+    "Ministério da Saúde — Leptospirose: diagnóstico e manejo clínico (2014)"
+   ]
+  },
+  {
+   "tema": "Distúrbios ácido-base",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "A gasometria arterial é uma das ferramentas mais cobradas na prova porque mistura fisiologia e raciocínio clínico. O pH depende da relação entre o bicarbonato (controlado pelo rim) e a PaCO2 (controlada pelo pulmão), como mostra a equação de Henderson-Hasselbalch. Valores de referência: pH 7,35–7,45, PaCO2 35–45 mmHg e HCO3 22–26 mEq/L.",
+      "A leitura deve ser sistemática: (1) o pH está ácido ou alcalino? (2) o distúrbio primário é metabólico ou respiratório? (3) a compensação é adequada? (4) se metabólica, qual o ânion gap? (5) há distúrbio associado (delta-delta)? Pular etapas é o que leva ao erro nas questões com distúrbios mistos."
+     ]
+    },
+    {
+     "t": "Compensação esperada",
+     "texto": [
+      "A compensação nunca normaliza completamente o pH (exceto na alcalose respiratória crônica, que pode chegar perto) e segue fórmulas previsíveis. Se o valor medido fugir do esperado, há um segundo distúrbio."
+     ],
+     "tabela": {
+      "cab": [
+       "Distúrbio primário",
+       "Compensação esperada"
+      ],
+      "linhas": [
+       [
+        "Acidose metabólica",
+        "PaCO2 esperada = 1,5 × HCO3 + 8 (± 2) — fórmula de Winter"
+       ],
+       [
+        "Alcalose metabólica",
+        "PaCO2 sobe ≈ 0,7 mmHg para cada 1 mEq/L de aumento do HCO3"
+       ],
+       [
+        "Acidose respiratória aguda",
+        "HCO3 sobe 1 mEq/L para cada 10 mmHg de PaCO2"
+       ],
+       [
+        "Acidose respiratória crônica",
+        "HCO3 sobe 3,5–4 mEq/L para cada 10 mmHg"
+       ],
+       [
+        "Alcalose respiratória aguda",
+        "HCO3 cai 2 mEq/L para cada 10 mmHg"
+       ],
+       [
+        "Alcalose respiratória crônica",
+        "HCO3 cai 4–5 mEq/L para cada 10 mmHg"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Atalho para acidose metabólica: a PaCO2 esperada é aproximadamente igual aos dois últimos dígitos do pH (pH 7,25 → PaCO2 ≈ 25)."
+      }
+     ]
+    },
+    {
+     "t": "Acidose metabólica e ânion gap",
+     "texto": [
+      "O ânion gap (AG) estima os ânions não medidos: AG = Na − (Cl + HCO3), com valor normal em torno de 8–12 mEq/L (depende do laboratório). A albumina é o principal ânion não medido: para cada 1 g/dL de queda da albumina, o AG normal cai cerca de 2,5 mEq/L, e é preciso corrigir antes de concluir que o AG está normal.",
+      "Acidose com AG aumentado indica acúmulo de um ácido: lactato, cetoácidos, toxinas ou ácidos retidos na doença renal. Acidose com AG normal (hiperclorêmica) indica perda de bicarbonato pelo intestino ou pelo rim, ou ganho de cloro (excesso de soro fisiológico)."
+     ],
+     "tabela": {
+      "cab": [
+       "AG aumentado",
+       "AG normal (hiperclorêmica)"
+      ],
+      "linhas": [
+       [
+        "Cetoacidose (diabética, alcoólica, jejum)",
+        "Diarreia, fístulas, ostomias"
+       ],
+       [
+        "Acidose lática (choque, sepse, metformina em contexto de hipóxia)",
+        "Acidose tubular renal (tipos 1, 2 e 4)"
+       ],
+       [
+        "Uremia (DRC avançada, LRA)",
+        "Infusão de grande volume de SF 0,9%"
+       ],
+       [
+        "Intoxicações: metanol, etilenoglicol, salicilatos",
+        "Ureterossigmoidostomia, acetazolamida"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "GOLDMARK para AG aumentado: Glicóis, Oxoprolina (paracetamol), L-lactato, D-lactato, Metanol, Aspirina, Renal (uremia), Cetoacidose."
+      }
+     ]
+    },
+    {
+     "t": "Ferramentas auxiliares",
+     "itens": [
+      "Delta-delta: (AG − 12) ÷ (24 − HCO3). Entre 1 e 2: acidose de AG aumentado pura; < 1: há também acidose hiperclorêmica; > 2: há também alcalose metabólica.",
+      "Gap osmolar = osmolalidade medida − calculada [2 × Na + glicose/18 + ureia/6]. Acima de 10 mOsm/kg com acidose de AG alto sugere metanol ou etilenoglicol.",
+      "AG urinário = (Na + K) urinários − Cl urinário: negativo na diarreia (o rim excreta amônio normalmente); positivo na acidose tubular renal distal.",
+      "Acidose tubular tipo 4 (hipoaldosteronismo): acidose hiperclorêmica com hipercalemia, comum no diabético com nefropatia e no uso de IECA/espironolactona."
+     ]
+    },
+    {
+     "t": "Alcalose metabólica",
+     "texto": [
+      "Alcalose metabólica exige um fator que gere bicarbonato (perda de ácido gástrico, diuréticos, excesso de mineralocorticoide) e um que a mantenha (hipovolemia, hipocalemia, hipocloremia). O cloro urinário é a chave da classificação."
+     ],
+     "itens": [
+      "Cloro urinário < 20 mEq/L (responsiva a cloreto): vômitos, sonda nasogástrica, uso prévio de diurético, pós-hipercapnia. Trata-se com SF 0,9% e reposição de potássio.",
+      "Cloro urinário > 20 mEq/L (resistente a cloreto): com hipertensão, hiperaldosteronismo e Cushing; sem hipertensão, Bartter, Gitelman e diurético em uso atual.",
+      "Na estenose hipertrófica de piloro, o lactente tem alcalose metabólica hipoclorêmica e hipocalêmica — caso clássico de pediatria."
+     ]
+    },
+    {
+     "t": "Distúrbios respiratórios",
+     "texto": [
+      "A acidose respiratória resulta de hipoventilação: depressão do centro respiratório (opioides, sedativos), doença neuromuscular, DPOC exacerbada ou fadiga na asma grave. O tratamento é ventilatório (ventilação não invasiva na DPOC exacerbada com pH < 7,35 e PaCO2 > 45, ou intubação), não bicarbonato.",
+      "A alcalose respiratória vem de hiperventilação: ansiedade, dor, hipoxemia, tromboembolismo pulmonar, sepse inicial, gestação, cirrose e intoxicação por salicilato (que tipicamente causa alcalose respiratória mais acidose metabólica de AG aumentado)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Na asma grave, PaCO2 normal ou alta é sinal de fadiga e insuficiência respiratória iminente, não de melhora."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento: o que realmente importa",
+     "itens": [
+      "Tratar a causa é a regra: insulina e volume na cetoacidose, perfusão e controle do foco na acidose lática.",
+      "Bicarbonato na cetoacidose diabética só se pH < 6,9 (Diretriz SBD); na acidose lática, não melhora desfecho de rotina — considerar em pH < 7,2 com LRA grave (estudo BICAR-ICU).",
+      "Acidose metabólica da DRC: considerar bicarbonato oral quando o HCO3 sérico fica persistentemente < 18 mEq/L, sem ultrapassar o limite superior do normal (KDIGO 2024).",
+      "Metanol e etilenoglicol: fomepizol ou etanol, e hemodiálise."
+     ]
+    },
+    {
+     "t": "Passo a passo com um exemplo",
+     "texto": [
+      "Considere um paciente séptico com pH 7,22, PaCO2 30 mmHg, HCO3 12 mEq/L, Na 138, Cl 104 e albumina 2,0 g/dL. Primeiro, o pH é ácido e o HCO3 está baixo: acidose metabólica primária. Segundo, a PaCO2 esperada pela fórmula de Winter é 1,5 × 12 + 8 = 26 ± 2; a PaCO2 medida de 30 está acima do esperado, o que indica acidose respiratória associada (provável fadiga ou hipoventilação).",
+      "Terceiro, o ânion gap medido é 138 − (104 + 12) = 22. Como a albumina está 2 g/dL abaixo do normal (4,0), soma-se cerca de 5 ao valor de referência ou ao AG, e o AG corrigido fica em torno de 27 — claramente aumentado, compatível com acidose lática. Quarto, o delta-delta: (27 − 12) ÷ (24 − 12) = 1,25, entre 1 e 2, ou seja, sem distúrbio metabólico adicional.",
+      "Conclusão: acidose metabólica de AG aumentado (lática) com acidose respiratória associada. A conduta é tratar o choque e o foco infeccioso e avaliar suporte ventilatório; bicarbonato não é a primeira medida. Esse raciocínio em quatro passos resolve a maior parte das gasometrias de prova, inclusive as de distúrbios triplos."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As questões trazem uma gasometria e pedem o distúrbio. Os cenários mais frequentes são: diabético com cetoacidose (acidose de AG alto com compensação respiratória adequada); criança com diarreia e acidose hiperclorêmica; vômitos de repetição com alcalose metabólica hipoclorêmica; DPOC com acidose respiratória crônica agudizada; e intoxicação por salicilato com distúrbio misto.",
+      "Na Bahia, as provas de resposta curta podem pedir o cálculo do AG ou da PaCO2 esperada pela fórmula de Winter. Faça a conta no papel e sempre corrija o AG pela albumina em paciente desnutrido ou cirrótico."
+     ]
+    }
+   ],
+   "refs": [
+    "Harrison — Medicina Interna, 21ª ed. (2022): acidose e alcalose",
+    "Berend K, de Vries APJ, Gans ROB — Physiological approach to assessment of acid-base disturbances. N Engl J Med (2014)",
+    "Sociedade Brasileira de Diabetes — Diretriz: Cetoacidose diabética (2023)",
+    "KDIGO — Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (2024)",
+    "Jaber S et al. — Sodium bicarbonate therapy for severe metabolic acidaemia (BICAR-ICU). Lancet (2018)"
+   ]
+  },
+  {
+   "tema": "Glomerulopatias",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "As glomerulopatias são doenças do filtro renal e se apresentam por síndromes clínicas, que orientam o raciocínio antes da biópsia. As duas grandes síndromes são a nefrótica (lesão de podócito, com proteinúria maciça) e a nefrítica (inflamação glomerular, com hematúria dismórfica, hipertensão e queda da função renal). Entre elas existem formas mistas, e no extremo grave está a glomerulonefrite rapidamente progressiva.",
+      "No Brasil, o Registro Paulista e o Registro Brasileiro de Glomerulopatias mostram a glomeruloesclerose segmentar e focal (GESF), a nefropatia membranosa, a nefropatia por IgA e a nefrite lúpica como as mais biopsiadas. Na Bahia, duas particularidades contam: a alta proporção de população negra, com maior frequência de GESF (associada a variantes do gene APOL1), e a esquistossomose mansônica, que causa glomerulopatia em pacientes com a forma hepatoesplênica."
+     ]
+    },
+    {
+     "t": "Síndrome nefrótica x nefrítica",
+     "tabela": {
+      "cab": [
+       "Característica",
+       "Síndrome nefrótica",
+       "Síndrome nefrítica"
+      ],
+      "linhas": [
+       [
+        "Proteinúria",
+        "> 3,5 g/24 h (adulto); > 40 mg/m²/h ou relação P/C > 2 (criança)",
+        "Geralmente < 3,5 g/24 h"
+       ],
+       [
+        "Sedimento",
+        "Pobre; cilindros graxos, lipidúria",
+        "Hematúria dismórfica, cilindros hemáticos"
+       ],
+       [
+        "Clínica",
+        "Edema importante, hipoalbuminemia, dislipidemia",
+        "Hipertensão, oligúria, edema, azotemia"
+       ],
+       [
+        "Complicações típicas",
+        "Trombose (veia renal), infecções, hiperlipidemia",
+        "Congestão, encefalopatia hipertensiva, LRA"
+       ],
+       [
+        "Exemplos",
+        "Lesão mínima, GESF, membranosa",
+        "GN pós-estreptocócica, IgA, lúpus, vasculites"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Cilindro hemático e hemácias dismórficas localizam a hematúria no glomérulo. Hematúria isomórfica sugere causa urológica."
+      }
+     ]
+    },
+    {
+     "t": "Principais causas de síndrome nefrótica",
+     "itens": [
+      "Doença por lesão mínima: principal causa na criança (corticossensível na maioria); no adulto, associar a AINE e linfoma de Hodgkin. Microscopia óptica normal, fusão podocitária na eletrônica.",
+      "GESF: primária ou secundária (obesidade, HIV, APOL1, refluxo, perda de néfrons). Mais comum em pacientes negros; resposta pior ao corticoide.",
+      "Nefropatia membranosa: principal causa primária no adulto branco idoso; anticorpo anti-PLA2R em cerca de 70% das primárias. Secundária a hepatite B, lúpus classe V, tumores sólidos, drogas. Maior risco de trombose de veia renal.",
+      "Nefropatia diabética: a causa mais comum de proteinúria nefrótica na prática, sem necessidade de biópsia quando o quadro é típico.",
+      "Amiloidose: idoso com proteinúria, rins aumentados, cardiomiopatia ou mieloma."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Esquistossomose hepatoesplênica: glomerulopatia por imunocomplexos, geralmente membranoproliferativa ou GESF, com proteinúria e hipocomplementemia — lembrar nos casos baianos com esplenomegalia e varizes."
+      }
+     ]
+    },
+    {
+     "t": "Principais causas de síndrome nefrítica",
+     "texto": [
+      "A glomerulonefrite pós-estreptocócica é a forma clássica na criança: surge 1 a 3 semanas após faringite ou 3 a 6 semanas após impetigo, com edema, hipertensão e urina escura. O C3 está baixo e se normaliza em 6 a 8 semanas; ASLO elevado após faringite. O tratamento é de suporte (restrição de sal e água, diurético de alça, anti-hipertensivo). Complemento baixo por mais de 8 semanas exige biópsia.",
+      "A nefropatia por IgA (doença de Berger) é a glomerulonefrite primária mais comum do mundo: hematúria macroscópica 1 a 3 dias após infecção de vias aéreas superiores, com complemento normal. A KDIGO 2025 de IgA define risco de progressão com proteinúria ≥ 0,5 g/dia e propõe meta de proteinúria < 0,5 g/dia, idealmente < 0,3 g/dia, com PA ≤ 120/70 mmHg."
+     ],
+     "tabela": {
+      "cab": [
+       "Glomerulonefrite",
+       "Complemento",
+       "Pista"
+      ],
+      "linhas": [
+       [
+        "Pós-estreptocócica",
+        "C3 baixo (transitório)",
+        "Faringite ou impetigo semanas antes"
+       ],
+       [
+        "Nefropatia por IgA",
+        "Normal",
+        "Hematúria 1–3 dias após IVAS"
+       ],
+       [
+        "Nefrite lúpica",
+        "C3 e C4 baixos",
+        "Mulher jovem, FAN, anti-DNA"
+       ],
+       [
+        "Membranoproliferativa",
+        "Baixo",
+        "Hepatite C, crioglobulinemia, esquistossomose"
+       ],
+       [
+        "Vasculites ANCA / anti-MBG",
+        "Normal",
+        "Hemorragia alveolar, GN rapidamente progressiva"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Glomerulonefrite rapidamente progressiva",
+     "texto": [
+      "É a perda de função renal em dias a semanas com crescentes na biópsia. É uma emergência nefrológica: a biópsia deve ser feita rapidamente, mas o tratamento não deve esperar o resultado quando o quadro é grave. Divide-se pela imunofluorescência em três tipos."
+     ],
+     "itens": [
+      "Tipo I (linear, anti-MBG): doença de Goodpasture quando há hemorragia alveolar. Tratamento: plasmaférese, corticoide e ciclofosfamida.",
+      "Tipo II (granular, imunocomplexos): lúpus, pós-infecciosa, IgA.",
+      "Tipo III (pauci-imune, ANCA): poliangiite microscópica (p-ANCA/MPO) e granulomatose com poliangiite (c-ANCA/PR3). Indução com corticoide associado a rituximabe ou ciclofosfamida (KDIGO 2024 para vasculite ANCA)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Síndrome pulmão-rim (hemoptise + GN) é anti-MBG ou vasculite ANCA até prova em contrário."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento geral e nefrite lúpica",
+     "itens": [
+      "Medidas de suporte para todas: IECA ou BRA na dose máxima tolerada, restrição de sódio, controle da PA, estatina quando indicado; iSGLT2 nas proteinúricas com função preservada, conforme KDIGO.",
+      "Edema: diurético de alça; anticoagulação profilática na membranosa com albumina muito baixa e baixo risco de sangramento (KDIGO 2021).",
+      "Lesão mínima no adulto: prednisona 1 mg/kg/dia (máx. 80 mg). Na criança, prednisolona 60 mg/m²/dia por 4 semanas e depois em dias alternados (IPNA).",
+      "Membranosa de risco moderado ou alto: rituximabe como primeira escolha (KDIGO 2021); risco baixo: suporte e observação.",
+      "Nefrite lúpica classes III e IV (KDIGO 2024): corticoide associado a micofenolato ou ciclofosfamida em dose baixa, ou esquemas triplos com belimumabe ou com inibidor de calcineurina; hidroxicloroquina para todos os pacientes, salvo contraindicação."
+     ]
+    },
+    {
+     "t": "Investigação e indicação de biópsia",
+     "texto": [
+      "Diante de edema, proteinúria ou hematúria, a investigação começa com urina tipo 1 com pesquisa de dismorfismo eritrocitário, relação proteína/creatinina em amostra isolada (que substitui a urina de 24 h na prática), creatinina com TFG estimada, albumina e perfil lipídico. Em seguida, pesquisa-se causa secundária: glicemia e HbA1c, sorologias para hepatite B, hepatite C, HIV e sífilis, FAN, anti-DNA, complemento (C3 e C4), ANCA, anti-MBG quando houver queda rápida da função, eletroforese de proteínas e cadeias leves livres no idoso.",
+      "A biópsia renal é indicada na síndrome nefrótica do adulto, na nefrítica sem causa clara, na perda rápida de função, na proteinúria persistente acima de 0,5–1 g/dia com hematúria e no lúpus com proteinúria ≥ 0,5 g/dia. Na criança com nefrótica típica (1 a 10 anos, sem hematúria macroscópica, hipertensão ou complemento baixo), trata-se com corticoide sem biopsiar; a biópsia fica para os corticorresistentes ou com apresentação atípica.",
+      "A ultrassonografia antes da biópsia avalia tamanho e número de rins: rins pequenos (< 9 cm) e hiperecogênicos sugerem doença crônica avançada, em que a biópsia raramente muda a conduta."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "Os casos clássicos são: criança com edema palpebral, hipertensão e urina cor de coca-cola após impetigo (GN pós-estreptocócica, C3 baixo); criança de 3 anos com anasarca e sedimento sem hematúria (lesão mínima, corticoide sem biópsia); jovem com hematúria macroscópica logo após resfriado (IgA); adulto com nefrótica e anti-PLA2R positivo (membranosa); e mulher jovem com lúpus e proteinúria (biópsia para classificar).",
+      "Em resposta curta, o SUS-BA costuma pedir o exame complementar que diferencia as nefríticas (complemento) ou o tempo de normalização do C3 na pós-estreptocócica (6 a 8 semanas). Fique atento aos casos com esquistossomose, típicos da prova baiana."
+     ]
+    }
+   ],
+   "refs": [
+    "KDIGO — Clinical Practice Guideline for the Management of Glomerular Diseases (2021)",
+    "KDIGO — Clinical Practice Guideline for the Management of IgA Nephropathy and IgA Vasculitis (2025)",
+    "KDIGO — Clinical Practice Guideline for the Management of Lupus Nephritis (2024)",
+    "KDIGO — Clinical Practice Guideline for the Management of ANCA-Associated Vasculitis (2024)",
+    "IPNA — Clinical practice recommendations for the diagnosis and management of children with steroid-sensitive nephrotic syndrome (2023)",
+    "Harrison — Medicina Interna, 21ª ed. (2022): doenças glomerulares"
+   ]
+  },
+  {
+   "tema": "Cirrose e complicações",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Cirrose é o estágio final da fibrose hepática, com nódulos de regeneração e distorção da arquitetura do fígado. As principais causas no Brasil são o álcool, as hepatites virais B e C e, de forma crescente, a doença hepática esteatótica associada à disfunção metabólica (MASLD). A história natural tem duas fases: compensada, em que o paciente pode ser assintomático por anos, e descompensada, marcada por ascite, hemorragia varicosa, encefalopatia ou icterícia, com sobrevida bem menor.",
+      "Na Bahia, o diagnóstico diferencial obrigatório da hipertensão portal é a esquistossomose mansônica hepatoesplênica: há fibrose periportal (de Symmers), esplenomegalia volumosa e varizes de esôfago, mas a função hepática costuma estar preservada e a ascite é rara. É hipertensão portal pré-sinusoidal, não cirrose.",
+      "O diagnóstico de cirrose costuma ser clínico, laboratorial e de imagem: estigmas (aranhas vasculares, eritema palmar, ginecomastia), plaquetopenia por hiperesplenismo, inversão albumina/globulina, fígado de contornos irregulares na ultrassonografia e elastografia elevada. A biópsia fica para dúvidas etiológicas. Toda nova cirrose deve ter a causa investigada: sorologias para hepatites B e C, consumo de álcool, perfil metabólico, ferritina e saturação de transferrina, autoanticorpos e ceruloplasmina em jovens."
+     ]
+    },
+    {
+     "t": "Estadiamento e prognóstico",
+     "texto": [
+      "O escore de Child-Turcotte-Pugh usa bilirrubina, albumina, INR, ascite e encefalopatia e classifica em A (5–6 pontos), B (7–9) e C (10–15). O MELD (bilirrubina, INR, creatinina, com sódio no MELD-Na) estima a mortalidade em 3 meses e é usado na alocação de fígado para transplante no Brasil; confira a portaria vigente do Sistema Nacional de Transplantes para a regra atual.",
+      "O Baveno VII (2022) introduziu o conceito de doença hepática crônica avançada compensada (cACLD) pela elastografia: rigidez hepática ≥ 25 kPa indica hipertensão portal clinicamente significativa; < 15 kPa com plaquetas ≥ 150.000 praticamente a exclui e dispensa endoscopia de rastreio."
+     ]
+    },
+    {
+     "t": "Ascite",
+     "texto": [
+      "A paracentese diagnóstica está indicada em toda ascite nova e em todo cirrótico com ascite internado ou com piora clínica. O gradiente albumina soro-ascite (GASA) ≥ 1,1 g/dL indica hipertensão portal; a proteína total do líquido ajuda a diferenciar cirrose (< 2,5 g/dL) de causa cardíaca (≥ 2,5 g/dL)."
+     ],
+     "tabela": {
+      "cab": [
+       "GASA",
+       "Proteína no líquido",
+       "Causas"
+      ],
+      "linhas": [
+       [
+        "≥ 1,1",
+        "< 2,5 g/dL",
+        "Cirrose, síndrome de Budd-Chiari tardia"
+       ],
+       [
+        "≥ 1,1",
+        "≥ 2,5 g/dL",
+        "Ascite cardíaca, Budd-Chiari inicial"
+       ],
+       [
+        "< 1,1",
+        "≥ 2,5 g/dL",
+        "Carcinomatose peritoneal, tuberculose peritoneal, pancreatite"
+       ],
+       [
+        "< 1,1",
+        "< 2,5 g/dL",
+        "Síndrome nefrótica"
+       ]
+      ]
+     },
+     "itens": [
+      "Tratamento: restrição de sódio moderada (cerca de 2 g/dia de sódio), espironolactona 100 mg com furosemida 40 mg, aumentando na mesma proporção até 400/160 mg.",
+      "Ascite tensa ou refratária: paracentese de grande volume com albumina 6–8 g por litro retirado quando > 5 L.",
+      "Evitar AINE e, na ascite refratária, rever o uso de betabloqueador se houver hipotensão ou lesão renal.",
+      "TIPS para ascite refratária em candidatos selecionados; transplante como tratamento definitivo."
+     ]
+    },
+    {
+     "t": "Peritonite bacteriana espontânea e síndrome hepatorrenal",
+     "texto": [
+      "A PBE é diagnosticada com polimorfonucleares ≥ 250/mm³ no líquido ascítico, mesmo com cultura negativa. Trata-se com cefalosporina de 3ª geração (ceftriaxona ou cefotaxima) e albumina 1,5 g/kg no 1º dia e 1 g/kg no 3º dia, que reduz lesão renal e mortalidade. Após um episódio, a profilaxia secundária com norfloxacino ou ciprofloxacino é contínua.",
+      "A síndrome hepatorrenal com lesão renal aguda (SHR-LRA) é diagnóstico de exclusão: aumento da creatinina pelos critérios do ICA, ausência de resposta após 2 dias sem diuréticos e com albumina 1 g/kg, ausência de choque, de nefrotóxicos e de sinais de lesão estrutural. O tratamento é terlipressina com albumina; noradrenalina é alternativa em UTI."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "PBE com mais de um germe, proteína alta e glicose baixa no líquido sugere peritonite secundária (perfuração): pedir imagem e avaliação cirúrgica."
+      }
+     ]
+    },
+    {
+     "t": "Varizes e hemorragia varicosa",
+     "itens": [
+      "Profilaxia primária: betabloqueador não seletivo (carvedilol preferido pelo Baveno VII, ou propranolol) em quem tem hipertensão portal clinicamente significativa; ligadura elástica se houver contraindicação.",
+      "Hemorragia aguda: droga vasoativa (terlipressina, octreotida ou somatostatina) por 2 a 5 dias, ceftriaxona 1 g/dia por até 7 dias, transfusão restritiva (Hb alvo 7–8 g/dL) e endoscopia em até 12 h com ligadura.",
+      "TIPS preemptivo em até 72 h (idealmente 24 h) nos pacientes Child C < 14 pontos ou Child B > 7 com sangramento ativo na endoscopia.",
+      "Profilaxia secundária: betabloqueador não seletivo associado à ligadura elástica seriada."
+     ]
+    },
+    {
+     "t": "Encefalopatia hepática e carcinoma hepatocelular",
+     "texto": [
+      "A encefalopatia hepática vai de alterações sutis de atenção até o coma (critérios de West Haven). Quase sempre há um fator precipitante: infecção, sangramento, constipação, distúrbio eletrolítico, diurético em excesso, benzodiazepínico. O tratamento é corrigir o precipitante e usar lactulose ajustada para 2 a 3 evacuações pastosas por dia; a rifaximina entra na prevenção da recorrência. Restrição proteica não é indicada.",
+      "Todo cirrótico deve fazer rastreio de carcinoma hepatocelular com ultrassonografia a cada 6 meses, com ou sem alfafetoproteína. Nódulo ≥ 1 cm segue para TC ou RM trifásica; o padrão de hiper-realce arterial com washout permite o diagnóstico sem biópsia (LI-RADS 5). O transplante é indicado dentro dos critérios de Milão."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Precipitantes da encefalopatia — \"SIGA\": Sangramento, Infecção, Gastrointestinal (constipação), Alterações hidroeletrolíticas (e drogas sedativas)."
+      }
+     ]
+    },
+    {
+     "t": "Outras complicações e cuidados gerais",
+     "itens": [
+      "Hiponatremia dilucional: comum na ascite; restrição hídrica quando Na < 125 mEq/L e suspensão de diuréticos se Na < 120–125.",
+      "Hidrotórax hepático: derrame pleural à direita por defeitos no diafragma, transudato; tratar como a ascite (dieta e diuréticos); evitar dreno torácico.",
+      "Síndrome hepatopulmonar: hipoxemia com platipneia e ortodeóxia por vasodilatação intrapulmonar; diagnóstico com ecocardiograma com microbolhas; tratamento é o transplante.",
+      "Hipertensão portopulmonar: hipertensão arterial pulmonar no paciente com hipertensão portal; rastrear com ecocardiograma antes do transplante.",
+      "Nutrição: evitar jejum prolongado, lanche noturno com carboidrato complexo, proteína de 1,2 a 1,5 g/kg/dia; sarcopenia piora o prognóstico.",
+      "Vacinação contra hepatites A e B, pneumococo, influenza e covid-19; evitar álcool, AINE, aminoglicosídeos e benzodiazepínicos.",
+      "Encaminhar ao centro transplantador quando houver descompensação ou MELD ≥ 15; consumo de álcool deve estar interrompido."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Na cirrose por álcool, a abstinência é a medida que mais muda a história natural: muitos pacientes recompensam e saem da lista de transplante."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As questões do SUS-BA giram em torno de: interpretação do líquido ascítico (GASA e PMN), PBE com a dose da albumina, conduta na hemorragia varicosa em ordem (vasoativo, antibiótico, endoscopia) e precipitante da encefalopatia. Outra cobrança comum é diferenciar cirrose de esquistossomose hepatoesplênica: esplenomegalia volumosa, varizes e albumina normal num paciente do interior com contato com água de rio.",
+      "O ENARE gosta do Baveno VII (elastografia ≥ 25 kPa, carvedilol) e dos critérios de SHR-LRA. Lembre que betabloqueador não previne o surgimento de varizes em quem ainda não tem hipertensão portal clinicamente significativa."
+     ]
+    }
+   ],
+   "refs": [
+    "de Franchis R et al. — Baveno VII: Renewing consensus in portal hypertension. J Hepatol (2022)",
+    "EASL — Clinical Practice Guidelines for the management of patients with decompensated cirrhosis (2018)",
+    "AASLD — Diagnosis, Evaluation, and Management of Ascites, SBP and Hepatorenal Syndrome: Practice Guidance (2021)",
+    "Nadim MK et al. — Acute kidney injury in patients with cirrhosis: ADQI/ICA consensus. J Hepatol (2024)",
+    "Ministério da Saúde — Vigilância da Esquistossomose Mansoni: diretrizes técnicas, 4ª ed. (2014)",
+    "Sociedade Brasileira de Hepatologia — Recomendações sobre complicações da cirrose (consensos temáticos)"
+   ]
+  },
+  {
+   "tema": "Hemorragia digestiva",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "A hemorragia digestiva é dividida pelo ângulo de Treitz em alta (esôfago, estômago e duodeno) e baixa (abaixo do Treitz, sobretudo cólon). A alta se manifesta com hematêmese, melena ou, quando muito volumosa, hematoquezia; a baixa, com hematoquezia ou enterorragia. Cerca de 10–15% dos pacientes com hematoquezia e instabilidade hemodinâmica têm, na verdade, fonte alta.",
+      "A úlcera péptica (associada a H. pylori e AINE) é a principal causa de hemorragia alta não varicosa. No cirrótico, as varizes esofagogástricas assumem a frente. Na Bahia, lembrar das varizes da esquistossomose hepatoesplênica em pacientes jovens com função hepática preservada."
+     ]
+    },
+    {
+     "t": "Abordagem inicial",
+     "texto": [
+      "A prioridade é a estabilização: dois acessos calibrosos, cristaloide, proteção de via aérea em hematêmese volumosa ou rebaixamento, e estratificação de risco. A transfusão é restritiva: hemoglobina-alvo ≥ 7 g/dL na maioria e ≥ 8 g/dL em cardiopatas (ACG 2021). Transfusão liberal aumenta o ressangramento, sobretudo na hemorragia varicosa."
+     ],
+     "itens": [
+      "Escore de Glasgow-Blatchford (pré-endoscópico): ureia, hemoglobina, PAS, FC, melena, síncope, hepatopatia e insuficiência cardíaca. Pontuação 0–1 permite alta com endoscopia ambulatorial.",
+      "Escore de Rockall: usa dados endoscópicos e prevê mortalidade e ressangramento.",
+      "IBP em dose alta antes da endoscopia é razoável e reduz estigmas de alto risco, mas não substitui a endoscopia.",
+      "Eritromicina IV 30–120 min antes do exame melhora a visualização.",
+      "Suspender AINE; o AAS de prevenção secundária deve ser reiniciado precocemente, assim que a hemostasia estiver garantida."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Ácido tranexâmico não reduz mortalidade na hemorragia digestiva e aumenta eventos tromboembólicos (estudo HALT-IT, 2020) — não usar de rotina."
+      }
+     ]
+    },
+    {
+     "t": "Úlcera péptica sangrante e classificação de Forrest",
+     "texto": [
+      "A endoscopia deve ser feita em até 24 h após a admissão, depois da ressuscitação. A classificação de Forrest define o risco de ressangramento e a necessidade de terapia endoscópica, que deve combinar dois métodos (por exemplo, adrenalina com térmico ou clipe) — adrenalina isolada não é suficiente."
+     ],
+     "tabela": {
+      "cab": [
+       "Forrest",
+       "Achado",
+       "Risco de ressangramento",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Ia",
+        "Sangramento em jato",
+        "Muito alto",
+        "Terapia endoscópica + IBP em dose alta"
+       ],
+       [
+        "Ib",
+        "Sangramento em porejamento",
+        "Alto",
+        "Terapia endoscópica + IBP em dose alta"
+       ],
+       [
+        "IIa",
+        "Vaso visível",
+        "Alto",
+        "Terapia endoscópica + IBP em dose alta"
+       ],
+       [
+        "IIb",
+        "Coágulo aderido",
+        "Intermediário",
+        "Considerar remoção do coágulo e tratar a lesão"
+       ],
+       [
+        "IIc",
+        "Hematina (pigmento plano)",
+        "Baixo",
+        "IBP oral; alta precoce"
+       ],
+       [
+        "III",
+        "Base limpa",
+        "Muito baixo",
+        "IBP oral; alta precoce"
+       ]
+      ]
+     },
+     "itens": [
+      "Após terapia endoscópica nos estigmas de alto risco: IBP em dose alta (contínuo ou intermitente) por 3 dias, depois duas vezes ao dia até completar cerca de 2 semanas.",
+      "Pesquisar e tratar H. pylori em todos; se a biópsia na urgência for negativa, repetir o teste depois, pela chance de falso-negativo.",
+      "Ressangramento: nova endoscopia; se falhar, embolização por radiologia intervencionista ou cirurgia."
+     ]
+    },
+    {
+     "t": "Hemorragia varicosa",
+     "texto": [
+      "No cirrótico com hemorragia alta, trate como varicosa até prova em contrário. O Baveno VII (2022) recomenda iniciar droga vasoativa (terlipressina, somatostatina ou octreotida) já na suspeita e manter por 2 a 5 dias, antibioticoprofilaxia com ceftriaxona 1 g/dia por até 7 dias e endoscopia em até 12 h com ligadura elástica das varizes esofágicas. Varizes gástricas fúndicas são tratadas com cianoacrilato."
+     ],
+     "itens": [
+      "TIPS preemptivo em até 72 h nos de alto risco (Child C < 14 ou Child B > 7 com sangramento ativo).",
+      "Balão de Sengstaken-Blakemore ou prótese esofágica autoexpansível apenas como ponte no sangramento refratário.",
+      "Profilaxia secundária: betabloqueador não seletivo com ligadura seriada.",
+      "Prevenir encefalopatia com lactulose e retirada do sangue do intestino."
+     ]
+    },
+    {
+     "t": "Outras causas de hemorragia alta",
+     "tabela": {
+      "cab": [
+       "Causa",
+       "Pista clínica"
+      ],
+      "linhas": [
+       [
+        "Síndrome de Mallory-Weiss",
+        "Hematêmese após vômitos repetidos (álcool); para espontaneamente na maioria"
+       ],
+       [
+        "Esofagite erosiva",
+        "Sangramento pequeno, DRGE"
+       ],
+       [
+        "Lesão de Dieulafoy",
+        "Sangramento volumoso de artéria submucosa, geralmente no corpo gástrico"
+       ],
+       [
+        "Ectasia vascular antral (estômago em melancia)",
+        "Anemia crônica, cirrose, esclerose sistêmica"
+       ],
+       [
+        "Neoplasia gástrica",
+        "Perda de peso, anemia, idade avançada"
+       ],
+       [
+        "Fístula aortoentérica",
+        "Sangramento sentinela em paciente com prótese de aorta"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Hemorragia digestiva baixa",
+     "texto": [
+      "No idoso, as causas mais comuns são doença diverticular (sangramento indolor e volumoso, geralmente autolimitado), angiodisplasia, colite isquêmica e neoplasia. No jovem, doença hemorroidária, fissura e doença inflamatória intestinal. Na criança, lembrar do divertículo de Meckel.",
+      "A colonoscopia após preparo é o exame de escolha na maioria dos casos (ACG 2023). Em paciente instável, a angiotomografia localiza o sangramento ativo e guia a embolização; antes disso, se houver hematoquezia com instabilidade, a endoscopia digestiva alta exclui fonte alta. Cirurgia é exceção, reservada a sangramento persistente sem localização ou controle por outros métodos."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Ureia desproporcionalmente alta em relação à creatinina sugere sangramento alto (digestão e absorção do sangue no intestino delgado)."
+      }
+     ]
+    },
+    {
+     "t": "Antitrombóticos e prevenção",
+     "texto": [
+      "Pacientes em uso de antitrombóticos são cada vez mais comuns nas emergências. Na hemorragia alta, o AAS usado em prevenção secundária não deve ser suspenso de forma prolongada: a interrupção aumenta a mortalidade cardiovascular, e o consenso é reiniciá-lo assim que a hemostasia estiver assegurada, idealmente em poucos dias. O AAS de prevenção primária pode ser suspenso e reavaliado.",
+      "Na varfarina, com sangramento grave, a reversão usa vitamina K IV e concentrado de complexo protrombínico (preferível ao plasma). Os anticoagulantes orais diretos são suspensos; idarucizumabe reverte a dabigatrana, e o andexanete alfa reverte os inibidores do fator Xa onde disponível. Na maioria das vezes, a endoscopia não deve ser adiada pela coagulopatia.",
+      "Para prevenir a hemorragia, usuários crônicos de AINE ou AAS com fatores de risco (idade acima de 65 anos, úlcera prévia, uso de corticoide, anticoagulante ou dupla antiagregação) devem receber IBP e ter o H. pylori pesquisado e tratado. Após uma úlcera sangrante, a confirmação da erradicação é fundamental para evitar recidiva."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "Os enunciados clássicos são: paciente com úlcera e vaso visível (Forrest IIa) que precisa de terapia endoscópica dupla e IBP em dose alta; cirrótico com hematêmese que precisa de vasoativo, ceftriaxona e endoscopia em 12 h; e o limite de transfusão (Hb 7 g/dL). O escore de Glasgow-Blatchford aparece como critério para alta precoce (0–1 ponto).",
+      "No SUS-BA, a questão de resposta curta pode pedir a classificação de Forrest de uma descrição endoscópica ou a droga vasoativa usada na hemorragia varicosa. Na baixa, a resposta costuma ser colonoscopia; com instabilidade, angiotomografia."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinhas frequentes: lavagem com sonda nasogástrica não é obrigatória para diagnóstico; ácido tranexâmico não é indicado; e na hemorragia varicosa a droga vasoativa começa antes da endoscopia, já na suspeita. Cirrótico que sangra sempre recebe antibiótico profilático, mesmo sem febre."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Laine L et al. — ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding (2021)",
+    "Gralnek IM et al. — ESGE Guideline: Endoscopic diagnosis and management of nonvariceal upper GI hemorrhage (2021)",
+    "Sengupta N et al. — ACG Clinical Guideline: Management of Acute Lower Gastrointestinal Bleeding (2023)",
+    "de Franchis R et al. — Baveno VII: Renewing consensus in portal hypertension. J Hepatol (2022)",
+    "HALT-IT Trial Collaborators — Effects of tranexamic acid on death in GI bleeding. Lancet (2020)"
+   ]
+  },
+  {
+   "tema": "Dispepsia, DRGE e H. pylori",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Dispepsia, doença do refluxo gastroesofágico (DRGE) e infecção por Helicobacter pylori estão entre as queixas mais comuns da Atenção Primária e se cruzam na prova. A infecção por H. pylori é muito prevalente no Brasil, sobretudo em populações de menor renda e com saneamento precário, e está ligada a gastrite crônica, úlcera péptica, linfoma MALT e adenocarcinoma gástrico.",
+      "Em 2026 foi publicado o V Consenso Brasileiro sobre H. pylori (Federação Brasileira de Gastroenterologia / Núcleo Brasileiro para Estudo do H. pylori, Arq Gastroenterol 2026), que passa a ser a principal referência nacional para indicações, esquemas e confirmação de erradicação."
+     ]
+    },
+    {
+     "t": "Dispepsia",
+     "texto": [
+      "Dispepsia é dor ou queimação epigástrica, plenitude pós-prandial ou saciedade precoce. Pelos critérios de Roma IV, a dispepsia funcional exige sintomas nos últimos 3 meses, com início há pelo menos 6, sem doença estrutural na endoscopia; divide-se em síndrome do desconforto pós-prandial e síndrome da dor epigástrica. Cerca de 80% das dispepsias investigadas são funcionais."
+     ],
+     "itens": [
+      "Sinais de alarme que indicam endoscopia: perda de peso, anemia ferropriva, sangramento digestivo, disfagia, vômitos persistentes, massa palpável e história familiar de câncer gástrico.",
+      "Sem alarme e em pacientes jovens: estratégia testar e tratar (test-and-treat) para H. pylori, recomendada pelo V Consenso para pacientes de até 45 anos com dispepsia não investigada.",
+      "Pacientes mais velhos ou com alarme: endoscopia digestiva alta com biópsias; o consenso discute que a população brasileira pode justificar endoscopia em idade mais precoce que as diretrizes internacionais (confira o ponto de corte no texto do consenso).",
+      "Dispepsia funcional: IBP por 4–8 semanas, procinético na forma pós-prandial, antidepressivo tricíclico em dose baixa nos refratários e abordagem do estresse."
+     ]
+    },
+    {
+     "t": "H. pylori: indicações e diagnóstico",
+     "texto": [
+      "O V Consenso recomenda a erradicação para todos os infectados, com ênfase em úlcera péptica, gastrite crônica, lesões pré-neoplásicas (atrofia, metaplasia intestinal, displasia), linfoma MALT, após ressecção de câncer gástrico, parentes de primeiro grau de pacientes com câncer gástrico, antes de uso crônico de AAS ou AINE, anemia ferropriva inexplicada e púrpura trombocitopênica imune."
+     ],
+     "tabela": {
+      "cab": [
+       "Teste",
+       "Tipo",
+       "Uso principal"
+      ],
+      "linhas": [
+       [
+        "Teste respiratório com ureia marcada (13C)",
+        "Não invasivo",
+        "Diagnóstico e padrão-ouro para controle de erradicação"
+       ],
+       [
+        "Antígeno fecal monoclonal",
+        "Não invasivo",
+        "Alternativa válida para diagnóstico e controle"
+       ],
+       [
+        "Teste rápido da urease",
+        "Invasivo (biópsia)",
+        "Diagnóstico durante a endoscopia; não usar isolado no controle"
+       ],
+       [
+        "Histologia",
+        "Invasivo",
+        "Diagnóstico e avaliação de atrofia e metaplasia"
+       ],
+       [
+        "Sorologia",
+        "Não invasivo",
+        "Sem papel no controle de erradicação (permanece positiva)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Antes de testar: suspender IBP ou vonoprazana por 14 dias e antibióticos e bismuto por 4 semanas, para evitar falso-negativo (V Consenso Brasileiro, 2026)."
+      }
+     ]
+    },
+    {
+     "t": "H. pylori: tratamento",
+     "texto": [
+      "Pelo V Consenso Brasileiro, a terapia quádrupla com bismuto passa a ser o esquema de destaque na primeira linha: IBP em dose padrão (ou vonoprazana 20 mg) de 12/12 h, subcitrato de bismuto 240 mg de 12/12 h, metronidazol 400–500 mg de 6/6 h e tetraciclina 500 mg de 6/6 h, por 10 a 14 dias. O consenso também admite como alternativas a tripla com amoxicilina e claritromicina por 14 dias (com bismuto e/ou vonoprazana) e a terapia dupla com amoxicilina em dose alta associada a IBP em dose alta ou vonoprazana por 14 dias.",
+      "Na falha, não se repete o mesmo esquema; usam-se opções com levofloxacino ou, no resgate, rifabutina, evitando antibióticos que já falharam (claritromicina e levofloxacino são os mais afetados pela resistência). A confirmação da erradicação com teste respiratório ou antígeno fecal é obrigatória."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Na prova antiga, a resposta \"IBP + amoxicilina + claritromicina por 14 dias\" (IV Consenso, 2018) ainda aparece. Em questões novas, lembre que o V Consenso (2026) destaca a quádrupla com bismuto e a vonoprazana; confira detalhes no texto integral."
+      }
+     ]
+    },
+    {
+     "t": "DRGE: diagnóstico",
+     "texto": [
+      "DRGE é o refluxo do conteúdo gástrico causando sintomas incômodos ou complicações (definição de Montreal). Os sintomas típicos são pirose e regurgitação; os atípicos ou extraesofágicos incluem tosse crônica, rouquidão, asma e dor torácica não cardíaca. Com sintomas típicos e sem alarme, pode-se fazer prova terapêutica com IBP por 8 semanas.",
+      "O Consenso de Lyon 2.0 (2023) define DRGE conclusiva quando há esofagite erosiva Los Angeles B, C ou D, esôfago de Barrett ≥ 1 cm, estenose péptica ou tempo de exposição ácida > 6% na pHmetria sem IBP; tempo < 4% praticamente exclui. A pHmetria (ou impedâncio-pHmetria) é indicada quando a endoscopia é normal e há dúvida, refratariedade ou antes de cirurgia."
+     ],
+     "itens": [
+      "Endoscopia indicada: sinais de alarme, sintomas refratários ao IBP e, em pacientes com fatores de risco (homem, branco, > 50 anos, obesidade central, tabagismo, sintomas há muitos anos), rastreio de Barrett.",
+      "Esôfago de Barrett: metaplasia intestinal no esôfago distal, lesão precursora do adenocarcinoma; vigilância endoscópica periódica, mais frequente se houver displasia."
+     ]
+    },
+    {
+     "t": "DRGE: tratamento",
+     "tabela": {
+      "cab": [
+       "Situação",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Sintomas típicos sem alarme",
+        "IBP em dose padrão por 8 semanas, 30–60 min antes do café da manhã"
+       ],
+       [
+        "Resposta parcial",
+        "Dobrar a dose (12/12 h) e revisar adesão e horário"
+       ],
+       [
+        "Esofagite LA C/D ou Barrett",
+        "IBP de manutenção contínua"
+       ],
+       [
+        "Sintomas noturnos",
+        "Elevar a cabeceira, evitar refeições 2–3 h antes de deitar"
+       ],
+       [
+        "Refratário com DRGE comprovada ou intolerância ao IBP",
+        "Fundoplicatura laparoscópica (Nissen) em centros experientes"
+       ]
+      ]
+     },
+     "itens": [
+      "Medidas comportamentais com evidência: perda de peso, elevar a cabeceira, evitar refeição tardia; não há benefício em restringir todos os alimentos de rotina.",
+      "Uso crônico de IBP: reavaliar a indicação periodicamente e usar a menor dose eficaz."
+     ]
+    },
+    {
+     "t": "Úlcera péptica e prevenção do câncer gástrico",
+     "texto": [
+      "A úlcera péptica tem duas causas principais: H. pylori e AINE. A úlcera duodenal dói com o estômago vazio e melhora com a alimentação; a gástrica costuma piorar com a refeição e, por risco de neoplasia, deve ter biópsia e controle endoscópico até a cicatrização. Úlceras múltiplas, em locais atípicos ou refratárias, com diarreia, sugerem síndrome de Zollinger-Ellison (gastrinoma).",
+      "A erradicação do H. pylori reduz a recidiva da úlcera de mais de 50% ao ano para poucos por cento e diminui o risco de câncer gástrico nos familiares de primeiro grau de pacientes com a doença. O V Consenso recomenda testar e tratar esses familiares (método não invasivo dos 20 aos 29 anos e endoscopia com biópsias a partir dos 30) e fazer vigilância endoscópica a cada 3 anos em pacientes com atrofia ou metaplasia extensas (OLGA/OLGIM III–IV). O rastreamento populacional de H. pylori não é recomendado no Brasil."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "O caso típico é o paciente jovem com dispepsia sem alarme na unidade de saúde: a resposta é testar e tratar H. pylori. Com perda de peso ou anemia, a resposta é endoscopia. Outra cobrança frequente é o controle de erradicação: teste respiratório ou antígeno fecal, com intervalo após suspender IBP e antibiótico, e nunca sorologia.",
+      "Em DRGE, o examinador pergunta o que define a doença no Lyon 2.0 ou o próximo passo diante de sintomas refratários (pHmetria ou impedâncio-pHmetria). Questões de resposta curta podem pedir o esquema de primeira linha ou o exame padrão-ouro de controle de erradicação."
+     ]
+    }
+   ],
+   "refs": [
+    "Federação Brasileira de Gastroenterologia / NBEHPSG — V Consenso Brasileiro sobre Infecção por Helicobacter pylori. Arq Gastroenterol (2026)",
+    "Coelho LGV et al. — IV Consenso Brasileiro sobre Infecção por Helicobacter pylori. Arq Gastroenterol (2018)",
+    "Malfertheiner P et al. — Management of H. pylori infection: Maastricht VI/Florence Consensus Report. Gut (2022)",
+    "Gyawali CP et al. — Updates to the modern diagnosis of GERD: Lyon Consensus 2.0. Gut (2024)",
+    "Katz PO et al. — ACG Clinical Guideline for the Diagnosis and Management of GERD (2022)",
+    "Stanghellini V et al. — Gastroduodenal Disorders (Roma IV). Gastroenterology (2016)"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-nak01",
+   "area": "cm",
+   "tema": "Distúrbios do sódio e potássio",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Mulher de 72 anos, hipertensa em uso de hidroclorotiazida, chega à emergência com convulsão tônico-clônica. Sódio 114 mEq/L, glicemia 98 mg/dL. Após a crise, permanece sonolenta.",
+   "enunciado": "Qual a conduta inicial mais adequada?",
+   "alternativas": [
+    "Restrição hídrica de 800 mL/dia",
+    "Soro fisiológico 0,9% 1.000 mL em 1 hora",
+    "Bolus de 150 mL de NaCl 3% em 20 minutos, repetível, com dosagem seriada do sódio",
+    "Tolvaptana oral",
+    "Furosemida IV com reposição de potássio"
+   ],
+   "correta": 2,
+   "comentario": "Hiponatremia com sintomas graves exige salina hipertônica: a diretriz europeia de hiponatremia (2014) recomenda 150 mL de NaCl 3% em 20 min, repetível, buscando elevar 5 mEq/L. Respeitar o limite de 10 mEq/L nas primeiras 24 h (perto de 8 nesta paciente de risco). Restrição hídrica e tolvaptana são para casos crônicos e sem sintomas graves."
+  },
+  {
+   "id": "f-nak02",
+   "area": "cm",
+   "tema": "Distúrbios do sódio e potássio",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Homem de 60 anos com doença renal crônica estágio G4, em uso de enalapril e espironolactona, tem K 7,1 mEq/L. ECG: ondas T apiculadas e QRS de 130 ms.",
+   "enunciado": "Qual a primeira medida?",
+   "alternativas": [
+    "Poliestirenossulfonato de cálcio oral",
+    "Gluconato de cálcio 10% IV",
+    "Bicarbonato de sódio IV",
+    "Furosemida IV",
+    "Hemodiálise imediata antes de qualquer droga"
+   ],
+   "correta": 1,
+   "comentario": "Com alterações no ECG, a prioridade é estabilizar a membrana do miocárdio com cálcio IV, que age em minutos, mas não reduz o potássio (UK Kidney Association, 2023). Em seguida: insulina com glicose e beta-2-agonista; depois, remoção (quelante, diurético ou diálise) e suspensão de IECA e espironolactona."
+  },
+  {
+   "id": "f-nak03",
+   "area": "cm",
+   "tema": "Distúrbios do sódio e potássio",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Paciente com hiponatremia crônica de 112 mEq/L, etilista e desnutrido, recebe tratamento e, 24 h depois, o sódio está em 126 mEq/L. Três dias depois surgem disartria, disfagia e tetraparesia.",
+   "enunciado": "Qual a complicação e qual o limite de correção recomendado para esse paciente nas primeiras 24 h?",
+   "resposta": "Síndrome de desmielinização osmótica (mielinólise pontina); em paciente de alto risco, corrigir no máximo cerca de 8 mEq/L em 24 h (limite geral de 10 mEq/L).",
+   "comentario": "A elevação de 14 mEq/L em 24 h ultrapassou o limite. Alcoolismo, desnutrição, hipocalemia e Na < 120 aumentam o risco e pedem correção mais lenta (diretriz europeia de hiponatremia, 2014; Harrison, 21ª ed.)."
+  },
+  {
+   "id": "f-acb01",
+   "area": "cm",
+   "tema": "Distúrbios ácido-base",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Jovem de 19 anos com diabetes tipo 1 chega com vômitos e taquipneia. Gasometria: pH 7,18; PaCO2 20 mmHg; HCO3 8 mEq/L. Na 136, Cl 100 mEq/L.",
+   "enunciado": "Qual a interpretação correta?",
+   "alternativas": [
+    "Acidose metabólica de ânion gap normal com compensação adequada",
+    "Acidose metabólica de ânion gap aumentado com compensação respiratória adequada",
+    "Acidose metabólica com acidose respiratória associada",
+    "Acidose metabólica com alcalose respiratória primária associada",
+    "Alcalose respiratória primária"
+   ],
+   "correta": 1,
+   "comentario": "AG = 136 − (100 + 8) = 28 (aumentado). Winter: 1,5 × 8 + 8 = 20 ± 2; PaCO2 medida 20 → compensação adequada. Quadro de cetoacidose diabética (Harrison, 21ª ed.; Diretriz SBD de cetoacidose, 2023)."
+  },
+  {
+   "id": "f-acb02",
+   "area": "cm",
+   "tema": "Distúrbios ácido-base",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Homem de 45 anos com vômitos incoercíveis há 5 dias. pH 7,52; PaCO2 48 mmHg; HCO3 38 mEq/L; K 2,9 mEq/L; cloro urinário 8 mEq/L.",
+   "enunciado": "Qual o distúrbio e o tratamento?",
+   "alternativas": [
+    "Alcalose metabólica resistente a cloreto; espironolactona",
+    "Alcalose metabólica responsiva a cloreto; SF 0,9% com reposição de potássio",
+    "Acidose respiratória; ventilação não invasiva",
+    "Alcalose metabólica por hiperaldosteronismo; investigar adrenal",
+    "Alcalose mista; acetazolamida"
+   ],
+   "correta": 1,
+   "comentario": "Vômitos causam perda de HCl; hipovolemia, hipocloremia e hipocalemia mantêm a alcalose. Cloro urinário < 20 mEq/L indica forma responsiva a cloreto: tratar com SF 0,9% e KCl (Harrison, 21ª ed.). A PaCO2 de 48 é compensação esperada (≈ 0,7 × 14 + 40)."
+  },
+  {
+   "id": "f-acb03",
+   "area": "cm",
+   "tema": "Distúrbios ácido-base",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Paciente com acidose metabólica: HCO3 12 mEq/L e PaCO2 medida de 34 mmHg.",
+   "enunciado": "Calcule a PaCO2 esperada e diga se há distúrbio respiratório associado.",
+   "resposta": "PaCO2 esperada = 1,5 × 12 + 8 = 26 ± 2 (24–28 mmHg). Como a medida é 34, há acidose respiratória associada.",
+   "comentario": "A fórmula de Winter define a compensação respiratória da acidose metabólica; PaCO2 acima do esperado indica hipoventilação concomitante (Berend et al., NEJM 2014)."
+  },
+  {
+   "id": "f-glo01",
+   "area": "cm",
+   "tema": "Glomerulopatias",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Menino de 8 anos, morador do interior da Bahia, apresenta edema palpebral, urina escura e PA 140x90 mmHg. Há 4 semanas teve lesões crostosas nas pernas tratadas com pomada. Urina: hematúria dismórfica e cilindros hemáticos. C3 baixo, C4 normal.",
+   "enunciado": "Qual o diagnóstico e a conduta?",
+   "alternativas": [
+    "Nefropatia por IgA; corticoide",
+    "GN pós-estreptocócica; restrição de sódio e água, diurético de alça e anti-hipertensivo se necessário",
+    "Lesão mínima; prednisolona",
+    "Nefrite lúpica; biópsia imediata",
+    "GN rapidamente progressiva; pulsoterapia"
+   ],
+   "correta": 1,
+   "comentario": "Nefrítica 3 a 6 semanas após impetigo, com C3 baixo e C4 normal, é GN pós-estreptocócica. O tratamento é de suporte; o C3 deve normalizar em 6 a 8 semanas, caso contrário indica biópsia (KDIGO 2021 de glomerulopatias; Harrison, 21ª ed.)."
+  },
+  {
+   "id": "f-glo02",
+   "area": "cm",
+   "tema": "Glomerulopatias",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Homem de 58 anos com edema de membros inferiores há 2 meses. Proteinúria 8 g/24 h, albumina 2,1 g/dL, sedimento sem hematúria, função renal normal. Anti-PLA2R positivo em título alto.",
+   "enunciado": "Qual o diagnóstico mais provável?",
+   "alternativas": [
+    "Doença por lesão mínima",
+    "Nefropatia membranosa primária",
+    "Nefropatia por IgA",
+    "GN membranoproliferativa por hepatite C",
+    "Amiloidose AL"
+   ],
+   "correta": 1,
+   "comentario": "Síndrome nefrótica no adulto com anti-PLA2R positivo indica nefropatia membranosa primária; a KDIGO 2021 admite o diagnóstico sem biópsia em casos típicos com função preservada. Investigar causas secundárias e estratificar risco; rituximabe é a primeira escolha nos casos de risco moderado a alto."
+  },
+  {
+   "id": "f-glo03",
+   "area": "cm",
+   "tema": "Glomerulopatias",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Estudante de 22 anos relata urina cor de coca-cola há 1 dia; iniciou com dor de garganta e coriza há 2 dias. PA normal, C3 e C4 normais.",
+   "enunciado": "Qual a hipótese diagnóstica e qual a meta de proteinúria proposta pela KDIGO 2025 caso haja proteinúria persistente?",
+   "resposta": "Nefropatia por IgA (doença de Berger); manter proteinúria < 0,5 g/dia, idealmente < 0,3 g/dia.",
+   "comentario": "Hematúria sinfaringítica (1–3 dias após IVAS) com complemento normal sugere IgA, diferente da pós-estreptocócica (latência de semanas, C3 baixo). A KDIGO 2025 de IgAN recomenda IECA/BRA otimizado, PA ≤ 120/70 e meta de proteinúria < 0,5 g/dia (ideal < 0,3)."
+  },
+  {
+   "id": "f-cirr01",
+   "area": "cm",
+   "tema": "Cirrose e complicações",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 55 anos, cirrótico por álcool, com ascite e febre baixa. Paracentese: 480 polimorfonucleares/mm³, proteína 0,9 g/dL, GASA 1,8. Creatinina 1,4 mg/dL.",
+   "enunciado": "Qual a conduta adequada?",
+   "alternativas": [
+    "Aguardar a cultura do líquido antes de tratar",
+    "Ceftriaxona e albumina 1,5 g/kg no 1º dia e 1 g/kg no 3º dia",
+    "Metronidazol e laparotomia",
+    "Paracentese de alívio sem albumina",
+    "Norfloxacino oral isolado"
+   ],
+   "correta": 1,
+   "comentario": "PMN ≥ 250/mm³ define PBE e indica tratamento imediato com cefalosporina de 3ª geração. A albumina (1,5 g/kg no D1 e 1 g/kg no D3) reduz a SHR e a mortalidade, sobretudo com creatinina > 1 ou bilirrubina > 4 (EASL 2018; AASLD 2021). Depois, profilaxia secundária contínua."
+  },
+  {
+   "id": "f-cirr02",
+   "area": "cm",
+   "tema": "Cirrose e complicações",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Cirrótica Child B (8 pontos) chega com hematêmese volumosa, PA 90x60 mmHg, FC 115 bpm.",
+   "enunciado": "Além da reposição volêmica cuidadosa e da proteção de via aérea, qual o conjunto inicial correto?",
+   "alternativas": [
+    "Omeprazol IV e endoscopia em 48 h",
+    "Terlipressina, ceftriaxona e endoscopia com ligadura em até 12 h",
+    "Propranolol IV e transfusão para Hb > 10 g/dL",
+    "Balão de Sengstaken-Blakemore como primeira medida",
+    "Ácido tranexâmico e TIPS eletivo em 30 dias"
+   ],
+   "correta": 1,
+   "comentario": "Baveno VII (2022): droga vasoativa por 2–5 dias, antibioticoprofilaxia (ceftriaxona 1 g/dia), transfusão restritiva (Hb 7–8) e endoscopia em até 12 h com ligadura. Child B > 7 com sangramento ativo é candidata a TIPS preemptivo. Balão só como ponte; ácido tranexâmico não tem benefício."
+  },
+  {
+   "id": "f-cirr03",
+   "area": "cm",
+   "tema": "Cirrose e complicações",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Lavrador de 40 anos do Recôncavo Baiano, com contato frequente com água de rio, apresenta hematêmese. Exame: baço palpável a 8 cm do rebordo costal, sem ascite, sem icterícia. Albumina 4,0 g/dL, INR 1,1. USG: fibrose periportal.",
+   "enunciado": "Qual o diagnóstico mais provável e qual o tipo de hipertensão portal?",
+   "resposta": "Esquistossomose mansônica forma hepatoesplênica; hipertensão portal pré-sinusoidal (intra-hepática pré-sinusoidal), com função hepática preservada.",
+   "comentario": "A fibrose periportal de Symmers causa hipertensão portal com varizes e esplenomegalia volumosa, mas sem insuficiência hepática — por isso albumina e INR normais e ascite rara (Ministério da Saúde, Vigilância da Esquistossomose Mansoni, 2014)."
+  },
+  {
+   "id": "f-hd01",
+   "area": "cm",
+   "tema": "Hemorragia digestiva",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 62 anos, em uso de diclofenaco, internado por melena. Após estabilização, a endoscopia em 12 h mostra úlcera duodenal de 1,5 cm com vaso visível, sem sangramento ativo.",
+   "enunciado": "Qual a classificação e a conduta?",
+   "alternativas": [
+    "Forrest III; IBP oral e alta",
+    "Forrest IIa; terapia endoscópica combinada e IBP em dose alta por 72 h",
+    "Forrest Ib; cirurgia de urgência",
+    "Forrest IIc; apenas observação",
+    "Forrest IIb; ácido tranexâmico"
+   ],
+   "correta": 1,
+   "comentario": "Vaso visível é Forrest IIa, estigma de alto risco: terapia endoscópica (dois métodos ou clipe/térmico) e IBP em dose alta por 3 dias, depois oral 2x/dia (ACG 2021; ESGE 2021). Suspender o AINE e pesquisar H. pylori."
+  },
+  {
+   "id": "f-hd02",
+   "area": "cm",
+   "tema": "Hemorragia digestiva",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Mulher de 70 anos com hematêmese, FC 100, PA 110x70, Hb 8,5 g/dL, sem cardiopatia.",
+   "enunciado": "Sobre a transfusão de hemácias, é correto:",
+   "alternativas": [
+    "Transfundir para manter Hb > 10 g/dL",
+    "Transfundir se Hb < 7 g/dL, salvo sangramento maciço ou doença cardiovascular",
+    "Transfundir sempre 2 concentrados de rotina",
+    "Transfundir apenas se Hb < 5 g/dL",
+    "Transfusão é contraindicada na hemorragia alta"
+   ],
+   "correta": 1,
+   "comentario": "Estratégia restritiva: transfundir com Hb < 7 g/dL (< 8 em cardiopatas), pois a liberal aumenta ressangramento e mortalidade (ACG 2021; Baveno VII para varizes, com alvo de 7–8)."
+  },
+  {
+   "id": "f-hd03",
+   "area": "cm",
+   "tema": "Hemorragia digestiva",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Paciente de 34 anos procura a UPA após hematêmese única, pequena, depois de vômitos. Exame normal, FC 78, PAS 128, Hb 14 g/dL, ureia normal, sem comorbidades.",
+   "enunciado": "Qual escore pré-endoscópico permite identificar este paciente como de baixo risco e qual pontuação autoriza alta com seguimento ambulatorial?",
+   "resposta": "Escore de Glasgow-Blatchford; pontuação 0–1 permite alta com endoscopia ambulatorial.",
+   "comentario": "A ACG (2021) recomenda o Glasgow-Blatchford para triagem: 0–1 ponto identifica pacientes com risco muito baixo de intervenção ou morte. O quadro sugere síndrome de Mallory-Weiss."
+  },
+  {
+   "id": "f-drg01",
+   "area": "cm",
+   "tema": "Dispepsia, DRGE e H. pylori",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Mulher de 29 anos procura a USF com queimação epigástrica e plenitude pós-prandial há 5 meses. Nega perda de peso, vômitos, sangramento ou disfagia. Exame físico normal. Sem história familiar de câncer gástrico.",
+   "enunciado": "Qual a conduta mais adequada segundo o V Consenso Brasileiro sobre H. pylori?",
+   "alternativas": [
+    "Endoscopia digestiva alta para todos os dispépticos",
+    "Sorologia para H. pylori e, se positiva, tratar",
+    "Pesquisa não invasiva de H. pylori (teste respiratório ou antígeno fecal) e tratamento se positiva",
+    "Omeprazol contínuo sem investigação",
+    "Encaminhar ao gastroenterologista"
+   ],
+   "correta": 2,
+   "comentario": "O V Consenso Brasileiro (2026) recomenda test-and-treat em pacientes de até 45 anos com dispepsia não investigada e sem sinais de alarme, com teste respiratório ou antígeno fecal. Sorologia não diferencia infecção ativa de prévia."
+  },
+  {
+   "id": "f-drg02",
+   "area": "cm",
+   "tema": "Dispepsia, DRGE e H. pylori",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Homem de 48 anos com pirose há 2 anos, refratária a IBP em dose dobrada. Endoscopia normal. A pHmetria de 24 h sem IBP mostra tempo de exposição ácida de 8%.",
+   "enunciado": "Pelo Consenso de Lyon 2.0, é correto afirmar:",
+   "alternativas": [
+    "O exame é normal, pois a endoscopia não mostrou esofagite",
+    "Tempo de exposição ácida > 6% confirma DRGE",
+    "Só esofagite LA A confirmaria DRGE",
+    "A pHmetria só tem valor durante o uso de IBP",
+    "O diagnóstico é de esôfago hipersensível"
+   ],
+   "correta": 1,
+   "comentario": "No Lyon 2.0 (2023), tempo de exposição ácida > 6% sem IBP é evidência conclusiva de DRGE, assim como esofagite LA B–D, Barrett ≥ 1 cm e estenose péptica; < 4% praticamente exclui. Com DRGE comprovada e refratária, a fundoplicatura pode ser considerada."
+  },
+  {
+   "id": "f-drg03",
+   "area": "cm",
+   "tema": "Dispepsia, DRGE e H. pylori",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Paciente tratado para úlcera duodenal associada a H. pylori terminou o esquema há 2 semanas e continua tomando omeprazol.",
+   "enunciado": "Qual o exame de escolha para confirmar a erradicação e quais intervalos devem ser respeitados antes do teste?",
+   "resposta": "Teste respiratório com ureia marcada (ou antígeno fecal monoclonal); suspender o IBP por 14 dias e aguardar pelo menos 4 semanas após antibióticos e bismuto.",
+   "comentario": "Pelo V Consenso Brasileiro (2026), o teste respiratório é o padrão-ouro não invasivo do controle; o antígeno fecal é alternativa. A sorologia não serve para controle. IBP e antibióticos suprimem a bactéria e causam falso-negativo."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-nak01",
+   "a": "cm",
+   "tema": "Distúrbios do sódio e potássio",
+   "f": "Limite de correção da hiponatremia nas primeiras 24 h?",
+   "v": "≤ 10 mEq/L (≈ 8 mEq/L em alto risco); depois ≤ 8 mEq/L a cada 24 h."
+  },
+  {
+   "id": "c-nak02",
+   "a": "cm",
+   "tema": "Distúrbios do sódio e potássio",
+   "f": "Conduta na hiponatremia com sintomas graves?",
+   "v": "NaCl 3% 150 mL em 20 min, repetível até 2 vezes (meta +5 mEq/L)."
+  },
+  {
+   "id": "c-nak03",
+   "a": "cm",
+   "tema": "Distúrbios do sódio e potássio",
+   "f": "Critérios da SIADH?",
+   "v": "Hipotonia plasmática, Osm urinária > 100, Na urinário > 30, euvolemia, tireoide e adrenal normais."
+  },
+  {
+   "id": "c-nak04",
+   "a": "cm",
+   "tema": "Distúrbios do sódio e potássio",
+   "f": "Primeira medida na hipercalemia com ECG alterado?",
+   "v": "Gluconato de cálcio 10% IV (estabiliza a membrana)."
+  },
+  {
+   "id": "c-nak05",
+   "a": "cm",
+   "tema": "Distúrbios do sódio e potássio",
+   "f": "Por que a hipocalemia fica refratária?",
+   "v": "Hipomagnesemia associada: corrigir o magnésio."
+  },
+  {
+   "id": "c-nak06",
+   "a": "cm",
+   "tema": "Distúrbios do sódio e potássio",
+   "f": "Insuficiência adrenal primária: eletrólitos?",
+   "v": "Hiponatremia com hipercalemia."
+  },
+  {
+   "id": "c-acb01",
+   "a": "cm",
+   "tema": "Distúrbios ácido-base",
+   "f": "Fórmula de Winter?",
+   "v": "PaCO2 esperada = 1,5 × HCO3 + 8 (± 2)."
+  },
+  {
+   "id": "c-acb02",
+   "a": "cm",
+   "tema": "Distúrbios ácido-base",
+   "f": "Fórmula do ânion gap?",
+   "v": "Na − (Cl + HCO3); normal ≈ 8–12 mEq/L; corrigir pela albumina (+2,5 por 1 g/dL a menos)."
+  },
+  {
+   "id": "c-acb03",
+   "a": "cm",
+   "tema": "Distúrbios ácido-base",
+   "f": "Acidose de AG normal mais comum na prática?",
+   "v": "Diarreia (e infusão excessiva de SF 0,9%)."
+  },
+  {
+   "id": "c-acb04",
+   "a": "cm",
+   "tema": "Distúrbios ácido-base",
+   "f": "Gap osmolar elevado com acidose de AG alto sugere?",
+   "v": "Metanol ou etilenoglicol."
+  },
+  {
+   "id": "c-acb05",
+   "a": "cm",
+   "tema": "Distúrbios ácido-base",
+   "f": "Alcalose com cloro urinário < 20 mEq/L?",
+   "v": "Responsiva a cloreto (vômitos, SNG): SF 0,9% + KCl."
+  },
+  {
+   "id": "c-acb06",
+   "a": "cm",
+   "tema": "Distúrbios ácido-base",
+   "f": "Salicilato: distúrbio típico?",
+   "v": "Alcalose respiratória + acidose metabólica de AG aumentado."
+  },
+  {
+   "id": "c-glo01",
+   "a": "cm",
+   "tema": "Glomerulopatias",
+   "f": "Proteinúria nefrótica no adulto?",
+   "v": "> 3,5 g/24 h."
+  },
+  {
+   "id": "c-glo02",
+   "a": "cm",
+   "tema": "Glomerulopatias",
+   "f": "Causa mais comum de síndrome nefrótica na criança?",
+   "v": "Doença por lesão mínima."
+  },
+  {
+   "id": "c-glo03",
+   "a": "cm",
+   "tema": "Glomerulopatias",
+   "f": "Anticorpo da nefropatia membranosa primária?",
+   "v": "Anti-PLA2R."
+  },
+  {
+   "id": "c-glo04",
+   "a": "cm",
+   "tema": "Glomerulopatias",
+   "f": "GN pós-estreptocócica: em quanto tempo o C3 normaliza?",
+   "v": "6 a 8 semanas; persistência indica biópsia."
+  },
+  {
+   "id": "c-glo05",
+   "a": "cm",
+   "tema": "Glomerulopatias",
+   "f": "IgA x pós-estreptocócica: latência?",
+   "v": "IgA 1–3 dias após IVAS; pós-estreptocócica 1–3 semanas (faringe) ou 3–6 (pele)."
+  },
+  {
+   "id": "c-glo06",
+   "a": "cm",
+   "tema": "Glomerulopatias",
+   "f": "Tipos de GN rapidamente progressiva?",
+   "v": "I anti-MBG (linear), II imunocomplexos (granular), III pauci-imune (ANCA)."
+  },
+  {
+   "id": "c-cirr01",
+   "a": "cm",
+   "tema": "Cirrose e complicações",
+   "f": "GASA que indica hipertensão portal?",
+   "v": "≥ 1,1 g/dL."
+  },
+  {
+   "id": "c-cirr02",
+   "a": "cm",
+   "tema": "Cirrose e complicações",
+   "f": "Critério diagnóstico de PBE?",
+   "v": "PMN ≥ 250/mm³ no líquido ascítico."
+  },
+  {
+   "id": "c-cirr03",
+   "a": "cm",
+   "tema": "Cirrose e complicações",
+   "f": "Albumina na PBE?",
+   "v": "1,5 g/kg no 1º dia e 1 g/kg no 3º dia."
+  },
+  {
+   "id": "c-cirr04",
+   "a": "cm",
+   "tema": "Cirrose e complicações",
+   "f": "Albumina na paracentese de grande volume?",
+   "v": "6–8 g por litro retirado (se > 5 L)."
+  },
+  {
+   "id": "c-cirr05",
+   "a": "cm",
+   "tema": "Cirrose e complicações",
+   "f": "Elastografia que indica HP clinicamente significativa (Baveno VII)?",
+   "v": "≥ 25 kPa."
+  },
+  {
+   "id": "c-cirr06",
+   "a": "cm",
+   "tema": "Cirrose e complicações",
+   "f": "Rastreio de CHC no cirrótico?",
+   "v": "USG a cada 6 meses (± alfafetoproteína)."
+  },
+  {
+   "id": "c-hd01",
+   "a": "cm",
+   "tema": "Hemorragia digestiva",
+   "f": "Hb-alvo para transfusão na HDA?",
+   "v": "Transfundir se < 7 g/dL (< 8 em cardiopatas)."
+  },
+  {
+   "id": "c-hd02",
+   "a": "cm",
+   "tema": "Hemorragia digestiva",
+   "f": "Forrest IIa?",
+   "v": "Vaso visível: alto risco, terapia endoscópica."
+  },
+  {
+   "id": "c-hd03",
+   "a": "cm",
+   "tema": "Hemorragia digestiva",
+   "f": "Prazo da endoscopia na HDA não varicosa?",
+   "v": "Até 24 h após admissão (após ressuscitação)."
+  },
+  {
+   "id": "c-hd04",
+   "a": "cm",
+   "tema": "Hemorragia digestiva",
+   "f": "Prazo da endoscopia na hemorragia varicosa?",
+   "v": "Até 12 h (Baveno VII)."
+  },
+  {
+   "id": "c-hd05",
+   "a": "cm",
+   "tema": "Hemorragia digestiva",
+   "f": "Antibiótico na hemorragia do cirrótico?",
+   "v": "Ceftriaxona 1 g/dia por até 7 dias."
+  },
+  {
+   "id": "c-hd06",
+   "a": "cm",
+   "tema": "Hemorragia digestiva",
+   "f": "Glasgow-Blatchford que permite alta?",
+   "v": "0–1 ponto."
+  },
+  {
+   "id": "c-drg01",
+   "a": "cm",
+   "tema": "Dispepsia, DRGE e H. pylori",
+   "f": "Test-and-treat no V Consenso Brasileiro de H. pylori?",
+   "v": "Dispepsia não investigada, sem alarme, até 45 anos."
+  },
+  {
+   "id": "c-drg02",
+   "a": "cm",
+   "tema": "Dispepsia, DRGE e H. pylori",
+   "f": "Exame padrão-ouro para controle de erradicação?",
+   "v": "Teste respiratório com ureia marcada (alternativa: antígeno fecal)."
+  },
+  {
+   "id": "c-drg03",
+   "a": "cm",
+   "tema": "Dispepsia, DRGE e H. pylori",
+   "f": "Suspensões antes do teste de H. pylori?",
+   "v": "IBP/vonoprazana 14 dias; antibiótico e bismuto 4 semanas."
+  },
+  {
+   "id": "c-drg04",
+   "a": "cm",
+   "tema": "Dispepsia, DRGE e H. pylori",
+   "f": "Esquema de destaque na 1ª linha (V Consenso, 2026)?",
+   "v": "Quádrupla com bismuto: IBP + bismuto + metronidazol + tetraciclina, 10–14 dias."
+  },
+  {
+   "id": "c-drg05",
+   "a": "cm",
+   "tema": "Dispepsia, DRGE e H. pylori",
+   "f": "DRGE conclusiva no Lyon 2.0?",
+   "v": "Esofagite LA B–D, Barrett ≥ 1 cm, estenose péptica ou exposição ácida > 6%."
+  },
+  {
+   "id": "c-drg06",
+   "a": "cm",
+   "tema": "Dispepsia, DRGE e H. pylori",
+   "f": "Critério de tempo de Roma IV para dispepsia funcional?",
+   "v": "Sintomas nos últimos 3 meses, com início há ≥ 6 meses."
+  }
+ ]
+}
