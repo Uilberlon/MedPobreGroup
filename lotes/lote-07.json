@@ -1,0 +1,1495 @@
+{
+ "resumos": [
+  {
+   "tema": "Distúrbios da hemostasia e trombofilias",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Abordagem do paciente que sangra",
+     "texto": [
+      "A hemostasia tem duas etapas. A primária forma o tampão plaquetário e depende do número e da função das plaquetas e do fator de von Willebrand (FvW). A secundária é a cascata da coagulação, que estabiliza o tampão com fibrina. A história clínica já sugere qual etapa está alterada, e isso orienta os exames.",
+      "Defeitos da hemostasia primária (plaquetopenia, doença de von Willebrand, uso de AAS) causam sangramento mucocutâneo e imediato: petéquias, equimoses pequenas, epistaxe, gengivorragia, menorragia e sangramento logo após um corte. Defeitos da coagulação (hemofilias, deficiência de vitamina K, anticoagulantes) causam hematomas profundos, hemartroses e sangramento tardio, que recomeça horas depois de um procedimento.",
+      "A triagem laboratorial inclui contagem de plaquetas, tempo de protrombina (TP/RNI), que avalia a via extrínseca e comum (fatores VII, X, V, II e fibrinogênio), tempo de tromboplastina parcial ativada (TTPa), que avalia a via intrínseca (XII, XI, IX, VIII) e comum, e fibrinogênio. Um TTPa alargado que corrige com a mistura de plasma normal sugere deficiência de fator; o que não corrige sugere inibidor (anticoagulante lúpico ou inibidor adquirido do fator VIII)."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Petéquia = plaqueta (hemostasia primária). Hemartrose = fator (coagulação). Essa distinção resolve metade das questões de sangramento."
+      }
+     ]
+    },
+    {
+     "t": "Interpretação dos exames de triagem",
+     "tabela": {
+      "cab": [
+       "Plaquetas",
+       "TP/RNI",
+       "TTPa",
+       "Pensar em"
+      ],
+      "linhas": [
+       [
+        "Baixas",
+        "Normal",
+        "Normal",
+        "PTI, causas medicamentosas, hiperesplenismo, infecções (dengue, HIV, HCV)"
+       ],
+       [
+        "Normais",
+        "Normal",
+        "Alargado",
+        "Hemofilia A ou B, doença de von Willebrand, heparina, anticoagulante lúpico (trombose, não sangramento)"
+       ],
+       [
+        "Normais",
+        "Alargado",
+        "Normal",
+        "Deficiência de fator VII, início de deficiência de vitamina K, varfarina"
+       ],
+       [
+        "Normais",
+        "Alargado",
+        "Alargado",
+        "Deficiência de vitamina K avançada, hepatopatia, superdose de varfarina, deficiência de X, V, II ou fibrinogênio"
+       ],
+       [
+        "Baixas",
+        "Alargado",
+        "Alargado",
+        "CIVD (fibrinogênio baixo, D-dímero muito alto), hepatopatia grave"
+       ],
+       [
+        "Baixas",
+        "Normal",
+        "Normal + esquizócitos",
+        "Microangiopatia trombótica (PTT, SHU)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "O fator VII tem a meia-vida mais curta: na deficiência de vitamina K e no início da varfarina, o TP alarga antes do TTPa."
+      }
+     ]
+    },
+    {
+     "t": "Trombocitopenia imune primária (PTI)",
+     "texto": [
+      "A PTI é a destruição autoimune de plaquetas, com plaquetas < 100.000/mm³ e diagnóstico de exclusão: o restante do hemograma e o esfregaço são normais, e devem ser afastados HIV, hepatite C, H. pylori, lúpus, medicamentos e doenças da medula. Não se recomenda dosar anticorpos antiplaquetários. Na criança, aparece após infecção viral e cerca de 80% curam em até 6 meses; no adulto, tende à cronicidade.",
+      "O PCDT de 2026 (Portaria Conjunta SAES/SCTIE nº 41) classifica a PTI em recém-diagnosticada (< 3 meses), persistente (3 a 12 meses) e crônica (> 12 meses). O tratamento medicamentoso é indicado em sangramento significativo, plaquetas < 30.000/mm³, ou < 50.000/mm³ com sangramento ou fator de risco (anticoagulante, cirurgia, coagulopatia). Criança só com petéquias e equimoses pode ser apenas observada."
+     ],
+     "itens": [
+      "1ª linha: prednisona 0,5 a 2 mg/kg/dia por 2 a 4 semanas no adulto (máximo 8 semanas); dexametasona 40 mg/dia por 4 dias quando é preciso elevação rápida; imunoglobulina IV 0,5 a 1 g/kg (adulto) ou 0,8 a 1 g/kg (criança) em sangramento ou necessidade de resposta rápida.",
+      "2ª linha (persistente/crônica com falha ou dependência de corticoide): rituximabe, azatioprina ou ciclofosfamida; depois agonistas do receptor de trombopoetina (eltrombopague, romiplostim); danazol e vincristina como opções finais.",
+      "Esplenectomia: após falha de múltiplas terapias, preferencialmente depois de 12 meses do diagnóstico, com vacinas contra pneumococo, Hib e meningococo pelo menos 15 dias antes.",
+      "Emergência (sangramento grave): metilprednisolona, imunoglobulina e transfusão de plaquetas."
+     ]
+    },
+    {
+     "t": "Microangiopatias trombóticas, CIVD e trombocitopenia induzida por heparina",
+     "texto": [
+      "A púrpura trombocitopênica trombótica (PTT) decorre da deficiência grave de ADAMTS13 (atividade < 10%), a enzima que cliva os multímeros do FvW. Cursa com anemia hemolítica microangiopática (esquizócitos, LDH alta, haptoglobina baixa, Coombs negativo) e plaquetopenia, às vezes com febre, alterações neurológicas e renais — a 'pêntade' completa é rara. TP e TTPa são normais, o que a separa da CIVD. É emergência: plasmaférese imediata com corticoide, associada a rituximabe e, onde disponível, caplacizumabe. A transfusão de plaquetas é evitada, salvo sangramento grave.",
+      "A síndrome hemolítico-urêmica típica ocorre em crianças após diarreia sanguinolenta por E. coli produtora de toxina Shiga, com lesão renal predominante; o tratamento é de suporte e o antibiótico não é indicado. A SHU atípica, mediada por complemento, é tratada com bloqueio do complemento (eculizumabe).",
+      "A coagulação intravascular disseminada (CIVD) é sempre secundária (sepse, trauma, neoplasia, descolamento de placenta, leucemia promielocítica). Há consumo: plaquetopenia, TP e TTPa alargados, fibrinogênio baixo e D-dímero muito elevado. O tratamento é o da causa, com hemocomponentes se houver sangramento.",
+      "A trombocitopenia induzida por heparina (TIH) é imune (anticorpos anti-PF4/heparina), surge entre 5 e 10 dias de uso, com queda de mais de 50% das plaquetas e, paradoxalmente, trombose. Avalia-se a probabilidade pelo escore 4T. A conduta é suspender toda heparina e iniciar anticoagulante não heparínico (argatrobana, fondaparinux ou anticoagulante oral direto); a varfarina não é iniciada na fase aguda."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Na TIH não basta suspender a heparina: o risco é de trombose, e o paciente precisa de outro anticoagulante. Transfundir plaquetas na TIH ou na PTT pode piorar a trombose."
+      }
+     ]
+    },
+    {
+     "t": "Hemofilias e doença de von Willebrand",
+     "texto": [
+      "As hemofilias são de herança recessiva ligada ao X (afetam meninos; mães portadoras). A hemofilia A é a deficiência do fator VIII (mais comum) e a B, do fator IX. O TTPa é alargado com TP e plaquetas normais. A gravidade segue a atividade do fator: grave < 1%, moderada 1–5% e leve > 5% a 40%. Hemartroses de repetição levam à artropatia hemofílica.",
+      "O tratamento é a reposição do fator deficiente, de preferência em profilaxia regular nas formas graves; no SUS os concentrados são fornecidos pelo Ministério da Saúde por meio dos hemocentros — na Bahia, a Fundação Hemoba é a referência. Pacientes com inibidores usam agentes de bypass ou emicizumabe, conforme o protocolo do MS (confira os critérios vigentes). Evitam-se injeções intramusculares, AAS e AINEs.",
+      "A doença de von Willebrand é a coagulopatia hereditária mais comum, autossômica dominante na maioria (tipo 1, deficiência quantitativa parcial). Causa sangramento mucocutâneo, menorragia e sangramento pós-extração dentária; o TTPa pode ser normal ou levemente alargado, pois o FvW protege o fator VIII. A desmopressina (DDAVP) libera FvW endotelial e funciona bem no tipo 1; antifibrinolíticos (ácido tranexâmico) ajudam nos sangramentos mucosos."
+     ]
+    },
+    {
+     "t": "Trombofilias hereditárias e adquiridas",
+     "texto": [
+      "Trombofilia é a tendência aumentada à trombose. Entre as hereditárias, o fator V de Leiden (resistência à proteína C ativada) é a mais comum em populações europeias, seguido da mutação G20210A da protrombina; as deficiências de antitrombina, proteína C e proteína S são raras, mas mais trombogênicas. As adquiridas incluem a síndrome antifosfolípide (SAF), neoplasias, gestação, estrogênios, imobilização, cirurgia e síndrome nefrótica (perda de antitrombina na urina).",
+      "A diretriz da ASH de 2023 desaconselha a pesquisa rotineira de trombofilia após trombose provocada por fator transitório importante (cirurgia, trauma), porque o resultado raramente muda a conduta. A pesquisa pode ajudar em trombose não provocada em jovem, em sítio incomum (seio venoso, veias esplâncnicas), com história familiar forte, ou para decidir profilaxia na gestação.",
+      "O momento do exame importa: na fase aguda e durante anticoagulação os resultados são falsos. A varfarina reduz proteína C e S, a heparina reduz a antitrombina e os anticoagulantes interferem na pesquisa do anticoagulante lúpico. A deficiência de proteína C explica a necrose cutânea induzida por varfarina iniciada sem heparina."
+     ]
+    },
+    {
+     "t": "Síndrome antifosfolípide",
+     "texto": [
+      "A SAF associa trombose arterial ou venosa e/ou morbidade gestacional (perdas fetais, pré-eclâmpsia grave precoce, insuficiência placentária) a anticorpos antifosfolípides persistentes — anticoagulante lúpico, anticardiolipina e anti-β2-glicoproteína I — confirmados em duas dosagens com intervalo de pelo menos 12 semanas. Pode ser primária ou secundária ao lúpus. Os critérios de classificação ACR/EULAR 2023 substituíram os de Sydney (2006) em pesquisa, mas a ideia central é a mesma.",
+      "Na SAF trombótica, o anticoagulante de escolha é a varfarina (RNI alvo 2–3) por tempo indeterminado. Os anticoagulantes orais diretos devem ser evitados, principalmente na SAF triplo-positiva e com trombose arterial, por excesso de eventos em ensaios clínicos. Na gestação, usa-se heparina de baixo peso molecular com AAS em baixa dose."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Anticoagulante lúpico alarga o TTPa in vitro, mas causa trombose, não sangramento. O nome engana."
+      }
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "PTT = 'FAT RN': Febre, Anemia hemolítica, Trombocitopenia, Renal, Neurológico. Na prova, plaquetopenia + esquizócitos + TP/TTPa normais já basta para pensar em PTT."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Varfarina com RNI alto e sangramento grave: vitamina K IV + complexo protrombínico (ou plasma). Só vitamina K demora horas."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Doença hepática alarga TP e TTPa, mas o fator VIII costuma estar normal ou alto (produzido também no endotélio); na CIVD, o fator VIII cai."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Criança com petéquias após virose, hemograma normal exceto plaquetas → PTI; observar se só sangramento cutâneo.",
+      "Paciente internado com heparina há 7 dias, plaquetas caem à metade e surge TVP → TIH: suspender heparina e iniciar anticoagulante não heparínico.",
+      "Menino com hemartrose e TTPa alargado isolado → hemofilia; mulher com menorragia e sangramento dentário → von Willebrand (DDAVP).",
+      "Sepse com sangramento em punções, TP/TTPa alargados, fibrinogênio baixo → CIVD: tratar a causa.",
+      "Mulher com abortos de repetição e TTPa alargado → SAF; varfarina se trombose, HBPM + AAS na gestação.",
+      "Pesquisa de trombofilia: não fazer em TEV provocado nem durante anticoagulação."
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. PCDT da Trombocitopenia Imune Primária — Portaria Conjunta SAES/SCTIE nº 41, de 25/02/2026.",
+    "Ministério da Saúde. Manual de Hemofilia, 2ª ed., 2015, e Manual de diagnóstico e tratamento da doença de von Willebrand, 2008.",
+    "American Society of Hematology. Guidelines for thrombophilia testing, 2023 (Middeldorp et al., Blood Adv).",
+    "American Society of Hematology. Guidelines for heparin-induced thrombocytopenia, 2018.",
+    "ISTH. Guidelines for the diagnosis and treatment of TTP, 2020.",
+    "ACR/EULAR. Antiphospholipid Syndrome Classification Criteria, 2023.",
+    "Harrison's Principles of Internal Medicine, 21ª ed., 2022."
+   ]
+  },
+  {
+   "tema": "Artrite reumatoide",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Conceito e epidemiologia",
+     "texto": [
+      "A artrite reumatoide (AR) é uma doença inflamatória crônica, autoimune e sistêmica, cuja lesão central é a sinovite proliferativa (pannus) que erode cartilagem e osso. Afeta cerca de 0,5–1% da população, com predomínio em mulheres (2–3:1) e pico entre 30 e 50 anos. A suscetibilidade envolve o 'epítopo compartilhado' do HLA-DRB1 e fatores ambientais, principalmente o tabagismo, que favorece a citrulinação de proteínas e a produção de anticorpos anti-CCP.",
+      "O diagnóstico precoce importa porque as erosões aparecem nos dois primeiros anos e a 'janela de oportunidade' para controlar a doença com tratamento intensivo é curta. A AR também reduz a expectativa de vida, sobretudo por doença cardiovascular acelerada.",
+      "São fatores de mau prognóstico: FR e anti-CCP em títulos altos, erosões precoces, alta atividade inflamatória persistente, muitas articulações acometidas, manifestações extra-articulares e falha a dois ou mais DMCD. Na Atenção Básica, o papel do médico de família é reconhecer a artrite inicial (mais de 6 semanas de sinovite em pequenas articulações) e encaminhar rapidamente ao reumatologista, sem esperar deformidades."
+     ]
+    },
+    {
+     "t": "Quadro clínico articular e extra-articular",
+     "texto": [
+      "O padrão típico é a poliartrite simétrica, aditiva, de pequenas articulações das mãos e pés — metacarpofalângicas (MCF), interfalângicas proximais (IFP), punhos e metatarsofalângicas — com rigidez matinal prolongada (mais de 1 hora) e melhora com o movimento. As interfalângicas distais e a coluna lombar são poupadas; a coluna cervical pode ser acometida, com subluxação atlantoaxial (C1–C2), relevante na intubação orotraqueal.",
+      "Com a evolução surgem deformidades: desvio ulnar dos dedos, dedo em pescoço de cisne, dedo em botoeira, polegar em Z, além de síndrome do túnel do carpo e cisto de Baker (que pode romper e simular TVP)."
+     ],
+     "itens": [
+      "Nódulos reumatoides subcutâneos (superfícies extensoras), associados a fator reumatoide positivo e doença grave.",
+      "Pulmão: doença intersticial (a causa pulmonar mais importante), nódulos, derrame pleural com glicose muito baixa; síndrome de Caplan (pneumoconiose + nódulos).",
+      "Olhos: ceratoconjuntivite seca (Sjögren secundário), episclerite, esclerite e escleromalácia perfurante.",
+      "Síndrome de Felty: AR + esplenomegalia + neutropenia.",
+      "Anemia de doença crônica, vasculite reumatoide, amiloidose e aumento do risco cardiovascular."
+     ]
+    },
+    {
+     "t": "Diagnóstico e critérios de classificação",
+     "texto": [
+      "O fator reumatoide (FR) é positivo em cerca de 70–80% dos casos, mas é pouco específico (idosos, hepatite C, endocardite, Sjögren). O anti-CCP tem sensibilidade semelhante e especificidade em torno de 95%, aparece precocemente e indica pior prognóstico. VHS e PCR medem inflamação. A radiografia mostra osteopenia periarticular, redução simétrica do espaço articular e erosões marginais; ultrassonografia e ressonância detectam sinovite e erosões mais cedo.",
+      "Os critérios ACR/EULAR 2010, adotados no PCDT, aplicam-se a quem tem ao menos uma articulação com sinovite clínica não explicada por outra doença. Somam-se quatro domínios; 6 ou mais pontos (de 10) classificam como AR."
+     ],
+     "tabela": {
+      "cab": [
+       "Domínio",
+       "Categoria",
+       "Pontos"
+      ],
+      "linhas": [
+       [
+        "Articulações",
+        "1 grande",
+        "0"
+       ],
+       [
+        "",
+        "2 a 10 grandes",
+        "1"
+       ],
+       [
+        "",
+        "1 a 3 pequenas",
+        "2"
+       ],
+       [
+        "",
+        "4 a 10 pequenas",
+        "3"
+       ],
+       [
+        "",
+        "> 10 (pelo menos 1 pequena)",
+        "5"
+       ],
+       [
+        "Sorologia (FR/anti-CCP)",
+        "Ambos negativos / baixo título / alto título (> 3× o limite)",
+        "0 / 2 / 3"
+       ],
+       [
+        "Provas de fase aguda (VHS/PCR)",
+        "Normais / alteradas",
+        "0 / 1"
+       ],
+       [
+        "Duração dos sintomas",
+        "< 6 semanas / ≥ 6 semanas",
+        "0 / 1"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "FR positivo isolado não faz diagnóstico de AR, e FR negativo não exclui. Poliartrite simétrica há mais de 6 semanas com anti-CCP alto já soma pontos suficientes."
+      }
+     ]
+    },
+    {
+     "t": "Medindo atividade: tratar até o alvo",
+     "texto": [
+      "O tratamento segue a estratégia treat-to-target: o objetivo é a remissão, aceitando-se baixa atividade em casos específicos. A atividade é medida preferencialmente em todas as consultas, sempre com o mesmo índice no mesmo paciente. Se o alvo não for atingido com adesão adequada por pelo menos 3 meses, o tratamento é escalonado."
+     ],
+     "tabela": {
+      "cab": [
+       "Índice",
+       "Remissão",
+       "Baixa",
+       "Moderada",
+       "Alta"
+      ],
+      "linhas": [
+       [
+        "SDAI",
+        "≤ 3,3",
+        "> 3,3 a 11",
+        "> 11 a 26",
+        "> 26"
+       ],
+       [
+        "CDAI",
+        "≤ 2,8",
+        "> 2,8 a 10",
+        "> 10 a 22",
+        "> 22"
+       ],
+       [
+        "DAS-28",
+        "≤ 2,6",
+        "> 2,6 a 3,2",
+        "> 3,2 a 5,1",
+        "> 5,1"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "O CDAI não usa exame laboratorial (só articulações dolorosas, edemaciadas e avaliações globais), por isso é prático na Atenção Básica e no ambulatório."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento segundo o PCDT de 2026",
+     "texto": [
+      "O novo PCDT da AR (Portaria Conjunta SAES/SCTIE nº 33, de 19/01/2026) mantém o metotrexato (MTX) em monoterapia como primeira escolha, em dose semanal (habitualmente 7,5 a 25 mg/semana, oral ou subcutâneo), com ácido fólico 5 mg uma vez por semana, 36 horas após o MTX. Se o MTX não puder ser usado, a preferência é leflunomida ou sulfassalazina; antimaláricos isolados são pouco efetivos.",
+      "Sem resposta, passa-se às combinações de DMCD sintéticos (MTX ou leflunomida com hidroxicloroquina e/ou sulfassalazina; a terapia tripla é opção antes dos biológicos). Persistindo a atividade após as etapas anteriores, associa-se um DMCD biológico — anti-TNF (adalimumabe, etanercepte, infliximabe, certolizumabe, golimumabe), abatacepte ou tocilizumabe — ou um inibidor de JAK (tofacitinibe, baricitinibe, upadacitinibe), preferencialmente junto do MTX. Na falha, troca-se por outro agente ainda não usado.",
+      "Os glicocorticoides são usados como 'ponte' em dose baixa e pelo menor tempo possível no início do tratamento ou nas reativações, sem manutenção prolongada. Os AINEs aliviam sintomas, mas não modificam a doença. Os medicamentos especializados são dispensados pelo Componente Especializado da Assistência Farmacêutica (CEAF), mediante laudo."
+     ],
+     "itens": [
+      "Antes de biológico ou inibidor de JAK: rastrear tuberculose latente (radiografia de tórax e prova tuberculínica ou IGRA) e tratar se positivo; sorologias para hepatites B e C e HIV; atualizar vacinas (vacinas vivas antes de iniciar).",
+      "MTX: monitorar hemograma, enzimas hepáticas e creatinina; toxicidades — mielossupressão, hepatotoxicidade, pneumonite, úlceras orais; é teratogênico e deve ser suspenso antes da concepção.",
+      "Leflunomida: teratogênica, de eliminação lenta — usar colestiramina para washout.",
+      "Hidroxicloroquina: avaliação oftalmológica pelo risco de retinopatia."
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "MTX é SEMANAL. Prescrição diária por engano causa toxicidade grave (pancitopenia, mucosite) — tema clássico de segurança do paciente."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Acometimento de interfalângicas distais aponta para osteoartrite (nódulos de Heberden) ou artrite psoriásica, não para AR."
+      },
+      {
+       "tipo": "mnemonico",
+       "texto": "Felty = AR + baço grande + neutrófilos baixos. Caplan = AR + pneumoconiose (mineiro com nódulos pulmonares)."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Derrame pleural da AR: exsudato com glicose muito baixa (< 30 mg/dL) e pH baixo — diagnóstico diferencial com empiema."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Mulher de 40 anos com poliartrite simétrica de MCF e punhos, rigidez matinal de 2 horas há 3 meses → AR; pedir FR, anti-CCP, VHS/PCR e radiografia de mãos e pés.",
+      "Primeiro tratamento: MTX + ácido fólico, com corticoide em dose baixa como ponte.",
+      "Antes de anti-TNF, o examinador quer o rastreio de TB latente.",
+      "Paciente com AR e tosse seca progressiva → pensar em doença intersticial ou pneumonite por MTX.",
+      "AR + esplenomegalia + neutropenia → síndrome de Felty.",
+      "Índices de atividade: CDAI ≤ 2,8 e SDAI ≤ 3,3 definem remissão."
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. PCDT da Artrite Reumatoide — Portaria Conjunta SAES/SCTIE nº 33, de 19/01/2026 (revoga a Portaria Conjunta nº 16/2021); Relatório de Recomendação Conitec nº 1.021, 2025.",
+    "Aletaha D et al. 2010 ACR/EULAR Rheumatoid Arthritis Classification Criteria. Arthritis Rheum, 2010.",
+    "Sociedade Brasileira de Reumatologia. Recomendações para o tratamento da artrite reumatoide, 2017.",
+    "Harrison's Principles of Internal Medicine, 21ª ed., 2022."
+   ]
+  },
+  {
+   "tema": "Lúpus eritematoso sistêmico",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Conceito e epidemiologia",
+     "texto": [
+      "O lúpus eritematoso sistêmico (LES) é a doença autoimune sistêmica protótipo: há perda de tolerância a antígenos nucleares, formação de autoanticorpos e deposição de imunocomplexos com ativação do complemento, que lesam pele, articulações, serosas, rins, sangue e sistema nervoso. Predomina em mulheres em idade fértil (cerca de 9:1), com influência hormonal, genética e ambiental (luz ultravioleta, infecções, medicamentos).",
+      "A doença é mais frequente e mais grave em mulheres negras, com mais nefrite e pior prognóstico — dado relevante na Bahia, onde a maioria da população é negra. A evolução alterna surtos e remissões, e as principais causas de morte são atividade grave no início e, depois, infecções e doença cardiovascular aterosclerótica."
+     ]
+    },
+    {
+     "t": "Manifestações clínicas",
+     "itens": [
+      "Constitucionais: febre, fadiga, perda de peso.",
+      "Pele e mucosas: eritema malar em asa de borboleta que poupa o sulco nasolabial, fotossensibilidade, lúpus discoide (cicatricial), lúpus cutâneo subagudo, úlceras orais geralmente indolores, alopecia não cicatricial.",
+      "Articular: artrite ou artralgia não erosiva; deformidades redutíveis (artropatia de Jaccoud).",
+      "Serosite: pleurite e pericardite; endocardite de Libman-Sacks.",
+      "Renal: proteinúria, hematúria dismórfica, cilindros hemáticos, síndrome nefrítica ou nefrótica.",
+      "Neuropsiquiátrico: convulsões, psicose, mielite, neuropatias.",
+      "Hematológico: anemia hemolítica autoimune (Coombs positivo), leucopenia, linfopenia, plaquetopenia; a anemia de doença crônica é a mais comum."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Lúpus discoide deixa cicatriz e atrofia; o eritema malar agudo não. Leucopenia é típica do LES — leucocitose no lúpus sugere infecção ou corticoide."
+      }
+     ]
+    },
+    {
+     "t": "Autoanticorpos e complemento",
+     "texto": [
+      "O fator antinuclear (FAN) é o exame de triagem: positivo em quase todos os pacientes, mas pouco específico, pois aparece em outras doenças autoimunes, infecções e em pessoas saudáveis (sobretudo em títulos baixos). Um FAN negativo, por técnica adequada, torna o LES muito improvável. O consumo de complemento (C3 e C4 baixos) e o aumento do anti-dsDNA acompanham a atividade, especialmente a renal."
+     ],
+     "tabela": {
+      "cab": [
+       "Anticorpo",
+       "Importância"
+      ],
+      "linhas": [
+       [
+        "FAN",
+        "Triagem: muito sensível, pouco específico; títulos ≥ 1:80 são significativos"
+       ],
+       [
+        "Anti-dsDNA",
+        "Específico; varia com a atividade; associado à nefrite"
+       ],
+       [
+        "Anti-Sm",
+        "O mais específico do LES, pouco sensível; não varia com a atividade"
+       ],
+       [
+        "Anti-Ro/SSA e anti-La/SSB",
+        "Lúpus cutâneo subagudo, Sjögren, lúpus neonatal e bloqueio atrioventricular congênito"
+       ],
+       [
+        "Anti-P ribossomal",
+        "Associação com psicose lúpica"
+       ],
+       [
+        "Anti-histona",
+        "Lúpus induzido por fármacos (hidralazina, procainamida, isoniazida, anti-TNF)"
+       ],
+       [
+        "Antifosfolípides",
+        "Trombose e perdas gestacionais (SAF secundária)"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Critérios de classificação",
+     "texto": [
+      "O PCDT de 2022 aceita os critérios ACR 1982/1997, SLICC 2012 ou EULAR/ACR 2019. Os critérios de 2019 exigem FAN ≥ 1:80 como critério de entrada e depois somam pontos em domínios clínicos (constitucional, hematológico, neuropsiquiátrico, mucocutâneo, seroso, musculoesquelético, renal) e imunológicos (antifosfolípides, complemento, anticorpos específicos). Com 10 pontos ou mais, classifica-se como LES, contando em cada domínio só o item de maior peso.",
+      "Um destaque frequente em prova: nos critérios de 2019, a biópsia renal com nefrite lúpica classe III ou IV vale 10 pontos, o suficiente sozinha (com o FAN positivo) para classificar a doença. Os critérios servem para classificar; o diagnóstico continua sendo clínico."
+     ]
+    },
+    {
+     "t": "Nefrite lúpica",
+     "texto": [
+      "A nefrite acomete até metade dos pacientes e define o prognóstico. Deve ser buscada em todas as consultas com exame de urina, relação proteína/creatinina e creatinina. A biópsia renal é indicada quando há proteinúria persistente ≥ 0,5 g/24 h, sedimento ativo ou piora da função renal, porque a classe histológica (ISN/RPS: I a VI) orienta o tratamento. A classe IV (proliferativa difusa) é a mais comum e a mais grave; a classe V é membranosa, com síndrome nefrótica.",
+      "Nas classes III e IV (± V), a indução combina glicocorticoide (pulsoterapia de metilprednisolona seguida de prednisona oral em redução) com micofenolato ou ciclofosfamida IV — esquema Euro-Lupus (doses baixas) ou NIH (doses altas). Todos recebem hidroxicloroquina e bloqueio do sistema renina-angiotensina (IECA ou BRA) como antiproteinúrico, evitando AINEs. Diretrizes internacionais (KDIGO 2024, EULAR 2023) incluem belimumabe e inibidores de calcineurina em terapia combinada; o belimumabe não está incorporado ao SUS para LES."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Ciclofosfamida é gonadotóxica e teratogênica; em mulher jovem que deseja engravidar, o micofenolato costuma ser preferido na indução — mas o micofenolato também é teratogênico e deve ser trocado por azatioprina antes da gestação."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento geral",
+     "texto": [
+      "A hidroxicloroquina é indicada para todos os pacientes com LES, salvo contraindicação: reduz surtos, dano e mortalidade, e deve ser mantida na gestação. Pelo risco de retinopatia, a dose não deve passar de 5 mg/kg/dia de peso real (EULAR 2023), com avaliação oftalmológica periódica — o PCDT recomenda a cada 12 meses.",
+      "Os glicocorticoides controlam a atividade, mas causam dano cumulativo. O PCDT recomenda manter a prednisona em dose ≤ 7,5 mg/dia (a EULAR 2023 sugere ≤ 5 mg/dia), retirando sempre que possível. Quando isso não é alcançado, usam-se poupadores: azatioprina, metotrexato (bom para pele e articulações) ou micofenolato. Doença grave com órgão em risco (renal, neurológica, hematológica) recebe pulsoterapia e imunossupressão intensa.",
+      "Medidas gerais: fotoproteção, cessar tabagismo, vacinação (inativadas), controle de fatores de risco cardiovascular, prevenção de osteoporose e rastreio de tuberculose latente antes de imunossupressão (inclusive prednisona > 20 mg/dia)."
+     ]
+    },
+    {
+     "t": "Gestação e contracepção",
+     "texto": [
+      "A gestação deve ser planejada com a doença em remissão por pelo menos 6 meses, com troca de fármacos teratogênicos (micofenolato, ciclofosfamida, metotrexato, leflunomida) por compatíveis (hidroxicloroquina, azatioprina, prednisona em dose baixa). AAS em baixa dose é recomendado para prevenir pré-eclâmpsia, e as pacientes com anticorpos antifosfolípides recebem profilaxia conforme o perfil.",
+      "Gestantes anti-Ro positivas têm risco de bloqueio atrioventricular congênito; o PCDT recomenda ecocardiograma fetal semanal entre 16 e 26 semanas. Anticoncepcionais com estrogênio devem ser evitados em pacientes com anticorpos antifosfolípides, doença ativa ou risco tromboembólico; DIU e progestágeno isolado são alternativas seguras."
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Lúpus induzido por fármacos: anti-histona positivo, quase nunca nefrite ou anti-dsDNA, e melhora com a suspensão do medicamento."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Febre em paciente com lúpus imunossuprimido: infecção até prova em contrário. PCR muito alta favorece infecção (no surto lúpico a PCR costuma subir pouco), e complemento normal também."
+      },
+      {
+       "tipo": "mnemonico",
+       "texto": "Anti-Sm: Sempre lúpus (específico). Anti-dsDNA: Doença ativa e rim. Anti-Ro: Recém-nascido (lúpus neonatal e BAV)."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Mulher jovem com artralgia, eritema malar, úlceras orais e leucopenia → LES; pedir FAN, anti-dsDNA, anti-Sm, complemento e EAS.",
+      "Paciente lúpica com edema, hipertensão e proteinúria > 0,5 g/24 h → biópsia renal; classe IV → corticoide + micofenolato ou ciclofosfamida.",
+      "Qual droga para todos os pacientes com LES? Hidroxicloroquina.",
+      "Recém-nascido com BAV total e mãe assintomática → pesquisar anti-Ro materno.",
+      "Hipertenso em uso de hidralazina com artralgia e serosite, anti-histona positivo → lúpus induzido."
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. PCDT do Lúpus Eritematoso Sistêmico — Portaria Conjunta SAES/SCTIE nº 21, de 01/11/2022.",
+    "Aringer M et al. 2019 EULAR/ACR Classification Criteria for Systemic Lupus Erythematosus. Ann Rheum Dis, 2019.",
+    "Fanouriakis A et al. EULAR recommendations for the management of SLE: 2023 update. Ann Rheum Dis, 2024.",
+    "KDIGO 2024 Clinical Practice Guideline for the Management of Lupus Nephritis. Kidney Int, 2024.",
+    "Harrison's Principles of Internal Medicine, 21ª ed., 2022."
+   ]
+  },
+  {
+   "tema": "Gota e artrites microcristalinas",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Fisiopatologia e fatores de risco",
+     "texto": [
+      "A gota é a artrite inflamatória causada pela deposição de cristais de urato monossódico, consequência da hiperuricemia prolongada. Acima de cerca de 6,8 mg/dL o urato satura no plasma e pode cristalizar, sobretudo em articulações periféricas e mais frias. Cerca de 90% dos casos se devem à baixa excreção renal de ácido úrico; a minoria, à superprodução. A maioria das pessoas com hiperuricemia nunca terá gota, por isso hiperuricemia assintomática não é doença a tratar com hipouricemiante.",
+      "Predomina em homens acima de 40 anos e em mulheres após a menopausa (o estrogênio é uricosúrico). Os principais fatores de risco são obesidade, síndrome metabólica, hipertensão, doença renal crônica, consumo de álcool (sobretudo cerveja e destilados), carnes vermelhas, frutos do mar, bebidas adoçadas com frutose e medicamentos: diuréticos tiazídicos e de alça, AAS em baixa dose, ciclosporina, tacrolimo, pirazinamida e etambutol.",
+      "A gota deve ser vista como marcador de risco cardiovascular e renal: os pacientes têm mais hipertensão, diabetes, dislipidemia, doença coronariana e DRC. Por isso, o atendimento da crise é uma oportunidade de rastrear e tratar essas comorbidades, revisar medicamentos e orientar mudanças de estilo de vida, papel central da Atenção Primária."
+     ]
+    },
+    {
+     "t": "Quadro clínico",
+     "texto": [
+      "A crise aguda começa geralmente à noite, com dor intensa, calor, rubor e edema, em geral monoarticular. A primeira metatarsofalângica é a articulação clássica (podagra), seguida de tornozelo, mediopé e joelho. A crise melhora espontaneamente em 1 a 2 semanas. Desencadeantes comuns: excesso alimentar ou alcoólico, desidratação, cirurgia, trauma, início de diurético e início ou ajuste de hipouricemiante.",
+      "Sem tratamento, as crises ficam mais frequentes, poliarticulares e prolongadas, até a gota tofácea crônica, com depósitos de urato (tofos) em pavilhão auricular, olécrano, tendão de Aquiles e dedos. Os rins podem ser afetados por nefrolitíase de ácido úrico e nefropatia crônica por urato."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "O ácido úrico sérico pode estar NORMAL durante a crise aguda. Ele não confirma nem exclui gota; deve ser dosado de novo cerca de 2 semanas após a crise."
+      }
+     ]
+    },
+    {
+     "t": "Diagnóstico",
+     "texto": [
+      "O padrão-ouro é a identificação de cristais na análise do líquido sinovial ou do tofo à microscopia de luz polarizada. A artrocentese é especialmente importante na monoartrite aguda para afastar artrite séptica, que pode coexistir com a gota: sempre enviar Gram e cultura.",
+      "Exames de imagem ajudam: a ultrassonografia mostra o sinal do duplo contorno (urato sobre a cartilagem) e tofos; a radiografia, na doença crônica, mostra erosões em 'saca-bocado' com bordas escleróticas e pendentes ('mordida de rato'), com espaço articular relativamente preservado; a tomografia de dupla energia detecta urato."
+     ],
+     "tabela": {
+      "cab": [
+       "Característica",
+       "Gota",
+       "Doença por pirofosfato de cálcio (pseudogota)"
+      ],
+      "linhas": [
+       [
+        "Cristal",
+        "Urato monossódico, em agulha",
+        "Pirofosfato de cálcio, romboide"
+       ],
+       [
+        "Birrefringência",
+        "Fortemente negativa",
+        "Fracamente positiva"
+       ],
+       [
+        "Articulação típica",
+        "1ª metatarsofalângica, tornozelo",
+        "Joelho, punho"
+       ],
+       [
+        "Perfil",
+        "Homem de meia-idade, síndrome metabólica",
+        "Idoso; jovem → pensar em hemocromatose, hiperparatireoidismo, hipomagnesemia, hipofosfatasia"
+       ],
+       [
+        "Radiografia",
+        "Erosões em saca-bocado, tofos",
+        "Condrocalcinose (calcificação de cartilagem e menisco)"
+       ],
+       [
+        "Tratamento de base",
+        "Hipouricemiante (alopurinol)",
+        "Não há droga que remova os cristais; tratar crises e causa associada"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tratamento da crise aguda",
+     "texto": [
+      "O tratamento deve começar o mais cedo possível, idealmente nas primeiras 24 horas. As opções de primeira linha têm eficácia semelhante, e a escolha depende das comorbidades: colchicina, AINE ou glicocorticoide (oral, intra-articular ou intramuscular). Gelo local e repouso ajudam.",
+      "A colchicina é usada em baixa dose: na diretriz do ACR 2020, 1,2 mg seguido de 0,6 mg uma hora depois — no Brasil, com comprimidos de 0,5 mg, costuma-se usar 1 mg e 0,5 mg após 1 hora. Doses altas antigas causavam diarreia e toxicidade sem benefício adicional. A colchicina exige ajuste na doença renal e cuidado com interações (claritromicina, ciclosporina, estatinas). AINEs são evitados em DRC, insuficiência cardíaca, úlcera péptica e anticoagulados; nesses casos, corticoide é boa escolha."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Quem já usa alopurinol NÃO deve suspendê-lo durante a crise — oscilações do urato prolongam e repetem as crises."
+      }
+     ]
+    },
+    {
+     "t": "Terapia hipouricemiante",
+     "texto": [
+      "Segundo o ACR 2020, a terapia hipouricemiante é fortemente indicada para quem tem um ou mais tofos, dano radiográfico atribuído à gota ou duas ou mais crises por ano. É condicionalmente indicada após mais de uma crise com crises infrequentes, e após a primeira crise quando há DRC estágio ≥ 3, urato > 9 mg/dL ou urolitíase. Pode ser iniciada durante a crise, desde que sob anti-inflamatório.",
+      "A estratégia é treat-to-target: manter o urato sérico < 6 mg/dL, e < 5 mg/dL na gota tofácea grave (EULAR), por tempo indeterminado. O alopurinol (inibidor da xantina oxidase) é a primeira escolha, inclusive na DRC: começa com dose baixa (≤ 100 mg/dia; menos na DRC avançada) e é titulado a cada 2 a 5 semanas até o alvo, podendo passar de 300 mg/dia. A titulação lenta reduz crises e o risco de hipersensibilidade grave (síndrome DRESS/Stevens-Johnson), associada ao HLA-B*5801 — o ACR sugere pesquisá-lo em pessoas de ascendência do Sudeste Asiático e afro-americanas.",
+      "Ao iniciar o hipouricemiante, faz-se profilaxia de crises com colchicina em dose baixa (ou AINE/corticoide em dose baixa) por 3 a 6 meses. Alternativas: febuxostate (com alerta de risco cardiovascular), uricosúricos (probenecida, benzbromarona — contraindicados na litíase) e pegloticase em casos refratários. Losartana e fenofibrato têm leve efeito uricosúrico e podem ser preferidos quando há indicação para eles."
+     ],
+     "itens": [
+      "Alopurinol + azatioprina ou 6-mercaptopurina: interação grave (mielotoxicidade) — reduzir muito a dose ou evitar.",
+      "Mudanças de estilo de vida: perda de peso, reduzir álcool, carnes, frutos do mar e bebidas com frutose; trocar hidroclorotiazida por outro anti-hipertensivo quando possível."
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Monoartrite aguda febril: puncionar. Encontrar cristal não exclui infecção concomitante."
+      },
+      {
+       "tipo": "mnemonico",
+       "texto": "Gota: Negativa e em aGulha. Pseudogota: Positiva e em Paralelogramo (romboide)."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Hiperuricemia assintomática não se trata com alopurinol. Exceção fora da gota: prevenção da síndrome de lise tumoral (alopurinol ou rasburicase)."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Homem obeso, hipertenso em uso de hidroclorotiazida, acorda com dor e rubor no hálux após churrasco → crise de gota; tratar com colchicina, AINE ou corticoide.",
+      "Qual exame confirma? Pesquisa de cristais no líquido sinovial (agulhas com birrefringência negativa).",
+      "Quando iniciar alopurinol? Tofos, dano radiográfico ou ≥ 2 crises/ano; alvo de urato < 6 mg/dL.",
+      "Idoso com monoartrite de joelho e condrocalcinose na radiografia → doença por pirofosfato de cálcio.",
+      "Paciente em uso de alopurinol tem nova crise → manter o alopurinol e tratar a crise."
+     ]
+    }
+   ],
+   "refs": [
+    "FitzGerald JD et al. 2020 American College of Rheumatology Guideline for the Management of Gout. Arthritis Care Res, 2020.",
+    "Richette P et al. 2016 updated EULAR evidence-based recommendations for the management of gout. Ann Rheum Dis, 2017.",
+    "Ministério da Saúde. Relação Nacional de Medicamentos Essenciais (RENAME), 2024.",
+    "Harrison's Principles of Internal Medicine, 21ª ed., 2022."
+   ]
+  },
+  {
+   "tema": "Vasculites",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Conceito e classificação",
+     "texto": [
+      "Vasculites são doenças com inflamação da parede dos vasos, que leva a estenose, oclusão, aneurisma ou ruptura, com isquemia ou sangramento nos órgãos supridos. Podem ser primárias ou secundárias (infecções como hepatites B e C, lúpus, artrite reumatoide, fármacos, neoplasias). A nomenclatura de Chapel Hill (2012) organiza as vasculites pelo calibre do vaso predominantemente acometido, e esse raciocínio é o mais útil na prova: o calibre explica a clínica.",
+      "Grandes vasos causam claudicação, assimetria de pulsos e sopros; médios vasos causam infartos de órgãos, mononeurite múltipla e nódulos cutâneos; pequenos vasos causam púrpura palpável, glomerulonefrite e hemorragia alveolar. Os critérios de classificação ACR/EULAR 2022 foram atualizados para as vasculites ANCA e de grandes vasos."
+     ],
+     "tabela": {
+      "cab": [
+       "Calibre",
+       "Doença",
+       "Pistas clássicas"
+      ],
+      "linhas": [
+       [
+        "Grandes",
+        "Arterite de células gigantes (temporal)",
+        "> 50 anos, cefaleia nova, claudicação de mandíbula, amaurose, VHS alta, polimialgia reumática"
+       ],
+       [
+        "Grandes",
+        "Arterite de Takayasu",
+        "Mulher < 40 anos, pulsos ausentes, diferença de PA entre braços, sopros, claudicação de membros superiores"
+       ],
+       [
+        "Médios",
+        "Poliarterite nodosa",
+        "Hepatite B, mononeurite múltipla, dor abdominal, orquite, HAS; poupa pulmão; ANCA negativo; microaneurismas"
+       ],
+       [
+        "Médios",
+        "Doença de Kawasaki",
+        "Criança < 5 anos, febre ≥ 5 dias, conjuntivite, alterações de lábios, exantema, extremidades, linfonodo; aneurisma coronariano"
+       ],
+       [
+        "Pequenos (ANCA)",
+        "Granulomatose com poliangiite",
+        "Sinusite, otite, nariz em sela, nódulos cavitados, glomerulonefrite; c-ANCA/anti-PR3"
+       ],
+       [
+        "Pequenos (ANCA)",
+        "Poliangiite microscópica",
+        "Síndrome pulmão-rim sem granulomas; p-ANCA/anti-MPO"
+       ],
+       [
+        "Pequenos (ANCA)",
+        "Granulomatose eosinofílica com poliangiite",
+        "Asma de início tardio, rinite, eosinofilia, mononeurite; p-ANCA em ~40%"
+       ],
+       [
+        "Pequenos (imunocomplexos)",
+        "Vasculite por IgA (Henoch-Schönlein)",
+        "Criança, púrpura palpável em membros inferiores, artralgia, dor abdominal, hematúria"
+       ],
+       [
+        "Pequenos (imunocomplexos)",
+        "Crioglobulinemia",
+        "Hepatite C, púrpura, artralgia, neuropatia, glomerulonefrite membranoproliferativa, complemento baixo"
+       ],
+       [
+        "Variável",
+        "Doença de Behçet",
+        "Úlceras orais e genitais recorrentes, uveíte, patergia, tromboses"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Arterite de células gigantes e Takayasu",
+     "texto": [
+      "A arterite de células gigantes acomete pessoas acima de 50 anos e ramos da carótida externa, especialmente a artéria temporal. Cefaleia nova, artéria temporal espessada e dolorosa, claudicação de mandíbula, febre e VHS/PCR muito elevadas são típicas; cerca de metade tem polimialgia reumática (dor e rigidez de cinturas escapular e pélvica). A complicação temida é a amaurose irreversível por neurite óptica isquêmica.",
+      "Na suspeita, o glicocorticoide em dose alta (prednisona 40–60 mg/dia) deve ser iniciado imediatamente, sem esperar a biópsia da artéria temporal ou a ultrassonografia (sinal do halo), que continuam positivas por alguns dias após o início. Com sintomas visuais, usa-se pulsoterapia com metilprednisolona. O tocilizumabe é o principal poupador de corticoide nas diretrizes internacionais.",
+      "A arterite de Takayasu acomete a aorta e seus ramos em mulheres jovens; a fase inflamatória inicial é inespecífica, e a fase oclusiva traz pulsos diminuídos ('doença sem pulso'), diferença de pressão > 10 mmHg entre os braços, sopros e hipertensão renovascular. O diagnóstico é por angiotomografia ou angiorressonância; o tratamento combina corticoide com imunossupressor."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Idoso com cefaleia nova e VHS alta: corticoide já. Esperar a biópsia é o erro que a prova quer flagrar."
+      }
+     ]
+    },
+    {
+     "t": "Poliarterite nodosa e Kawasaki",
+     "texto": [
+      "A poliarterite nodosa (PAN) é necrosante de médias artérias, sem glomerulonefrite e sem capilarite pulmonar, e com ANCA negativo. Pode estar associada à hepatite B. Manifesta-se com febre, perda de peso, mononeurite múltipla (pé caído), dor abdominal pós-prandial por isquemia mesentérica, orquite, livedo reticular, nódulos e hipertensão por infartos renais. A arteriografia mostra microaneurismas; na forma associada ao HBV, o tratamento inclui antiviral.",
+      "A doença de Kawasaki é a principal causa de cardiopatia adquirida na infância em países desenvolvidos. O diagnóstico clássico exige febre por 5 dias ou mais e pelo menos 4 de 5 critérios: conjuntivite bilateral não exsudativa, alterações de lábios e cavidade oral (língua em framboesa), exantema polimorfo, alterações de extremidades (edema, eritema, descamação periungueal tardia) e linfadenopatia cervical ≥ 1,5 cm. O tratamento é imunoglobulina IV 2 g/kg em dose única, idealmente nos primeiros 10 dias de febre, com AAS, e ecocardiograma seriado para aneurismas coronarianos."
+     ]
+    },
+    {
+     "t": "Vasculites associadas ao ANCA",
+     "texto": [
+      "As vasculites ANCA (granulomatose com poliangiite, poliangiite microscópica e granulomatose eosinofílica com poliangiite) são pauci-imunes: há pouca ou nenhuma deposição de imunocomplexos à imunofluorescência. São causa importante de glomerulonefrite rapidamente progressiva (crescêntica) e de síndrome pulmão-rim com hemorragia alveolar.",
+      "O tratamento de indução na doença grave (rim ou outro órgão ameaçado) combina glicocorticoide com rituximabe ou ciclofosfamida (KDIGO 2024; EULAR 2022). O avacopan permite reduzir corticoide onde disponível. A plasmaférese pode ser considerada na glomerulonefrite grave (creatinina muito elevada ou necessidade de diálise) e na hemorragia alveolar com hipoxemia. A manutenção é feita preferencialmente com rituximabe (alternativa: azatioprina) por longo prazo, pois as recidivas são frequentes, sobretudo com anti-PR3."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Síndrome pulmão-rim: pensar em vasculite ANCA, doença anti-membrana basal glomerular (Goodpasture: depósito linear de IgG à imunofluorescência) e lúpus. Pedir ANCA, anti-MBG, complemento e FAN."
+      }
+     ]
+    },
+    {
+     "t": "Vasculite por IgA e outras de pequenos vasos",
+     "texto": [
+      "A vasculite por IgA (púrpura de Henoch-Schönlein) é a vasculite mais comum da infância, geralmente após infecção de vias aéreas superiores. A tétrade é púrpura palpável em nádegas e membros inferiores com plaquetas normais, artralgia/artrite, dor abdominal (com risco de invaginação intestinal íleo-ileal) e acometimento renal (hematúria, proteinúria). A biópsia mostra vasculite leucocitoclástica com depósitos de IgA.",
+      "O tratamento é sintomático na maioria; corticoide para dor abdominal intensa ou orquite, e acompanhamento com exame de urina e pressão arterial por pelo menos 6 meses, pois a nefrite pode aparecer depois. No adulto, a doença tende a ser mais grave do ponto de vista renal.",
+      "A crioglobulinemia mista está fortemente associada à hepatite C e cursa com púrpura, artralgia, fraqueza, neuropatia, glomerulonefrite e consumo de C4; o tratamento da hepatite C com antivirais de ação direta é parte central."
+     ]
+    },
+    {
+     "t": "Abordagem diagnóstica",
+     "itens": [
+      "Exames gerais: hemograma (eosinofilia na EGPA), VHS/PCR, função renal, exame de urina com sedimento (hematúria dismórfica, cilindros hemáticos), radiografia/tomografia de tórax.",
+      "Imunologia: ANCA (c-ANCA/PR3, p-ANCA/MPO), complemento, crioglobulinas, FAN, fator reumatoide, anti-MBG.",
+      "Sorologias: hepatites B e C e HIV — causas tratáveis de vasculite secundária.",
+      "Biópsia do órgão acometido (pele, rim, artéria temporal, nervo) sempre que possível; angiografia para PAN e Takayasu.",
+      "Afastar mimetizadores: endocardite infecciosa, embolia de colesterol, mixoma atrial, uso de cocaína com levamisol."
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "PAN clássica NÃO acomete pulmão e NÃO tem ANCA. Se há glomerulonefrite e hemorragia alveolar, pense em poliangiite microscópica."
+      },
+      {
+       "tipo": "mnemonico",
+       "texto": "c-ANCA = Cabeça e pulmão com granuloma (GPA). p-ANCA = Poliangiite microscópica e eosinofílica."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Púrpura palpável indica vasculite de pequenos vasos; plaquetopenia causa púrpura plana (não palpável)."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Idosa com cefaleia temporal, claudicação de mandíbula e VHS 90 → arterite de células gigantes; prednisona imediata.",
+      "Criança com púrpura palpável em membros inferiores, dor abdominal e artralgia → vasculite por IgA; acompanhar urina e PA.",
+      "Lactente com febre há 6 dias, conjuntivite, lábios fissurados e descamação de dedos → Kawasaki; imunoglobulina + AAS e ecocardiograma.",
+      "Sinusite crônica, nódulos pulmonares cavitados e hematúria com c-ANCA → granulomatose com poliangiite; indução com corticoide + rituximabe ou ciclofosfamida.",
+      "Portador de hepatite B com mononeurite múltipla, dor abdominal e HAS → poliarterite nodosa."
+     ]
+    }
+   ],
+   "refs": [
+    "Jennette JC et al. 2012 Revised International Chapel Hill Consensus Conference Nomenclature of Vasculitides. Arthritis Rheum, 2013.",
+    "ACR/EULAR 2022 Classification Criteria for GPA, MPA, EGPA, Giant Cell Arteritis and Takayasu Arteritis. Ann Rheum Dis, 2022.",
+    "KDIGO 2024 Clinical Practice Guideline for the Management of ANCA-Associated Vasculitis. Kidney Int, 2024.",
+    "Hellmich B et al. EULAR recommendations for the management of ANCA-associated vasculitis: 2022 update. Ann Rheum Dis, 2024.",
+    "McCrindle BW et al. Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease — AHA Scientific Statement, 2017.",
+    "Harrison's Principles of Internal Medicine, 21ª ed., 2022."
+   ]
+  },
+  {
+   "tema": "Espondiloartrites",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Conceito e grupo das espondiloartrites",
+     "texto": [
+      "As espondiloartrites são um grupo de doenças inflamatórias com características comuns: acometimento do esqueleto axial (sacroilíacas e coluna), artrite periférica assimétrica predominante em membros inferiores, entesite (inflamação da inserção de tendões e ligamentos no osso), dactilite ('dedo em salsicha'), manifestações extra-articulares (uveíte anterior, psoríase, doença inflamatória intestinal), fator reumatoide negativo e associação com o HLA-B27.",
+      "O grupo inclui a espondiloartrite axial (radiográfica, antes chamada espondilite anquilosante, e não radiográfica), a artrite psoriásica, a artrite reativa, a artrite associada às doenças inflamatórias intestinais e as formas juvenis. A espondilite anquilosante predomina em homens jovens, com início antes dos 40–45 anos.",
+      "O atraso diagnóstico é um problema clássico: muitos pacientes passam anos tratados como 'lombalgia comum' antes de chegar ao reumatologista. A prevalência do HLA-B27 varia entre populações — é menor em pessoas de ascendência africana —, o que torna a doença menos frequente e o HLA-B27 menos útil em populações com grande proporção de negros, como a baiana. O raciocínio clínico (padrão inflamatório da dor, manifestações associadas e imagem) é o que sustenta a suspeita."
+     ]
+    },
+    {
+     "t": "Lombalgia inflamatória e exame físico",
+     "texto": [
+      "A chave clínica é diferenciar a lombalgia inflamatória da mecânica. A inflamatória começa antes dos 40 anos, tem início insidioso, dura mais de 3 meses, melhora com exercício e não melhora com repouso, causa dor noturna (que acorda na segunda metade da noite) e rigidez matinal prolongada. Dor glútea alternante e boa resposta a AINE em 24–48 horas reforçam a suspeita.",
+      "No exame, avaliam-se a mobilidade da coluna (teste de Schober modificado reduzido, distância occipício-parede, expansibilidade torácica), a dor à compressão das sacroilíacas e as ênteses (tendão de Aquiles, fáscia plantar). Na doença avançada, há perda da lordose lombar, cifose torácica e postura 'do esquiador'."
+     ],
+     "tabela": {
+      "cab": [
+       "Característica",
+       "Lombalgia inflamatória",
+       "Lombalgia mecânica"
+      ],
+      "linhas": [
+       [
+        "Idade de início",
+        "< 40 anos",
+        "Qualquer, mais comum após 40"
+       ],
+       [
+        "Início",
+        "Insidioso",
+        "Agudo, relacionado a esforço"
+       ],
+       [
+        "Repouso",
+        "Piora",
+        "Melhora"
+       ],
+       [
+        "Exercício",
+        "Melhora",
+        "Piora"
+       ],
+       [
+        "Rigidez matinal",
+        "> 30 minutos",
+        "Curta"
+       ],
+       [
+        "Dor noturna",
+        "Sim, na segunda metade da noite",
+        "Incomum"
+       ],
+       [
+        "Resposta ao AINE",
+        "Rápida e marcante",
+        "Parcial"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Diagnóstico e critérios ASAS",
+     "texto": [
+      "A radiografia mostra sacroiliíte bilateral e simétrica (erosões, esclerose, alargamento e depois anquilose) e, na coluna, sindesmófitos finos e verticais que podem formar a 'coluna em bambu', além do sinal da esquina brilhante (lesão de Romanus). Como as alterações radiográficas levam anos, a ressonância das sacroilíacas, que mostra edema da medula óssea (osteíte), permite o diagnóstico precoce — a forma não radiográfica.",
+      "Os critérios ASAS de espondiloartrite axial se aplicam a pacientes com lombalgia há 3 meses ou mais e início antes dos 45 anos. Há dois braços: imagem (sacroiliíte na RM ou na radiografia + pelo menos 1 característica de espondiloartrite) ou clínico (HLA-B27 positivo + pelo menos 2 características). As características incluem lombalgia inflamatória, artrite, entesite de calcâneo, uveíte, dactilite, psoríase, doença de Crohn ou colite, boa resposta a AINE, história familiar, HLA-B27 e PCR elevada. O PCDT vigente aceita ASAS ou os critérios de Nova York modificados."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "HLA-B27 está presente em cerca de 90% dos pacientes com espondilite anquilosante, mas também em parte da população saudável. Sozinho, não faz diagnóstico."
+      }
+     ]
+    },
+    {
+     "t": "Artrite psoriásica, reativa e enteropática",
+     "texto": [
+      "A artrite psoriásica ocorre em parte dos pacientes com psoríase; em muitos, a pele precede a artrite. Os padrões incluem oligoartrite assimétrica, poliartrite semelhante à AR, acometimento predominante de interfalângicas distais (associado à onicopatia — depressões puntiformes, onicólise), forma axial e a artrite mutilante. A radiografia pode mostrar a deformidade 'lápis na xícara'. Os critérios CASPAR são usados para classificação.",
+      "A artrite reativa surge 1 a 4 semanas após infecção genitourinária (Chlamydia trachomatis) ou entérica (Salmonella, Shigella, Yersinia, Campylobacter). Manifesta-se como oligoartrite assimétrica de membros inferiores, entesite, dactilite, uretrite e conjuntivite (a tríade da antiga síndrome de Reiter), às vezes com ceratodermia blenorrágica e balanite circinada. Trata-se com AINE; a infecção por clamídia deve ser tratada no paciente e na parceria.",
+      "Nas doenças inflamatórias intestinais, a artrite periférica pode acompanhar a atividade intestinal, enquanto o acometimento axial segue curso independente."
+     ]
+    },
+    {
+     "t": "Tratamento",
+     "texto": [
+      "O tratamento combina medidas não farmacológicas — exercício regular, fisioterapia, educação e cessação do tabagismo — com medicamentos. Os AINEs são a primeira linha na doença axial ativa. Pelo PCDT da espondilite anquilosante (Portaria Conjunta nº 25/2018), a falha de um AINE em dose adequada por 1 mês leva à troca por outro; após falha de dois AINEs por 3 meses no total, com doença ativa (BASDAI ≥ 4 ou ASDAS > 2,1), considera-se um biológico: anti-TNF (adalimumabe, etanercepte, infliximabe, golimumabe, certolizumabe) ou o anti-IL-17A secuquinumabe.",
+      "Sulfassalazina e metotrexato não funcionam na doença axial; são opções apenas para artrite periférica. Glicocorticoide sistêmico em dose alta não é recomendado; a infiltração local (articular, sacroilíaca ou de êntese) é útil em casos selecionados. A resposta é avaliada após 12 semanas: redução do BASDAI de 50% ou 2 pontos, ou do ASDAS ≥ 1,1. Um novo PCDT da espondiloartrite axial passou por consulta pública em 2025 — confira se já foi publicado."
+     ],
+     "itens": [
+      "Uveíte ou doença inflamatória intestinal associada: preferir anticorpos monoclonais anti-TNF (adalimumabe, infliximabe); o etanercepte não é eficaz para DII e é menos eficaz na uveíte.",
+      "Anti-IL-17 (secuquinumabe): evitar em quem tem doença inflamatória intestinal, pois pode desencadeá-la ou piorá-la.",
+      "Antes de biológicos: rastrear tuberculose latente e hepatites."
+     ]
+    },
+    {
+     "t": "Complicações extra-articulares",
+     "itens": [
+      "Uveíte anterior aguda: unilateral, dolorosa, com fotofobia e olho vermelho — é a manifestação extra-articular mais comum; encaminhar ao oftalmologista com urgência.",
+      "Cardíacas: insuficiência aórtica e distúrbios de condução.",
+      "Pulmonares: fibrose apical e restrição por rigidez torácica.",
+      "Osteoporose e fraturas vertebrais, mesmo após trauma leve em coluna anquilosada — risco de lesão medular.",
+      "Amiloidose secundária nas formas de longa duração."
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Fator reumatoide é negativo nas espondiloartrites ('soronegativas'). FR positivo com poliartrite simétrica aponta para AR."
+      },
+      {
+       "tipo": "mnemonico",
+       "texto": "Artrite reativa: 'não consegue ver (conjuntivite), urinar (uretrite) nem subir na árvore (artrite)'."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Sindesmófito é fino e vertical (espondiloartrite); osteófito é grosso e horizontal (osteoartrite) — e a hiperostose esquelética difusa idiopática poupa as sacroilíacas."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Homem de 25 anos com lombalgia há 6 meses, pior em repouso e de madrugada, melhora com exercício → lombalgia inflamatória; pedir radiografia/RM de sacroilíacas e HLA-B27.",
+      "Primeira linha: AINE; biológico após falha de 2 AINEs com BASDAI ≥ 4.",
+      "Paciente com espondiloartrite e olho vermelho doloroso com fotofobia → uveíte anterior aguda.",
+      "Uretrite seguida, semanas depois, de oligoartrite de joelho e conjuntivite → artrite reativa.",
+      "Psoríase com acometimento de interfalângicas distais e unhas com depressões → artrite psoriásica.",
+      "Espondiloartrite com doença de Crohn: anti-TNF monoclonal, não secuquinumabe nem etanercepte."
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. PCDT da Espondilite Ancilosante — Portaria Conjunta SAES/SCTIE nº 25, de 22/10/2018 (ajuste de 2025); Consulta Pública Conitec/SECTICS nº 13/2025 (PCDT da Espondiloartrite Axial).",
+    "Rudwaleit M et al. ASAS classification criteria for axial spondyloarthritis. Ann Rheum Dis, 2009.",
+    "Ramiro S et al. ASAS-EULAR recommendations for the management of axial spondyloarthritis: 2022 update. Ann Rheum Dis, 2023.",
+    "Harrison's Principles of Internal Medicine, 21ª ed., 2022."
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-hemo01",
+   "area": "cm",
+   "tema": "Distúrbios da hemostasia e trombofilias",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Mulher de 28 anos procura a UBS em Feira de Santana com petéquias em membros inferiores e gengivorragia há 5 dias. Sem febre, sem visceromegalias. Hemograma: Hb 13,1 g/dL, leucócitos 6.800/mm³ com diferencial normal, plaquetas 18.000/mm³. Esfregaço sem esquizócitos. Sorologias para HIV e hepatite C negativas.",
+   "enunciado": "Segundo o PCDT de Trombocitopenia Imune Primária (2026), qual a conduta mais adequada?",
+   "alternativas": [
+    "Apenas observação, pois o quadro tende à remissão espontânea no adulto",
+    "Transfusão profilática de plaquetas e alta",
+    "Iniciar glicocorticoide (prednisona ou dexametasona) por se tratar de PTI com plaquetas < 30.000/mm³",
+    "Esplenectomia imediata",
+    "Iniciar eltrombopague como primeira linha"
+   ],
+   "correta": 2,
+   "comentario": "Plaquetopenia isolada com esfregaço normal e causas secundárias afastadas sugere PTI. O PCDT (Portaria Conjunta SAES/SCTIE nº 41/2026) indica tratamento com plaquetas < 30.000/mm³ ou sangramento; a 1ª linha é corticoide (prednisona 0,5–2 mg/kg/dia ou dexametasona 40 mg/dia por 4 dias), com imunoglobulina se resposta rápida for necessária. Esplenectomia e agonistas de trombopoetina são 2ª linha; no adulto a PTI tende à cronicidade."
+  },
+  {
+   "id": "f-hemo02",
+   "area": "cm",
+   "tema": "Distúrbios da hemostasia e trombofilias",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Homem de 67 anos, internado após artroplastia de quadril, recebe enoxaparina profilática desde o pós-operatório imediato. No 8º dia, as plaquetas caem de 260.000 para 95.000/mm³ e surge edema doloroso na panturrilha esquerda; o Doppler confirma TVP.",
+   "enunciado": "Qual a conduta correta?",
+   "alternativas": [
+    "Manter a enoxaparina em dose terapêutica",
+    "Trocar para heparina não fracionada em infusão contínua",
+    "Suspender toda heparina e iniciar anticoagulante não heparínico, como argatrobana, fondaparinux ou anticoagulante oral direto",
+    "Suspender a heparina e iniciar varfarina isolada imediatamente",
+    "Transfundir plaquetas e suspender toda anticoagulação"
+   ],
+   "correta": 2,
+   "comentario": "Queda > 50% das plaquetas entre 5 e 10 dias de heparina com trombose nova configura alta probabilidade de trombocitopenia induzida por heparina (escore 4T). A diretriz da ASH (2018) recomenda suspender toda heparina, inclusive HBPM e flushes, e iniciar anticoagulante não heparínico. Varfarina isolada na fase aguda pode causar gangrena venosa; transfusão de plaquetas pode piorar a trombose."
+  },
+  {
+   "id": "f-hemo03",
+   "area": "cm",
+   "tema": "Distúrbios da hemostasia e trombofilias",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Menino de 3 anos é levado à emergência com joelho direito aumentado de volume, quente e doloroso após pequena queda. Tio materno 'sangrava muito'. Exames: plaquetas 280.000/mm³, TP normal, TTPa 78 s (controle 30 s), que corrige com mistura de plasma normal.",
+   "enunciado": "Qual a hipótese diagnóstica, o padrão de herança e o tratamento específico do episódio?",
+   "resposta": "Hemofilia (A ou B, deficiência de fator VIII ou IX) com hemartrose; herança recessiva ligada ao X; repor o concentrado do fator deficiente após dosagem dos fatores (sem injeções IM, sem AAS/AINE).",
+   "comentario": "Hemartrose em menino com TTPa alargado isolado que corrige na mistura indica deficiência de fator da via intrínseca. A história no tio materno sugere herança ligada ao X. O Manual de Hemofilia do MS (2015) orienta reposição do fator deficiente, fornecido pelos hemocentros (na Bahia, a Hemoba)."
+  },
+  {
+   "id": "f-artr01",
+   "area": "cm",
+   "tema": "Artrite reumatoide",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Mulher de 42 anos, tabagista, relata há 4 meses dor e edema em punhos, MCF e IFP bilateralmente, com rigidez matinal de 2 horas. Exame: sinovite em 8 pequenas articulações. FR positivo em título alto, anti-CCP positivo, VHS 48 mm/h.",
+   "enunciado": "Segundo o PCDT da Artrite Reumatoide (2026), qual o tratamento inicial preferencial?",
+   "alternativas": [
+    "Hidroxicloroquina em monoterapia",
+    "Metotrexato semanal com ácido fólico, podendo associar glicocorticoide em dose baixa por curto período",
+    "Anti-TNF associado a metotrexato desde o início",
+    "Prednisona 20 mg/dia por tempo indeterminado",
+    "AINE contínuo e reavaliação em 1 ano"
+   ],
+   "correta": 1,
+   "comentario": "A paciente soma 8 pontos nos critérios ACR/EULAR 2010 (4 a 10 pequenas articulações = 3; sorologia em título alto = 3; VHS alterada = 1; duração ≥ 6 semanas = 1), acima do corte de 6. O PCDT (Portaria Conjunta SAES/SCTIE nº 33/2026) define o MTX em monoterapia como primeira escolha, com ácido fólico 5 mg semanal, e corticoide apenas como ponte em dose baixa. Biológicos ficam para falha das etapas com DMCD sintéticos; antimaláricos isolados são pouco efetivos."
+  },
+  {
+   "id": "f-artr02",
+   "area": "cm",
+   "tema": "Artrite reumatoide",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Paciente com artrite reumatoide há 10 anos apresenta esplenomegalia ao exame e infecções bacterianas de repetição. Hemograma: leucócitos 2.100/mm³ com neutrófilos 600/mm³, Hb 11 g/dL, plaquetas 160.000/mm³.",
+   "enunciado": "O quadro é compatível com:",
+   "alternativas": [
+    "Síndrome de Caplan",
+    "Síndrome de Felty",
+    "Síndrome de Sjögren secundária",
+    "Doença de Still do adulto",
+    "Amiloidose AA"
+   ],
+   "correta": 1,
+   "comentario": "A síndrome de Felty é a tríade de AR (geralmente soropositiva e de longa duração), esplenomegalia e neutropenia, com risco de infecções (Harrison, 21ª ed.). Caplan é AR com pneumoconiose e nódulos pulmonares."
+  },
+  {
+   "id": "f-artr03",
+   "area": "cm",
+   "tema": "Artrite reumatoide",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 50 anos com artrite reumatoide em uso de metotrexato 25 mg/semana, leflunomida e hidroxicloroquina há 6 meses mantém CDAI de 24. O reumatologista planeja iniciar um anti-TNF pelo CEAF.",
+   "enunciado": "Que exames de rastreio infeccioso são obrigatórios antes de iniciar o biológico e qual a conduta se a prova tuberculínica vier ≥ 5 mm com radiografia normal?",
+   "resposta": "Rastrear tuberculose latente (radiografia de tórax e prova tuberculínica ou IGRA) e sorologias para hepatites B e C (e HIV); com PT ≥ 5 mm e TB ativa excluída, tratar a infecção latente e iniciar o biológico após o início do tratamento da ILTB (em geral após cerca de 1 mês).",
+   "comentario": "CDAI > 22 indica alta atividade após falha da terapia combinada, o que justifica bDMARD segundo o PCDT (Portaria Conjunta nº 33/2026). Anti-TNF aumenta muito o risco de reativação de TB; em imunossuprimidos o ponto de corte da PT é 5 mm (Protocolo de Vigilância da ILTB, MS 2022)."
+  },
+  {
+   "id": "f-les01",
+   "area": "cm",
+   "tema": "Lúpus eritematoso sistêmico",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Mulher de 24 anos, negra, de Salvador, refere artralgias em mãos, úlceras orais indolores e queda de cabelo há 3 meses. Exame: eritema em região malar que poupa sulcos nasolabiais. Hemograma: leucócitos 2.900/mm³, linfócitos 700/mm³. EAS normal.",
+   "enunciado": "Qual exame é mais adequado como triagem e qual o mais específico para LES, respectivamente?",
+   "alternativas": [
+    "Anti-dsDNA e FAN",
+    "FAN e anti-Sm",
+    "Anti-Ro e anti-La",
+    "Fator reumatoide e anti-CCP",
+    "Complemento e anti-histona"
+   ],
+   "correta": 1,
+   "comentario": "O FAN é o exame de triagem (muito sensível; títulos ≥ 1:80 são critério de entrada na classificação EULAR/ACR 2019), e o anti-Sm é o anticorpo mais específico, embora pouco sensível. O anti-dsDNA também é específico e acompanha a atividade e a nefrite (PCDT do LES, Portaria Conjunta nº 21/2022)."
+  },
+  {
+   "id": "f-les02",
+   "area": "cm",
+   "tema": "Lúpus eritematoso sistêmico",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Paciente de 30 anos com LES há 2 anos desenvolve edema de membros inferiores e PA 150x95 mmHg. Urina: hematúria dismórfica, cilindros hemáticos; proteinúria de 2,8 g/24 h; creatinina 1,4 mg/dL; C3 e C4 baixos, anti-dsDNA elevado.",
+   "enunciado": "Qual a próxima conduta mais adequada?",
+   "alternativas": [
+    "Aumentar a hidroxicloroquina e reavaliar em 3 meses",
+    "Biópsia renal para classificar a nefrite e orientar a indução",
+    "Iniciar AINE para controle da dor e do edema",
+    "Suspender IECA pela creatinina elevada",
+    "Indicar hemodiálise imediata"
+   ],
+   "correta": 1,
+   "comentario": "Proteinúria ≥ 0,5 g/24 h com sedimento ativo indica biópsia renal: a classe ISN/RPS (III/IV com ou sem V) define indução com corticoide + micofenolato ou ciclofosfamida (KDIGO 2024; EULAR 2023). IECA/BRA são indicados como antiproteinúricos e AINEs devem ser evitados (PCDT do LES 2022)."
+  },
+  {
+   "id": "f-les03",
+   "area": "cm",
+   "tema": "Lúpus eritematoso sistêmico",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "ENARE",
+   "caso": "Gestante de 22 semanas, assintomática, tem recém-nascido anterior com bloqueio atrioventricular total congênito. Nunca teve diagnóstico reumatológico.",
+   "enunciado": "Qual autoanticorpo materno deve ser pesquisado e qual o acompanhamento fetal recomendado pelo PCDT do LES?",
+   "resposta": "Anti-Ro/SSA (e anti-La/SSB); ecocardiograma fetal seriado para detectar bloqueio atrioventricular — semanal entre 16 e 26 semanas segundo o PCDT.",
+   "comentario": "O anti-Ro materno atravessa a placenta e lesa o sistema de condução fetal (lúpus neonatal). O PCDT do LES (Portaria Conjunta nº 21/2022) recomenda ecocardiograma fetal semanal da 16ª à 26ª semana em gestantes anti-Ro/anti-La positivas; a mãe pode ser assintomática."
+  },
+  {
+   "id": "f-gota01",
+   "area": "cm",
+   "tema": "Gota e artrites microcristalinas",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 52 anos, obeso, hipertenso em uso de hidroclorotiazida, acorda com dor intensa, calor e rubor na primeira metatarsofalângica direita, após um fim de semana com cerveja e churrasco. Ácido úrico sérico: 6,2 mg/dL. Não tem doença renal nem úlcera.",
+   "enunciado": "Assinale a alternativa correta:",
+   "alternativas": [
+    "O ácido úrico normal exclui gota",
+    "Deve-se iniciar alopurinol 300 mg/dia isoladamente na crise",
+    "Colchicina em baixa dose, AINE ou glicocorticoide são opções de primeira linha para a crise, idealmente nas primeiras 24 horas",
+    "A colchicina deve ser usada em doses horárias até surgir diarreia",
+    "O diagnóstico definitivo é feito pela radiografia com condrocalcinose"
+   ],
+   "correta": 2,
+   "comentario": "O urato pode estar normal na crise. O ACR 2020 recomenda colchicina em baixa dose, AINE ou corticoide como primeira linha, iniciados precocemente; o esquema antigo de doses horárias foi abandonado por toxicidade. O diagnóstico definitivo é o cristal em agulha com birrefringência negativa; condrocalcinose sugere doença por pirofosfato."
+  },
+  {
+   "id": "f-gota02",
+   "area": "cm",
+   "tema": "Gota e artrites microcristalinas",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Homem de 60 anos com gota tofácea (tofos em olécranos), 3 crises no último ano e DRC estágio 3a. Urato sérico 9,4 mg/dL.",
+   "enunciado": "Sobre a terapia hipouricemiante, é correto afirmar:",
+   "alternativas": [
+    "Está contraindicada pela doença renal",
+    "Deve-se iniciar alopurinol em dose baixa, titular até urato < 6 mg/dL (idealmente < 5 mg/dL nos tofos) e fazer profilaxia com colchicina em dose baixa nos primeiros meses",
+    "O febuxostate é obrigatório como primeira escolha na DRC",
+    "O alvo de urato é < 8 mg/dL",
+    "Deve-se suspender o alopurinol em toda nova crise"
+   ],
+   "correta": 1,
+   "comentario": "Tofos e ≥ 2 crises/ano são indicações fortes de hipouricemiante (ACR 2020). O alopurinol é a primeira escolha mesmo na DRC, iniciado em dose baixa e titulado até o alvo (< 6 mg/dL; < 5 mg/dL na doença tofácea grave — EULAR 2016), com profilaxia anti-inflamatória por 3 a 6 meses. Não se suspende o alopurinol na crise."
+  },
+  {
+   "id": "f-gota03",
+   "area": "cm",
+   "tema": "Gota e artrites microcristalinas",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Mulher de 74 anos tem dor e derrame no joelho esquerdo há 2 dias. A radiografia mostra calcificação linear da cartilagem e dos meniscos. A artrocentese revela líquido inflamatório, Gram negativo e cristais romboides.",
+   "enunciado": "Qual o diagnóstico e qual a característica dos cristais à microscopia de luz polarizada?",
+   "resposta": "Doença por deposição de pirofosfato de cálcio (pseudogota) com condrocalcinose; cristais romboides com birrefringência fracamente positiva.",
+   "comentario": "Idoso com monoartrite de joelho, condrocalcinose e cristais romboides fracamente positivos caracteriza a artrite aguda por pirofosfato de cálcio (Harrison, 21ª ed.). Em pacientes jovens, investigar hemocromatose, hiperparatireoidismo e hipomagnesemia. Na gota, os cristais são em agulha e fortemente negativos."
+  },
+  {
+   "id": "f-vasc01",
+   "area": "cm",
+   "tema": "Vasculites",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Mulher de 72 anos refere cefaleia temporal nova há 3 semanas, dor ao mastigar e episódio de visão turva transitória no olho direito. Artéria temporal direita endurecida e dolorosa. VHS 98 mm/h.",
+   "enunciado": "Qual a conduta imediata mais adequada?",
+   "alternativas": [
+    "Solicitar biópsia da artéria temporal e aguardar o resultado para iniciar tratamento",
+    "Iniciar glicocorticoide em dose alta imediatamente (pulsoterapia pelos sintomas visuais) e programar biópsia ou ultrassonografia",
+    "Prescrever AINE e reavaliar em 1 semana",
+    "Solicitar ANCA e aguardar",
+    "Iniciar AAS isolado"
+   ],
+   "correta": 1,
+   "comentario": "A arterite de células gigantes ameaça a visão; o glicocorticoide não deve ser adiado pela biópsia, que permanece positiva por dias após o início. Com sintomas visuais, recomenda-se metilprednisolona IV (EULAR 2018; ACR 2021; Harrison, 21ª ed.)."
+  },
+  {
+   "id": "f-vasc02",
+   "area": "cm",
+   "tema": "Vasculites",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Menino de 7 anos apresenta lesões purpúricas palpáveis em nádegas e membros inferiores, dor em tornozelos e cólica abdominal, 2 semanas após amigdalite. Plaquetas 310.000/mm³, coagulograma normal, EAS com hematúria discreta.",
+   "enunciado": "Sobre o caso, é correto afirmar:",
+   "alternativas": [
+    "A plaquetopenia explica a púrpura",
+    "A biópsia cutânea mostraria vasculite leucocitoclástica com depósito de IgA, e o paciente deve ser acompanhado com exame de urina e PA por meses",
+    "O ANCA é positivo na maioria dos casos",
+    "Está indicada imunoglobulina IV 2 g/kg",
+    "A invaginação intestinal não é complicação possível"
+   ],
+   "correta": 1,
+   "comentario": "Vasculite por IgA (Henoch-Schönlein): púrpura palpável com plaquetas normais, artralgia, dor abdominal e nefrite. Pode complicar com invaginação íleo-ileal. A nefrite pode surgir depois, daí o seguimento com urina e PA por pelo menos 6 meses (Chapel Hill 2012; Tratado de Pediatria SBP). Imunoglobulina é o tratamento de Kawasaki."
+  },
+  {
+   "id": "f-vasc03",
+   "area": "cm",
+   "tema": "Vasculites",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "ENARE",
+   "caso": "Homem de 45 anos com sinusite crônica sanguinolenta, perfuração de septo nasal, nódulos pulmonares cavitados e hematúria com cilindros hemáticos; creatinina 2,6 mg/dL.",
+   "enunciado": "Qual o diagnóstico mais provável, o autoanticorpo esperado e o esquema de indução recomendado?",
+   "resposta": "Granulomatose com poliangiite; c-ANCA/anti-PR3; glicocorticoide associado a rituximabe ou ciclofosfamida (plasmaférese em casos selecionados).",
+   "comentario": "Acometimento de vias aéreas superiores, pulmão com granulomas e glomerulonefrite define a GPA, associada ao c-ANCA/PR3. A indução da doença grave é corticoide + rituximabe ou ciclofosfamida (KDIGO 2024; EULAR 2022), com manutenção preferencial com rituximabe."
+  },
+  {
+   "id": "f-espa01",
+   "area": "cm",
+   "tema": "Espondiloartrites",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 26 anos tem dor lombar e glútea alternante há 8 meses, que o acorda de madrugada e melhora ao se exercitar. Rigidez matinal de 1 hora. Teve um episódio de olho vermelho doloroso com fotofobia no ano passado.",
+   "enunciado": "Qual a principal hipótese e o tratamento farmacológico de primeira linha?",
+   "alternativas": [
+    "Lombalgia mecânica; relaxante muscular",
+    "Hérnia de disco; corticoide sistêmico",
+    "Espondiloartrite axial; AINE em dose plena",
+    "Artrite reumatoide; metotrexato",
+    "Espondiloartrite axial; sulfassalazina como primeira escolha para a dor axial"
+   ],
+   "correta": 2,
+   "comentario": "Lombalgia inflamatória em jovem com uveíte anterior prévia sugere espondiloartrite axial. Pelo PCDT da Espondilite Ancilosante (Portaria Conjunta nº 25/2018) e pelas recomendações ASAS-EULAR 2022, AINE é a primeira linha; sulfassalazina e metotrexato só têm papel na artrite periférica."
+  },
+  {
+   "id": "f-espa02",
+   "area": "cm",
+   "tema": "Espondiloartrites",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Paciente com espondiloartrite axial e doença de Crohn ileal ativa mantém BASDAI de 6,5 apesar de dois AINEs diferentes em dose plena por 3 meses.",
+   "enunciado": "Qual a melhor opção terapêutica?",
+   "alternativas": [
+    "Secuquinumabe",
+    "Etanercepte",
+    "Anticorpo monoclonal anti-TNF, como adalimumabe ou infliximabe",
+    "Prednisona 40 mg/dia por tempo indeterminado",
+    "Metotrexato isolado"
+   ],
+   "correta": 2,
+   "comentario": "Falha de 2 AINEs com BASDAI ≥ 4 indica biológico (PCDT 2018). Com doença de Crohn associada, preferem-se anticorpos monoclonais anti-TNF, eficazes para as duas doenças; o etanercepte não trata DII e o anti-IL-17 pode piorá-la (ASAS-EULAR 2022)."
+  },
+  {
+   "id": "f-espa03",
+   "area": "cm",
+   "tema": "Espondiloartrites",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 23 anos apresenta, 3 semanas após episódio de uretrite, dor e edema em joelho e tornozelo esquerdos, dor no calcanhar e olhos vermelhos.",
+   "enunciado": "Qual o diagnóstico e quais são os principais agentes infecciosos desencadeantes?",
+   "resposta": "Artrite reativa; Chlamydia trachomatis (via genitourinária) e enterobactérias como Salmonella, Shigella, Yersinia e Campylobacter (via entérica).",
+   "comentario": "A artrite reativa surge 1 a 4 semanas após infecção genitourinária ou entérica, com oligoartrite assimétrica de membros inferiores, entesite, uretrite e conjuntivite. Trata-se com AINE e tratamento da infecção por clamídia no paciente e na parceria (Harrison, 21ª ed.; PCDT-IST 2022)."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-hemo01",
+   "a": "cm",
+   "tema": "Distúrbios da hemostasia e trombofilias",
+   "f": "Petéquias e gengivorragia sugerem defeito de qual etapa da hemostasia?",
+   "v": "Primária (plaquetas ou fator de von Willebrand)."
+  },
+  {
+   "id": "c-hemo02",
+   "a": "cm",
+   "tema": "Distúrbios da hemostasia e trombofilias",
+   "f": "TTPa alargado que não corrige na mistura com plasma normal sugere?",
+   "v": "Inibidor: anticoagulante lúpico ou inibidor adquirido de fator."
+  },
+  {
+   "id": "c-hemo03",
+   "a": "cm",
+   "tema": "Distúrbios da hemostasia e trombofilias",
+   "f": "Quando tratar PTI segundo o PCDT 2026?",
+   "v": "Sangramento significativo, plaquetas < 30.000, ou < 50.000 com sangramento/fator de risco."
+  },
+  {
+   "id": "c-hemo04",
+   "a": "cm",
+   "tema": "Distúrbios da hemostasia e trombofilias",
+   "f": "Pêntade da PTT?",
+   "v": "Anemia hemolítica microangiopática, plaquetopenia, febre, alteração neurológica e renal (ADAMTS13 < 10%)."
+  },
+  {
+   "id": "c-hemo05",
+   "a": "cm",
+   "tema": "Distúrbios da hemostasia e trombofilias",
+   "f": "Conduta na trombocitopenia induzida por heparina?",
+   "v": "Suspender toda heparina e iniciar anticoagulante não heparínico (não varfarina na fase aguda)."
+  },
+  {
+   "id": "c-hemo06",
+   "a": "cm",
+   "tema": "Distúrbios da hemostasia e trombofilias",
+   "f": "Coagulopatia hereditária mais comum e seu tratamento no tipo 1?",
+   "v": "Doença de von Willebrand; desmopressina (DDAVP)."
+  },
+  {
+   "id": "c-artr01",
+   "a": "cm",
+   "tema": "Artrite reumatoide",
+   "f": "Pontuação dos critérios ACR/EULAR 2010 para classificar AR?",
+   "v": "≥ 6 de 10."
+  },
+  {
+   "id": "c-artr02",
+   "a": "cm",
+   "tema": "Artrite reumatoide",
+   "f": "Anticorpo mais específico da AR?",
+   "v": "Anti-CCP (especificidade ~95%)."
+  },
+  {
+   "id": "c-artr03",
+   "a": "cm",
+   "tema": "Artrite reumatoide",
+   "f": "Primeira escolha no tratamento da AR (PCDT 2026)?",
+   "v": "Metotrexato semanal + ácido fólico 5 mg/semana 36 h depois."
+  },
+  {
+   "id": "c-artr04",
+   "a": "cm",
+   "tema": "Artrite reumatoide",
+   "f": "Remissão pelo CDAI e pelo SDAI?",
+   "v": "CDAI ≤ 2,8; SDAI ≤ 3,3."
+  },
+  {
+   "id": "c-artr05",
+   "a": "cm",
+   "tema": "Artrite reumatoide",
+   "f": "Síndrome de Felty?",
+   "v": "AR + esplenomegalia + neutropenia."
+  },
+  {
+   "id": "c-artr06",
+   "a": "cm",
+   "tema": "Artrite reumatoide",
+   "f": "O que fazer antes de iniciar biológico ou inibidor de JAK?",
+   "v": "Rastrear TB latente, hepatites B e C e HIV; atualizar vacinas."
+  },
+  {
+   "id": "c-les01",
+   "a": "cm",
+   "tema": "Lúpus eritematoso sistêmico",
+   "f": "Critério de entrada da classificação EULAR/ACR 2019 do LES?",
+   "v": "FAN ≥ 1:80; depois ≥ 10 pontos."
+  },
+  {
+   "id": "c-les02",
+   "a": "cm",
+   "tema": "Lúpus eritematoso sistêmico",
+   "f": "Anticorpo mais específico do LES?",
+   "v": "Anti-Sm."
+  },
+  {
+   "id": "c-les03",
+   "a": "cm",
+   "tema": "Lúpus eritematoso sistêmico",
+   "f": "Anticorpo ligado à atividade e à nefrite lúpica?",
+   "v": "Anti-dsDNA (com C3/C4 baixos)."
+  },
+  {
+   "id": "c-les04",
+   "a": "cm",
+   "tema": "Lúpus eritematoso sistêmico",
+   "f": "Medicamento indicado para todos os pacientes com LES?",
+   "v": "Hidroxicloroquina (≤ 5 mg/kg/dia de peso real)."
+  },
+  {
+   "id": "c-les05",
+   "a": "cm",
+   "tema": "Lúpus eritematoso sistêmico",
+   "f": "Anticorpo do lúpus induzido por fármacos?",
+   "v": "Anti-histona."
+  },
+  {
+   "id": "c-les06",
+   "a": "cm",
+   "tema": "Lúpus eritematoso sistêmico",
+   "f": "Anti-Ro materno: risco fetal?",
+   "v": "Bloqueio atrioventricular congênito (lúpus neonatal)."
+  },
+  {
+   "id": "c-gota01",
+   "a": "cm",
+   "tema": "Gota e artrites microcristalinas",
+   "f": "Cristal da gota à luz polarizada?",
+   "v": "Urato monossódico, em agulha, birrefringência fortemente negativa."
+  },
+  {
+   "id": "c-gota02",
+   "a": "cm",
+   "tema": "Gota e artrites microcristalinas",
+   "f": "Cristal da pseudogota?",
+   "v": "Pirofosfato de cálcio, romboide, birrefringência fracamente positiva."
+  },
+  {
+   "id": "c-gota03",
+   "a": "cm",
+   "tema": "Gota e artrites microcristalinas",
+   "f": "Alvo de urato na terapia hipouricemiante?",
+   "v": "< 6 mg/dL (< 5 na gota tofácea grave)."
+  },
+  {
+   "id": "c-gota04",
+   "a": "cm",
+   "tema": "Gota e artrites microcristalinas",
+   "f": "Indicações fortes de hipouricemiante (ACR 2020)?",
+   "v": "≥ 1 tofo, dano radiográfico ou ≥ 2 crises/ano."
+  },
+  {
+   "id": "c-gota05",
+   "a": "cm",
+   "tema": "Gota e artrites microcristalinas",
+   "f": "Suspender alopurinol na crise?",
+   "v": "Não; manter e tratar a crise."
+  },
+  {
+   "id": "c-gota06",
+   "a": "cm",
+   "tema": "Gota e artrites microcristalinas",
+   "f": "Primeira linha na crise aguda?",
+   "v": "Colchicina em baixa dose, AINE ou glicocorticoide, nas primeiras 24 h."
+  },
+  {
+   "id": "c-vasc01",
+   "a": "cm",
+   "tema": "Vasculites",
+   "f": "Conduta na suspeita de arterite de células gigantes?",
+   "v": "Corticoide em dose alta imediato, sem esperar biópsia."
+  },
+  {
+   "id": "c-vasc02",
+   "a": "cm",
+   "tema": "Vasculites",
+   "f": "ANCA da granulomatose com poliangiite?",
+   "v": "c-ANCA / anti-PR3."
+  },
+  {
+   "id": "c-vasc03",
+   "a": "cm",
+   "tema": "Vasculites",
+   "f": "Vasculite associada à hepatite B que poupa pulmão?",
+   "v": "Poliarterite nodosa (ANCA negativo)."
+  },
+  {
+   "id": "c-vasc04",
+   "a": "cm",
+   "tema": "Vasculites",
+   "f": "Critério diagnóstico de Kawasaki?",
+   "v": "Febre ≥ 5 dias + 4 de 5 critérios clínicos."
+  },
+  {
+   "id": "c-vasc05",
+   "a": "cm",
+   "tema": "Vasculites",
+   "f": "Tratamento de Kawasaki?",
+   "v": "Imunoglobulina IV 2 g/kg + AAS; ecocardiograma seriado."
+  },
+  {
+   "id": "c-vasc06",
+   "a": "cm",
+   "tema": "Vasculites",
+   "f": "Tétrade da vasculite por IgA?",
+   "v": "Púrpura palpável, artralgia, dor abdominal e nefrite."
+  },
+  {
+   "id": "c-espa01",
+   "a": "cm",
+   "tema": "Espondiloartrites",
+   "f": "Características da lombalgia inflamatória?",
+   "v": "Início < 40 anos, insidiosa, > 3 meses, melhora com exercício, piora com repouso, dor noturna."
+  },
+  {
+   "id": "c-espa02",
+   "a": "cm",
+   "tema": "Espondiloartrites",
+   "f": "Critérios ASAS: braço clínico?",
+   "v": "HLA-B27 + ≥ 2 características de espondiloartrite."
+  },
+  {
+   "id": "c-espa03",
+   "a": "cm",
+   "tema": "Espondiloartrites",
+   "f": "Primeira linha na espondiloartrite axial?",
+   "v": "AINE (trocar após 1 mês; 2 AINEs em 3 meses antes do biológico)."
+  },
+  {
+   "id": "c-espa04",
+   "a": "cm",
+   "tema": "Espondiloartrites",
+   "f": "Sulfassalazina funciona na doença axial?",
+   "v": "Não; só na artrite periférica."
+  },
+  {
+   "id": "c-espa05",
+   "a": "cm",
+   "tema": "Espondiloartrites",
+   "f": "Manifestação extra-articular mais comum?",
+   "v": "Uveíte anterior aguda unilateral."
+  },
+  {
+   "id": "c-espa06",
+   "a": "cm",
+   "tema": "Espondiloartrites",
+   "f": "Biológico a evitar em espondiloartrite com DII?",
+   "v": "Anti-IL-17 (secuquinumabe) e etanercepte; preferir anti-TNF monoclonal."
+  }
+ ]
+}
