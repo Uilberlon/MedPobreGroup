@@ -1,0 +1,1580 @@
+{
+ "resumos": [
+  {
+   "tema": "Diabetes mellitus e complicações agudas",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "O diabetes mellitus é uma das condições mais frequentes na Atenção Primária e um dos temas mais cobrados nas provas de residência, tanto no diagnóstico e no tratamento ambulatorial do DM2 quanto nas emergências hiperglicêmicas (cetoacidose e estado hiperglicêmico hiperosmolar) e na hipoglicemia. O DM1 resulta da destruição autoimune das células beta, com deficiência absoluta de insulina e tendência à cetoacidose; o DM2 combina resistência insulínica e falência progressiva da secreção, em geral em adultos com excesso de peso, história familiar e componentes da síndrome metabólica.",
+      "No SUS, o cuidado é organizado pela Atenção Básica (Caderno de Atenção Básica nº 36) e pelo PCDT do Diabete Melito Tipo 2, atualizado pela Portaria SCTIE/MS nº 13, de 21/02/2026, que revogou a versão de 2024. Na Bahia, o acesso à dapagliflozina segue o fluxo e o formulário da SESAB pelo componente especializado da assistência farmacêutica."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Prova adora três eixos: (1) critérios diagnósticos com números exatos; (2) escolha do segundo fármaco conforme a comorbidade (DCV, IC, DRC); (3) sequência do tratamento da CAD: volume, potássio, insulina."
+      }
+     ]
+    },
+    {
+     "t": "Diagnóstico e rastreamento",
+     "texto": [
+      "A SBD atualizou em 2025 sua diretriz de rastreamento e diagnóstico do DM2. A grande novidade foi a valorização da glicemia de 1 hora no teste oral de tolerância à glicose (TOTG com 75 g), que passa a ser preferida à de 2 horas quando o teste está indicado, por identificar mais cedo as pessoas em risco. Os critérios clássicos continuam válidos e, na ausência de hiperglicemia inequívoca, o diagnóstico exige confirmação por dois exames alterados, que podem ser colhidos na mesma amostra (por exemplo, glicemia de jejum e HbA1c)."
+     ],
+     "tabela": {
+      "cab": [
+       "Exame",
+       "Normal",
+       "Pré-diabetes",
+       "Diabetes"
+      ],
+      "linhas": [
+       [
+        "Glicemia de jejum (mg/dL)",
+        "< 100",
+        "100–125",
+        "≥ 126"
+       ],
+       [
+        "HbA1c (%)",
+        "< 5,7",
+        "5,7–6,4",
+        "≥ 6,5"
+       ],
+       [
+        "TOTG 1 h (mg/dL)",
+        "< 155",
+        "155–208",
+        "≥ 209"
+       ],
+       [
+        "TOTG 2 h (mg/dL)",
+        "< 140",
+        "140–199",
+        "≥ 200"
+       ],
+       [
+        "Glicemia ao acaso (mg/dL)",
+        "—",
+        "—",
+        "≥ 200 com sintomas"
+       ]
+      ]
+     },
+     "itens": [
+      "Glicemia ao acaso ≥ 200 mg/dL com poliúria, polidipsia e perda de peso fecha o diagnóstico sem necessidade de segundo exame.",
+      "HbA1c perde confiabilidade em anemias, hemoglobinopatias (como a doença falciforme, frequente na Bahia), gestação, transfusão recente e DRC avançada.",
+      "Rastrear adultos a partir dos 35 anos e, mais cedo, quem tem sobrepeso com fator de risco adicional."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Em paciente com doença falciforme ou traço com anemia, não confie só na HbA1c: use glicemias e, se necessário, TOTG."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento do DM2",
+     "texto": [
+      "Mudança de estilo de vida e metformina formam a base. A metformina é contraindicada com TFG < 30 mL/min/1,73 m² e deve ter a dose revisada entre 30 e 45. Quando a HbA1c não está na meta, a intensificação considera o perfil do paciente: pessoas com doença cardiovascular aterosclerótica, insuficiência cardíaca ou doença renal crônica se beneficiam de inibidor de SGLT2 ou agonista de GLP-1 com benefício comprovado, independentemente da HbA1c, segundo a SBD e as diretrizes internacionais (ADA).",
+      "O PCDT do MS de 2026 oferece metformina, sulfonilureias (glibenclamida e gliclazida), insulinas NPH e regular, análogos de insulina e dapagliflozina. A dapagliflozina é indicada na segunda intensificação em pessoas a partir de 40 anos com doença cardiovascular estabelecida ou alto risco cardiovascular, e não deve ser usada com TFG persistentemente < 25. Os agonistas de GLP-1 não foram incorporados ao SUS para DM2. A glibenclamida não é recomendada a partir de 60 anos pelo risco de hipoglicemia; prefira gliclazida."
+     ],
+     "itens": [
+      "Meta geral de HbA1c: ≤ 7,0% (PCDT 2026); idoso saudável < 7,5%; idoso comprometido < 8,0%.",
+      "Insulina basal (NPH ou análogo): iniciar com 0,1–0,2 U/kg/dia e titular 2 U a cada 3 dias pela glicemia de jejum.",
+      "Insulinizar já de início se HbA1c muito elevada, sintomas catabólicos (perda de peso) ou cetose."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Comorbidade escolhe o fármaco: IC ou DRC → iSGLT2; DCV aterosclerótica → iSGLT2 ou arGLP-1; obesidade importante → arGLP-1. No SUS, a opção disponível é a dapagliflozina."
+      }
+     ]
+    },
+    {
+     "t": "Cetoacidose diabética (CAD)",
+     "texto": [
+      "A CAD resulta da deficiência de insulina com excesso de hormônios contrarreguladores, levando a hiperglicemia, lipólise e produção de corpos cetônicos. É típica do DM1, muitas vezes como primeira manifestação, mas também ocorre no DM2 em situações de estresse. Os gatilhos mais cobrados são infecção, omissão de insulina, infarto e uso de iSGLT2, este último associado à CAD euglicêmica.",
+      "Pela SBD, o diagnóstico exige glicemia > 200 mg/dL, acidose metabólica (pH venoso < 7,3 e/ou bicarbonato < 15 mEq/L) e cetonemia ≥ 3 mmol/L ou cetonúria ≥ 2+. O consenso ADA/EASD de 2024 aceita glicemia ≥ 200 ou DM conhecido e usa bicarbonato < 18. A cetonemia (beta-hidroxibutirato) é preferível à cetonúria, que não deve ser usada para monitorar o tratamento."
+     ],
+     "itens": [
+      "Volume: SF 0,9% 15–20 mL/kg na primeira hora (soluções balanceadas podem ser usadas).",
+      "Potássio antes da insulina: se K < 3,3 mEq/L, repor e adiar a insulina; se K < 5,2 com diurese, repor junto para manter 4–5 mEq/L.",
+      "Insulina regular IV contínua 0,1 U/kg/h na CAD moderada a grave; o bolus inicial não é necessário. CAD leve pode ser tratada com análogo rápido SC.",
+      "Glicose: acrescentar SG 5% quando a glicemia chegar a 200–250 mg/dL, reduzindo a insulina sem suspendê-la.",
+      "Bicarbonato: só se pH < 6,9 (SBD); ADA/EASD usa pH < 7,0.",
+      "Transição: insulina SC basal deve ser aplicada antes de desligar a bomba, com sobreposição de 1 a 2 horas."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha clássica: iniciar insulina com potássio de 3,0 mEq/L. A insulina joga potássio para dentro da célula e pode causar arritmia fatal. Primeiro repor o K."
+      }
+     ]
+    },
+    {
+     "t": "Estado hiperglicêmico hiperosmolar (EHH)",
+     "texto": [
+      "O EHH é típico do idoso com DM2, frequentemente institucionalizado ou com acesso limitado à água, que desenvolve hiperglicemia extrema e desidratação profunda ao longo de dias, com rebaixamento do nível de consciência. Há insulina suficiente para impedir a cetogênese importante, por isso não há acidose relevante. A mortalidade é maior que a da CAD, pela idade e pelas comorbidades.",
+      "Pelo consenso ADA/EASD 2024: glicemia ≥ 600 mg/dL, osmolalidade efetiva > 300 mOsm/kg (2 × Na + glicose/18), ausência de cetonemia significativa e pH ≥ 7,3 com bicarbonato ≥ 15. O pilar do tratamento é a hidratação vigorosa; a insulina em dose menor (0,05 U/kg/h) entra quando a glicemia deixa de cair só com volume, e a queda do sódio não deve passar de 10 mmol/L em 24 horas."
+     ],
+     "tabela": {
+      "cab": [
+       "Característica",
+       "CAD",
+       "EHH"
+      ],
+      "linhas": [
+       [
+        "Perfil",
+        "Jovem, DM1 (ou DM2 em estresse)",
+        "Idoso, DM2"
+       ],
+       [
+        "Glicemia",
+        "> 200 mg/dL (pode ser normal na euglicêmica)",
+        "≥ 600 mg/dL"
+       ],
+       [
+        "pH / bicarbonato",
+        "< 7,3 / < 15–18",
+        "≥ 7,3 / ≥ 15"
+       ],
+       [
+        "Cetonemia",
+        "≥ 3 mmol/L",
+        "< 3 mmol/L"
+       ],
+       [
+        "Osmolalidade efetiva",
+        "Variável",
+        "> 300 mOsm/kg"
+       ],
+       [
+        "Instalação",
+        "Horas a 1–2 dias",
+        "Dias a semanas"
+       ],
+       [
+        "Prioridade",
+        "Volume, K, insulina",
+        "Volume (déficit maior), insulina em dose menor"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Hipoglicemia",
+     "texto": [
+      "Hipoglicemia é glicemia < 70 mg/dL (nível 1), < 54 mg/dL (nível 2, clinicamente significativa) ou qualquer valor com alteração neurológica que exija ajuda de terceiros (nível 3, grave). Os principais causadores são insulina e sulfonilureias, sobretudo em idosos, na DRC e com refeições omitidas. Os sintomas adrenérgicos (tremor, sudorese, palpitação) podem faltar em quem tem hipoglicemias repetidas ou neuropatia autonômica."
+     ],
+     "itens": [
+      "Consciente: regra dos 15 — 15 g de carboidrato simples e nova glicemia em 15 minutos.",
+      "Inconsciente ou sem via oral: glicose hipertônica IV (por exemplo, 20–50 mL de glicose 50%) ou glucagon IM/SC.",
+      "Hipoglicemia por sulfonilureia: observar por mais tempo, pois pode recorrer por horas."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Regra dos 15: 15 gramas, 15 minutos, repetir se ainda < 70 mg/dL."
+      }
+     ]
+    },
+    {
+     "t": "Complicações crônicas — o essencial",
+     "texto": [
+      "As complicações microvasculares (retinopatia, nefropatia e neuropatia) estão ligadas ao tempo de doença e ao controle glicêmico; as macrovasculares (infarto, AVC, doença arterial periférica) são a principal causa de morte e dependem também de pressão, lipídios e tabagismo. No DM2, as complicações já podem estar presentes ao diagnóstico, por isso o rastreio começa imediatamente; no DM1, após 5 anos de doença."
+     ],
+     "itens": [
+      "Retinopatia: fundoscopia anual.",
+      "Nefropatia: TFG e relação albumina/creatinina urinária anuais.",
+      "Pé diabético: exame com monofilamento de 10 g e avaliação de pulsos pelo menos uma vez ao ano.",
+      "Estatina para a maioria dos adultos com DM, conforme o risco cardiovascular."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "No SUS-BA, o caso típico é um adolescente ou adulto jovem com poliúria, perda de peso, vômitos e respiração de Kussmaul, com gasometria e potássio fornecidos; a pergunta testa a sequência terapêutica e o momento de iniciar insulina ou glicose. Também caem o paciente idoso confuso e desidratado com glicemia de 900 mg/dL (EHH) e o ambulatório com escolha do segundo fármaco. No ENARE/Enamed, aparecem critérios diagnósticos (incluindo a glicemia de 1 hora no TOTG) e metas por perfil de paciente."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Resposta curta típica: ‘Qual o próximo passo antes da insulina na CAD?’ → dosar e, se < 3,3 mEq/L, repor o potássio."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "CAD euglicêmica: paciente em uso de iSGLT2 com acidose e cetonemia, mas glicemia < 250 mg/dL. Suspender o iSGLT2 e iniciar glicose junto com a insulina desde o começo."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde — PCDT do Diabete Melito Tipo 2 (Portaria SCTIE/MS nº 13, de 21/02/2026)",
+    "Sociedade Brasileira de Diabetes — Diretriz de rastreamento e diagnóstico do DM2 (2025)",
+    "Sociedade Brasileira de Diabetes — Diagnóstico e tratamento da cetoacidose diabética (Diretriz SBD, revisão 2023)",
+    "ADA/EASD/JBDS/AACE — Hyperglycemic crises in adults with diabetes: a consensus report (2024)",
+    "Ministério da Saúde — Caderno de Atenção Básica nº 36: Diabetes Mellitus (2013)",
+    "SESAB — Fluxo de acesso ao tratamento do DM2/dapagliflozina (2026)"
+   ]
+  },
+  {
+   "tema": "Adrenal e hipófise",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "As doenças da adrenal e da hipófise são menos frequentes que o diabetes, mas aparecem nas provas como casos clínicos de raciocínio fisiopatológico: o examinador descreve um conjunto de sinais (hipertensão com hipocalemia, hiperpigmentação com hiponatremia, galactorreia com amenorreia) e pede o exame inicial ou a conduta. O segredo é separar três perguntas: existe excesso ou falta do hormônio (diagnóstico funcional)? De onde vem (diagnóstico etiológico, com ACTH, renina ou imagem)? E só então, qual o tratamento.",
+      "A imagem nunca vem antes da confirmação laboratorial, porque incidentalomas de adrenal e de hipófise são comuns na população e podem levar a cirurgias desnecessárias."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Ordem de ouro: primeiro confirmar o distúrbio hormonal, depois localizar com imagem. Pedir tomografia antes do laboratório é pegadinha."
+      }
+     ]
+    },
+    {
+     "t": "Síndrome de Cushing",
+     "texto": [
+      "O hipercortisolismo mais comum é o exógeno, por corticoide. Entre as causas endógenas, a doença de Cushing (adenoma hipofisário produtor de ACTH) predomina, seguida das causas adrenais e da secreção ectópica de ACTH (carcinoma pulmonar de pequenas células, tumores neuroendócrinos). Os achados mais específicos são estrias violáceas largas, pletora facial, fraqueza muscular proximal e equimoses fáceis; obesidade central, hipertensão e diabetes são frequentes, mas pouco específicos.",
+      "Para rastrear, usa-se um dos três testes: cortisol salivar no fim da noite, cortisol urinário livre de 24 horas ou teste de supressão com 1 mg de dexametasona à meia-noite (cortisol sérico matinal > 1,8 µg/dL não suprime). Confirmado o hipercortisolismo, dosa-se o ACTH: suprimido indica causa adrenal; normal ou alto indica causa dependente de ACTH, hipofisária ou ectópica, diferenciadas por ressonância de sela, teste de dexametasona em dose alta e, quando necessário, cateterismo dos seios petrosos inferiores."
+     ],
+     "itens": [
+      "Tratamento de escolha: cirurgia da lesão (adenomectomia transesfenoidal na doença de Cushing; adrenalectomia no adenoma adrenal).",
+      "Após cirurgia, há insuficiência adrenal transitória: repor glicocorticoide."
+     ]
+    },
+    {
+     "t": "Insuficiência adrenal e crise adrenal",
+     "texto": [
+      "A insuficiência adrenal primária (doença de Addison) destrói o córtex: faltam cortisol e aldosterona, e o ACTH elevado causa hiperpigmentação de pele, mucosas e cicatrizes. Hiponatremia, hipercalemia, hipotensão, fadiga, perda de peso e desejo de sal compõem o quadro. No Brasil, além da adrenalite autoimune, são causas importantes a tuberculose e a paracoccidioidomicose. Na insuficiência secundária (falta de ACTH, por doença hipofisária ou suspensão de corticoide), não há hiperpigmentação nem hipercalemia, porque a aldosterona é regulada pelo sistema renina-angiotensina.",
+      "O cortisol sérico matinal muito baixo sugere fortemente o diagnóstico, e valores intermediários pedem teste de estímulo com ACTH sintético (cosintropina); o ponto de corte do pico depende do ensaio laboratorial. A crise adrenal é emergência: hipotensão refratária, dor abdominal, vômitos e alteração de consciência, muitas vezes desencadeada por infecção ou por suspensão abrupta de corticoide."
+     ],
+     "itens": [
+      "Crise adrenal: hidrocortisona 100 mg IV imediatamente, seguida de 200 mg/24 h, mais SF 0,9% e glicose se hipoglicemia. Não atrasar o tratamento para colher exames (colher cortisol e ACTH antes, se possível, sem atrasar).",
+      "Manutenção na primária: hidrocortisona (ou prednisolona) e fludrocortisona.",
+      "Educação: dobrar a dose do glicocorticoide em febre ou doença intercorrente e ter hidrocortisona injetável para emergências."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Hiperpigmentação = ACTH alto = insuficiência primária. Insuficiência secundária não escurece a pele e não dá hipercalemia."
+      }
+     ]
+    },
+    {
+     "t": "Hiperaldosteronismo primário e feocromocitoma",
+     "texto": [
+      "O hiperaldosteronismo primário é a causa endócrina mais comum de hipertensão secundária. A diretriz da Endocrine Society de 2025 passou a recomendar o rastreio em todas as pessoas com hipertensão, com prioridade para hipertensão resistente, hipocalemia (espontânea ou por diurético), incidentaloma adrenal, apneia do sono e fibrilação atrial. O exame é a relação aldosterona/renina; se positiva, segue-se teste confirmatório quando necessário, tomografia de adrenais e, se cogitada cirurgia, cateterismo de veias adrenais para diferenciar adenoma unilateral de hiperplasia bilateral.",
+      "O feocromocitoma (e o paraganglioma) secreta catecolaminas: crises de cefaleia, sudorese e palpitações com hipertensão paroxística ou sustentada. O diagnóstico é bioquímico, com metanefrinas plasmáticas livres ou urinárias fracionadas. Antes da cirurgia, é obrigatório o bloqueio alfa-adrenérgico (por exemplo, doxazosina) por 1 a 2 semanas, com expansão volêmica; o betabloqueador só entra depois do alfa."
+     ],
+     "tabela": {
+      "cab": [
+       "Doença",
+       "Pista clínica",
+       "Exame inicial",
+       "Tratamento"
+      ],
+      "linhas": [
+       [
+        "Cushing",
+        "Estrias violáceas, miopatia proximal, pletora",
+        "Cortisol salivar noturno, urinário 24 h ou dexametasona 1 mg",
+        "Cirurgia da lesão"
+       ],
+       [
+        "Addison",
+        "Hiperpigmentação, ↓Na, ↑K, hipotensão",
+        "Cortisol matinal e ACTH; teste da cosintropina",
+        "Hidrocortisona + fludrocortisona"
+       ],
+       [
+        "Hiperaldosteronismo primário",
+        "HAS resistente, hipocalemia",
+        "Relação aldosterona/renina",
+        "Adrenalectomia (unilateral) ou espironolactona (bilateral)"
+       ],
+       [
+        "Feocromocitoma",
+        "Crises de cefaleia, sudorese, palpitação",
+        "Metanefrinas plasmáticas ou urinárias",
+        "Alfabloqueio e depois cirurgia"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Nunca iniciar betabloqueador isolado no feocromocitoma: o bloqueio beta sem alfa deixa a vasoconstrição sem oposição e pode precipitar crise hipertensiva."
+      }
+     ]
+    },
+    {
+     "t": "Incidentaloma adrenal",
+     "texto": [
+      "Massa adrenal descoberta em exame de imagem feito por outro motivo é achado comum, sobretudo em idosos. Duas perguntas guiam a conduta: a lesão é funcionante? Ela tem aspecto suspeito de malignidade? Todo incidentaloma deve ser avaliado com teste de supressão com 1 mg de dexametasona e metanefrinas; se houver hipertensão ou hipocalemia, também com relação aldosterona/renina. Na tomografia sem contraste, densidade ≤ 10 unidades Hounsfield indica adenoma rico em gordura e benigno; lesões heterogêneas, maiores que 4 cm ou com densidade alta merecem investigação adicional ou cirurgia."
+     ]
+    },
+    {
+     "t": "Hipófise: prolactinoma, acromegalia e hipopituitarismo",
+     "texto": [
+      "O prolactinoma é o adenoma hipofisário funcionante mais comum. Na mulher, causa amenorreia, galactorreia e infertilidade; no homem, hipogonadismo e, com frequência, macroadenoma com sintomas compressivos (cefaleia, hemianopsia bitemporal). Antes de atribuir a hiperprolactinemia a um tumor, exclua gestação, medicamentos (antipsicóticos, metoclopramida, domperidona), hipotireoidismo primário e DRC. O tratamento de primeira linha, inclusive no macroadenoma com alteração visual, é o agonista dopaminérgico, preferencialmente cabergolina.",
+      "A acromegalia decorre de excesso de GH: crescimento de mãos, pés e mandíbula, macroglossia, apneia do sono, diabetes e cardiomiopatia. Rastreia-se com IGF-1 e confirma-se com ausência de supressão do GH no TOTG; o tratamento é a cirurgia transesfenoidal. O hipopituitarismo pode surgir após hemorragia pós-parto grave (síndrome de Sheehan, com falha de lactação e amenorreia), por macroadenomas, cirurgia ou radioterapia. Na reposição, o glicocorticoide deve ser iniciado antes da levotiroxina, para não precipitar crise adrenal."
+     ],
+     "itens": [
+      "Apoplexia hipofisária: cefaleia súbita intensa, alteração visual e oftalmoplegia; tratar com hidrocortisona e avaliar descompressão.",
+      "Diabetes insípido central, hoje chamado de deficiência de arginina-vasopressina: poliúria com urina diluída; tratamento com desmopressina."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Hipopituitarismo: corticoide primeiro, tireoide depois. Inverter a ordem é erro clássico."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "O SUS-BA costuma trazer o paciente com tuberculose prévia ou em tratamento, hipotensão e hiperpigmentação, pedindo a hipótese de insuficiência adrenal e a conduta na crise, ou a puérpera com hemorragia grave que não amamenta (Sheehan). Também é comum a mulher jovem com amenorreia e galactorreia em uso de metoclopramida, testando se o candidato exclui causa medicamentosa antes de pedir ressonância. No ENARE, caem a hipertensão resistente com hipocalemia (relação aldosterona/renina) e o preparo pré-operatório do feocromocitoma."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Resposta curta clássica: ‘Exame de rastreio para hiperaldosteronismo primário?’ → relação aldosterona/renina plasmática."
+      },
+      {
+       "tipo": "mnemonico",
+       "texto": "Feocromocitoma, tríade dos 3 Ps em inglês (pain, perspiration, palpitations): cefaleia, sudorese e palpitação."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Endocrine Society — Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline (2025)",
+    "Endocrine Society — Treatment of Cushing's syndrome (2015) e Consensus on diagnosis and management of Cushing's disease, Pituitary Society (2021)",
+    "Endocrine Society — Diagnosis and treatment of primary adrenal insufficiency (2016)",
+    "ESE/ENSAT — Management of adrenal incidentalomas (2023)",
+    "Endocrine Society — Pheochromocytoma and paraganglioma (2014)",
+    "Endocrine Society — Diagnosis and treatment of hyperprolactinemia (2011)",
+    "Harrison's Principles of Internal Medicine, 21ª ed. (2022) — capítulos de adrenal e hipófise"
+   ]
+  },
+  {
+   "tema": "Obesidade e síndrome metabólica",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "A obesidade é uma doença crônica, multifatorial e recidivante, e não apenas um fator de risco. Ela aumenta o risco de diabetes tipo 2, hipertensão, dislipidemia, doença hepática esteatótica, apneia do sono, osteoartrite, alguns cânceres e doença cardiovascular. No Brasil, a prevalência cresce em todas as regiões, inclusive no Nordeste, e o tema aparece nas provas pela classificação, pelas indicações de tratamento farmacológico e cirúrgico e pela síndrome metabólica.",
+      "Em 2026, a ABESO publicou nova Diretriz Brasileira de Tratamento da Obesidade, substituindo as recomendações de 2016. Ela reforça a obesidade como doença crônica, amplia os critérios além do IMC (circunferência da cintura e relação cintura-estatura) e define indicações de fármacos conforme as complicações. Em paralelo, a comissão do Lancet Diabetes & Endocrinology (2025) propôs separar obesidade clínica (com disfunção de órgãos ou limitação funcional causada pelo excesso de gordura) de obesidade pré-clínica (excesso de adiposidade sem disfunção atual)."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "O IMC classifica, mas não basta: medir a cintura e avaliar complicações muda a indicação de tratamento."
+      }
+     ]
+    },
+    {
+     "t": "Diagnóstico e classificação",
+     "texto": [
+      "O IMC (peso dividido pela altura ao quadrado) continua sendo o ponto de partida. Como não distingue massa magra de gordura nem mostra a distribuição, deve ser complementado pela circunferência da cintura, que estima a gordura visceral, e pela relação cintura-estatura, em que valores acima de 0,5 indicam excesso de adiposidade central. A avaliação inclui pressão, glicemia ou HbA1c, perfil lipídico, enzimas hepáticas e rastreio de apneia do sono, conforme o quadro."
+     ],
+     "tabela": {
+      "cab": [
+       "IMC (kg/m²)",
+       "Classificação",
+       "Observação"
+      ],
+      "linhas": [
+       [
+        "18,5–24,9",
+        "Eutrofia",
+        "—"
+       ],
+       [
+        "25,0–29,9",
+        "Sobrepeso",
+        "Fármaco se ≥ 27 com comorbidade"
+       ],
+       [
+        "30,0–34,9",
+        "Obesidade grau I",
+        "Fármaco indicado; bariátrica em situações específicas (CFM 2025)"
+       ],
+       [
+        "35,0–39,9",
+        "Obesidade grau II",
+        "Bariátrica se houver comorbidade"
+       ],
+       [
+        "≥ 40,0",
+        "Obesidade grau III",
+        "Bariátrica com ou sem comorbidade"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Em idosos e em pessoas muito musculosas, o IMC engana. Use cintura, relação cintura-estatura e avaliação funcional."
+      }
+     ]
+    },
+    {
+     "t": "Síndrome metabólica",
+     "texto": [
+      "A síndrome metabólica reúne alterações ligadas à resistência insulínica e à adiposidade visceral, e identifica pessoas com maior risco de diabetes e doença cardiovascular. A definição harmonizada (IDF/AHA, 2009) exige três de cinco critérios. A circunferência da cintura tem pontos de corte que variam conforme a população; para populações sul-americanas, a IDF sugere 90 cm em homens e 80 cm em mulheres, enquanto o critério clássico do NCEP-ATP III usa 102 e 88 cm."
+     ],
+     "itens": [
+      "Cintura aumentada (ponto de corte conforme a população).",
+      "Triglicerídeos ≥ 150 mg/dL ou tratamento.",
+      "HDL < 40 mg/dL em homens ou < 50 mg/dL em mulheres, ou tratamento.",
+      "PA ≥ 130/85 mmHg ou anti-hipertensivo.",
+      "Glicemia de jejum ≥ 100 mg/dL ou tratamento."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "‘3 de 5’: Cintura, Triglicerídeo, HDL, Pressão, Glicose — CTHPG."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento não farmacológico",
+     "texto": [
+      "A base de qualquer tratamento é a mudança de estilo de vida, conduzida de forma não estigmatizante e com metas realistas: plano alimentar com déficit calórico sustentável, atividade física regular (com componente aeróbico e de força), sono adequado e abordagem comportamental. Uma perda de 5% a 10% do peso já melhora pressão, glicemia, triglicerídeos e esteatose. Na Atenção Primária, o cuidado segue a linha de cuidado do sobrepeso e da obesidade da Rede de Atenção às Pessoas com Doenças Crônicas (Portaria GM/MS nº 424/2013), com apoio de nutricionista e equipes multiprofissionais."
+     ]
+    },
+    {
+     "t": "Tratamento farmacológico",
+     "texto": [
+      "Pela diretriz da ABESO de 2026, a farmacoterapia é indicada com IMC ≥ 30 kg/m² ou ≥ 27 kg/m² com comorbidade, quando o estilo de vida isolado não alcança a meta, que passa a ser perda de pelo menos 10% do peso. A diretriz individualiza a escolha pela complicação: na doença cardiovascular aterosclerótica, semaglutida como primeira opção, com liraglutida ou tirzepatida como alternativas; na insuficiência cardíaca com fração de ejeção preservada, semaglutida ou tirzepatida; na osteoartrite de joelho, semaglutida; na apneia do sono moderada a grave, tirzepatida. Fórmulas manipuladas com diuréticos, hormônios ou associações são contraindicadas.",
+      "No SUS, a Conitec decidiu em 2025 não incorporar liraglutida e semaglutida para obesidade, de modo que não há medicamento antiobesidade disponível na rede pública; o tratamento se apoia no estilo de vida e na cirurgia bariátrica."
+     ],
+     "tabela": {
+      "cab": [
+       "Fármaco",
+       "Mecanismo",
+       "Pontos de prova"
+      ],
+      "linhas": [
+       [
+        "Semaglutida / liraglutida",
+        "Agonista do receptor de GLP-1",
+        "Benefício cardiovascular (semaglutida); náuseas; contraindicado com história de carcinoma medular de tireoide/NEM 2"
+       ],
+       [
+        "Tirzepatida",
+        "Agonista duplo GIP/GLP-1",
+        "Maior perda de peso; indicada na apneia do sono"
+       ],
+       [
+        "Orlistate",
+        "Inibidor de lipase intestinal",
+        "Esteatorreia; reduz absorção de vitaminas lipossolúveis"
+       ],
+       [
+        "Sibutramina",
+        "Inibidor da recaptação de serotonina e noradrenalina",
+        "Contraindicada em doença cardiovascular; eleva PA e FC"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Sibutramina em paciente com doença coronariana é erro: contraindicação formal pelo risco cardiovascular."
+      }
+     ]
+    },
+    {
+     "t": "Cirurgia bariátrica e metabólica",
+     "texto": [
+      "A Resolução CFM nº 2.429/2025 atualizou as indicações. São elegíveis pessoas com IMC acima de 40 kg/m², com ou sem comorbidades; com IMC entre 35 e 40 com doenças associadas; e com IMC entre 30 e 35 apenas na presença de condições específicas, como diabetes tipo 2, doença cardiovascular grave, doença renal crônica precoce secundária ao DM2, apneia do sono grave, doença hepática esteatótica com fibrose, refluxo com indicação cirúrgica ou osteoartrose grave. Adolescentes a partir de 14 anos podem operar se tiverem IMC acima de 40 com complicações, com avaliação multidisciplinar e consentimento dos responsáveis; entre 16 e 18 anos valem os critérios de adulto. A resolução não fixa idade máxima.",
+      "As técnicas mais usadas são o bypass gástrico em Y de Roux e a gastrectomia vertical (sleeve). O seguimento é por toda a vida, com suplementação de multivitamínico, ferro, cálcio, vitamina D e B12, e vigilância de complicações como síndrome de dumping, deficiências nutricionais, colelitíase e hérnia interna."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Vômitos persistentes no pós-operatório de bariátrica com confusão e ataxia: pense em encefalopatia de Wernicke e dê tiamina antes de glicose."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "O SUS-BA gosta de casos de UBS com cálculo do IMC e da cintura para classificar a obesidade e aplicar os critérios de síndrome metabólica, além da elegibilidade para bariátrica no SUS. O ENARE costuma cobrar a escolha do fármaco pela comorbidade, as contraindicações (sibutramina na doença cardiovascular; GLP-1 com história de carcinoma medular) e as complicações do pós-operatório. Atenção às atualizações: os critérios do CFM de 2025 e a diretriz da ABESO de 2026 tornam desatualizadas as respostas que limitam a bariátrica a IMC ≥ 35."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Resposta curta típica: ‘Quantos critérios para síndrome metabólica?’ → 3 de 5 (cintura, TG, HDL, PA, glicemia)."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Diabetes tipo 2 mal controlado com IMC 30–35 passou a ser indicação reconhecida de cirurgia metabólica pelo CFM."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "ABESO — Diretriz Brasileira de Tratamento da Obesidade (2026)",
+    "Conselho Federal de Medicina — Resolução CFM nº 2.429/2025 (cirurgia bariátrica e metabólica)",
+    "Conitec — Relatórios de recomendação com decisão final nº 1032 (liraglutida) e nº 1033 (semaglutida) para obesidade (2025)",
+    "Ministério da Saúde — Portaria GM/MS nº 424/2013 (linha de cuidado do sobrepeso e obesidade)",
+    "Rubino F et al. — Definition and diagnostic criteria of clinical obesity, Lancet Diabetes & Endocrinology Commission (2025)",
+    "Alberti KG et al. — Harmonizing the Metabolic Syndrome, IDF/AHA/NHLBI, Circulation (2009)",
+    "Ministério da Saúde — Caderno de Atenção Básica nº 38: Obesidade (2014)"
+   ]
+  },
+  {
+   "tema": "Osteoporose e cálcio",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "A osteoporose é uma doença esquelética caracterizada por baixa massa óssea e deterioração da microarquitetura, com aumento do risco de fratura. É silenciosa até a primeira fratura, e as fraturas de quadril em idosos têm alta mortalidade no primeiro ano e grande perda de autonomia. As provas cobram o diagnóstico densitométrico, as indicações de tratamento, a escolha do medicamento e seus efeitos adversos, além dos distúrbios do cálcio (hipercalcemia e hipocalcemia), que costumam vir no mesmo bloco.",
+      "No SUS, o tratamento segue o PCDT da Osteoporose aprovado pela Portaria Conjunta SAES/SECTICS nº 22, de 22/10/2025, que revogou a versão de 2023."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Fratura por fragilidade (queda da própria altura) em quadril ou vértebra = osteoporose, mesmo sem densitometria."
+      }
+     ]
+    },
+    {
+     "t": "Diagnóstico",
+     "texto": [
+      "A densitometria óssea (DXA) de coluna lombar e fêmur proximal é o exame de referência. Em mulheres na pós-menopausa e homens a partir de 50 anos, usa-se o T-escore, que compara com o adulto jovem; em crianças, mulheres na pré-menopausa e homens jovens, usa-se o Z-escore. O PCDT de 2025 considera osteoporose: T-escore ≤ -2,5 em coluna, colo femoral, quadril total ou terço distal do rádio; ou fratura por fragilidade, independentemente do T-escore; ou T-escore entre -1,0 e -2,49 com risco pelo FRAX acima do limiar de intervenção. Osteoporose grave é T ≤ -2,5 com uma ou mais fraturas por fragilidade.",
+      "A densitometria é recomendada, em geral, para mulheres a partir de 65 anos, homens a partir de 70 anos e pessoas mais jovens com fatores de risco (menopausa precoce, baixo peso, uso de glicocorticoide, fratura prévia). O FRAX Brasil estima o risco de fratura em 10 anos e ajuda a decidir o tratamento na osteopenia. Antes de tratar, investigue causas secundárias: hipovitaminose D, hiperparatireoidismo, hipertireoidismo, hipogonadismo, doença celíaca, mieloma e uso de corticoide."
+     ],
+     "tabela": {
+      "cab": [
+       "T-escore",
+       "Classificação (OMS)"
+      ],
+      "linhas": [
+       [
+        "≥ -1,0",
+        "Normal"
+       ],
+       [
+        "-1,0 a -2,49",
+        "Baixa massa óssea (osteopenia)"
+       ],
+       [
+        "≤ -2,5",
+        "Osteoporose"
+       ],
+       [
+        "≤ -2,5 com fratura por fragilidade",
+        "Osteoporose grave (estabelecida)"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tratamento",
+     "texto": [
+      "Todos devem receber orientação sobre prevenção de quedas, atividade física com carga e equilíbrio, cessação do tabagismo e do excesso de álcool, além de cálcio e vitamina D adequados. O PCDT recomenda ingestão total de cálcio de 1.000 a 1.200 mg/dia, priorizando a dieta e suplementando a diferença em tomadas de até 500 mg, sem passar de 1.400 mg/dia, e vitamina D de pelo menos 800 a 1.000 UI/dia, com doses maiores se 25-hidroxivitamina D < 20 ng/mL.",
+      "Os bisfosfonatos orais (alendronato 70 mg/semana ou risedronato) são a primeira escolha. Devem ser tomados em jejum, com um copo de água, permanecendo em pé por 30 minutos. O ácido zoledrônico 5 mg IV uma vez por ano é usado quando há intolerância ou dificuldade com a via oral. Após cerca de 5 anos de bisfosfonato oral em pacientes estáveis, pode-se considerar pausa de 1 a 2 anos (drug holiday), pelo risco raro de fratura atípica de fêmur e osteonecrose de mandíbula."
+     ],
+     "itens": [
+      "Raloxifeno: mulher na pós-menopausa com baixo risco de tromboembolismo, sobretudo se alto risco de câncer de mama ou intolerância a bisfosfonatos; não protege quadril.",
+      "Romosozumabe (PCDT 2025): osteoporose grave pós-menopausa com falha terapêutica; máximo de 1 ano, seguido de bisfosfonato; evitar se infarto ou AVC no último ano.",
+      "Teriparatida foi excluída do PCDT.",
+      "Denosumabe: ao suspender, há rebote com fraturas vertebrais múltiplas; não interromper sem transição para bisfosfonato.",
+      "Alendronato não recomendado com depuração de creatinina < 35 mL/min; o PCDT não preconiza tratamento medicamentoso na DRC estágios 4 e 5."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Dor na coxa em uso prolongado de bisfosfonato: suspeite de fratura atípica de fêmur e faça radiografia bilateral."
+      }
+     ]
+    },
+    {
+     "t": "Osteoporose induzida por glicocorticoide",
+     "texto": [
+      "É a causa secundária mais comum. O risco de fratura sobe já nos primeiros meses de uso, mesmo com densidade ainda pouco reduzida. O PCDT prevê tratamento para quem usa o equivalente a mais de 5 mg/dia de prednisona por 3 meses ou mais e tem fratura prévia, T-escore ≤ -2,0 ou FRAX acima do limiar. Critérios semelhantes valem para homens em privação androgênica por câncer de próstata e mulheres em uso de inibidor de aromatase."
+     ]
+    },
+    {
+     "t": "Hipercalcemia",
+     "texto": [
+      "Mais de 90% das hipercalcemias se devem a hiperparatireoidismo primário ou a malignidade. No ambulatório, o paciente assintomático com cálcio levemente elevado e PTH alto ou inapropriadamente normal tem hiperparatireoidismo primário, geralmente por adenoma único. No hospital, o paciente com câncer, cálcio muito elevado, desidratação e confusão tem hipercalcemia da malignidade, por PTHrP (carcinoma epidermoide, mama, rim), metástases ósseas líticas ou mieloma, com PTH suprimido.",
+      "Os sintomas lembram o mnemônico ‘pedras, ossos, gemidos abdominais e queixas psíquicas’: nefrolitíase, dor óssea, constipação, náuseas, pancreatite, poliúria, fraqueza e confusão. No ECG, o QT encurta. A cirurgia (paratireoidectomia) está indicada no hiperparatireoidismo primário sintomático e, nos assintomáticos, conforme critérios do Workshop Internacional (2022), como cálcio > 1 mg/dL acima do limite superior, osteoporose ou fratura vertebral, nefrolitíase ou hipercalciúria, depuração < 60 mL/min ou idade < 50 anos."
+     ],
+     "itens": [
+      "Hipercalcemia grave: SF 0,9% vigoroso para corrigir a desidratação.",
+      "Calcitonina: efeito rápido, mas transitório (taquifilaxia em 48 h).",
+      "Bisfosfonato IV (ácido zoledrônico): efeito em 2 a 4 dias, mais duradouro.",
+      "Furosemida só após reidratação, se houver hipervolemia.",
+      "Glicocorticoide nas causas mediadas por vitamina D (linfoma, granulomatoses)."
+     ]
+    },
+    {
+     "t": "Hipocalcemia",
+     "texto": [
+      "As causas mais cobradas são o hipoparatireoidismo pós-tireoidectomia, a deficiência de vitamina D, a hipomagnesemia, a pancreatite aguda e a DRC. Antes de interpretar, corrija o cálcio total pela albumina ou dose o cálcio iônico. Os sinais clássicos são parestesias periorais, espasmo carpopedal, sinal de Trousseau (espasmo com manguito insuflado) e de Chvostek (contração facial à percussão do nervo facial), além de QT prolongado, laringoespasmo e convulsões."
+     ],
+     "itens": [
+      "Hipocalcemia sintomática ou grave: gluconato de cálcio 10% IV lento (por exemplo, 10–20 mL em 10 minutos), com monitorização, seguido de infusão contínua se necessário.",
+      "Corrigir magnésio: sem isso, a hipocalcemia não se resolve.",
+      "Manutenção: cálcio oral e calcitriol no hipoparatireoidismo."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Hipercalcemia: ‘stones, bones, groans, moans’ — pedras, ossos, dor abdominal, alterações psíquicas."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "O SUS-BA costuma apresentar a idosa da UBS com fratura de punho após queda da própria altura ou com densitometria mostrando T-escore de -2,8, perguntando a conduta inicial (cálcio, vitamina D e alendronato, com orientações de tomada). Também aparece a paciente em pós-operatório de tireoidectomia com parestesias e Trousseau positivo. O ENARE explora a diferenciação entre hipercalcemia por hiperparatireoidismo e por malignidade pelo PTH, o manejo da hipercalcemia grave e os efeitos adversos dos medicamentos."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Resposta curta típica: ‘Hipercalcemia com PTH suprimido em paciente com carcinoma epidermoide de pulmão?’ → hipercalcemia humoral da malignidade (PTHrP)."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Na hipercalcemia grave, a primeira medida é a hidratação com SF, não a furosemida."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde — PCDT da Osteoporose (Portaria Conjunta SAES/SECTICS nº 22, de 22/10/2025)",
+    "Organização Mundial da Saúde — Assessment of fracture risk and its application to screening for postmenopausal osteoporosis (1994) — critérios densitométricos",
+    "Bilezikian JP et al. — Evaluation and management of primary hyperparathyroidism: Fifth International Workshop, J Bone Miner Res (2022)",
+    "FRAX — ferramenta de avaliação de risco de fratura, modelo Brasil",
+    "Harrison's Principles of Internal Medicine, 21ª ed. (2022) — distúrbios do cálcio e do metabolismo ósseo"
+   ]
+  },
+  {
+   "tema": "Lesão renal aguda",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "A lesão renal aguda (LRA) é a queda abrupta da função renal, em horas a dias, com acúmulo de escórias nitrogenadas e, muitas vezes, distúrbios de volume, potássio e equilíbrio ácido-base. É muito comum em pacientes internados, sobretudo em UTI, e associa-se a maior mortalidade, maior tempo de internação e risco futuro de doença renal crônica. Nas provas, cobra-se a definição pelos critérios KDIGO, a diferenciação entre causas pré-renais, renais (intrínsecas) e pós-renais, as indicações de diálise de urgência e o manejo da hipercalemia.",
+      "A definição e o estadiamento seguem a diretriz KDIGO de 2012. Em 2026, o KDIGO submeteu a consulta pública o rascunho de uma nova diretriz de LRA e doença renal aguda (DRA), que incorpora biomarcadores estruturais à definição; até a data deste resumo, a versão final não havia sido publicada, de modo que os critérios de 2012 continuam sendo a referência para prova."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Creatinina sobe tarde: a função cai primeiro, a creatinina demora 24–48 horas para refletir. Diurese baixa é sinal mais precoce."
+      }
+     ]
+    },
+    {
+     "t": "Definição e estadiamento (KDIGO 2012)",
+     "texto": [
+      "Considera-se LRA qualquer um dos critérios: aumento da creatinina sérica ≥ 0,3 mg/dL em 48 horas; aumento para ≥ 1,5 vez o valor basal, sabido ou presumido, nos últimos 7 dias; ou diurese < 0,5 mL/kg/h por 6 horas. O estágio é definido pelo critério mais grave."
+     ],
+     "tabela": {
+      "cab": [
+       "Estágio",
+       "Creatinina",
+       "Diurese"
+      ],
+      "linhas": [
+       [
+        "1",
+        "1,5–1,9 × basal ou aumento ≥ 0,3 mg/dL",
+        "< 0,5 mL/kg/h por 6–12 h"
+       ],
+       [
+        "2",
+        "2,0–2,9 × basal",
+        "< 0,5 mL/kg/h por ≥ 12 h"
+       ],
+       [
+        "3",
+        "≥ 3,0 × basal, ou creatinina ≥ 4,0 mg/dL, ou início de terapia renal substitutiva",
+        "< 0,3 mL/kg/h por ≥ 24 h ou anúria por ≥ 12 h"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Causas: pré-renal, renal e pós-renal",
+     "texto": [
+      "A LRA pré-renal é a mais comum: o rim é estruturalmente normal, mas recebe pouco fluxo, por hipovolemia (diarreia, vômitos, hemorragia), baixo débito cardíaco, sepse, cirrose (síndrome hepatorrenal) ou medicamentos que alteram a hemodinâmica glomerular, como AINEs, IECA e BRA. Responde à correção da causa; se a hipoperfusão persiste, evolui para necrose tubular aguda (NTA), principal causa renal intrínseca no hospital, ao lado das nefrotoxinas (aminoglicosídeos, anfotericina B, contraste iodado, mioglobina na rabdomiólise).",
+      "Outras causas intrínsecas são a nefrite intersticial aguda, geralmente medicamentosa (betalactâmicos, AINEs, inibidores de bomba de prótons), e as glomerulonefrites rapidamente progressivas. A LRA pós-renal decorre de obstrução bilateral (ou unilateral em rim único), como hiperplasia prostática, câncer de colo uterino avançado ou litíase; a ultrassonografia com hidronefrose confirma, e a desobstrução recupera a função."
+     ],
+     "tabela": {
+      "cab": [
+       "Parâmetro",
+       "Pré-renal",
+       "Necrose tubular aguda"
+      ],
+      "linhas": [
+       [
+        "Sódio urinário",
+        "< 20 mEq/L",
+        "> 40 mEq/L"
+       ],
+       [
+        "Fração de excreção de sódio (FENa)",
+        "< 1%",
+        "> 2%"
+       ],
+       [
+        "Fração de excreção de ureia (com diurético)",
+        "< 35%",
+        "> 50%"
+       ],
+       [
+        "Densidade / osmolalidade urinária",
+        "> 1.020 / > 500 mOsm/kg",
+        "~1.010 / < 350 mOsm/kg"
+       ],
+       [
+        "Relação ureia/creatinina",
+        "Elevada",
+        "Normal"
+       ],
+       [
+        "Sedimento",
+        "Cilindros hialinos",
+        "Cilindros granulosos ‘marrom-barrentos’, células epiteliais"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Paciente em uso de furosemida: a FENa fica falsamente alta. Use a fração de excreção de ureia (< 35% sugere pré-renal)."
+      }
+     ]
+    },
+    {
+     "t": "Contexto baiano: leptospirose e acidente ofídico",
+     "texto": [
+      "Na Bahia, duas causas de LRA merecem lembrança. A leptospirose, frequente em Salvador após chuvas e enchentes, sobretudo em comunidades com saneamento precário, causa LRA tipicamente não oligúrica e com hipocalemia, associada a icterícia rubínica, mialgia em panturrilhas e, nas formas graves (síndrome de Weil), hemorragia pulmonar. O Guia de Vigilância em Saúde recomenda diálise precoce nas formas graves. Já o acidente botrópico, o mais comum no estado, pode cursar com LRA por ação direta do veneno, rabdomiólise e coagulopatia, prevenida com soroterapia precoce e hidratação."
+     ]
+    },
+    {
+     "t": "Manejo",
+     "texto": [
+      "O tratamento é de suporte e dirigido à causa. Avalie o volume: hipovolêmicos recebem cristaloide, de preferência solução balanceada; hipervolêmicos podem precisar de diurético ou diálise. Suspenda nefrotóxicos e drogas que pioram a hemodinâmica renal (AINEs; IECA e BRA temporariamente), ajuste doses de antibióticos e outros fármacos pela função renal, evite contraste quando possível e desobstrua a via urinária se houver obstrução. Não há medicamento que acelere a recuperação da NTA; diurético não muda o prognóstico, serve apenas para controlar volume.",
+      "Na prevenção da nefropatia por contraste em pacientes de alto risco, a medida com evidência é a hidratação isotônica (SF 0,9% ou bicarbonato) antes e depois do exame; a N-acetilcisteína não tem benefício comprovado. Na rabdomiólise, a hidratação vigorosa precoce é a principal medida.",
+      "Após a alta, quem teve LRA deve ser reavaliado em cerca de 3 meses, com creatinina e albuminúria, porque o episódio aumenta o risco de DRC. A função renal que não se recupera em até 90 dias caracteriza doença renal aguda (DRA) em transição para DRC, conceito reforçado no rascunho do KDIGO 2026."
+     ],
+     "itens": [
+      "Indicações de diálise de urgência (AEIOU): Acidose metabólica grave refratária; distúrbio Eletrolítico grave (hipercalemia refratária); Intoxicação dialisável (lítio, metanol, etilenoglicol, salicilatos); sobrecarga de volume (Overload) refratária com edema pulmonar; Uremia sintomática (encefalopatia, pericardite, sangramento).",
+      "A creatinina isolada, sem essas complicações, não indica diálise de urgência."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "AEIOU da diálise: Acidose, Eletrólitos, Intoxicação, Overload (volume), Uremia."
+      }
+     ]
+    },
+    {
+     "t": "Hipercalemia na LRA",
+     "texto": [
+      "A hipercalemia é a complicação mais perigosa. O ECG guia a urgência: ondas T apiculadas, alargamento de QRS, perda da onda P e, por fim, ritmo sinusoidal e parada. O tratamento tem três objetivos, executados em paralelo: estabilizar a membrana, deslocar o potássio para dentro da célula e removê-lo do organismo."
+     ],
+     "itens": [
+      "Estabilizar: gluconato de cálcio 10% IV (10 mL em 2–5 minutos, repetir se o ECG não melhorar). Não reduz o potássio.",
+      "Deslocar: insulina regular 10 U IV com glicose; beta-2-agonista inalatório; bicarbonato se houver acidose metabólica.",
+      "Remover: diurético de alça (se há diurese), resinas de troca ou quelantes (poliestirenossulfonato de cálcio; patirômer e ciclossilicato onde disponíveis) e diálise nos refratários."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Gluconato de cálcio é o primeiro passo se houver alteração no ECG, mas ele protege o coração sem baixar o potássio. Sempre associe medidas de deslocamento e remoção."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "O SUS-BA costuma trazer o idoso com diarreia, uso de AINE e IECA e creatinina elevada, pedindo a classificação (pré-renal) e a conduta (hidratar e suspender os medicamentos), ou o paciente de Salvador com icterícia, mialgia em panturrilhas e LRA após enchente (leptospirose). Também é frequente o ECG com onda T apiculada e a sequência de tratamento da hipercalemia. O ENARE cobra o estadiamento KDIGO, a FENa e a fração de excreção de ureia e as indicações de diálise."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Resposta curta típica: ‘Primeira medida na hipercalemia com QRS alargado?’ → gluconato de cálcio IV."
+      },
+      {
+       "tipo": "dica",
+       "texto": "LRA com hidronefrose bilateral no homem idoso com bexigoma: sondagem vesical antes de qualquer outra investigação."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "KDIGO — Clinical Practice Guideline for Acute Kidney Injury (2012)",
+    "KDIGO — 2026 AKI/AKD Guideline, rascunho em consulta pública (2026; versão final não publicada até 30/11/2026)",
+    "Ministério da Saúde — Guia de Vigilância em Saúde, 6ª ed. (2023/2024): leptospirose e acidentes por animais peçonhentos",
+    "Ministério da Saúde — Leptospirose: diagnóstico e manejo clínico (2014)",
+    "Harrison's Principles of Internal Medicine, 21ª ed. (2022) — Acute Kidney Injury"
+   ]
+  },
+  {
+   "tema": "Doença renal crônica",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "A doença renal crônica (DRC) é definida pela presença, por mais de 3 meses, de alteração da estrutura ou da função renal com implicações para a saúde: taxa de filtração glomerular (TFG) < 60 mL/min/1,73 m² ou marcadores de lesão, como albuminúria (relação albumina/creatinina urinária ≥ 30 mg/g), alteração do sedimento, distúrbios tubulares, alterações de imagem ou histológicas, ou transplante renal. No Brasil, hipertensão e diabetes são as principais causas de DRC em diálise, e a população negra, muito representativa na Bahia, tem maior risco de nefropatia hipertensiva.",
+      "A doença é silenciosa nas fases iniciais, por isso o rastreio com creatinina (TFG estimada) e albuminúria é obrigatório em hipertensos, diabéticos, pessoas com doença cardiovascular, história familiar de DRC e idosos. A referência atual é a diretriz KDIGO de 2024, que trouxe recomendações fortes para inibidores de SGLT2."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Sem 3 meses de alteração, não é DRC. Creatinina elevada uma única vez pode ser LRA: repita antes de rotular."
+      }
+     ]
+    },
+    {
+     "t": "Classificação CGA",
+     "texto": [
+      "A classificação usa a Causa, a TFG (G1 a G5) e a Albuminúria (A1 a A3). A TFG é estimada pela equação CKD-EPI 2021 (sem coeficiente racial). O risco de progressão e de eventos cardiovasculares cresce tanto com a queda da TFG quanto com a albuminúria, e o famoso ‘mapa de calor’ do KDIGO combina as duas dimensões."
+     ],
+     "tabela": {
+      "cab": [
+       "Categoria",
+       "TFG (mL/min/1,73 m²) ou RAC",
+       "Descrição"
+      ],
+      "linhas": [
+       [
+        "G1",
+        "≥ 90",
+        "Normal ou alta (com marcador de lesão)"
+       ],
+       [
+        "G2",
+        "60–89",
+        "Levemente diminuída"
+       ],
+       [
+        "G3a",
+        "45–59",
+        "Leve a moderadamente diminuída"
+       ],
+       [
+        "G3b",
+        "30–44",
+        "Moderada a gravemente diminuída"
+       ],
+       [
+        "G4",
+        "15–29",
+        "Gravemente diminuída"
+       ],
+       [
+        "G5",
+        "< 15",
+        "Falência renal"
+       ],
+       [
+        "A1",
+        "RAC < 30 mg/g",
+        "Normal a levemente aumentada"
+       ],
+       [
+        "A2",
+        "RAC 30–300 mg/g",
+        "Moderadamente aumentada"
+       ],
+       [
+        "A3",
+        "RAC > 300 mg/g",
+        "Gravemente aumentada"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Rastreio e avaliação inicial na Atenção Primária",
+     "texto": [
+      "O rastreio é feito com dois exames simples: creatinina sérica, para estimar a TFG pela CKD-EPI 2021, e relação albumina/creatinina em amostra isolada de urina, de preferência a primeira da manhã. Albuminúria alterada deve ser confirmada em pelo menos duas de três amostras ao longo de 3 a 6 meses, porque exercício, febre, infecção urinária e hiperglicemia acentuada podem elevá-la transitoriamente. O exame de urina (EAS) completa a avaliação, procurando hematúria e cilindros que sugiram doença glomerular.",
+      "Confirmada a DRC, investigue a causa: ultrassonografia renal (rins pequenos e hiperecogênicos sugerem cronicidade; rins grandes lembram doença policística, diabetes ou infiltração), revisão de medicamentos nefrotóxicos e, quando o quadro não se explica por hipertensão ou diabetes, sorologias e avaliação de doenças glomerulares. Na Atenção Primária, a pessoa com DRC deve ter registro do estágio no prontuário, revisão periódica das doses de medicamentos e vacinação em dia, incluindo hepatite B antes de eventual diálise."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Rins de tamanho reduzido na ultrassonografia favorecem DRC; rins de tamanho normal com creatinina alta recente favorecem LRA."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento para retardar a progressão",
+     "texto": [
+      "Quatro pilares reduzem a perda de função e o risco cardiovascular. Primeiro, controle pressórico: o KDIGO sugere PA sistólica < 120 mmHg quando tolerada, com medida padronizada; a Diretriz Brasileira de Hipertensão (2025) também recomenda metas mais rigorosas nos pacientes de alto risco. Segundo, bloqueio do sistema renina-angiotensina com IECA ou BRA na dose máxima tolerada para todos com albuminúria A3 e para diabéticos com A2; um aumento da creatinina de até 30% após o início é esperado e não obriga a suspender. Nunca associe IECA e BRA.",
+      "Terceiro, inibidores de SGLT2: o KDIGO 2024 recomenda para adultos com DM2 e DRC com TFG ≥ 20, e para adultos com TFG ≥ 20 e RAC ≥ 200 mg/g ou insuficiência cardíaca, mesmo sem diabetes; uma vez iniciado, mantém-se até a diálise ou o transplante. Quarto, finerenona para pessoas com DM2, TFG ≥ 25, potássio normal e albuminúria persistente apesar do bloqueio do SRAA. Completam o cuidado: estatina para pessoas com 50 anos ou mais, cessação do tabagismo, controle glicêmico, ajuste de doses de medicamentos e evitar AINEs e contraste desnecessários."
+     ],
+     "itens": [
+      "‘Dias de doença’: suspender temporariamente iSGLT2, IECA/BRA, diuréticos e metformina em vômitos, diarreia ou desidratação.",
+      "Metformina: contraindicada com TFG < 30; revisar dose entre 30 e 45."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: suspender o IECA porque a creatinina subiu 15% após o início. Elevação de até 30% é esperada e reflete a redução da hiperfiltração."
+      }
+     ]
+    },
+    {
+     "t": "Complicações da DRC",
+     "texto": [
+      "À medida que a TFG cai, surgem complicações que devem ser buscadas ativamente a partir do estágio G3. A anemia é normocítica e normocrômica, causada sobretudo por deficiência de eritropoetina, mas a ferropenia é frequente e deve ser corrigida primeiro; agentes estimuladores da eritropoese são usados quando a hemoglobina se mantém baixa, sem buscar valores normais, pelo risco de AVC e trombose. O distúrbio mineral e ósseo (DMO-DRC) cursa com hiperfosfatemia, hipocalcemia, deficiência de calcitriol e hiperparatireoidismo secundário, tratados com restrição de fósforo, quelantes e análogos de vitamina D.",
+      "Também aparecem acidose metabólica (o KDIGO sugere considerar bicarbonato oral quando o bicarbonato sérico fica < 18 mmol/L), hipercalemia, hipervolemia e hipertensão de difícil controle. A doença cardiovascular é a principal causa de morte em pessoas com DRC, mais do que a progressão para diálise."
+     ],
+     "tabela": {
+      "cab": [
+       "Complicação",
+       "Mecanismo",
+       "Conduta principal"
+      ],
+      "linhas": [
+       [
+        "Anemia",
+        "Deficiência de eritropoetina, ferropenia",
+        "Repor ferro; agente estimulador da eritropoese se Hb persistir baixa"
+       ],
+       [
+        "DMO-DRC",
+        "↑ fósforo, ↓ calcitriol, ↑ PTH",
+        "Restringir fósforo, quelante, análogo de vitamina D"
+       ],
+       [
+        "Acidose metabólica",
+        "Menor excreção de ácidos",
+        "Bicarbonato oral se HCO3 < 18"
+       ],
+       [
+        "Hipercalemia",
+        "Menor excreção de K, IECA/BRA",
+        "Dieta, diurético, quelantes; manter SRAA quando possível"
+       ],
+       [
+        "Hipervolemia",
+        "Retenção de sódio",
+        "Restrição de sal, diurético de alça"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Encaminhamento ao nefrologista e terapia renal substitutiva",
+     "texto": [
+      "Na Atenção Primária, encaminha-se ao nefrologista quem tem TFG < 30 (G4–G5), albuminúria A3 persistente, queda sustentada e rápida da TFG, hematúria glomerular, hipertensão resistente, distúrbios eletrolíticos persistentes, suspeita de doença renal hereditária ou risco de falência renal em 5 anos de 3% a 5% ou mais pela equação KFRE. O preparo para a terapia renal substitutiva deve começar cedo, com educação sobre as modalidades (hemodiálise, diálise peritoneal e transplante), confecção de fístula arteriovenosa com antecedência e encaminhamento para transplante, inclusive preemptivo.",
+      "A diálise crônica é iniciada por sinais e sintomas (uremia, sobrecarga de volume refratária, hipercalemia ou acidose refratárias, desnutrição progressiva), em geral com TFG entre 5 e 10, e não por um número isolado de TFG."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Na DRC, preserve as veias do braço não dominante (evite punções e acessos) para futura fístula arteriovenosa."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "O SUS-BA costuma apresentar o hipertenso ou diabético da USF com creatinina e albuminúria e pedir o estadiamento CGA, o próximo passo terapêutico (IECA/BRA, iSGLT2) ou a indicação de encaminhamento. Também cai a interpretação de anemia e alterações de cálcio, fósforo e PTH em paciente com DRC avançada. O ENARE explora as novidades do KDIGO 2024 (iSGLT2 a partir de TFG 20 e finerenona) e a pegadinha do aumento esperado da creatinina após o IECA."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Resposta curta típica: ‘TFG 38 e RAC 450 mg/g?’ → G3b A3."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "DRC exige 3 meses. Questão com creatinina alta em paciente agudamente doente, sem exame prévio, pode estar descrevendo LRA."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "KDIGO — Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (2024)",
+    "KDIGO — Clinical Practice Guideline for the Management of Blood Pressure in CKD (2021)",
+    "KDIGO — Clinical Practice Guideline for Anemia in CKD (2012)",
+    "Sociedade Brasileira de Cardiologia — Diretriz Brasileira de Hipertensão Arterial (2025)",
+    "Ministério da Saúde — Diretrizes Clínicas para o Cuidado ao Paciente com Doença Renal Crônica no SUS (2014)",
+    "Sociedade Brasileira de Nefrologia — Censo Brasileiro de Diálise (edição mais recente)"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-dm01",
+   "area": "cm",
+   "tema": "Diabetes mellitus e complicações agudas",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Jovem de 19 anos, morador de Feira de Santana, é trazido à UPA com vômitos, dor abdominal e respiração profunda e rápida. Refere poliúria e perda de 6 kg no último mês. Glicemia capilar 480 mg/dL. Gasometria venosa: pH 7,08, bicarbonato 8 mEq/L. Cetonemia 5,2 mmol/L. Potássio 3,0 mEq/L. Já recebeu 1 litro de SF 0,9%.",
+   "enunciado": "Qual a próxima conduta?",
+   "alternativas": [
+    "Iniciar insulina regular IV 0,1 U/kg/h imediatamente",
+    "Administrar bicarbonato de sódio, pois o pH é menor que 7,1",
+    "Repor potássio e adiar o início da insulina até K ≥ 3,3 mEq/L",
+    "Iniciar soro glicosado 5% e insulina subcutânea",
+    "Suspender a hidratação até corrigir o potássio"
+   ],
+   "correta": 2,
+   "comentario": "Cetoacidose diabética grave com hipocalemia. Pela diretriz da SBD, o potássio deve ser dosado antes da insulina, e a insulina só é adiada se K < 3,3 mEq/L, situação em que se repõe KCl primeiro, pois a insulina desloca o potássio para dentro da célula e pode provocar arritmia. Bicarbonato fica restrito a pH < 6,9 (SBD) ou < 7,0 (ADA/EASD 2024). A hidratação deve continuar."
+  },
+  {
+   "id": "f-dm02",
+   "area": "cm",
+   "tema": "Diabetes mellitus e complicações agudas",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 58 anos, com DM2 há 8 anos em uso de metformina 2 g/dia, teve infarto agudo do miocárdio há 1 ano. HbA1c 8,1%. TFG 62 mL/min/1,73 m². Acompanha na UBS.",
+   "enunciado": "Segundo o PCDT do DM2 do Ministério da Saúde (2026), qual a melhor opção para intensificar o tratamento no SUS?",
+   "alternativas": [
+    "Glibenclamida, pela potência e baixo custo",
+    "Dapagliflozina, pela doença cardiovascular estabelecida",
+    "Suspender a metformina e iniciar insulina NPH",
+    "Liraglutida, disponível no componente especializado",
+    "Pioglitazona"
+   ],
+   "correta": 1,
+   "comentario": "O PCDT do DM2 (Portaria SCTIE/MS nº 13/2026) prevê a dapagliflozina na intensificação para pessoas a partir de 40 anos com doença cardiovascular estabelecida ou alto risco, desde que TFG não esteja persistentemente < 25. A SBD também recomenda iSGLT2 ou arGLP-1 com benefício cardiovascular nesse perfil, mas os arGLP-1 não foram incorporados ao SUS para DM2. Não há motivo para suspender a metformina."
+  },
+  {
+   "id": "f-dm03",
+   "area": "cm",
+   "tema": "Diabetes mellitus e complicações agudas",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 45 anos, assintomática, com IMC 31 kg/m², realiza exames de rotina: glicemia de jejum 112 mg/dL e HbA1c 6,1%. O médico solicita TOTG com 75 g, com glicemia de 1 hora de 215 mg/dL.",
+   "enunciado": "Segundo a diretriz da SBD de 2025, como se interpreta a glicemia de 1 hora desse teste?",
+   "resposta": "Diabetes mellitus: glicemia de 1 hora no TOTG ≥ 209 mg/dL (pré-diabetes 155–208; normal < 155).",
+   "comentario": "A SBD (2025) incorporou a glicemia de 1 hora no TOTG e a prefere à de 2 horas quando o teste é indicado (por exemplo, jejum 100–125 ou HbA1c 5,7–6,4). Valor ≥ 209 mg/dL é diagnóstico de DM, confirmado pela associação com o outro exame alterado, conforme a regra dos dois exames."
+  },
+  {
+   "id": "f-adr01",
+   "area": "cm",
+   "tema": "Adrenal e hipófise",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 42 anos, lavrador do sudoeste baiano, em tratamento para tuberculose pulmonar há 2 meses, chega ao pronto-socorro com vômitos, dor abdominal e PA 70 x 40 mmHg sem resposta a 2 L de SF. Ao exame, pele e gengivas escurecidas. Na 126 mEq/L, K 5,9 mEq/L, glicemia 58 mg/dL.",
+   "enunciado": "Qual a conduta imediata mais adequada?",
+   "alternativas": [
+    "Tomografia de adrenais antes de qualquer tratamento",
+    "Hidrocortisona 100 mg IV, hidratação e glicose, após colher cortisol e ACTH sem atrasar o tratamento",
+    "Fludrocortisona oral isolada",
+    "Dexametasona 1 mg à meia-noite e cortisol na manhã seguinte",
+    "Noradrenalina e aguardar resultado do cortisol para decidir corticoide"
+   ],
+   "correta": 1,
+   "comentario": "Crise adrenal em insuficiência adrenal primária (hiperpigmentação, hiponatremia, hipercalemia, hipoglicemia, choque), possivelmente por tuberculose adrenal. O tratamento é imediato com hidrocortisona 100 mg IV seguida de 200 mg/24 h, volume e glicose (Endocrine Society, Primary Adrenal Insufficiency, 2016). Colher cortisol e ACTH é desejável, mas nunca deve atrasar o corticoide. Fludrocortisona é desnecessária com hidrocortisona em dose alta."
+  },
+  {
+   "id": "f-adr02",
+   "area": "cm",
+   "tema": "Adrenal e hipófise",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 26 anos com amenorreia há 6 meses e galactorreia. Teste de gravidez negativo, TSH normal, sem uso de medicamentos. Prolactina 210 ng/mL. Ressonância: macroadenoma hipofisário de 1,8 cm com compressão do quiasma e hemianopsia bitemporal discreta.",
+   "enunciado": "Qual o tratamento inicial de escolha?",
+   "alternativas": [
+    "Cirurgia transesfenoidal de urgência",
+    "Radioterapia estereotáxica",
+    "Cabergolina",
+    "Octreotida",
+    "Observação com nova ressonância em 6 meses"
+   ],
+   "correta": 2,
+   "comentario": "Prolactinoma, inclusive macroadenoma com alteração visual, tem como primeira linha o agonista dopaminérgico, preferencialmente a cabergolina, que reduz a prolactina e o tumor com melhora do campo visual na maioria dos casos (Endocrine Society, Hyperprolactinemia, 2011). Cirurgia fica para intolerância, resistência ou apoplexia."
+  },
+  {
+   "id": "f-adr03",
+   "area": "cm",
+   "tema": "Adrenal e hipófise",
+   "tipo": "curta",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 39 anos com crises de cefaleia, sudorese e palpitações, PA 190 x 110 mmHg nas crises. Metanefrinas plasmáticas livres muito elevadas e massa adrenal direita de 4 cm na tomografia. Será submetido a adrenalectomia.",
+   "enunciado": "Qual classe de medicamento deve ser iniciada primeiro no preparo pré-operatório?",
+   "resposta": "Bloqueador alfa-adrenérgico (por exemplo, doxazosina), por 1–2 semanas, com expansão volêmica; betabloqueador só depois do alfa.",
+   "comentario": "No feocromocitoma, o bloqueio alfa prévio reduz crises hipertensivas intraoperatórias (Endocrine Society, Pheochromocytoma and Paraganglioma, 2014). Betabloqueador isolado é contraindicado porque deixa a ação alfa sem oposição."
+  },
+  {
+   "id": "f-obe01",
+   "area": "cm",
+   "tema": "Obesidade e síndrome metabólica",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 47 anos, acompanhado em USF de Camaçari, tem DM2 há 6 anos com HbA1c de 9,2% apesar de metformina, gliclazida e insulina NPH em dose adequada, com boa adesão e acompanhamento por equipe multiprofissional há mais de 2 anos. IMC 33 kg/m². Sem outras comorbidades.",
+   "enunciado": "Segundo a Resolução CFM nº 2.429/2025, quanto à cirurgia bariátrica e metabólica, é correto afirmar:",
+   "alternativas": [
+    "Não há indicação, pois o IMC é inferior a 35 kg/m²",
+    "Há indicação, pois IMC entre 30 e 35 kg/m² com DM2 está entre as condições reconhecidas",
+    "Só haveria indicação com IMC ≥ 40 kg/m²",
+    "A idade acima de 45 anos contraindica a cirurgia",
+    "A indicação depende de falha de pelo menos dois agonistas de GLP-1"
+   ],
+   "correta": 1,
+   "comentario": "A Resolução CFM nº 2.429/2025 ampliou as indicações: IMC entre 30 e 35 kg/m² é elegível quando há condições específicas, entre elas o diabetes tipo 2. A resolução não fixa idade máxima e não exige uso prévio de agonistas de GLP-1 (que, aliás, não estão disponíveis no SUS para esse fim)."
+  },
+  {
+   "id": "f-obe02",
+   "area": "cm",
+   "tema": "Obesidade e síndrome metabólica",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 55 anos, IMC 34 kg/m², com infarto agudo do miocárdio há 2 anos, hipertensa e sem diabetes. Deseja tratamento medicamentoso para obesidade após falha de 6 meses de mudança de estilo de vida.",
+   "enunciado": "De acordo com a diretriz da ABESO de 2026, qual a primeira opção farmacológica?",
+   "alternativas": [
+    "Sibutramina",
+    "Orlistate",
+    "Semaglutida",
+    "Fórmula manipulada com diurético e fluoxetina",
+    "Topiramato isolado"
+   ],
+   "correta": 2,
+   "comentario": "Na doença cardiovascular aterosclerótica, a diretriz da ABESO (2026) indica semaglutida como primeira opção, com liraglutida ou tirzepatida como alternativas, apoiada no benefício cardiovascular demonstrado. A sibutramina é contraindicada na doença cardiovascular, e fórmulas manipuladas com diuréticos ou hormônios são contraindicadas."
+  },
+  {
+   "id": "f-obe03",
+   "area": "cm",
+   "tema": "Obesidade e síndrome metabólica",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 40 anos em consulta na UBS: cintura 104 cm, PA 128 x 82 mmHg sem medicação, glicemia de jejum 108 mg/dL, triglicerídeos 210 mg/dL, HDL 36 mg/dL.",
+   "enunciado": "Ele preenche critérios de síndrome metabólica? Quantos critérios estão presentes?",
+   "resposta": "Sim: 4 de 5 critérios (cintura, glicemia ≥ 100, TG ≥ 150, HDL < 40); a PA está abaixo de 130/85.",
+   "comentario": "A definição harmonizada IDF/AHA (2009) exige 3 de 5 critérios: cintura aumentada, TG ≥ 150 mg/dL, HDL < 40 mg/dL (homem) ou < 50 (mulher), PA ≥ 130/85 mmHg e glicemia de jejum ≥ 100 mg/dL. A cintura de 104 cm ultrapassa tanto o corte da IDF para sul-americanos (90 cm) quanto o do NCEP-ATP III (102 cm)."
+  },
+  {
+   "id": "f-ost01",
+   "area": "cm",
+   "tema": "Osteoporose e cálcio",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 68 anos, atendida em UBS de Salvador, sofreu fratura de rádio distal ao cair da própria altura. Sem disfagia, TFG 70 mL/min/1,73 m², 25-OH-vitamina D 26 ng/mL, cálcio e PTH normais.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Aguardar densitometria para decidir sobre tratamento",
+    "Alendronato 70 mg semanal, com cálcio e vitamina D, e orientação sobre a tomada",
+    "Teriparatida pelo PCDT do SUS",
+    "Apenas cálcio e vitamina D, pois a fratura de punho não define osteoporose",
+    "Romosozumabe como primeira linha"
+   ],
+   "correta": 1,
+   "comentario": "Fratura por fragilidade em rádio distal confirma osteoporose independentemente do T-escore (PCDT Osteoporose, Portaria Conjunta nº 22/2025). O bisfosfonato oral é a primeira escolha, com cálcio e vitamina D, tomado em jejum com água e permanecendo em pé por 30 minutos. Teriparatida foi excluída do PCDT, e o romosozumabe é reservado para osteoporose grave com falha terapêutica."
+  },
+  {
+   "id": "f-ost02",
+   "area": "cm",
+   "tema": "Osteoporose e cálcio",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 66 anos, tabagista, com perda de peso, tosse e massa pulmonar central. Chega sonolento e desidratado. Cálcio total 14,8 mg/dL, albumina normal, PTH suprimido, creatinina 1,9 mg/dL.",
+   "enunciado": "Qual a primeira medida terapêutica?",
+   "alternativas": [
+    "Furosemida IV em dose alta",
+    "Hidratação vigorosa com SF 0,9%",
+    "Paratireoidectomia de urgência",
+    "Gluconato de cálcio IV",
+    "Restrição hídrica"
+   ],
+   "correta": 1,
+   "comentario": "Hipercalcemia grave da malignidade (PTH suprimido, provável PTHrP por carcinoma epidermoide). O primeiro passo é a reidratação com SF 0,9%, seguida de bisfosfonato IV (zoledronato) e, para efeito rápido, calcitonina. A furosemida só entra após reidratação, se houver hipervolemia (Harrison, 21ª ed.)."
+  },
+  {
+   "id": "f-ost03",
+   "area": "cm",
+   "tema": "Osteoporose e cálcio",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 38 anos, no primeiro dia após tireoidectomia total, refere formigamento perioral e nas mãos. Ao insuflar o manguito do esfigmomanômetro, surge espasmo carpal.",
+   "enunciado": "Qual o sinal descrito, o distúrbio provável e o tratamento imediato?",
+   "resposta": "Sinal de Trousseau; hipocalcemia por hipoparatireoidismo pós-operatório; gluconato de cálcio 10% IV lento com monitorização.",
+   "comentario": "O hipoparatireoidismo transitório ou definitivo é complicação clássica da tireoidectomia total. Hipocalcemia sintomática é tratada com gluconato de cálcio IV lento, corrigindo também o magnésio, e depois cálcio oral e calcitriol (Harrison, 21ª ed.)."
+  },
+  {
+   "id": "f-lra01",
+   "area": "cm",
+   "tema": "Lesão renal aguda",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 74 anos, hipertensa em uso de enalapril, apresenta diarreia há 4 dias e tomou ibuprofeno para dor. Creatinina basal 0,9 mg/dL; hoje 1,9 mg/dL. Mucosas secas, PA 96 x 60 mmHg. Sódio urinário 12 mEq/L, FENa 0,4%. Sedimento com cilindros hialinos.",
+   "enunciado": "Qual a classificação e a conduta mais adequada?",
+   "alternativas": [
+    "LRA pós-renal; ultrassonografia e sondagem vesical",
+    "LRA pré-renal estágio 2; hidratação, suspensão do ibuprofeno e do enalapril",
+    "Necrose tubular aguda; hemodiálise imediata",
+    "Nefrite intersticial aguda; prednisona",
+    "LRA pré-renal estágio 1; furosemida para aumentar a diurese"
+   ],
+   "correta": 1,
+   "comentario": "A creatinina subiu 2,1 vezes o basal (estágio 2 pelo KDIGO 2012). FENa < 1%, sódio urinário baixo e cilindros hialinos indicam causa pré-renal (hipovolemia potencializada por AINE e IECA). A conduta é hidratar e suspender os fármacos que prejudicam a hemodinâmica glomerular. Diurético não trata LRA e piora a hipovolemia."
+  },
+  {
+   "id": "f-lra02",
+   "area": "cm",
+   "tema": "Lesão renal aguda",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 32 anos, morador de bairro alagado de Salvador após chuvas intensas, chega com febre, mialgia intensa em panturrilhas, icterícia alaranjada e sufusão conjuntival. Creatinina 4,2 mg/dL, potássio 3,1 mEq/L, diurese preservada.",
+   "enunciado": "Qual o diagnóstico mais provável?",
+   "alternativas": [
+    "Hepatite A fulminante",
+    "Leptospirose (síndrome de Weil) com LRA não oligúrica e hipocalêmica",
+    "Dengue grave com choque",
+    "Malária por Plasmodium falciparum",
+    "Febre amarela"
+   ],
+   "correta": 1,
+   "comentario": "Exposição a enchente, mialgia em panturrilhas, icterícia rubínica, sufusão conjuntival e LRA não oligúrica com hipocalemia formam o quadro clássico da forma grave da leptospirose. O Guia de Vigilância em Saúde do MS orienta antibioticoterapia e suporte, com diálise precoce nas formas graves."
+  },
+  {
+   "id": "f-lra03",
+   "area": "cm",
+   "tema": "Lesão renal aguda",
+   "tipo": "curta",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Paciente com LRA estágio 3 apresenta potássio de 7,4 mEq/L e ECG com ondas T apiculadas e QRS alargado.",
+   "enunciado": "Qual a primeira medida e qual o seu objetivo?",
+   "resposta": "Gluconato de cálcio 10% IV, para estabilizar a membrana do miocárdio (não reduz o potássio); em seguida, insulina com glicose, beta-2-agonista e medidas de remoção/diálise.",
+   "comentario": "Na hipercalemia com alteração eletrocardiográfica, o cálcio IV é o primeiro passo por proteger o miocárdio em minutos. Ele não baixa o potássio, por isso deve ser associado a medidas que deslocam o K para o intracelular e a medidas de remoção; hipercalemia refratária é indicação de diálise de urgência (KDIGO 2012)."
+  },
+  {
+   "id": "f-drc01",
+   "area": "cm",
+   "tema": "Doença renal crônica",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 61 anos, com DM2 e hipertensão, em uso de metformina e losartana 100 mg/dia. TFG estimada 38 mL/min/1,73 m² em três medidas ao longo de 6 meses e relação albumina/creatinina 520 mg/g. PA 128 x 78 mmHg. Potássio 4,6 mEq/L.",
+   "enunciado": "Qual a melhor conduta adicional para reduzir a progressão da doença renal?",
+   "alternativas": [
+    "Associar enalapril à losartana",
+    "Iniciar inibidor de SGLT2",
+    "Suspender a losartana pela TFG < 45",
+    "Suspender a metformina imediatamente",
+    "Restringir proteína a 0,3 g/kg/dia"
+   ],
+   "correta": 1,
+   "comentario": "DRC G3b A3 em diabético já com BRA em dose máxima. O KDIGO 2024 recomenda iSGLT2 para adultos com DM2 e DRC com TFG ≥ 20 (recomendação 1A), mantido até a diálise. A dupla IECA + BRA é contraindicada. A metformina pode continuar com TFG entre 30 e 45, com dose revisada; só é contraindicada abaixo de 30."
+  },
+  {
+   "id": "f-drc02",
+   "area": "cm",
+   "tema": "Doença renal crônica",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 55 anos, hipertensa, com DRC G3a A3, inicia enalapril. Duas semanas depois, a creatinina subiu de 1,20 para 1,38 mg/dL (aumento de 15%) e o potássio está em 4,9 mEq/L.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Suspender o enalapril definitivamente",
+    "Trocar por losartana",
+    "Manter o enalapril e monitorar creatinina e potássio",
+    "Iniciar hemodiálise",
+    "Associar espironolactona para potencializar a nefroproteção"
+   ],
+   "correta": 2,
+   "comentario": "Após iniciar IECA ou BRA, aumento de creatinina de até 30% é esperado e reflete a queda da pressão intraglomerular; o fármaco deve ser mantido com monitoramento (KDIGO 2024). A suspensão é considerada se o aumento passar de 30% ou se houver hipercalemia não controlável."
+  },
+  {
+   "id": "f-drc03",
+   "area": "cm",
+   "tema": "Doença renal crônica",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Em uma USF de Vitória da Conquista, um hipertenso de 58 anos tem TFG estimada de 52 mL/min/1,73 m² e relação albumina/creatinina urinária de 85 mg/g, ambas confirmadas após 3 meses.",
+   "enunciado": "Qual o estadiamento da DRC pela classificação KDIGO?",
+   "resposta": "G3a A2 (TFG 45–59; RAC 30–300 mg/g).",
+   "comentario": "Pela classificação CGA do KDIGO 2024, TFG entre 45 e 59 mL/min/1,73 m² corresponde a G3a, e relação albumina/creatinina entre 30 e 300 mg/g, a A2. A persistência por mais de 3 meses confirma a cronicidade."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-dm01",
+   "a": "cm",
+   "tema": "Diabetes mellitus e complicações agudas",
+   "f": "Glicemia de 1 h no TOTG diagnóstica de DM (SBD 2025)?",
+   "v": "≥ 209 mg/dL (pré-diabetes 155–208)."
+  },
+  {
+   "id": "c-dm02",
+   "a": "cm",
+   "tema": "Diabetes mellitus e complicações agudas",
+   "f": "Potássio abaixo do qual se adia a insulina na CAD?",
+   "v": "K < 3,3 mEq/L: repor antes."
+  },
+  {
+   "id": "c-dm03",
+   "a": "cm",
+   "tema": "Diabetes mellitus e complicações agudas",
+   "f": "Dose de insulina regular IV na CAD moderada/grave?",
+   "v": "0,1 U/kg/h em infusão contínua, sem bolus obrigatório."
+  },
+  {
+   "id": "c-dm04",
+   "a": "cm",
+   "tema": "Diabetes mellitus e complicações agudas",
+   "f": "Critérios do EHH (ADA/EASD 2024)?",
+   "v": "Glicemia ≥ 600, osmolalidade efetiva > 300, sem cetose importante, pH ≥ 7,3 e HCO3 ≥ 15."
+  },
+  {
+   "id": "c-dm05",
+   "a": "cm",
+   "tema": "Diabetes mellitus e complicações agudas",
+   "f": "Meta geral de HbA1c no PCDT DM2 2026?",
+   "v": "≤ 7,0% (idoso saudável < 7,5%; comprometido < 8,0%)."
+  },
+  {
+   "id": "c-dm06",
+   "a": "cm",
+   "tema": "Diabetes mellitus e complicações agudas",
+   "f": "iSGLT2 disponível no SUS e TFG limite?",
+   "v": "Dapagliflozina; não usar com TFG persistentemente < 25."
+  },
+  {
+   "id": "c-adr01",
+   "a": "cm",
+   "tema": "Adrenal e hipófise",
+   "f": "Dose de hidrocortisona na crise adrenal?",
+   "v": "100 mg IV em bolus, depois 200 mg/24 h."
+  },
+  {
+   "id": "c-adr02",
+   "a": "cm",
+   "tema": "Adrenal e hipófise",
+   "f": "Hiperpigmentação indica insuficiência adrenal primária ou secundária?",
+   "v": "Primária (ACTH alto)."
+  },
+  {
+   "id": "c-adr03",
+   "a": "cm",
+   "tema": "Adrenal e hipófise",
+   "f": "Teste de rastreio do hiperaldosteronismo primário?",
+   "v": "Relação aldosterona/renina plasmática."
+  },
+  {
+   "id": "c-adr04",
+   "a": "cm",
+   "tema": "Adrenal e hipófise",
+   "f": "Exame bioquímico do feocromocitoma?",
+   "v": "Metanefrinas plasmáticas livres ou urinárias fracionadas."
+  },
+  {
+   "id": "c-adr05",
+   "a": "cm",
+   "tema": "Adrenal e hipófise",
+   "f": "Tratamento inicial do macroprolactinoma com alteração visual?",
+   "v": "Agonista dopaminérgico (cabergolina)."
+  },
+  {
+   "id": "c-adr06",
+   "a": "cm",
+   "tema": "Adrenal e hipófise",
+   "f": "No hipopituitarismo, qual hormônio repor primeiro?",
+   "v": "Glicocorticoide antes da levotiroxina."
+  },
+  {
+   "id": "c-obe01",
+   "a": "cm",
+   "tema": "Obesidade e síndrome metabólica",
+   "f": "Indicação de farmacoterapia para obesidade (ABESO 2026)?",
+   "v": "IMC ≥ 30 ou ≥ 27 com comorbidade; meta de perda ≥ 10%."
+  },
+  {
+   "id": "c-obe02",
+   "a": "cm",
+   "tema": "Obesidade e síndrome metabólica",
+   "f": "Critérios de síndrome metabólica (harmonizado)?",
+   "v": "3 de 5: cintura, TG ≥ 150, HDL baixo, PA ≥ 130/85, glicemia ≥ 100."
+  },
+  {
+   "id": "c-obe03",
+   "a": "cm",
+   "tema": "Obesidade e síndrome metabólica",
+   "f": "IMC 30–35: quando cabe bariátrica (CFM 2025)?",
+   "v": "Com condições específicas, como DM2, apneia grave, DCV grave, esteatose com fibrose."
+  },
+  {
+   "id": "c-obe04",
+   "a": "cm",
+   "tema": "Obesidade e síndrome metabólica",
+   "f": "Idade mínima para bariátrica pela Resolução CFM 2.429/2025?",
+   "v": "14 anos, se IMC > 40 com complicações; 16–18 anos, critérios de adulto."
+  },
+  {
+   "id": "c-obe05",
+   "a": "cm",
+   "tema": "Obesidade e síndrome metabólica",
+   "f": "Antiobesidade contraindicado na doença cardiovascular?",
+   "v": "Sibutramina."
+  },
+  {
+   "id": "c-obe06",
+   "a": "cm",
+   "tema": "Obesidade e síndrome metabólica",
+   "f": "Relação cintura-estatura que indica adiposidade central?",
+   "v": "> 0,5."
+  },
+  {
+   "id": "c-ost01",
+   "a": "cm",
+   "tema": "Osteoporose e cálcio",
+   "f": "T-escore de osteoporose?",
+   "v": "≤ -2,5 (ou fratura por fragilidade, qualquer T)."
+  },
+  {
+   "id": "c-ost02",
+   "a": "cm",
+   "tema": "Osteoporose e cálcio",
+   "f": "Primeira escolha no tratamento da osteoporose (PCDT 2025)?",
+   "v": "Bisfosfonato oral (alendronato ou risedronato) + cálcio e vitamina D."
+  },
+  {
+   "id": "c-ost03",
+   "a": "cm",
+   "tema": "Osteoporose e cálcio",
+   "f": "Risco ao suspender denosumabe sem transição?",
+   "v": "Rebote com fraturas vertebrais múltiplas."
+  },
+  {
+   "id": "c-ost04",
+   "a": "cm",
+   "tema": "Osteoporose e cálcio",
+   "f": "Hipercalcemia com PTH alto em ambulatório?",
+   "v": "Hiperparatireoidismo primário."
+  },
+  {
+   "id": "c-ost05",
+   "a": "cm",
+   "tema": "Osteoporose e cálcio",
+   "f": "Primeira medida na hipercalcemia grave?",
+   "v": "Hidratação vigorosa com SF 0,9%."
+  },
+  {
+   "id": "c-ost06",
+   "a": "cm",
+   "tema": "Osteoporose e cálcio",
+   "f": "Sinais clínicos de hipocalcemia?",
+   "v": "Trousseau, Chvostek, parestesias, QT longo."
+  },
+  {
+   "id": "c-lra01",
+   "a": "cm",
+   "tema": "Lesão renal aguda",
+   "f": "Critérios KDIGO de LRA?",
+   "v": "Cr ↑ ≥ 0,3 mg/dL em 48 h, ≥ 1,5× basal em 7 dias ou diurese < 0,5 mL/kg/h por 6 h."
+  },
+  {
+   "id": "c-lra02",
+   "a": "cm",
+   "tema": "Lesão renal aguda",
+   "f": "FENa sugestiva de LRA pré-renal?",
+   "v": "< 1% (com diurético, usar FEUreia < 35%)."
+  },
+  {
+   "id": "c-lra03",
+   "a": "cm",
+   "tema": "Lesão renal aguda",
+   "f": "Indicações de diálise de urgência?",
+   "v": "AEIOU: acidose, eletrólitos (K), intoxicação, volume, uremia."
+  },
+  {
+   "id": "c-lra04",
+   "a": "cm",
+   "tema": "Lesão renal aguda",
+   "f": "LRA típica da leptospirose?",
+   "v": "Não oligúrica e hipocalêmica."
+  },
+  {
+   "id": "c-lra05",
+   "a": "cm",
+   "tema": "Lesão renal aguda",
+   "f": "Medida com evidência para prevenir nefropatia por contraste?",
+   "v": "Hidratação isotônica; N-acetilcisteína não tem benefício."
+  },
+  {
+   "id": "c-lra06",
+   "a": "cm",
+   "tema": "Lesão renal aguda",
+   "f": "Sedimento da NTA?",
+   "v": "Cilindros granulosos ‘marrom-barrentos’ e células epiteliais."
+  },
+  {
+   "id": "c-drc01",
+   "a": "cm",
+   "tema": "Doença renal crônica",
+   "f": "Definição de DRC?",
+   "v": "TFG < 60 ou marcador de lesão (RAC ≥ 30 mg/g) por > 3 meses."
+  },
+  {
+   "id": "c-drc02",
+   "a": "cm",
+   "tema": "Doença renal crônica",
+   "f": "TFG mínima para iniciar iSGLT2 (KDIGO 2024)?",
+   "v": "≥ 20 mL/min/1,73 m²; manter até diálise."
+  },
+  {
+   "id": "c-drc03",
+   "a": "cm",
+   "tema": "Doença renal crônica",
+   "f": "Aumento de creatinina aceitável após IECA/BRA?",
+   "v": "Até 30%."
+  },
+  {
+   "id": "c-drc04",
+   "a": "cm",
+   "tema": "Doença renal crônica",
+   "f": "Categorias de albuminúria?",
+   "v": "A1 < 30; A2 30–300; A3 > 300 mg/g."
+  },
+  {
+   "id": "c-drc05",
+   "a": "cm",
+   "tema": "Doença renal crônica",
+   "f": "Meta de PA sistólica na DRC pelo KDIGO?",
+   "v": "< 120 mmHg, se tolerada."
+  },
+  {
+   "id": "c-drc06",
+   "a": "cm",
+   "tema": "Doença renal crônica",
+   "f": "Critérios de finerenona na DRC?",
+   "v": "DM2, TFG ≥ 25, K normal, albuminúria persistente apesar de IECA/BRA."
+  }
+ ]
+}
