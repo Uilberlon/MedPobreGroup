@@ -1,0 +1,1522 @@
+{
+ "resumos": [
+  {
+   "tema": "AVC isquêmico e hemorrágico",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Conceitos e reconhecimento",
+     "texto": [
+      "O acidente vascular cerebral (AVC) é um déficit neurológico focal de início súbito causado por lesão vascular. Cerca de 85% dos casos são isquêmicos (oclusão arterial por trombo ou êmbolo) e 15% são hemorrágicos (hemorragia intraparenquimatosa ou subaracnóidea). O ataque isquêmico transitório (AIT) é definido hoje pelo critério tecidual: déficit transitório sem infarto na ressonância, e não mais pela duração menor que 24 horas.",
+      "O reconhecimento pré-hospitalar usa escalas simples, como SAMU/Cincinnati (desvio de rima, queda do braço, alteração da fala). No hospital, a gravidade é medida pela escala do NIH (NIHSS, 0 a 42 pontos). O tempo é a variável central: a cada minuto de oclusão de grande vaso, morrem cerca de 2 milhões de neurônios, por isso se fala em 'tempo é cérebro'. A hora do início dos sintomas é a última hora em que o paciente foi visto bem — quem acorda com o déficit tem como início a hora em que foi dormir.",
+      "Na Bahia, o acesso à reperfusão depende da regulação pelo SAMU 192 para hospitais habilitados como centro de AVC; o pré-aviso ('código AVC') encurta o tempo porta-tomografia, cuja meta é até 25 minutos, e porta-agulha, cuja meta é até 60 minutos."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Glicemia capilar é obrigatória antes de qualquer decisão: hipoglicemia simula AVC e é a primeira causa de 'AVC' que melhora com glicose."
+      }
+     ]
+    },
+    {
+     "t": "Avaliação inicial na emergência",
+     "texto": [
+      "O primeiro exame é a tomografia de crânio sem contraste, cujo papel principal é excluir hemorragia. Nas primeiras horas do AVC isquêmico, ela costuma ser normal ou mostrar sinais precoces (apagamento de sulcos, perda da diferenciação córtico-subcortical, artéria cerebral média hiperdensa). O escore ASPECTS (0 a 10) quantifica a extensão da isquemia no território da cerebral média; quanto menor, maior o infarto. A angiotomografia identifica oclusão de grande vaso e deve ser feita junto com a TC quando o paciente é candidato a trombectomia.",
+      "Exames que não podem atrasar a trombólise: só a glicemia é obrigatória antes do trombolítico. Plaquetas e coagulograma só precisam ser aguardados se houver suspeita de coagulopatia ou uso de anticoagulante."
+     ]
+    },
+    {
+     "t": "Trombólise intravenosa",
+     "texto": [
+      "O PCDT do AVC isquêmico agudo (Portaria Conjunta SAES/SECTICS nº 29/2023) preconiza a alteplase até 4 h 30 min do início dos sintomas, na dose de 0,9 mg/kg (máximo 90 mg), 10% em bolus e o restante em 60 minutos. A pressão arterial deve estar abaixo de 185/110 mmHg antes da infusão; se acima, trata-se com anti-hipertensivo IV e, se não for possível controlar, a trombólise é contraindicada. Após a infusão, a PA é mantida abaixo de 180/105 mmHg por 24 horas, e antitrombóticos são suspensos nesse período.",
+      "A diretriz da AHA/ASA de 2026 endossa alteplase ou tenecteplase na janela de 4,5 horas e admite trombólise em janela estendida (início desconhecido ou 4,5 a 9 horas) em pacientes selecionados por imagem avançada (mismatch DWI-FLAIR ou perfusão). No Brasil, o PCDT de 2023 preconiza apenas a alteplase; a tenecteplase não tem indicação em bula nem incorporação no SUS para AVC até a data deste resumo — confira atualizações."
+     ],
+     "itens": [
+      "Principais contraindicações: hemorragia na TC, AVC ou TCE grave nos últimos 3 meses, cirurgia maior recente (14 dias), hemorragia digestiva ou urinária recente (21 dias), punção arterial em sítio não compressível (7 dias), plaquetas < 100.000, RNI > 1,7, uso de anticoagulante direto nas últimas 48 h (salvo exames normais), glicemia < 50 mg/dL não corrigida.",
+      "Déficit leve e não incapacitante (por exemplo, apenas sensitivo): a AHA 2026 não recomenda trombólise e prefere dupla antiagregação.",
+      "Complicação temida: transformação hemorrágica sintomática (piora neurológica, cefaleia, vômitos) — suspender a infusão e fazer TC imediata. Angioedema orolingual ocorre principalmente em usuários de IECA."
+     ]
+    },
+    {
+     "t": "Trombectomia mecânica",
+     "texto": [
+      "A trombectomia é o tratamento padrão para oclusão de grande vaso da circulação anterior (carótida interna intracraniana e segmento M1 da cerebral média). Foi incorporada ao SUS em 2023 (Portaria GM/MS nº 1.996). O PCDT de 2023 define duas janelas: até 8 horas, com NIHSS ≥ 6, ASPECTS favorável e boa funcionalidade prévia (mRS ≤ 2); e de 8 a 24 horas, com seleção por volume de infarto em imagem avançada (critérios do estudo DAWN/DEFUSE-3). A trombólise não deve ser omitida nem atrasada em quem também vai para trombectomia.",
+      "A AHA 2026 reforça a trombectomia na oclusão da basilar com NIHSS ≥ 10 até 24 horas e reconhece benefício em alguns pacientes com núcleo isquêmico extenso. Após recanalização efetiva, o PCDT orienta PA abaixo de 160/100 mmHg; redução intensiva da sistólica abaixo de 140 mmHg não é recomendada pela AHA 2026, pois pode causar dano."
+     ]
+    },
+    {
+     "t": "Comparativo: isquêmico × hemorrágico",
+     "tabela": {
+      "cab": [
+       "Aspecto",
+       "AVC isquêmico",
+       "Hemorragia intraparenquimatosa",
+       "Hemorragia subaracnóidea"
+      ],
+      "linhas": [
+       [
+        "Causa principal",
+        "Aterotrombose, cardioembolia (FA), lacunas",
+        "Hipertensão crônica; angiopatia amiloide no idoso",
+        "Ruptura de aneurisma sacular"
+       ],
+       [
+        "Quadro típico",
+        "Déficit focal súbito, sem cefaleia intensa",
+        "Déficit focal + cefaleia, vômitos, rebaixamento",
+        "Cefaleia súbita 'a pior da vida', rigidez de nuca"
+       ],
+       [
+        "Exame inicial",
+        "TC sem contraste (normal no início) + angioTC",
+        "TC sem contraste (hiperdensidade)",
+        "TC; se normal e suspeita alta, punção lombar (xantocromia)"
+       ],
+       [
+        "PA aguda",
+        "< 185/110 para trombolisar; senão tolerar até 220/120",
+        "Alvo sistólico ~140 (evitar < 130) — AHA 2022",
+        "Controlar até tratar o aneurisma; nimodipino"
+       ],
+       [
+        "Tratamento específico",
+        "Alteplase até 4,5 h; trombectomia até 24 h",
+        "Reverter anticoagulação; cirurgia em casos selecionados (cerebelar > 3 cm)",
+        "Clipagem ou embolização precoce; prevenir vasoespasmo"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "No AVC isquêmico sem trombólise, a PA só é tratada se > 220/120 mmHg (ou se houver outra emergência, como dissecção de aorta ou edema agudo). Baixar a PA reduz a perfusão da penumbra."
+      }
+     ]
+    },
+    {
+     "t": "Hemorragias cerebrais",
+     "texto": [
+      "Na hemorragia intraparenquimatosa, a localização sugere a causa: núcleos da base, tálamo, ponte e cerebelo indicam doença hipertensiva; hematomas lobares em idosos sugerem angiopatia amiloide. A diretriz AHA/ASA de 2022 recomenda baixar a sistólica para cerca de 140 mmHg (mantendo-a entre 130 e 150) de forma suave, evitando quedas abaixo de 130. Em usuários de varfarina, reverte-se com vitamina K IV e concentrado de complexo protrombínico; na dabigatrana, idarucizumabe. Hematoma cerebelar > 3 cm com deterioração ou hidrocefalia indica drenagem cirúrgica.",
+      "Na hemorragia subaracnóidea aneurismática, a escala de Hunt-Hess (clínica) e a de Fisher (tomográfica) estimam prognóstico e risco de vasoespasmo. O nimodipino oral 60 mg a cada 4 horas por 21 dias reduz o déficit isquêmico tardio. O vasoespasmo ocorre entre o 3º e o 14º dia; o ressangramento é o risco das primeiras 24 horas, por isso o aneurisma deve ser tratado precocemente. Hiponatremia por perda cerebral de sal é comum e não deve ser tratada com restrição hídrica."
+     ]
+    },
+    {
+     "t": "Prevenção secundária",
+     "texto": [
+      "A etiologia guia a prevenção (classificação TOAST): aterosclerose de grandes artérias, cardioembolia, oclusão de pequenos vasos (lacunar), outras causas e indeterminada. Todo paciente investiga ECG, Holter, ecocardiograma, Doppler de carótidas ou angiotomografia e perfil lipídico."
+     ],
+     "itens": [
+      "AVC menor (NIHSS ≤ 3) ou AIT de alto risco (ABCD² ≥ 4): dupla antiagregação AAS + clopidogrel iniciada em até 24 h por 21 dias, depois monoterapia.",
+      "Demais AVC não cardioembólicos: AAS ou clopidogrel em monoterapia.",
+      "Fibrilação atrial: anticoagulação (DOAC preferido à varfarina, exceto prótese mecânica e estenose mitral moderada/grave), iniciada entre poucos dias e 2 semanas conforme o tamanho do infarto.",
+      "Estenose carotídea sintomática de 70–99% (e 50–69% selecionada): endarterectomia idealmente nas primeiras 2 semanas.",
+      "Estatina de alta intensidade com meta de LDL < 70 mg/dL; controle pressórico; cessação do tabagismo."
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Não se usa heparina plena de rotina na fase aguda do AVC isquêmico, nem mesmo na FA: aumenta transformação hemorrágica."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Anemia falciforme na infância: AVC isquêmico é complicação clássica; prevenção primária com Doppler transcraniano e programa de transfusão — tema frequente na Bahia."
+      },
+      {
+       "tipo": "mnemonico",
+       "texto": "Janelas: 4,5 h para trombólise; até 24 h para trombectomia em oclusão de grande vaso selecionada; 24 h e 21 dias para a dupla antiagregação no AVC menor."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Déficit focal súbito há 2 h, TC normal, PA 200/110 → baixar PA para < 185/110 com anti-hipertensivo IV e trombolisar com alteplase 0,9 mg/kg.",
+      "Paciente acorda com hemiplegia → início = hora em que foi visto bem; sem imagem avançada, fora da janela de trombólise.",
+      "Cefaleia súbita intensa com TC normal → punção lombar.",
+      "AIT com escore ABCD² alto → AAS + clopidogrel por 21 dias.",
+      "Idoso com hematoma lobar recorrente → angiopatia amiloide.",
+      "HSA no 7º dia com novo déficit → vasoespasmo; nimodipino desde a admissão."
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. PCDT do Acidente Vascular Cerebral Isquêmico Agudo — Portaria Conjunta SAES/SECTICS nº 29, de 12/12/2023.",
+    "Ministério da Saúde. Portaria GM/MS nº 1.996, de 24/11/2023 (incorporação da trombectomia mecânica).",
+    "AHA/ASA. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke (Stroke, 2026).",
+    "AHA/ASA. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage.",
+    "AHA/ASA. 2021 Guideline for the Prevention of Stroke in Patients With Stroke and TIA; 2023 Guideline for Aneurysmal Subarachnoid Hemorrhage.",
+    "Harrison's Principles of Internal Medicine, 21ª ed., 2022."
+   ]
+  },
+  {
+   "tema": "Epilepsia e estado de mal",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Definições",
+     "texto": [
+      "Crise epiléptica é a ocorrência transitória de sinais ou sintomas causados por atividade neuronal anormal, excessiva ou síncrona. Nem toda crise é epilepsia: crises provocadas (sintomáticas agudas) ocorrem por um fator identificável e reversível, como hipoglicemia, hiponatremia, abstinência alcoólica, intoxicação, febre na criança ou TCE recente, e o tratamento é corrigir a causa.",
+      "Pela definição prática da ILAE (2014), epilepsia é diagnosticada quando há: (1) pelo menos duas crises não provocadas com mais de 24 horas de intervalo; (2) uma crise não provocada com probabilidade de recorrência de pelo menos 60% nos 10 anos seguintes (por exemplo, lesão estrutural prévia ou EEG com atividade epileptiforme); ou (3) diagnóstico de uma síndrome epiléptica. Considera-se a epilepsia resolvida quando a síndrome é idade-dependente e o paciente passou da idade, ou após 10 anos sem crises, sendo os últimos 5 sem medicação."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Crise única não provocada, exame neurológico, EEG e imagem normais: em geral não se inicia anticrise. Com lesão estrutural ou EEG epileptiforme, o risco de recorrência justifica tratar já na primeira crise."
+      }
+     ]
+    },
+    {
+     "t": "Classificação das crises",
+     "texto": [
+      "A classificação da ILAE (2017) divide as crises pelo início: focal, generalizado ou desconhecido. As crises focais são descritas pelo nível de consciência (perceptiva ou com comprometimento da percepção) e pelo início motor ou não motor; podem evoluir para tônico-clônica bilateral (antiga 'secundariamente generalizada'). As generalizadas incluem tônico-clônicas, ausências, mioclônicas, atônicas e tônicas. Em 2025, a ILAE publicou uma atualização que simplifica parte da terminologia; para as provas, a lógica focal × generalizada continua sendo a base.",
+      "A distinção importa para o tratamento: alguns fármacos que bloqueiam canais de sódio (carbamazepina, oxcarbazepina, fenitoína) podem piorar ausências e mioclonias das epilepsias generalizadas genéticas."
+     ],
+     "tabela": {
+      "cab": [
+       "Tipo",
+       "Clínica",
+       "EEG típico",
+       "Observação"
+      ],
+      "linhas": [
+       [
+        "Focal com comprometimento da percepção",
+        "Parada comportamental, automatismos oromandibulares, olhar fixo, 1–2 min, confusão pós-ictal",
+        "Descargas temporais",
+        "Epilepsia do lobo temporal mesial (esclerose hipocampal)"
+       ],
+       [
+        "Ausência típica",
+        "Desligamentos de segundos, várias vezes ao dia, sem confusão após",
+        "Ponta-onda 3 Hz, induzida por hiperventilação",
+        "Criança em idade escolar; etossuximida ou valproato"
+       ],
+       [
+        "Mioclônica (epilepsia mioclônica juvenil)",
+        "Abalos ao despertar, quedas de objetos, tônico-clônicas",
+        "Poliponta-onda generalizada",
+        "Adolescente; valproato ou levetiracetam; privação de sono desencadeia"
+       ],
+       [
+        "Tônico-clônica generalizada",
+        "Perda de consciência, fase tônica e clônica, mordedura lateral de língua, liberação esfincteriana",
+        "Descargas generalizadas",
+        "Confusão e sonolência pós-ictais"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Investigação",
+     "texto": [
+      "A anamnese com testemunha é o principal instrumento. Diagnóstico diferencial obrigatório: síncope (perda breve, palidez, recuperação rápida, poucos abalos), crise psicogênica não epiléptica (olhos fechados, movimentos assíncronos, duração longa) e distúrbios metabólicos.",
+      "Após a primeira crise, solicitam-se glicemia, eletrólitos (sódio, cálcio, magnésio), função renal e hepática, toxicológico quando indicado, EEG e neuroimagem. A ressonância é o exame de escolha para epilepsia focal; a tomografia é a imagem da emergência. Na Bahia e em outras áreas endêmicas, a neurocisticercose é causa importante de epilepsia focal no adulto, com cistos e calcificações na imagem."
+     ]
+    },
+    {
+     "t": "Tratamento crônico",
+     "texto": [
+      "O PCDT de Epilepsia do Ministério da Saúde (Portaria Conjunta nº 17/2018) orienta iniciar com monoterapia, aumentando a dose até controle ou efeito adverso, e trocar para outra monoterapia antes de associar. Cerca de dois terços dos pacientes ficam livres de crises com o primeiro ou segundo fármaco; falha de dois esquemas bem conduzidos define epilepsia farmacorresistente, que deve ser encaminhada a centro de epilepsia para avaliar cirurgia."
+     ],
+     "itens": [
+      "Crises focais: carbamazepina, lamotrigina ou levetiracetam (este no SUS em situações específicas do PCDT).",
+      "Generalizadas (tônico-clônica, mioclônica, ausência): valproato é o mais eficaz; lamotrigina e levetiracetam são alternativas; etossuximida para ausência pura.",
+      "Mulher em idade fértil: evitar valproato (teratogênico e associado a pior desenvolvimento cognitivo do filho); preferir lamotrigina ou levetiracetam; ácido fólico antes e durante a gestação.",
+      "Indutores enzimáticos (carbamazepina, fenitoína, fenobarbital) reduzem a eficácia de anticoncepcionais hormonais; preferir DIU.",
+      "Carbamazepina: hiponatremia, rash e síndrome de Stevens-Johnson (maior risco com HLA-B*15:02), leucopenia. Fenitoína: hiperplasia gengival, hirsutismo, ataxia, nistagmo."
+     ]
+    },
+    {
+     "t": "Estado de mal epiléptico",
+     "texto": [
+      "A ILAE (2015) define o estado de mal com dois tempos: t1, a partir do qual a crise é considerada prolongada e o tratamento deve começar (5 minutos para a crise tônico-clônica), e t2, a partir do qual há risco de lesão neuronal (30 minutos). Também é estado de mal a sucessão de crises sem recuperação da consciência entre elas.",
+      "O tratamento é escalonado e paralelo ao ABC: via aérea, oxigênio, acesso venoso, glicemia capilar (tiamina 100 mg antes de glicose no etilista ou desnutrido)."
+     ],
+     "tabela": {
+      "cab": [
+       "Fase",
+       "Tempo",
+       "Fármaco e dose"
+      ],
+      "linhas": [
+       [
+        "Estabilização",
+        "0–5 min",
+        "ABC, monitorização, glicemia; tiamina + glicose se hipoglicemia"
+       ],
+       [
+        "1ª linha: benzodiazepínico",
+        "5–20 min",
+        "Diazepam IV 5–10 mg até 20 mg, a 5 mg/min (PCDT 2018); ou midazolam IM 10 mg (> 40 kg) se sem acesso; ou lorazepam IV onde disponível"
+       ],
+       [
+        "2ª linha",
+        "20–40 min",
+        "Fenitoína 15–20 mg/kg IV, até 50 mg/min, em soro fisiológico; ou fenobarbital 15 mg/kg; alternativas (AES 2016): levetiracetam 60 mg/kg (máx. 4.500 mg) ou valproato 40 mg/kg (máx. 3.000 mg)"
+       ],
+       [
+        "Refratário",
+        "> 40 min",
+        "Intubação e anestesia contínua (midazolam, propofol ou tiopental) em UTI com EEG contínuo"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Fenitoína: infusão rápida causa hipotensão e arritmias (monitorizar ECG); precipita em soro glicosado; extravasamento causa a síndrome da luva púrpura."
+      }
+     ]
+    },
+    {
+     "t": "Situações especiais",
+     "texto": [
+      "No etilista, a crise de abstinência ocorre 6 a 48 horas após a última dose e é tratada com benzodiazepínico; a fenitoína não previne crises de abstinência. Na eclâmpsia, o anticonvulsivante de escolha é o sulfato de magnésio, não a fenitoína nem o diazepam. Em crianças, a crise febril simples (6 meses a 5 anos, generalizada, menos de 15 minutos, única em 24 horas) não exige EEG nem neuroimagem e não se trata com anticrise contínuo.",
+      "Sobre direção de veículos, a regra brasileira do Contran/Detran exige período livre de crises com avaliação médica; o médico deve orientar o paciente e registrar em prontuário. Suspensão do anticrise só após pelo menos 2 anos sem crises, de forma gradual e individualizada."
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "'Carbamazepina piora ausência e mioclonia': na epilepsia generalizada genética, evite bloqueadores de sódio."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Prolactina elevada 10–20 minutos após o evento sugere crise epiléptica (tônico-clônica ou focal com comprometimento) e não crise psicogênica, mas não diferencia de síncope."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Benzodiazepínico em dose insuficiente é o erro mais comum. Se a crise para e o paciente não acorda em 30–60 min, pense em estado de mal não convulsivo e peça EEG."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Crise tônico-clônica com 7 min de duração → diazepam IV (ou midazolam IM se sem acesso).",
+      "Persistência após 2 doses de benzodiazepínico → fenitoína 20 mg/kg IV em SF, até 50 mg/min.",
+      "Adolescente com abalos matinais após noite sem dormir → epilepsia mioclônica juvenil; valproato (ou levetiracetam/lamotrigina na mulher).",
+      "Criança com desligamentos e ponta-onda 3 Hz na hiperventilação → ausência infantil; etossuximida.",
+      "Gestante com crise convulsiva e PA elevada → sulfato de magnésio.",
+      "Mulher em uso de carbamazepina quer anticoncepção → DIU (indutor enzimático)."
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. PCDT da Epilepsia — Portaria Conjunta SAS/SCTIE nº 17, de 21/06/2018.",
+    "Fisher RS et al. ILAE official report: a practical clinical definition of epilepsy. Epilepsia, 2014.",
+    "ILAE. Operational classification of seizure types, 2017.",
+    "Trinka E et al. A definition and classification of status epilepticus — ILAE Task Force, 2015.",
+    "Glauser T et al. Evidence-based guideline: treatment of convulsive status epilepticus — American Epilepsy Society, 2016.",
+    "Harrison's Principles of Internal Medicine, 21ª ed., 2022."
+   ]
+  },
+  {
+   "tema": "Cefaleias",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Primária ou secundária?",
+     "texto": [
+      "A cefaleia é uma das queixas mais comuns na Atenção Primária e na emergência. A Classificação Internacional das Cefaleias (ICHD-3, 2018) separa as primárias, em que a dor é a própria doença (enxaqueca, tipo tensional, cefaleias trigêmino-autonômicas), das secundárias, em que a dor é sintoma de outra condição (hemorragia, tumor, infecção, arterite, hipertensão intracraniana, uso excessivo de analgésicos).",
+      "A primeira tarefa diante de um paciente com cefaleia é procurar sinais de alarme. Na ausência deles e com padrão típico de cefaleia primária, não há indicação de neuroimagem. Na presença deles, a investigação é obrigatória, geralmente começando com TC de crânio e, conforme o caso, punção lombar, VHS/PCR ou ressonância."
+     ],
+     "itens": [
+      "Cefaleia súbita, de máxima intensidade em menos de 1 minuto (em trovoada) → HSA até prova em contrário.",
+      "Início após os 50 anos → arterite de células gigantes, tumor.",
+      "Febre, rigidez de nuca, rash → meningite.",
+      "Déficit neurológico focal, papiledema, alteração da consciência ou crise convulsiva.",
+      "Piora progressiva, mudança de padrão, piora com Valsalva ou ao deitar (hipertensão intracraniana).",
+      "Imunossupressão (HIV, câncer), gestação/puerpério (trombose venosa, pré-eclâmpsia), uso de anticoagulante."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "SNOOP: Sistêmicos (febre, perda de peso, câncer, HIV), Neurológicos (déficit, confusão), Onset súbito, Older (> 50 anos), Padrão que muda (progressivo, posicional, Valsalva)."
+      }
+     ]
+    },
+    {
+     "t": "Enxaqueca",
+     "texto": [
+      "A enxaqueca (migrânea) é mais comum em mulheres e tem forte componente familiar. Pela ICHD-3, a enxaqueca sem aura exige pelo menos 5 crises de 4 a 72 horas com duas das quatro características — unilateral, pulsátil, intensidade moderada a forte, piora com atividade física rotineira — e pelo menos um dos sintomas associados: náuseas e/ou vômitos, ou fotofobia e fonofobia.",
+      "A aura é um sintoma neurológico reversível (visual, como escotomas cintilantes e espectros de fortificação, sensitivo ou de linguagem) que se desenvolve gradualmente em 5 minutos ou mais e dura de 5 a 60 minutos, precedendo ou acompanhando a dor. Aura motora sugere enxaqueca hemiplégica; aura de início súbito ou com déficit persistente exige afastar AIT/AVC.",
+      "Na mulher com enxaqueca com aura, contraceptivos com estrogênio são contraindicados (categoria 4 dos Critérios de Elegibilidade da OMS) pelo aumento do risco de AVC isquêmico; usar métodos só de progestagênio, DIU ou de barreira."
+     ]
+    },
+    {
+     "t": "Comparativo das cefaleias primárias",
+     "tabela": {
+      "cab": [
+       "Característica",
+       "Enxaqueca",
+       "Tipo tensional",
+       "Em salvas (cluster)"
+      ],
+      "linhas": [
+       [
+        "Perfil",
+        "Mulher jovem, história familiar",
+        "Mais comum na população geral",
+        "Homem adulto, tabagista"
+       ],
+       [
+        "Localização",
+        "Unilateral (pode alternar)",
+        "Bilateral, 'em aperto' ou 'peso'",
+        "Estritamente unilateral, orbital/temporal"
+       ],
+       [
+        "Duração",
+        "4–72 h",
+        "30 min a 7 dias",
+        "15–180 min, até 8 crises/dia, em períodos ('salvas')"
+       ],
+       [
+        "Sintomas associados",
+        "Náuseas, foto e fonofobia; piora com esforço",
+        "No máximo foto ou fonofobia; sem náusea importante",
+        "Lacrimejamento, rinorreia, ptose/miose, hiperemia conjuntival ipsilaterais; agitação"
+       ],
+       [
+        "Crise",
+        "AINE/analgésico; triptano; metoclopramida",
+        "Analgésico simples ou AINE",
+        "O2 a 100% 12–15 L/min por máscara; sumatriptano SC"
+       ],
+       [
+        "Profilaxia",
+        "Propranolol, amitriptilina, topiramato, flunarizina, valproato",
+        "Amitriptilina",
+        "Verapamil; corticoide como ponte"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tratamento da crise de enxaqueca",
+     "texto": [
+      "Crises leves a moderadas respondem a analgésicos simples (dipirona, paracetamol) e AINEs (ibuprofeno, naproxeno), idealmente tomados no início da dor, associados a antiemético se houver náusea. Crises moderadas a fortes ou que não respondem a AINE são tratadas com triptanos (sumatriptano, naratriptano, zolmitriptano). Os triptanos são vasoconstritores e estão contraindicados em doença coronariana, AVC prévio, doença arterial periférica, HAS não controlada e enxaqueca hemiplégica ou de tronco.",
+      "Na emergência, a conduta usual inclui hidratação, dipirona IV, antidopaminérgico (metoclopramida IV, que também é analgésico na enxaqueca) e AINE IV; a dexametasona IV reduz a recorrência nas 72 horas seguintes. Opioides devem ser evitados, pois pioram a resposta futura e favorecem cefaleia por uso excessivo de medicação."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Cefaleia por uso excessivo de medicação: analgésico simples em ≥ 15 dias/mês ou triptano, opioide ou combinação em ≥ 10 dias/mês, por mais de 3 meses. Tratamento: retirar o medicamento em excesso e iniciar profilaxia."
+      }
+     ]
+    },
+    {
+     "t": "Profilaxia da enxaqueca",
+     "texto": [
+      "A profilaxia está indicada quando as crises são frequentes (em geral 4 ou mais dias de dor por mês), incapacitantes apesar do tratamento agudo, quando há uso excessivo de analgésicos ou auras prolongadas. O objetivo é reduzir em pelo menos 50% os dias de dor, e cada fármaco deve ser mantido de 2 a 3 meses em dose adequada antes de ser considerado ineficaz.",
+      "A escolha considera comorbidades: propranolol na hipertensa ou ansiosa (evitar em asmática); amitriptilina quando há insônia, depressão ou dor tensional associada; topiramato no paciente com sobrepeso (causa parestesias, perda de peso, litíase renal, lentidão cognitiva e reduz eficácia de anticoncepcional em doses altas); flunarizina (pode causar ganho de peso, sonolência e parkinsonismo); valproato evitado na mulher em idade fértil. Anticorpos monoclonais anti-CGRP e a toxina botulínica (na enxaqueca crônica) têm eficácia comprovada, mas não estão disponíveis rotineiramente no SUS — confira incorporações vigentes."
+     ]
+    },
+    {
+     "t": "Outras cefaleias de interesse",
+     "texto": [
+      "Arterite de células gigantes: paciente acima de 50 anos com cefaleia temporal nova, claudicação de mandíbula, alterações visuais e VHS/PCR elevadas, frequentemente com polimialgia reumática. É emergência pelo risco de amaurose: iniciar corticoide em dose alta antes da biópsia de artéria temporal.",
+      "Hipertensão intracraniana idiopática: mulher jovem obesa com cefaleia, papiledema, zumbido pulsátil e diplopia por paresia do VI nervo; imagem normal (afastar trombose venosa) e pressão de abertura elevada na punção. Tratamento com perda de peso e acetazolamida; risco de perda visual.",
+      "Trombose venosa cerebral: cefaleia progressiva em puérpera, usuária de anticoncepcional ou com trombofilia, com crises ou déficits; diagnóstico por venorressonância ou angioTC venosa; trata-se com anticoagulação mesmo se houver hemorragia associada.",
+      "Cefaleia pós-punção dural: piora em pé e melhora deitado; hidratação, cafeína e, se persistente, tampão sanguíneo peridural."
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "A cefaleia tipo tensional é a mais prevalente; a enxaqueca é a que mais leva o paciente ao médico."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Não peça neuroimagem para cefaleia primária típica com exame neurológico normal: isso é prevenção quaternária."
+      },
+      {
+       "tipo": "chave",
+       "texto": "Cefaleia em salvas: paciente inquieto, andando de um lado para o outro (o da enxaqueca quer ficar quieto no escuro). Oxigênio a 100% é a primeira escolha na crise."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Mulher de 25 anos, dor unilateral pulsátil com náuseas e fotofobia, 6 crises/mês → enxaqueca; tratar crise e iniciar profilaxia.",
+      "Enxaqueca com aura pedindo anticoncepcional → contraindicar estrogênio; oferecer DIU ou progestagênio isolado.",
+      "Homem tabagista com dor orbital, lacrimejamento e rinorreia de 45 min, todas as noites → em salvas; O2 100%.",
+      "Idosa com cefaleia nova, claudicação de mandíbula e VHS 90 → prednisona imediata e biópsia.",
+      "Uso diário de analgésico com cefaleia crônica → cefaleia por uso excessivo; retirar e profilaxia.",
+      "Cefaleia súbita 'a pior da vida' → TC; se normal, punção lombar."
+     ]
+    }
+   ],
+   "refs": [
+    "Headache Classification Committee of the International Headache Society. ICHD-3, 2018.",
+    "Sociedade Brasileira de Cefaleia. Consenso sobre tratamento preventivo da migrânea episódica (Arq Neuropsiquiatr, 2022) e recomendações para tratamento da crise migranosa.",
+    "OMS. Critérios Médicos de Elegibilidade para Uso de Anticoncepcionais, 5ª ed., 2015.",
+    "Ministério da Saúde. Caderno de Atenção Básica nº 28, vol. II — Queixas comuns na Atenção Básica, 2012.",
+    "Duncan BB et al. Medicina Ambulatorial, 5ª ed., 2022.",
+    "Harrison's Principles of Internal Medicine, 21ª ed., 2022."
+   ]
+  },
+  {
+   "tema": "Demências e delirium",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Conceitos: demência, comprometimento cognitivo leve e delirium",
+     "texto": [
+      "Demência é um declínio cognitivo adquirido, em geral progressivo, que compromete mais de um domínio (memória, linguagem, funções executivas, habilidades visuoespaciais, comportamento) e é suficiente para interferir na independência nas atividades da vida diária. Quando há declínio objetivo, mas a funcionalidade está preservada, fala-se em comprometimento cognitivo leve, condição que pode evoluir para demência e merece seguimento.",
+      "Delirium é uma síndrome aguda e flutuante de alteração da atenção e da consciência, causada por uma condição clínica, droga ou abstinência. É uma emergência médica, frequente em idosos internados, e aumenta mortalidade, tempo de internação e risco de demência futura. Demência é o principal fator de risco para delirium, e as duas condições muitas vezes coexistem."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Início agudo + desatenção + flutuação = delirium até prova em contrário. Não diagnostique demência durante um quadro de delirium."
+      }
+     ]
+    },
+    {
+     "t": "Comparativo: delirium × demência × depressão",
+     "tabela": {
+      "cab": [
+       "Aspecto",
+       "Delirium",
+       "Demência (Alzheimer)",
+       "Depressão no idoso"
+      ],
+      "linhas": [
+       [
+        "Início",
+        "Agudo (horas a dias)",
+        "Insidioso (meses a anos)",
+        "Subagudo, relacionado a eventos"
+       ],
+       [
+        "Curso",
+        "Flutuante, pior à noite",
+        "Progressivo, lento",
+        "Variável; melhora com tratamento"
+       ],
+       [
+        "Atenção",
+        "Muito alterada (marca do quadro)",
+        "Preservada no início",
+        "Reduzida por desinteresse"
+       ],
+       [
+        "Consciência",
+        "Alterada (hiper ou hipoativa)",
+        "Normal até fases avançadas",
+        "Normal"
+       ],
+       [
+        "Queixa de memória",
+        "Paciente não se queixa",
+        "Familiar percebe; paciente minimiza",
+        "Paciente se queixa muito ('não sei')"
+       ],
+       [
+        "Reversibilidade",
+        "Geralmente reversível ao tratar a causa",
+        "Irreversível",
+        "Reversível"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Delirium: diagnóstico e manejo",
+     "texto": [
+      "O instrumento de rastreio mais usado é o CAM (Confusion Assessment Method): (1) início agudo e curso flutuante e (2) desatenção, mais (3) pensamento desorganizado ou (4) alteração do nível de consciência. O subtipo hipoativo (sonolento, quieto) é o mais comum e o mais subdiagnosticado.",
+      "A investigação busca a causa: infecções (urinária, pneumonia), distúrbios hidroeletrolíticos (hiponatremia, hipercalcemia), hipoglicemia, hipoxemia, retenção urinária, fecaloma, dor, abstinência alcoólica ou de benzodiazepínicos e, sobretudo, medicamentos (anticolinérgicos, benzodiazepínicos, opioides, anti-histamínicos, corticoides)."
+     ],
+     "itens": [
+      "Base do tratamento: corrigir a causa e medidas não farmacológicas — reorientação, óculos e aparelho auditivo, presença de familiares, mobilização precoce, sono noturno preservado, evitar contenção física e sondas desnecessárias.",
+      "Antipsicótico (haloperidol em baixa dose ou antipsicótico atípico) apenas se agitação com risco para o paciente ou terceiros, pelo menor tempo possível; não previne nem encurta o delirium.",
+      "Benzodiazepínicos pioram o delirium e só são indicados na abstinência alcoólica ou de benzodiazepínico.",
+      "Prevenção (programa HELP): as mesmas medidas não farmacológicas reduzem a incidência em cerca de um terço."
+     ]
+    },
+    {
+     "t": "Avaliação do paciente com queixa cognitiva",
+     "texto": [
+      "A avaliação inclui anamnese com informante, avaliação funcional (atividades instrumentais e básicas da vida diária), rastreio cognitivo e exame físico e neurológico. O Miniexame do Estado Mental (MEEM) é o teste mais usado no Brasil, com pontos de corte ajustados à escolaridade; também são usados o teste do relógio, a fluência verbal e o MoCA.",
+      "Exames para afastar causas reversíveis ou contribuintes: hemograma, função renal e hepática, eletrólitos, cálcio, glicemia, TSH, vitamina B12, sorologia para sífilis (VDRL) e HIV, e neuroimagem (TC ou, de preferência, RM). Também se rastreia depressão e se revisam medicamentos com efeito anticolinérgico.",
+      "Causas potencialmente reversíveis que caem em prova: hipotireoidismo, deficiência de B12, neurossífilis, hidrocefalia de pressão normal (tríade de marcha magnética, incontinência urinária e demência, com ventrículos dilatados e melhora após punção de alívio), hematoma subdural crônico e depressão ('pseudodemência')."
+     ]
+    },
+    {
+     "t": "Principais tipos de demência",
+     "tabela": {
+      "cab": [
+       "Tipo",
+       "Pistas clínicas",
+       "Imagem / outros"
+      ],
+      "linhas": [
+       [
+        "Doença de Alzheimer (mais comum)",
+        "Perda de memória episódica recente insidiosa, depois linguagem, visuoespacial e executiva",
+        "Atrofia hipocampal e temporoparietal"
+       ],
+       [
+        "Vascular",
+        "Início abrupto ou em degraus, sinais focais, fatores de risco vasculares, lentificação e disfunção executiva",
+        "Infartos, lesões de substância branca"
+       ],
+       [
+        "Corpos de Lewy",
+        "Flutuação cognitiva, alucinações visuais bem formadas, parkinsonismo, distúrbio comportamental do sono REM",
+        "Sensibilidade grave a antipsicóticos"
+       ],
+       [
+        "Frontotemporal",
+        "Paciente < 65 anos com alteração de comportamento e personalidade (desinibição, apatia, hiperoralidade) ou de linguagem; memória relativamente preservada",
+        "Atrofia frontal e temporal anterior"
+       ],
+       [
+        "Doença de Parkinson com demência",
+        "Demência após > 1 ano de parkinsonismo estabelecido",
+        "Mesmo espectro dos corpos de Lewy"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Corpos de Lewy: antipsicóticos típicos (haloperidol) podem causar reação grave com rigidez e piora do parkinsonismo. Se indispensável, usar quetiapina em dose baixa."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento da doença de Alzheimer no SUS",
+     "texto": [
+      "O novo PCDT da Doença de Alzheimer (Portaria Conjunta SAES/SCTIE nº 27, de 27/11/2025, que revogou a Portaria Conjunta nº 13/2017) usa os critérios NIA-AA para DA provável e estadia a doença pelo MEEM e pelo CDR (Clinical Dementia Rating). Os cortes do MEEM dependem da escolaridade: para mais de 4 anos de estudo, 12 a 24 na fase leve a moderada e 5 a 11 na grave; para 4 anos ou menos, 8 a 21 e 3 a 7, respectivamente.",
+      "Os inibidores da acetilcolinesterase (galantamina e rivastigmina para DA leve a moderada; donepezila para leve a grave) melhoram modestamente cognição e funcionalidade. A memantina, antagonista NMDA, é indicada na fase moderada (sozinha ou com inibidor da colinesterase) e na grave (sozinha ou com donepezila). Efeitos adversos dos anticolinesterásicos: náuseas, vômitos, diarreia, bradicardia, síncope; cautela em bloqueios atrioventriculares."
+     ],
+     "itens": [
+      "Sintomas comportamentais (agitação, agressividade, psicose): primeiro identificar gatilhos (dor, infecção, constipação, ambiente) e usar medidas não farmacológicas; antipsicótico só em casos graves, na menor dose e por pouco tempo — aumentam mortalidade e AVC em idosos com demência.",
+      "Cuidado ao cuidador, planejamento antecipado de cuidados e avaliação de capacidade para decisões são parte do tratamento.",
+      "Prevenção: controle de fatores de risco modificáveis (hipertensão, diabetes, perda auditiva, inatividade física, tabagismo, depressão, isolamento social, baixa escolaridade)."
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Idoso que 'piorou de repente da demência' na enfermaria: procure infecção urinária, retenção urinária, fecaloma, dor e novos medicamentos antes de aumentar dose de qualquer coisa."
+      },
+      {
+       "tipo": "mnemonico",
+       "texto": "Hidrocefalia de pressão normal = 'molhado, cambaleante e confuso' (wet, wobbly and wacky)."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Medicamentos anticolinérgicos comuns que causam delirium e pioram a cognição: amitriptilina, prometazina, difenidramina, oxibutinina, escopolamina. Consulte os critérios de Beers."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Idosa internada por pneumonia fica sonolenta, desatenta e confusa à noite → delirium hipoativo; tratar causa, medidas não farmacológicas.",
+      "Idoso com alucinações visuais, flutuação e rigidez que piorou após haloperidol → demência com corpos de Lewy.",
+      "Homem de 58 anos com desinibição e mudança de personalidade → demência frontotemporal.",
+      "Marcha magnética, incontinência e demência com ventrículos dilatados → hidrocefalia de pressão normal; punção de alívio e derivação.",
+      "Investigação de demência: B12, TSH, VDRL, neuroimagem.",
+      "DA moderada (MEEM 14, escolaridade > 4 anos) → anticolinesterásico ± memantina (PCDT 2025)."
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. PCDT da Doença de Alzheimer — Portaria Conjunta SAES/SCTIE nº 27, de 27/11/2025; Relatório de Recomendação Conitec nº 1.051, 2025.",
+    "McKhann GM et al. Critérios NIA-AA para demência por doença de Alzheimer, 2011.",
+    "Inouye SK et al. Confusion Assessment Method (CAM), 1990; programa HELP.",
+    "American Geriatrics Society. Beers Criteria, 2023.",
+    "Livingston G et al. Dementia prevention, intervention, and care — Lancet Commission, 2024.",
+    "Ministério da Saúde. Caderno de Atenção Básica nº 19 — Envelhecimento e saúde da pessoa idosa, 2006.",
+    "Harrison's Principles of Internal Medicine, 21ª ed., 2022."
+   ]
+  },
+  {
+   "tema": "PCR e ACLS",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Reconhecimento e cadeia de sobrevivência",
+     "texto": [
+      "A parada cardiorrespiratória (PCR) é a cessação da atividade mecânica efetiva do coração, reconhecida por irresponsividade e respiração ausente ou anormal (gasping). A checagem de pulso pelo profissional de saúde não deve passar de 10 segundos; na dúvida, começa-se a reanimação. Leigos não checam pulso.",
+      "As diretrizes da AHA de 2025 unificaram a cadeia de sobrevivência para adultos e crianças, dentro e fora do hospital: reconhecimento e acionamento do serviço de emergência, RCP de alta qualidade, desfibrilação, reanimação avançada, cuidados pós-PCR e recuperação/sobrevivência. Também passaram a recomendar políticas de acesso público à naloxona, ao lado do acesso público a desfibriladores. No Brasil, o acionamento é pelo SAMU 192."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "RCP de alta qualidade e desfibrilação precoce são as únicas intervenções com impacto consistente na sobrevida. Drogas e via aérea avançada vêm depois."
+      }
+     ]
+    },
+    {
+     "t": "RCP de alta qualidade (BLS)",
+     "itens": [
+      "Compressões a 100–120/min, com profundidade de 5 a 6 cm no adulto, permitindo retorno completo do tórax e minimizando interrupções (fração de compressão > 60–80%).",
+      "Paciente em superfície firme; o socorrista troca de função a cada 2 minutos para evitar fadiga.",
+      "Sem via aérea avançada: 30 compressões para 2 ventilações, cada ventilação com elevação visível do tórax, evitando hiperventilação.",
+      "Com via aérea avançada (tubo ou supraglótico): compressões contínuas e 1 ventilação a cada 6 segundos (10/min).",
+      "Parada respiratória com pulso: 1 ventilação a cada 6 segundos.",
+      "AHA 2025: dispositivos de compressão mecânica não são recomendados de rotina; RCP com cabeceira elevada (head-up) não é recomendada fora de pesquisa; na obesidade, a técnica é a mesma.",
+      "Obstrução de via aérea por corpo estranho no adulto (AHA 2025): ciclos de 5 golpes nas costas seguidos de 5 compressões abdominais até expelir o objeto ou o paciente ficar irresponsivo (então iniciar RCP)."
+     ]
+    },
+    {
+     "t": "Ritmos de PCR e algoritmo",
+     "texto": [
+      "Os ritmos chocáveis são a fibrilação ventricular (FV) e a taquicardia ventricular sem pulso (TVsp); os não chocáveis são a assistolia e a atividade elétrica sem pulso (AESP). Assistolia deve ser confirmada pelo protocolo da linha reta: checar conexões, aumentar o ganho e mudar a derivação.",
+      "Nos ritmos chocáveis, choque imediato (bifásico 120–200 J conforme o fabricante; monofásico 360 J) seguido de 2 minutos de RCP sem checar pulso. A AHA 2025 considera razoável dar epinefrina após falha das tentativas iniciais de desfibrilação (no algoritmo, após o 2º choque). Nos não chocáveis, a epinefrina deve ser dada o mais cedo possível."
+     ],
+     "tabela": {
+      "cab": [
+       "Item",
+       "Ritmo chocável (FV/TVsp)",
+       "Ritmo não chocável (AESP/assistolia)"
+      ],
+      "linhas": [
+       [
+        "Primeira ação",
+        "Choque + RCP 2 min",
+        "RCP 2 min, sem choque"
+       ],
+       [
+        "Epinefrina",
+        "1 mg IV/IO a cada 3–5 min, após falha dos choques iniciais",
+        "1 mg IV/IO a cada 3–5 min, o mais cedo possível"
+       ],
+       [
+        "Antiarrítmico",
+        "Amiodarona 300 mg, depois 150 mg; ou lidocaína 1–1,5 mg/kg, depois 0,5–0,75 mg/kg",
+        "Não se usa"
+       ],
+       [
+        "Foco",
+        "Desfibrilação a cada 2 min se persistir",
+        "Buscar e tratar causas reversíveis (5H e 5T)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Vasopressina não substitui nem acrescenta benefício à epinefrina (AHA 2025). Atropina não faz parte do algoritmo de PCR desde 2010."
+      }
+     ]
+    },
+    {
+     "t": "Causas reversíveis e drogas especiais",
+     "texto": [
+      "Em toda PCR, sobretudo em AESP, procuram-se os 5H e 5T. O ultrassom à beira-leito ajuda a identificar tamponamento, pneumotórax, hipovolemia e sinais de TEP, desde que não interrompa as compressões."
+     ],
+     "itens": [
+      "5H: hipovolemia, hipóxia, hidrogênio (acidose), hipo/hipercalemia, hipotermia.",
+      "5T: tensão no tórax (pneumotórax hipertensivo), tamponamento cardíaco, toxinas, trombose pulmonar (TEP), trombose coronariana.",
+      "Hipercalemia suspeita: o cálcio IV tem eficácia não bem estabelecida na PCR (AHA 2025), mas segue usado como estabilizador de membrana com bicarbonato e insulina-glicose.",
+      "TEP confirmado ou muito provável: trombólise durante a RCP é razoável.",
+      "Intoxicação por opioide: naloxona por leigos e profissionais na parada respiratória; na PCR, a prioridade é RCP de alta qualidade.",
+      "Bicarbonato de sódio não é de rotina; reservado para hipercalemia, intoxicação por tricíclicos ou acidose metabólica grave prévia.",
+      "Gestante: deslocamento manual do útero para a esquerda; cesárea perimortem se não houver retorno da circulação em cerca de 4–5 minutos."
+     ]
+    },
+    {
+     "t": "Via aérea e monitorização durante a RCP",
+     "texto": [
+      "A via aérea avançada não deve interromper as compressões nem atrasar a desfibrilação; ventilação com bolsa-válvula-máscara bem feita é aceitável. A confirmação do tubo inclui capnografia em forma de onda, que também serve como indicador da qualidade da RCP: EtCO2 persistentemente muito baixo (< 10 mmHg) sugere compressões inadequadas ou mau prognóstico, e um aumento súbito para valores normais (> 35–40 mmHg) sugere retorno da circulação espontânea (RCE).",
+      "O acesso preferencial é intravenoso periférico; o intraósseo é razoável se o IV não for obtido ou viável (AHA 2025). A via endotraqueal é a última opção. Após cada droga IV periférica, faz-se bolus de 20 mL de soro e elevação do membro."
+     ]
+    },
+    {
+     "t": "Cuidados pós-PCR",
+     "itens": [
+      "Oxigenação: titular FiO2 para SpO2 entre 90% e 98% (PaO2 60–105 mmHg), evitando hipóxia e hiperóxia.",
+      "Ventilação: PaCO2 entre 35 e 45 mmHg.",
+      "Hemodinâmica: PAM mínima de 65 mmHg (AHA 2025), com volume e vasopressor.",
+      "ECG de 12 derivações imediato: supra de ST → cineangiocoronariografia de emergência; sem supra, coronariografia antes da alta se houver suspeita de causa cardíaca.",
+      "Controle de temperatura para quem não obedece a comandos: alvo entre 32 °C e 37,5 °C, mantido por pelo menos 36 horas, evitando febre (AHA 2025).",
+      "Glicemia entre 70 e 180 mg/dL; tratar crises convulsivas (mioclonia sem correlato no EEG não deve ser tratada).",
+      "Prognóstico neurológico multimodal, não antes de 72 horas após normotermia."
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Doses: epinefrina 1 mg a cada 3–5 min; amiodarona 300 → 150; lidocaína 1–1,5 → 0,5–0,75 mg/kg."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Após o choque, NÃO cheque pulso: reinicie imediatamente as compressões por 2 minutos. Checagem só na troca de ciclo, se houver ritmo organizado."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Desfibrilação dupla sequencial e mudança de vetor nas FV refratárias: utilidade não estabelecida pela AHA 2025 — não marque como conduta padrão."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Monitor mostra FV → choque imediato e RCP por 2 min; epinefrina após falha dos choques iniciais; amiodarona 300 mg na FV refratária.",
+      "Assistolia → confirmar linha reta (cabos, ganho, derivação), RCP e epinefrina o quanto antes; nunca chocar.",
+      "AESP em paciente politraumatizado com turgência jugular e murmúrio abolido → pneumotórax hipertensivo; descompressão.",
+      "Ventilação com tubo → 1 a cada 6 s sem pausar compressões.",
+      "EtCO2 sobe abruptamente de 12 para 40 mmHg → RCE provável.",
+      "Pós-PCR comatoso → controle de temperatura 32–37,5 °C por ≥ 36 h, PAM ≥ 65, SpO2 90–98%."
+     ]
+    }
+   ],
+   "refs": [
+    "American Heart Association. 2025 Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care (Circulation, 2025) e Guidelines Highlights 2025.",
+    "American Heart Association. Algoritmos de SAVC/ACLS (doses de epinefrina, amiodarona e lidocaína mantidas desde 2020).",
+    "Sociedade Brasileira de Cardiologia. Atualização da Diretriz de Ressuscitação Cardiopulmonar e Cuidados Cardiovasculares de Emergência, 2019.",
+    "Harrison's Principles of Internal Medicine, 21ª ed., 2022."
+   ]
+  },
+  {
+   "tema": "Choque",
+   "area": "Clínica Médica",
+   "atualizado": "30/11/2026",
+   "blocos": [
+    {
+     "t": "Conceito e reconhecimento",
+     "texto": [
+      "Choque é uma insuficiência circulatória aguda em que a oferta de oxigênio aos tecidos não atende à demanda, levando a hipóxia celular, metabolismo anaeróbio e disfunção de órgãos. A hipotensão (PAS < 90 mmHg ou PAM < 65 mmHg) é comum, mas não obrigatória: o paciente jovem pode manter a pressão à custa de taquicardia e vasoconstrição, e a hipoperfusão já está presente.",
+      "Os sinais de hipoperfusão são as 'três janelas': pele (fria, pegajosa, moteada, tempo de enchimento capilar > 3 segundos), rim (oligúria < 0,5 mL/kg/h) e cérebro (confusão, agitação, rebaixamento). O lactato acima de 2 mmol/L reforça o diagnóstico e serve para acompanhar a resposta ao tratamento."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Pressão normal não exclui choque. Taquicardia, extremidades frias, oligúria, confusão e lactato alto já indicam hipoperfusão."
+      }
+     ]
+    },
+    {
+     "t": "Classificação e perfis hemodinâmicos",
+     "texto": [
+      "Classicamente, o choque é dividido em quatro tipos pelo mecanismo: hipovolêmico (perda de volume), cardiogênico (falha da bomba), obstrutivo (obstáculo ao enchimento ou à ejeção) e distributivo (vasodilatação e má distribuição do fluxo). O distributivo, sobretudo o séptico, é o mais frequente na UTI. Na prática, os tipos podem se sobrepor, como na sepse com disfunção miocárdica."
+     ],
+     "tabela": {
+      "cab": [
+       "Tipo",
+       "Exemplos",
+       "Débito cardíaco",
+       "Resistência vascular sistêmica",
+       "Pressões de enchimento (PVC/POAP)"
+      ],
+      "linhas": [
+       [
+        "Hipovolêmico",
+        "Hemorragia, diarreia, queimadura, vômitos",
+        "↓",
+        "↑",
+        "↓"
+       ],
+       [
+        "Cardiogênico",
+        "IAM extenso, miocardite, arritmia, valvopatia aguda",
+        "↓",
+        "↑",
+        "↑"
+       ],
+       [
+        "Obstrutivo",
+        "TEP maciço, tamponamento, pneumotórax hipertensivo",
+        "↓",
+        "↑",
+        "↑ (PVC) — POAP ↓ no TEP"
+       ],
+       [
+        "Distributivo",
+        "Sepse, anafilaxia, neurogênico, insuficiência adrenal",
+        "↑ ou normal (↓ no neurogênico)",
+        "↓",
+        "↓ ou normal"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Extremidades quentes e hipotensão → distributivo. Extremidades frias + turgência jugular → cardiogênico ou obstrutivo. Frias + jugulares colabadas → hipovolêmico."
+      }
+     ]
+    },
+    {
+     "t": "Avaliação à beira do leito",
+     "texto": [
+      "Além do exame físico, o ultrassom point-of-care (protocolos como o RUSH) avalia rapidamente o coração (função do VE, dilatação do VD, derrame pericárdico), a veia cava inferior, a presença de líquido livre e pneumotórax, e ajuda a separar os tipos de choque.",
+      "Para decidir se o paciente vai responder a volume, usam-se testes dinâmicos, como a elevação passiva das pernas com medida do débito ou da pressão de pulso, e a variação da pressão de pulso em pacientes ventilados. A PVC isolada não prediz resposta a volume. Excesso de fluido aumenta edema, tempo de ventilação e mortalidade.",
+      "A monitorização mínima inclui PA invasiva quando há vasopressor, diurese horária por sonda vesical, lactato seriado (a cada 2 a 4 horas até normalizar) e saturação venosa central quando há acesso central; uma SvcO2 baixa (< 70%) sugere oferta de oxigênio insuficiente, como no choque cardiogênico e hipovolêmico, enquanto valores altos são comuns no distributivo. Na Bahia, onde muitos pacientes graves aguardam vaga de UTI na emergência ou na UPA pela regulação estadual, essas metas devem começar a ser buscadas ainda no primeiro atendimento, sem esperar a transferência."
+     ]
+    },
+    {
+     "t": "Choque séptico",
+     "texto": [
+      "É a forma mais comum. A Surviving Sepsis Campaign de 2026 recomenda, no choque e na sepse provável, antimicrobiano em até 1 hora; cristaloide (preferencialmente balanceado) de pelo menos 30 mL/kg nas primeiras 3 horas, de forma condicional e guiada pela resposta; e noradrenalina como vasopressor de primeira escolha, que pode ser iniciada em veia periférica enquanto se obtém acesso central. A meta é PAM de 65 mmHg (60–65 mmHg em pessoas com 65 anos ou mais). A vasopressina é o segundo vasopressor, e o corticoide IV (hidrocortisona) é sugerido quando há necessidade persistente de vasopressor.",
+      "O tempo de enchimento capilar e a queda do lactato servem para guiar a ressuscitação. Choque séptico, pela Sepsis-3, é sepse com necessidade de vasopressor para PAM ≥ 65 mmHg e lactato > 2 mmol/L apesar de volume adequado."
+     ]
+    },
+    {
+     "t": "Choque cardiogênico e obstrutivo",
+     "texto": [
+      "O choque cardiogênico tem como causa mais comum o IAM extenso, e o tratamento decisivo é a revascularização precoce da artéria culpada (angioplastia). Volume é dado com cautela (pequenas alíquotas se não houver congestão). A noradrenalina é o vasopressor preferido na hipotensão, e a dobutamina é o inotrópico para baixo débito com pressão sustentada. Dispositivos de assistência circulatória são considerados em casos selecionados. A classificação SCAI (estágios A a E) gradua a gravidade.",
+      "No IAM de ventrículo direito (IAM inferior com hipotensão e pulmões limpos), a conduta é volume e evitar nitratos e diuréticos. No choque obstrutivo, o tratamento é remover o obstáculo: descompressão torácica no pneumotórax hipertensivo, pericardiocentese no tamponamento (tríade de Beck: hipotensão, turgência jugular e abafamento de bulhas) e trombólise no TEP maciço com instabilidade."
+     ]
+    },
+    {
+     "t": "Anafilaxia, choque neurogênico e insuficiência adrenal",
+     "itens": [
+      "Anafilaxia: adrenalina IM na face anterolateral da coxa, 0,01 mg/kg da solução 1 mg/mL (1:1.000), máximo 0,5 mg no adulto, repetida a cada 5–15 minutos se necessário; posição supina com pernas elevadas, O2 e volume. Anti-histamínicos e corticoides são adjuvantes e não substituem a adrenalina. Adrenalina IV em infusão no choque refratário.",
+      "Choque neurogênico (lesão medular acima de T6): hipotensão com bradicardia e pele quente por perda do tônus simpático; volume, vasopressor (noradrenalina) e atropina para bradicardia. Diferenciar do choque medular, que é a perda transitória de reflexos abaixo da lesão.",
+      "Insuficiência adrenal aguda: hipotensão refratária a volume e vasopressor, hiponatremia, hipercalemia e hipoglicemia, em usuário crônico de corticoide ou com doença de Addison; hidrocortisona 100 mg IV imediatamente, sem esperar exames.",
+      "Choque hipovolêmico hemorrágico: classificação do ATLS e controle do sangramento são tratados no tema 'Choque hemorrágico' (Cirurgia)."
+     ]
+    },
+    {
+     "t": "Drogas vasoativas",
+     "tabela": {
+      "cab": [
+       "Droga",
+       "Receptor principal",
+       "Efeito",
+       "Uso típico"
+      ],
+      "linhas": [
+       [
+        "Noradrenalina",
+        "α1 > β1",
+        "Vasoconstrição, aumento da PA",
+        "1ª escolha no séptico e na maioria dos choques"
+       ],
+       [
+        "Vasopressina",
+        "V1",
+        "Vasoconstrição não adrenérgica",
+        "2º vasopressor no séptico"
+       ],
+       [
+        "Adrenalina",
+        "β1, β2, α1",
+        "Inotropismo e vasoconstrição",
+        "Anafilaxia; choque refratário"
+       ],
+       [
+        "Dobutamina",
+        "β1",
+        "Inotropismo (pode causar hipotensão por β2)",
+        "Cardiogênico com baixo débito"
+       ],
+       [
+        "Dopamina",
+        "Dose-dependente",
+        "Mais arritmias que noradrenalina",
+        "Uso restrito; não é 1ª escolha"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Dopamina no choque séptico e cardiogênico causa mais arritmias que noradrenalina e não é mais a primeira escolha."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Idoso febril com PA 80/40, extremidades quentes, lactato 5 → choque séptico: hemocultura, antibiótico em 1 h, cristaloide 30 mL/kg, noradrenalina para PAM 65.",
+      "IAM anterior extenso com hipotensão, estertores e extremidades frias → cardiogênico; angioplastia, noradrenalina ± dobutamina, sem volume agressivo.",
+      "Trauma de tórax, hipotensão, turgência jugular, murmúrio abolido e desvio de traqueia → pneumotórax hipertensivo; descompressão imediata.",
+      "Hipotensão e broncoespasmo após antibiótico IV → anafilaxia; adrenalina 0,5 mg IM.",
+      "Trauma raquimedular cervical com PA baixa e FC 48 → choque neurogênico.",
+      "Usuário crônico de prednisona em pós-operatório com hipotensão refratária → hidrocortisona IV."
+     ]
+    }
+   ],
+   "refs": [
+    "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026 (Crit Care Med, 2026).",
+    "Singer M et al. Sepsis-3 — Third International Consensus Definitions, JAMA, 2016.",
+    "SCAI. Shock Stage Classification — atualização 2022.",
+    "World Allergy Organization. Anaphylaxis Guidance 2020; ASBAI/Guia Brasileiro de Anafilaxia.",
+    "American College of Surgeons. ATLS — Advanced Trauma Life Support, 10ª ed., 2018.",
+    "Harrison's Principles of Internal Medicine, 21ª ed., 2022."
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-avc01",
+   "area": "cm",
+   "tema": "AVC isquêmico e hemorrágico",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 64 anos, hipertenso, é levado pelo SAMU a um hospital de Salvador habilitado para AVC com hemiparesia direita e afasia iniciadas há 1 h 40 min. NIHSS 12. Glicemia capilar 132 mg/dL. PA 198/112 mmHg. TC de crânio sem contraste sem hemorragia, ASPECTS 9.",
+   "enunciado": "Segundo o PCDT do AVC isquêmico agudo (2023), qual a conduta?",
+   "alternativas": [
+    "Não trombolisar, pois a PA está acima de 185/110 mmHg",
+    "Reduzir a PA para menos de 185/110 mmHg com anti-hipertensivo IV e, se controlada, iniciar alteplase 0,9 mg/kg (máx. 90 mg)",
+    "Iniciar AAS 300 mg e heparina em dose plena",
+    "Aguardar coagulograma e plaquetas antes de qualquer decisão",
+    "Reduzir a PA para menos de 140/90 mmHg antes da trombólise"
+   ],
+   "correta": 1,
+   "comentario": "PA acima de 185/110 só contraindica a trombólise se não responder ao tratamento anti-hipertensivo (PCDT, Portaria Conjunta nº 29/2023). Dentro de 4,5 h, sem hemorragia, faz-se alteplase 0,9 mg/kg, 10% em bolus. Não é preciso aguardar coagulograma sem suspeita de coagulopatia, e reduções intensas abaixo de 140 não são recomendadas (AHA/ASA 2026). Com déficit de afasia + hemiparesia, solicita-se também angiotomografia para avaliar trombectomia."
+  },
+  {
+   "id": "f-avc02",
+   "area": "cm",
+   "tema": "AVC isquêmico e hemorrágico",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Mulher de 58 anos apresentou, há 6 horas, episódio de 40 minutos de fraqueza no braço esquerdo e disartria, com resolução completa. PA 150/90 mmHg, diabética. ECG em ritmo sinusal. RM sem lesão aguda.",
+   "enunciado": "Qual a melhor conduta antitrombótica?",
+   "alternativas": [
+    "Anticoagulação plena com heparina",
+    "AAS isolado indefinidamente",
+    "Dupla antiagregação com AAS e clopidogrel por 21 dias, seguida de monoterapia",
+    "Nenhum antitrombótico até o resultado do ecocardiograma",
+    "Trombólise com alteplase"
+   ],
+   "correta": 2,
+   "comentario": "AIT de alto risco: ABCD² = 5 (idade < 60 = 0; PA ≥ 140/90 = 1; fraqueza unilateral = 2; duração de 10–59 min = 1; diabetes = 1). Os estudos CHANCE e POINT e a diretriz AHA/ASA 2021 de prevenção secundária recomendam AAS + clopidogrel iniciados em até 24 h por 21 dias no AIT de alto risco e no AVC menor (NIHSS ≤ 3). Anticoagulação só se houver fonte cardioembólica; não há déficit para trombolisar."
+  },
+  {
+   "id": "f-avc03",
+   "area": "cm",
+   "tema": "AVC isquêmico e hemorrágico",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Mulher de 45 anos chega à emergência com cefaleia súbita, 'a pior da vida', iniciada durante esforço físico há 4 horas, com vômitos e rigidez de nuca. Glasgow 15, sem déficit focal. TC de crânio mostra sangue nas cisternas da base.",
+   "enunciado": "Cite o diagnóstico, a causa mais provável e a medicação que deve ser iniciada para prevenir o déficit isquêmico tardio (com dose).",
+   "resposta": "Hemorragia subaracnóidea, provavelmente por ruptura de aneurisma sacular; nimodipino 60 mg VO a cada 4 horas por 21 dias.",
+   "comentario": "Cefaleia em trovoada com sangue nas cisternas indica HSA, cuja principal causa não traumática é o aneurisma. A diretriz AHA/ASA 2023 de HSA aneurismática recomenda nimodipino oral para reduzir o déficit isquêmico tardio por vasoespasmo (3º–14º dia) e tratamento precoce do aneurisma (clipagem ou embolização) para evitar ressangramento."
+  },
+  {
+   "id": "f-epi01",
+   "area": "cm",
+   "tema": "Epilepsia e estado de mal",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 32 anos é trazido à UPA de Vitória da Conquista em crise tônico-clônica generalizada iniciada há 10 minutos. Recebeu diazepam 10 mg IV há 5 minutos e mais 10 mg agora, sem cessar a crise. Glicemia capilar 98 mg/dL, SpO2 93% com O2.",
+   "enunciado": "Qual o próximo passo, segundo o PCDT de Epilepsia (2018)?",
+   "alternativas": [
+    "Terceira dose de diazepam 10 mg IV",
+    "Fenitoína 15–20 mg/kg IV diluída em soro fisiológico, a no máximo 50 mg/min",
+    "Fenitoína 20 mg/kg IV diluída em soro glicosado 5%, em bolus",
+    "Intubação e propofol imediatamente",
+    "Carbamazepina por sonda nasogástrica"
+   ],
+   "correta": 1,
+   "comentario": "Após falha do benzodiazepínico (diazepam até 20 mg), o PCDT de Epilepsia (Portaria Conjunta nº 17/2018) indica fenitoína 18 mg/kg (15–20), até 50 mg/min, ou fenobarbital 15 mg/kg. A fenitoína precipita em soro glicosado. Anestesia contínua fica para o estado de mal refratário, após falha da 2ª linha. Alternativas aceitas pela AES (2016): levetiracetam 60 mg/kg ou valproato 40 mg/kg."
+  },
+  {
+   "id": "f-epi02",
+   "area": "cm",
+   "tema": "Epilepsia e estado de mal",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Mulher de 17 anos relata que, há meses, deixa cair a escova de dentes por 'tremores' nos braços logo ao acordar, principalmente após noites mal dormidas. Na semana passada, teve uma crise tônico-clônica generalizada. EEG: poliponta-onda generalizada com fotossensibilidade.",
+   "enunciado": "Qual o diagnóstico e a melhor escolha terapêutica?",
+   "alternativas": [
+    "Epilepsia do lobo temporal; carbamazepina",
+    "Epilepsia mioclônica juvenil; levetiracetam ou lamotrigina, evitando valproato por ser mulher em idade fértil",
+    "Epilepsia mioclônica juvenil; carbamazepina",
+    "Ausência infantil; etossuximida",
+    "Crise psicogênica não epiléptica; psicoterapia"
+   ],
+   "correta": 1,
+   "comentario": "Mioclonias matinais, desencadeadas por privação de sono, com tônico-clônica e poliponta-onda generalizada caracterizam epilepsia mioclônica juvenil. Valproato é o mais eficaz, mas é teratogênico e deve ser evitado em mulheres em idade fértil; levetiracetam (incluído no PCDT 2018 para essa situação) e lamotrigina são alternativas. Carbamazepina pode agravar mioclonias."
+  },
+  {
+   "id": "f-epi03",
+   "area": "cm",
+   "tema": "Epilepsia e estado de mal",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 40 anos, sem comorbidades, teve uma única crise tônico-clônica generalizada em casa, sem fator desencadeante. Na emergência está lúcido, com exame neurológico normal. Glicemia, eletrólitos e TC de crânio normais. EEG ambulatorial normal.",
+   "enunciado": "Esse paciente tem diagnóstico de epilepsia segundo a definição prática da ILAE? Deve iniciar anticrise? Justifique.",
+   "resposta": "Não. Teve uma única crise não provocada sem fator que eleve o risco de recorrência a ≥ 60% (EEG e imagem normais); em geral não se inicia anticrise, com orientação e seguimento.",
+   "comentario": "A definição prática da ILAE (2014) exige duas crises não provocadas com mais de 24 h de intervalo, ou uma crise com risco de recorrência ≥ 60% (lesão estrutural, EEG epileptiforme) ou síndrome epiléptica. Com investigação normal, a conduta habitual é observar, orientar sobre riscos (direção, altura, banho sozinho) e reavaliar se houver nova crise."
+  },
+  {
+   "id": "f-cef01",
+   "area": "cm",
+   "tema": "Cefaleias",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Mulher de 29 anos procura a USF em Camaçari com cefaleia hemicraniana pulsátil, com náuseas e fotofobia, precedida por pontos luminosos em zigue-zague que duram 20 minutos. Tem 2 crises por mês, que melhoram com ibuprofeno. Deseja iniciar anticoncepção. Exame neurológico normal.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Solicitar ressonância de crânio antes de qualquer conduta",
+    "Prescrever anticoncepcional oral combinado de baixa dose",
+    "Manter AINE nas crises e oferecer DIU ou método só de progestagênio, evitando estrogênio",
+    "Iniciar profilaxia com topiramato e anticoncepcional combinado",
+    "Prescrever opioide fraco para as crises"
+   ],
+   "correta": 2,
+   "comentario": "Enxaqueca com aura típica (ICHD-3) sem sinais de alarme não exige neuroimagem. Pelos Critérios de Elegibilidade da OMS, estrogênio é categoria 4 na enxaqueca com aura, pelo risco de AVC. Com 2 crises/mês que respondem ao AINE, não há indicação de profilaxia. Opioides devem ser evitados."
+  },
+  {
+   "id": "f-cef02",
+   "area": "cm",
+   "tema": "Cefaleias",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Homem de 36 anos, tabagista, procura a emergência às 2 h da manhã com dor intensíssima, em 'facada', ao redor do olho direito, há 40 minutos, com lacrimejamento, congestão nasal e ptose à direita. Está agitado, andando pela sala. Relata crises semelhantes todas as noites há 3 semanas; teve período parecido há 1 ano.",
+   "enunciado": "Qual o tratamento de primeira escolha para a crise?",
+   "alternativas": [
+    "Oxigênio a 100% por máscara não reinalante, 12–15 L/min",
+    "Dipirona IV e repouso em ambiente escuro",
+    "Propranolol 40 mg VO",
+    "Morfina IV",
+    "Carbamazepina VO"
+   ],
+   "correta": 0,
+   "comentario": "Dor orbital estritamente unilateral, curta, noturna, com sinais autonômicos ipsilaterais e inquietação, em salvas, é cefaleia em salvas (ICHD-3). O tratamento agudo de escolha é oxigênio a 100% (12–15 L/min por 15–20 min) ou sumatriptano subcutâneo. A profilaxia é feita com verapamil, com corticoide como ponte. Carbamazepina é usada na neuralgia do trigêmeo."
+  },
+  {
+   "id": "f-cef03",
+   "area": "cm",
+   "tema": "Cefaleias",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Mulher de 72 anos refere cefaleia temporal bilateral nova há 3 semanas, dor ao mastigar e dores em cinturas escapular e pélvica. Ontem teve episódio de perda visual transitória no olho esquerdo. VHS 98 mm/h.",
+   "enunciado": "Qual a hipótese diagnóstica e a conduta imediata?",
+   "resposta": "Arterite de células gigantes (arterite temporal) com polimialgia reumática; iniciar corticoide em dose alta imediatamente (sem esperar biópsia) e solicitar biópsia de artéria temporal.",
+   "comentario": "Cefaleia nova após os 50 anos, claudicação de mandíbula, sintomas visuais e VHS alta configuram arterite de células gigantes, vasculite de grandes vasos (critérios ACR/EULAR 2022). A amaurose transitória anuncia risco de cegueira definitiva: o corticoide não deve aguardar a biópsia, que continua positiva por alguns dias após o início do tratamento."
+  },
+  {
+   "id": "f-dem01",
+   "area": "cm",
+   "tema": "Demências e delirium",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Mulher de 84 anos, com doença de Alzheimer leve, é internada em hospital de Itabuna por pielonefrite. No 2º dia, a filha nota que ela está sonolenta durante o dia, desatenta, não consegue manter a conversa e fica agitada à noite, puxando o acesso venoso.",
+   "enunciado": "Qual a conduta inicial mais adequada?",
+   "alternativas": [
+    "Diazepam 10 mg IV à noite para controlar a agitação",
+    "Contenção física no leito e haloperidol em dose fixa a cada 6 horas",
+    "Identificar e tratar fatores precipitantes, revisar medicamentos e adotar medidas não farmacológicas; antipsicótico em baixa dose só se agitação com risco",
+    "Aumentar a dose do anticolinesterásico por progressão da demência",
+    "Solicitar ressonância de crânio para investigar progressão da doença"
+   ],
+   "correta": 2,
+   "comentario": "Quadro agudo, flutuante, com desatenção e alteração da consciência preenche o CAM: é delirium (misto), precipitado por infecção em paciente com demência. O manejo é tratar a causa, revisar medicamentos (anticolinérgicos, sedativos), reorientar, manter familiares e sono, evitar contenção. Benzodiazepínico piora o delirium (exceto abstinência), e antipsicóticos devem ser usados apenas se houver risco, na menor dose e por pouco tempo."
+  },
+  {
+   "id": "f-dem02",
+   "area": "cm",
+   "tema": "Demências e delirium",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Homem de 74 anos apresenta há 1 ano declínio cognitivo com dias bons e dias ruins, vê 'crianças brincando na sala' que não existem e caminha a pequenos passos, com rigidez. A esposa conta que ele 'briga dormindo' há anos. Após receber haloperidol em um pronto-socorro, ficou muito rígido e confuso.",
+   "enunciado": "Qual o diagnóstico mais provável?",
+   "alternativas": [
+    "Doença de Alzheimer",
+    "Demência vascular",
+    "Demência com corpos de Lewy",
+    "Demência frontotemporal",
+    "Hidrocefalia de pressão normal"
+   ],
+   "correta": 2,
+   "comentario": "Flutuação cognitiva, alucinações visuais recorrentes e bem formadas, parkinsonismo e distúrbio comportamental do sono REM são as características centrais da demência com corpos de Lewy (critérios do consórcio DLB, McKeith 2017). A sensibilidade grave a antipsicóticos é característica e contraindica haloperidol."
+  },
+  {
+   "id": "f-dem03",
+   "area": "cm",
+   "tema": "Demências e delirium",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 70 anos é levado à USF pela filha por esquecimento progressivo há 2 anos; já não consegue administrar o próprio dinheiro nem tomar seus remédios sozinho. Exame neurológico sem déficits focais.",
+   "enunciado": "Cite quatro exames laboratoriais e o exame de imagem recomendados para investigar causas tratáveis ou contribuintes desse quadro.",
+   "resposta": "Vitamina B12, TSH, VDRL (sífilis) e sorologia para HIV (além de hemograma, eletrólitos/cálcio, glicemia, função renal e hepática); neuroimagem com TC ou, de preferência, RM de crânio.",
+   "comentario": "O PCDT da Doença de Alzheimer (Portaria Conjunta nº 27/2025) e as recomendações da Academia Brasileira de Neurologia orientam excluir causas secundárias antes de firmar o diagnóstico de DA provável pelos critérios NIA-AA: hipotireoidismo, deficiência de B12, neurossífilis, HIV, distúrbios metabólicos e lesões estruturais (hematoma subdural, tumor, hidrocefalia de pressão normal)."
+  },
+  {
+   "id": "f-pcr01",
+   "area": "cm",
+   "tema": "PCR e ACLS",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 58 anos colapsa na sala de espera de um hospital em Salvador. Está irresponsivo, com gasping, sem pulso carotídeo palpável. A equipe inicia RCP e, ao monitorizar com as pás, observa fibrilação ventricular.",
+   "enunciado": "Qual a sequência correta, segundo as diretrizes da AHA de 2025?",
+   "alternativas": [
+    "Epinefrina 1 mg IV imediatamente e depois choque",
+    "Choque, seguido imediatamente de 2 minutos de RCP sem checagem de pulso; epinefrina se a FV persistir após os choques iniciais",
+    "Choque e checagem de pulso imediata por 10 segundos",
+    "Intubação orotraqueal antes de qualquer choque",
+    "Amiodarona 300 mg IV antes do primeiro choque"
+   ],
+   "correta": 1,
+   "comentario": "Na FV/TVsp, a prioridade é desfibrilação precoce seguida de RCP imediata por 2 minutos, sem checar pulso. A AHA 2025 considera razoável a epinefrina após falha das tentativas iniciais de desfibrilação; a amiodarona (300 mg, depois 150 mg) é para FV refratária a choques. Via aérea avançada não deve atrasar a desfibrilação."
+  },
+  {
+   "id": "f-pcr02",
+   "area": "cm",
+   "tema": "PCR e ACLS",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Mulher de 66 anos teve PCR em FV, revertida após 3 choques. Uma hora após o retorno da circulação, está intubada, não abre os olhos nem obedece a comandos. PA 84/50 mmHg, SpO2 100% com FiO2 de 100%. ECG sem supradesnivelamento de ST.",
+   "enunciado": "Qual conjunto de metas é recomendado pela AHA 2025 para os cuidados pós-PCR?",
+   "alternativas": [
+    "SpO2 100%, PAM ≥ 55 mmHg e reaquecimento ativo para 38 °C",
+    "SpO2 entre 90% e 98%, PAM ≥ 65 mmHg e controle de temperatura entre 32 °C e 37,5 °C por pelo menos 36 horas",
+    "SpO2 > 88%, PAS > 160 mmHg e hipotermia a 28 °C",
+    "Hiperventilação para PaCO2 de 25 mmHg e PAM ≥ 65 mmHg",
+    "Sem controle de temperatura, pois a paciente não tem febre"
+   ],
+   "correta": 1,
+   "comentario": "A AHA 2025 recomenda titular FiO2 para SpO2 de 90–98% (evitar hiperóxia), PaCO2 35–45 mmHg, PAM mínima de 65 mmHg e controle de temperatura entre 32 e 37,5 °C por pelo menos 36 horas em quem não obedece a comandos após o RCE. Sem supra de ST, a coronariografia é feita antes da alta se a causa for provavelmente cardíaca."
+  },
+  {
+   "id": "f-pcr03",
+   "area": "cm",
+   "tema": "PCR e ACLS",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Durante RCP de um paciente em assistolia na UPA, o médico pede para a equipe lembrar as causas reversíveis que devem ser investigadas em toda PCR.",
+   "enunciado": "Cite os 5H e os 5T.",
+   "resposta": "5H: hipovolemia, hipóxia, hidrogênio (acidose), hipo/hipercalemia e hipotermia. 5T: tensão no tórax (pneumotórax hipertensivo), tamponamento cardíaco, toxinas, trombose pulmonar (TEP) e trombose coronariana (IAM).",
+   "comentario": "Nos ritmos não chocáveis, a sobrevida depende de RCP de alta qualidade, epinefrina precoce e tratamento da causa. O algoritmo de SAVC da AHA (2020, mantido em 2025) lista os 5H e 5T como causas reversíveis a buscar durante a reanimação, com ajuda do ultrassom sem interromper as compressões."
+  },
+  {
+   "id": "f-choq01",
+   "area": "cm",
+   "tema": "Choque",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 63 anos chega à emergência de um hospital em Juazeiro com dor torácica há 5 horas. ECG: supradesnivelamento de ST de V1 a V6. PA 78/50 mmHg, FC 118 bpm, extremidades frias, estertores até terço médio dos pulmões, SpO2 88%. Lactato 4,8 mmol/L.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Cristaloide 30 mL/kg em 3 horas e reavaliar",
+    "Nitroglicerina IV e furosemida em bolus",
+    "Noradrenalina para restaurar a PAM, suporte ventilatório e angioplastia primária imediata da artéria culpada, associando dobutamina se baixo débito persistir",
+    "Dopamina em dose alta como único tratamento",
+    "Trombólise e alta da emergência após estabilização"
+   ],
+   "correta": 2,
+   "comentario": "IAM anterior extenso com hipotensão, hipoperfusão e congestão configura choque cardiogênico. O tratamento que muda a sobrevida é a revascularização precoce (angioplastia). Noradrenalina é o vasopressor preferido; a dobutamina é acrescentada se o débito continuar baixo. Volume agressivo piora a congestão; nitrato e diurético são contraindicados na hipotensão; dopamina tem mais arritmias."
+  },
+  {
+   "id": "f-choq02",
+   "area": "cm",
+   "tema": "Choque",
+   "fonte": "autoral",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "caso": "Mulher de 35 anos, 70 kg, recebe ceftriaxona IV na UPA e, 5 minutos depois, apresenta urticária generalizada, sibilância, estridor e PA 70/40 mmHg.",
+   "enunciado": "Qual a medida imediata de maior impacto?",
+   "alternativas": [
+    "Difenidramina 50 mg IV",
+    "Hidrocortisona 500 mg IV",
+    "Adrenalina 0,5 mg IM (solução 1 mg/mL) na face anterolateral da coxa, repetida em 5–15 minutos se necessário",
+    "Adrenalina 1 mg IV em bolus",
+    "Salbutamol inalatório isolado"
+   ],
+   "correta": 2,
+   "comentario": "Anafilaxia com comprometimento respiratório e hipotensão. A adrenalina IM (0,01 mg/kg, máximo 0,5 mg no adulto) é o tratamento de primeira linha (WAO 2020); anti-histamínicos e corticoides são adjuvantes e não tratam o choque. Adrenalina IV em bolus de 1 mg é dose de PCR e pode causar arritmias graves; no choque refratário, usa-se infusão IV titulada."
+  },
+  {
+   "id": "f-choq03",
+   "area": "cm",
+   "tema": "Choque",
+   "fonte": "autoral",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "caso": "Homem de 70 anos com pneumonia está na sala vermelha com PA 76/42 mmHg, FC 120 bpm, lactato 4,2 mmol/L. Já foram colhidas hemoculturas e iniciado antibiótico.",
+   "enunciado": "Segundo a Surviving Sepsis Campaign 2026, quais são a reposição volêmica inicial sugerida, o vasopressor de primeira escolha e a meta de PAM para esse paciente?",
+   "resposta": "Cristaloide (preferencialmente balanceado) de pelo menos 30 mL/kg nas primeiras 3 horas, guiado pela resposta; noradrenalina (pode iniciar em veia periférica); PAM de 60–65 mmHg por ter 65 anos ou mais.",
+   "comentario": "A SSC 2026 mantém a reposição de ≥ 30 mL/kg de cristaloide em 3 horas como recomendação condicional, prefere soluções balanceadas, recomenda noradrenalina como primeiro vasopressor, permitindo início periférico, e aceita PAM de 60–65 mmHg em pessoas com 65 anos ou mais. A vasopressina é o segundo vasopressor e a hidrocortisona é sugerida no choque com vasopressor persistente."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-avc01",
+   "a": "cm",
+   "tema": "AVC isquêmico e hemorrágico",
+   "f": "Janela e dose da alteplase no AVC isquêmico (PCDT 2023)?",
+   "v": "Até 4,5 h; 0,9 mg/kg (máx. 90 mg), 10% em bolus e o resto em 60 min."
+  },
+  {
+   "id": "c-avc02",
+   "a": "cm",
+   "tema": "AVC isquêmico e hemorrágico",
+   "f": "Limite de PA para iniciar trombólise e nas 24 h seguintes?",
+   "v": "< 185/110 antes; < 180/105 depois."
+  },
+  {
+   "id": "c-avc03",
+   "a": "cm",
+   "tema": "AVC isquêmico e hemorrágico",
+   "f": "Quando tratar a PA no AVC isquêmico sem trombólise?",
+   "v": "Se > 220/120 mmHg ou outra emergência hipertensiva associada."
+  },
+  {
+   "id": "c-avc04",
+   "a": "cm",
+   "tema": "AVC isquêmico e hemorrágico",
+   "f": "Janela da trombectomia no PCDT de 2023?",
+   "v": "Até 8 h (NIHSS ≥ 6, ASPECTS favorável) e 8–24 h com seleção por imagem avançada."
+  },
+  {
+   "id": "c-avc05",
+   "a": "cm",
+   "tema": "AVC isquêmico e hemorrágico",
+   "f": "Dupla antiagregação no AVC menor/AIT de alto risco?",
+   "v": "AAS + clopidogrel em até 24 h, por 21 dias."
+  },
+  {
+   "id": "c-avc06",
+   "a": "cm",
+   "tema": "AVC isquêmico e hemorrágico",
+   "f": "Hematoma lobar recorrente em idoso normotenso sugere?",
+   "v": "Angiopatia amiloide cerebral."
+  },
+  {
+   "id": "c-epi01",
+   "a": "cm",
+   "tema": "Epilepsia e estado de mal",
+   "f": "Definição prática de epilepsia (ILAE 2014)?",
+   "v": "≥ 2 crises não provocadas > 24 h de intervalo; 1 crise com risco de recorrência ≥ 60%; ou síndrome epiléptica."
+  },
+  {
+   "id": "c-epi02",
+   "a": "cm",
+   "tema": "Epilepsia e estado de mal",
+   "f": "Tempo t1 e t2 do estado de mal tônico-clônico?",
+   "v": "t1 = 5 min (tratar); t2 = 30 min (risco de lesão)."
+  },
+  {
+   "id": "c-epi03",
+   "a": "cm",
+   "tema": "Epilepsia e estado de mal",
+   "f": "Dose e velocidade máxima da fenitoína no estado de mal?",
+   "v": "15–20 mg/kg IV em SF, até 50 mg/min."
+  },
+  {
+   "id": "c-epi04",
+   "a": "cm",
+   "tema": "Epilepsia e estado de mal",
+   "f": "Anticrise a evitar em mulher em idade fértil?",
+   "v": "Valproato (teratogênico)."
+  },
+  {
+   "id": "c-epi05",
+   "a": "cm",
+   "tema": "Epilepsia e estado de mal",
+   "f": "EEG da ausência típica?",
+   "v": "Ponta-onda generalizada a 3 Hz, induzida por hiperventilação."
+  },
+  {
+   "id": "c-epi06",
+   "a": "cm",
+   "tema": "Epilepsia e estado de mal",
+   "f": "Causa comum de epilepsia focal no adulto em área endêmica (como a Bahia)?",
+   "v": "Neurocisticercose."
+  },
+  {
+   "id": "c-cef01",
+   "a": "cm",
+   "tema": "Cefaleias",
+   "f": "Duração da crise de enxaqueca pela ICHD-3?",
+   "v": "4 a 72 horas."
+  },
+  {
+   "id": "c-cef02",
+   "a": "cm",
+   "tema": "Cefaleias",
+   "f": "Anticoncepcional contraindicado na enxaqueca com aura?",
+   "v": "Combinado (com estrogênio) — categoria 4 da OMS."
+  },
+  {
+   "id": "c-cef03",
+   "a": "cm",
+   "tema": "Cefaleias",
+   "f": "Tratamento da crise de cefaleia em salvas?",
+   "v": "O2 a 100% 12–15 L/min ou sumatriptano SC."
+  },
+  {
+   "id": "c-cef04",
+   "a": "cm",
+   "tema": "Cefaleias",
+   "f": "Profilaxia da cefaleia em salvas?",
+   "v": "Verapamil (corticoide como ponte)."
+  },
+  {
+   "id": "c-cef05",
+   "a": "cm",
+   "tema": "Cefaleias",
+   "f": "Contraindicações dos triptanos?",
+   "v": "Coronariopatia, AVC, doença arterial periférica, HAS não controlada, enxaqueca hemiplégica."
+  },
+  {
+   "id": "c-cef06",
+   "a": "cm",
+   "tema": "Cefaleias",
+   "f": "Mulher jovem obesa com cefaleia, papiledema e imagem normal?",
+   "v": "Hipertensão intracraniana idiopática; acetazolamida e perda de peso."
+  },
+  {
+   "id": "c-dem01",
+   "a": "cm",
+   "tema": "Demências e delirium",
+   "f": "Critérios do CAM para delirium?",
+   "v": "Início agudo/flutuação + desatenção + (pensamento desorganizado ou alteração de consciência)."
+  },
+  {
+   "id": "c-dem02",
+   "a": "cm",
+   "tema": "Demências e delirium",
+   "f": "Subtipo de delirium mais comum e subdiagnosticado?",
+   "v": "Hipoativo."
+  },
+  {
+   "id": "c-dem03",
+   "a": "cm",
+   "tema": "Demências e delirium",
+   "f": "Tríade da hidrocefalia de pressão normal?",
+   "v": "Marcha magnética, incontinência urinária e demência."
+  },
+  {
+   "id": "c-dem04",
+   "a": "cm",
+   "tema": "Demências e delirium",
+   "f": "Fármacos para DA grave no PCDT 2025?",
+   "v": "Memantina e/ou donepezila."
+  },
+  {
+   "id": "c-dem05",
+   "a": "cm",
+   "tema": "Demências e delirium",
+   "f": "Demência com alucinações visuais, flutuação e parkinsonismo?",
+   "v": "Corpos de Lewy (evitar haloperidol)."
+  },
+  {
+   "id": "c-dem06",
+   "a": "cm",
+   "tema": "Demências e delirium",
+   "f": "Quando usar benzodiazepínico no delirium?",
+   "v": "Apenas na abstinência alcoólica ou de benzodiazepínicos."
+  },
+  {
+   "id": "c-pcr01",
+   "a": "cm",
+   "tema": "PCR e ACLS",
+   "f": "Frequência e profundidade das compressões no adulto?",
+   "v": "100–120/min; 5–6 cm."
+  },
+  {
+   "id": "c-pcr02",
+   "a": "cm",
+   "tema": "PCR e ACLS",
+   "f": "Ventilação com via aérea avançada na RCP?",
+   "v": "1 a cada 6 s (10/min), compressões contínuas."
+  },
+  {
+   "id": "c-pcr03",
+   "a": "cm",
+   "tema": "PCR e ACLS",
+   "f": "Doses de amiodarona na FV refratária?",
+   "v": "300 mg IV/IO, depois 150 mg."
+  },
+  {
+   "id": "c-pcr04",
+   "a": "cm",
+   "tema": "PCR e ACLS",
+   "f": "Quando dar epinefrina na assistolia/AESP?",
+   "v": "O mais cedo possível; 1 mg a cada 3–5 min."
+  },
+  {
+   "id": "c-pcr05",
+   "a": "cm",
+   "tema": "PCR e ACLS",
+   "f": "Controle de temperatura pós-PCR (AHA 2025)?",
+   "v": "32–37,5 °C por pelo menos 36 h em quem não obedece a comandos."
+  },
+  {
+   "id": "c-pcr06",
+   "a": "cm",
+   "tema": "PCR e ACLS",
+   "f": "Engasgo grave no adulto consciente (AHA 2025)?",
+   "v": "Ciclos de 5 golpes nas costas + 5 compressões abdominais."
+  },
+  {
+   "id": "c-choq01",
+   "a": "cm",
+   "tema": "Choque",
+   "f": "As 'três janelas' da hipoperfusão?",
+   "v": "Pele (TEC > 3 s, moteamento), rim (oligúria) e cérebro (alteração mental)."
+  },
+  {
+   "id": "c-choq02",
+   "a": "cm",
+   "tema": "Choque",
+   "f": "Perfil hemodinâmico do choque distributivo?",
+   "v": "Débito normal ou alto, RVS baixa, pressões de enchimento baixas."
+  },
+  {
+   "id": "c-choq03",
+   "a": "cm",
+   "tema": "Choque",
+   "f": "Vasopressor de 1ª escolha no choque séptico?",
+   "v": "Noradrenalina (pode iniciar em veia periférica)."
+  },
+  {
+   "id": "c-choq04",
+   "a": "cm",
+   "tema": "Choque",
+   "f": "Dose de adrenalina na anafilaxia do adulto?",
+   "v": "0,01 mg/kg IM (1 mg/mL), máx. 0,5 mg, repetir a cada 5–15 min."
+  },
+  {
+   "id": "c-choq05",
+   "a": "cm",
+   "tema": "Choque",
+   "f": "Tríade de Beck?",
+   "v": "Hipotensão, turgência jugular e abafamento de bulhas (tamponamento)."
+  },
+  {
+   "id": "c-choq06",
+   "a": "cm",
+   "tema": "Choque",
+   "f": "Choque com bradicardia e pele quente após trauma cervical?",
+   "v": "Choque neurogênico."
+  }
+ ]
+}
