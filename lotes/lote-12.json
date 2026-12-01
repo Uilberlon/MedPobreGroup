@@ -1,0 +1,1537 @@
+{
+"resumos": [
+{
+"tema": "Pré e pós-operatório",
+"area": "Cirurgia",
+"atualizado": "01/12/2026",
+"blocos": [
+{
+"t": "Objetivo da avaliação pré-operatória",
+"texto": [
+"A avaliação pré-operatória não serve para \"liberar\" o paciente, e sim para estimar o risco do procedimento, identificar condições que possam ser otimizadas antes da cirurgia e planejar a anestesia e os cuidados pós-operatórios. O raciocínio combina três eixos: o risco inerente à cirurgia (baixo, intermediário ou alto), o estado clínico do paciente (comorbidades, capacidade funcional, medicações) e a urgência do procedimento. Em cirurgia de emergência, a avaliação é abreviada e não deve atrasar o tratamento.",
+"A diretriz AHA/ACC 2024 de manejo cardiovascular perioperatório em cirurgia não cardíaca, que substituiu a de 2014, propõe abordagem em etapas: avaliar urgência, procurar condições cardíacas ativas (síndrome coronariana aguda, insuficiência cardíaca descompensada, arritmia grave, valvopatia grave sintomática), estimar o risco com ferramenta validada (RCRI ou calculadora NSQIP) e avaliar a capacidade funcional. O ponto central para a prova: teste de estresse só em pacientes muito selecionados, com capacidade funcional ruim ou desconhecida e risco elevado, e apenas se o resultado mudar a conduta."
+]
+},
+{
+"t": "Estratificação de risco cardiovascular",
+"texto": [
+"O Índice de Risco Cardíaco Revisado (RCRI, de Lee) é o mais cobrado. Cada item vale 1 ponto, e o risco de evento cardíaco maior sobe com a pontuação: 0 ponto é baixo risco; 2 ou mais pontos indicam risco elevado. A capacidade funcional é estimada em equivalentes metabólicos (MET): conseguir subir dois lances de escada ou andar rápido em subida corresponde a cerca de 4 MET. Paciente assintomático que atinge 4 MET ou mais pode, em geral, ir à cirurgia sem testes adicionais."
+],
+"tabela": {
+"cab": [
+"Item do RCRI (Lee)",
+"Detalhe"
+],
+"linhas": [
+[
+"Cirurgia de alto risco",
+"Intraperitoneal, intratorácica ou vascular suprainguinal"
+],
+[
+"Doença arterial coronariana",
+"Infarto prévio, angina, teste positivo, uso de nitrato, onda Q"
+],
+[
+"Insuficiência cardíaca",
+"História ou sinais de IC"
+],
+[
+"Doença cerebrovascular",
+"AVC ou AIT prévio"
+],
+[
+"Diabetes em uso de insulina",
+"Somente se insulinoterapia"
+],
+[
+"Creatinina > 2 mg/dL",
+"Disfunção renal"
+]
+]
+},
+"caixas": [
+{
+"tipo": "mnemonico",
+"texto": "RCRI = \"CIC-DIC\": Cirurgia de alto risco, Isquemia coronariana, Cérebro (AVC/AIT), Diabetes com Insulina, Insuficiência cardíaca, Creatinina > 2."
+},
+{
+"tipo": "atencao",
+"texto": "Exames de rotina (ECG, radiografia de tórax, coagulograma) em paciente saudável que fará cirurgia de baixo risco não estão indicados. Exame pré-operatório deve ser guiado pela história e pelo exame físico."
+}
+]
+},
+{
+"t": "Medicações no perioperatório",
+"texto": [
+"Muitas questões de prova cobram o que suspender e o que manter. Betabloqueador, estatina e a maioria dos anti-hipertensivos devem ser mantidos (betabloqueador não deve ser iniciado no dia da cirurgia). IECA e BRA costumam ser suspensos 24 horas antes pelo risco de hipotensão na indução, conforme avaliação individual. A AHA/ACC 2024 recomenda suspender inibidores de SGLT2 (dapagliflozina, empagliflozina) 3 a 4 dias antes da cirurgia eletiva, pelo risco de cetoacidose euglicêmica.",
+"Na anticoagulação, a regra atual é interromper o anticoagulante sem ponte na maioria dos pacientes: a ponte com heparina aumenta sangramento sem reduzir eventos (classe 3 na AHA/ACC 2024). A ponte fica reservada a alto risco trombótico, como prótese valvar mecânica mitral, trombo em VE recente ou FA com AVC recente. Para os agonistas do receptor de GLP-1, a orientação multissocietária (Surg Endosc, 2025) aceita manter o fármaco em quem não tem risco aumentado de esvaziamento gástrico lento; quando o risco é elevado, considera suspender a dose diária no dia da cirurgia e a semanal uma semana antes, ou dieta líquida nas 24 horas prévias."
+],
+"itens": [
+"Manter: betabloqueador, estatina, AAS na maioria (suspender em neurocirurgia e cirurgias de alto risco hemorrágico), corticoide crônico.",
+"Suspender: iSGLT2 (3–4 dias), metformina no dia, antidiabéticos orais no dia, varfarina (5 dias, com INR < 1,5).",
+"Após stent coronariano: adiar cirurgia eletiva que exija suspender o inibidor de P2Y12 — conferir os prazos na diretriz vigente.",
+"Corticoide crônico: considerar dose de estresse em cirurgia de médio/grande porte."
+]
+},
+{
+"t": "Jejum e abreviação do jejum",
+"texto": [
+"O jejum noturno prolongado foi abandonado. As diretrizes da ASA (2017, com atualização modular em 2023 sobre bebidas com carboidrato) recomendam, em pacientes saudáveis para procedimento eletivo, os intervalos da tabela. A atualização de 2023 permite bebida com carboidrato até 2 horas antes em adultos saudáveis. No Brasil, o projeto ACERTO (Aceleração da Recuperação Total Pós-operatória), da UFMT, difundiu a abreviação do jejum com solução de maltodextrina."
+],
+"tabela": {
+"cab": [
+"Alimento",
+"Jejum mínimo"
+],
+"linhas": [
+[
+"Líquidos claros (água, chá, suco sem polpa, bebida com carboidrato)",
+"2 horas"
+],
+[
+"Leite materno",
+"4 horas"
+],
+[
+"Fórmula infantil e leite não humano",
+"6 horas"
+],
+[
+"Refeição leve",
+"6 horas"
+],
+[
+"Refeição gordurosa, frituras, carne",
+"8 horas ou mais"
+]
+]
+}
+},
+{
+"t": "Recuperação acelerada (ERAS/ACERTO)",
+"texto": [
+"Os protocolos de recuperação acelerada reduzem tempo de internação e complicações. No pré-operatório: informação ao paciente, abreviação do jejum, sem preparo mecânico de cólon de rotina em muitas cirurgias, profilaxia antimicrobiana e de tromboembolismo. No intraoperatório: anestesia que permita despertar rápido, analgesia multimodal poupadora de opioide, hidratação venosa criteriosa (evitar sobrecarga) e normotermia. No pós-operatório: realimentação precoce (dieta oral no mesmo dia ou no dia seguinte em muitas cirurgias), mobilização precoce, retirada precoce de sondas e drenos e prevenção de náuseas e vômitos."
+],
+"caixas": [
+{
+"tipo": "chave",
+"texto": "Sonda nasogástrica de rotina após cirurgia abdominal eletiva não é recomendada: aumenta complicações pulmonares e não protege a anastomose."
+}
+]
+},
+{
+"t": "Profilaxia de tromboembolismo venoso",
+"texto": [
+"O risco é estimado pelo escore de Caprini em pacientes cirúrgicos (e pelo de Pádua em clínicos). Risco muito baixo: deambulação precoce. Risco baixo: métodos mecânicos (compressão pneumática intermitente). Risco moderado a alto: heparina de baixo peso molecular (enoxaparina 40 mg SC 1x/dia) ou heparina não fracionada 5.000 UI SC 8/8 ou 12/12 h, associadas ou não a método mecânico se o risco de sangramento permitir. Em cirurgia oncológica abdominopélvica de grande porte, estende-se a profilaxia por cerca de 4 semanas."
+]
+},
+{
+"t": "Complicações pós-operatórias",
+"texto": [
+"A febre pós-operatória segue uma cronologia útil: nas primeiras 48 horas, costuma ser resposta inflamatória ao trauma cirúrgico (a atelectasia é frequentemente citada, mas a associação causal é fraca); entre o 3º e o 5º dia, pensar em pneumonia, infecção urinária e flebite; entre o 5º e o 7º dia, infecção de sítio cirúrgico e deiscência de anastomose; após a primeira semana, abscessos, trombose venosa profunda e reações a fármacos. Febre muito precoce (horas) com choque sugere infecção necrosante por estreptococo ou clostrídio, ou hipertermia maligna."
+],
+"itens": [
+"Os 5 W da febre: Wind (pulmão, 1–2 dias), Water (urina, 3–5), Wound (ferida, 5–7), Walking (TVP, 5+), Wonder drugs (medicamentos, qualquer momento).",
+"Íleo pós-operatório: intestino delgado recupera em horas, estômago em 24–48 h, cólon em 3–5 dias.",
+"Deiscência de anastomose: taquicardia, febre, dor e saída de conteúdo pelo dreno, em geral entre o 5º e o 7º dia.",
+"Oligúria pós-operatória: diurese < 0,5 mL/kg/h — avaliar volemia antes de diurético."
+],
+"caixas": [
+{
+"tipo": "atencao",
+"texto": "Taquicardia inexplicada no pós-operatório é sinal precoce de deiscência, sangramento, sepse ou embolia pulmonar. Não atribua à dor sem examinar."
+}
+]
+},
+{
+"t": "Como cai na prova",
+"texto": [
+"SUS-BA e ENARE cobram quase sempre casos práticos: paciente com várias comorbidades e cirurgia eletiva, perguntando se precisa de teste de estresse (em geral não, se capacidade funcional ≥ 4 MET), o que fazer com anticoagulante (suspender sem ponte, salvo prótese mitral mecânica ou trombo recente), quanto tempo de jejum (líquidos claros 2 h) e qual a causa provável da febre em determinado dia do pós-operatório. Questões discursivas pedem o cálculo do RCRI e a justificativa."
+],
+"caixas": [
+{
+"tipo": "dica",
+"texto": "Em hospitais da rede SUS-BA, a consulta pré-anestésica é obrigatória para cirurgia eletiva e o risco ASA deve constar no prontuário. Saber classificar ASA e Caprini rende pontos fáceis."
+}
+]
+}
+],
+"refs": [
+"AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM. 2024 Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery. Circulation/JACC, 2024",
+"ACC. Ten Points to Remember — 2024 AHA/ACC Perioperative Guideline, 2024",
+"American Society of Anesthesiologists. Practice Guidelines for Preoperative Fasting, 2017; atualização modular 2023 (bebidas com carboidrato)",
+"Kindel TL et al. Multisociety clinical practice guidance for the safe use of GLP-1 receptor agonists in the perioperative period. Surg Endosc, 2025",
+"Aguilar-Nascimento JE et al. Diretriz ACERTO de intervenções nutricionais no perioperatório, 2017",
+"Sociedade Brasileira de Cardiologia. 3ª Diretriz de Avaliação Cardiovascular Perioperatória, 2017",
+"Sabiston Textbook of Surgery, 21ª ed."
+]
+},
+{
+"tema": "Resposta endócrino-metabólica ao trauma",
+"area": "Cirurgia",
+"atualizado": "01/12/2026",
+"blocos": [
+{
+"t": "Conceito e finalidade",
+"texto": [
+"A resposta endócrino-metabólica ao trauma (REMT) é o conjunto de alterações neuroendócrinas, inflamatórias e metabólicas desencadeadas por qualquer agressão importante: cirurgia, trauma, queimadura, sepse ou jejum prolongado. Do ponto de vista evolutivo, ela é adaptativa: mantém a volemia, garante substrato energético (sobretudo glicose) para tecidos dependentes como cérebro, hemácias e ferida, e mobiliza aminoácidos para síntese de proteínas de fase aguda e cicatrização.",
+"O problema é a intensidade e a duração. Quando a agressão é grande ou persiste, a resposta passa a ser prejudicial: hiperglicemia, perda acentuada de massa muscular, imunossupressão, retenção hídrica e disfunção orgânica. Grande parte da medicina perioperatória moderna (analgesia adequada, anestesia regional, realimentação precoce, cirurgia minimamente invasiva) busca atenuar a REMT."
+]
+},
+{
+"t": "Gatilhos e vias aferentes",
+"texto": [
+"A resposta é disparada por estímulos aferentes da área lesada (dor transmitida por vias nervosas), por mediadores inflamatórios locais (citocinas), pela hipovolemia (barorreceptores), por hipóxia, acidose, hipotermia e por infecção. O hipotálamo integra esses sinais e ativa dois grandes braços: o eixo hipotálamo-hipófise-adrenal (CRH → ACTH → cortisol) e o sistema nervoso simpático (catecolaminas da medula adrenal e terminações nervosas)."
+],
+"caixas": [
+{
+"tipo": "chave",
+"texto": "Anestesia peridural/raquidiana bloqueia a via aferente e atenua a elevação de cortisol e catecolaminas em cirurgias de abdome inferior e membros inferiores. Anestesia geral isolada não bloqueia a REMT."
+}
+]
+},
+{
+"t": "Hormônios: quem sobe e quem cai",
+"texto": [
+"O padrão hormonal é cobrado em tabela. Hormônios catabólicos e de retenção de água e sal aumentam; hormônios anabólicos diminuem ou têm ação reduzida. A insulina pode até estar normal ou elevada em valor absoluto, mas há resistência periférica à insulina, o que explica a hiperglicemia do estresse."
+],
+"tabela": {
+"cab": [
+"Aumentam",
+"Diminuem ou ação reduzida"
+],
+"linhas": [
+[
+"Cortisol, ACTH, CRH",
+"Insulina (resistência periférica; secreção cai na fase inicial)"
+],
+[
+"Catecolaminas (adrenalina, noradrenalina)",
+"Testosterona, estrogênio"
+],
+[
+"Glucagon",
+"T3 (síndrome do eutireoidiano doente: T3 baixo, rT3 alto)"
+],
+[
+"ADH (vasopressina)",
+"LH, FSH"
+],
+[
+"Aldosterona, renina, angiotensina",
+"TSH normal ou levemente reduzido"
+],
+[
+"GH e prolactina",
+"IGF-1"
+]
+]
+},
+"caixas": [
+{
+"tipo": "mnemonico",
+"texto": "Sobem os \"hormônios de briga\" (cortisol, catecolaminas, glucagon, GH) e os \"de segurar água\" (ADH, aldosterona). Caem os de \"construção e reprodução\" (insulina efetiva, testosterona, T3, gonadotrofinas)."
+}
+]
+},
+{
+"t": "Fases da resposta",
+"texto": [
+"Classicamente (Cuthbertson), a REMT é dividida em fase de refluxo (ebb), nas primeiras 24 a 48 horas, com redução do gasto energético, hipotermia relativa, hipoperfusão e prioridade de manter a volemia; e fase de fluxo (flow), hipermetabólica e catabólica, que dura dias a semanas conforme a gravidade, com aumento do gasto energético, febre, taquicardia, proteólise e balanço nitrogenado negativo. Depois vem a fase anabólica, de recuperação, com ganho de massa magra e de gordura, que pode levar semanas a meses."
+],
+"tabela": {
+"cab": [
+"Fase",
+"Momento",
+"Características"
+],
+"linhas": [
+[
+"Refluxo (ebb)",
+"Primeiras 24–48 h",
+"Gasto energético reduzido, hipovolemia, hipotermia, prioridade hemodinâmica"
+],
+[
+"Fluxo (flow) — catabólica",
+"Dias a semanas",
+"Hipermetabolismo, proteólise, gliconeogênese, balanço nitrogenado negativo"
+],
+[
+"Anabólica",
+"Semanas a meses",
+"Reposição de proteína muscular e de gordura"
+]
+]
+}
+},
+{
+"t": "Alterações metabólicas",
+"texto": [
+"Carboidratos: o glicogênio hepático se esgota em cerca de 24 horas. A partir daí, a glicose vem da gliconeogênese hepática, alimentada por aminoácidos do músculo (sobretudo alanina e glutamina), lactato (ciclo de Cori) e glicerol. Resultado: hiperglicemia com resistência insulínica.",
+"Proteínas: a proteólise muscular é intensa e é a marca do trauma grave e da sepse. Diferentemente do jejum simples, ela não é suprimida pela oferta de glicose. Há aumento da excreção urinária de nitrogênio (balanço nitrogenado negativo) e síntese hepática de proteínas de fase aguda (PCR, fibrinogênio, ferritina) com queda da albumina e da transferrina.",
+"Lipídios: a lipólise aumenta (catecolaminas, cortisol, glucagon), e os ácidos graxos tornam-se fonte importante de energia. A cetogênese é menor no trauma do que no jejum simples, porque a insulina relativa elevada a limita."
+],
+"caixas": [
+{
+"tipo": "atencao",
+"texto": "Pegadinha clássica: no jejum simples, o organismo poupa proteína (adapta-se com cetose); no trauma/sepse, a proteólise continua apesar da oferta de glicose. Por isso a terapia nutricional precoce é importante no paciente grave."
+}
+]
+},
+{
+"t": "Água, sódio e potássio",
+"texto": [
+"ADH e aldosterona elevados levam a retenção de água e sódio, com oligúria nas primeiras 24 a 48 horas de pós-operatório e tendência à hiponatremia dilucional se forem infundidas soluções hipotônicas. O potássio tende a subir nas primeiras horas pela lesão celular e pela proteólise, e depois a aldosterona aumenta sua excreção. Esse é o motivo pelo qual, no primeiro dia de pós-operatório de cirurgia de grande porte, a reposição de potássio de rotina costuma ser dispensada, desde que a função renal e o nível sérico sejam monitorados."
+]
+},
+{
+"t": "Como atenuar a REMT",
+"itens": [
+"Controle adequado da dor com analgesia multimodal e anestesia regional quando possível.",
+"Cirurgia minimamente invasiva (laparoscopia gera menos resposta inflamatória).",
+"Abreviação do jejum e bebida com carboidrato no pré-operatório (reduz resistência insulínica).",
+"Normotermia, controle da volemia e da oxigenação.",
+"Nutrição enteral precoce no paciente grave.",
+"Controle glicêmico sem metas intensivas (evitar hipoglicemia)."
+]
+},
+{
+"t": "Citocinas e resposta inflamatória",
+"texto": [
+"Paralelamente ao eixo neuroendócrino, a lesão tecidual libera citocinas pró-inflamatórias — interleucina 1, interleucina 6 e fator de necrose tumoral alfa. A IL-6 é a que melhor se correlaciona com a magnitude da agressão cirúrgica: sobe em poucas horas, atinge pico em 24 a 48 horas e estimula o fígado a produzir as proteínas de fase aguda. As citocinas também causam febre, anorexia, proteólise muscular e redistribuição de zinco e ferro para o fígado (por isso o ferro sérico cai no pós-operatório sem que haja deficiência real).",
+"Quando a inflamação é desproporcional, surge a síndrome da resposta inflamatória sistêmica, que pode evoluir para disfunção de múltiplos órgãos mesmo sem infecção. Em contrapartida, há uma resposta anti-inflamatória compensatória (IL-10, por exemplo) que, se predominar, deixa o paciente imunossuprimido e suscetível a infecções hospitalares tardias. Essa visão em dois tempos ajuda a entender por que politraumatizados e grandes operados morrem tanto de inflamação precoce quanto de sepse tardia.",
+"O grande queimado tem a REMT mais intensa e prolongada da cirurgia: o gasto energético pode quase dobrar e o hipermetabolismo persiste por meses. Na sepse, o padrão é semelhante ao do trauma, com hiperglicemia, proteólise e hipermetabolismo. No idoso e no desnutrido, a reserva muscular é menor e a perda de massa magra tem impacto funcional maior. Já o paciente em uso crônico de corticoide pode não montar resposta adrenal adequada — risco de insuficiência adrenal aguda no perioperatório, com hipotensão refratária a volume, o que justifica a dose de estresse de hidrocortisona em cirurgias de médio e grande porte."
+],
+"caixas": [
+{
+"tipo": "chave",
+"texto": "Albumina e transferrina caem no pós-operatório por redistribuição e menor síntese (proteínas de fase aguda negativas). Nesse contexto, não são bons marcadores de estado nutricional."
+}
+]
+},
+{
+"t": "Como cai na prova",
+"texto": [
+"As bancas cobram quase sempre: qual hormônio diminui (insulina efetiva, testosterona, T3), qual a principal fonte de glicose após 24 h (gliconeogênese a partir de aminoácidos musculares), por que há oligúria e retenção de sódio no pós-operatório imediato, e a diferença entre jejum simples e jejum do estresse. Questões discursivas pedem para justificar a hiperglicemia do paciente traumatizado não diabético ou para citar estratégias de atenuação."
+],
+"caixas": [
+{
+"tipo": "dica",
+"texto": "Lembre do T3: no paciente grave, T3 baixo com TSH normal e rT3 alto é síndrome do eutireoidiano doente — não se trata com levotiroxina."
+}
+]
+}
+],
+"refs": [
+"Sabiston Textbook of Surgery, 21ª ed. — The Metabolic Response to Injury",
+"Schwartz's Principles of Surgery, 11ª ed.",
+"Desborough JP. The stress response to trauma and surgery. Br J Anaesth, 2000",
+"Aguilar-Nascimento JE et al. Diretriz ACERTO de intervenções nutricionais no perioperatório, 2017",
+"Singer P et al. ESPEN guideline on clinical nutrition in the intensive care unit, 2019 (atualização 2023)"
+]
+},
+{
+"tema": "Cicatrização e feridas",
+"area": "Cirurgia",
+"atualizado": "01/12/2026",
+"blocos": [
+{
+"t": "Fases da cicatrização",
+"texto": [
+"A cicatrização é um processo contínuo, didaticamente dividido em fases que se sobrepõem. A primeira é a hemostasia e inflamação (primeiros dias): agregação plaquetária, formação do coágulo e liberação de fatores de crescimento (PDGF, TGF-β), seguidas pela chegada de neutrófilos (24–48 h) e depois de macrófagos (48–96 h). O macrófago é a célula essencial dessa fase: remove debris, combate bactérias e coordena a fase seguinte por meio de citocinas.",
+"A fase proliferativa (do 4º dia até cerca de 3 semanas) envolve fibroblastos produzindo colágeno (inicialmente tipo III), angiogênese formando o tecido de granulação, epitelização e contração da ferida pelos miofibroblastos. A fase de maturação ou remodelação vai de 3 semanas até 1 a 2 anos: o colágeno tipo III é substituído pelo tipo I e as fibras se reorganizam. A força tênsil chega a cerca de 80% da pele normal e nunca volta a 100%."
+],
+"tabela": {
+"cab": [
+"Fase",
+"Período",
+"Célula/evento principal"
+],
+"linhas": [
+[
+"Hemostasia/inflamação",
+"0–4 dias",
+"Plaquetas, neutrófilos; macrófago é a célula indispensável"
+],
+[
+"Proliferativa",
+"4 dias a 3 semanas",
+"Fibroblasto, colágeno III, angiogênese, granulação, miofibroblasto (contração)"
+],
+[
+"Maturação/remodelação",
+"3 semanas a 1–2 anos",
+"Colágeno III → I; força tênsil máxima ~80%"
+]
+]
+},
+"caixas": [
+{
+"tipo": "chave",
+"texto": "Célula mais importante da inflamação: macrófago. Célula da contração: miofibroblasto. Colágeno inicial: tipo III; colágeno maduro: tipo I."
+}
+]
+},
+{
+"t": "Tipos de fechamento",
+"texto": [
+"Primeira intenção: bordas aproximadas logo após a lesão (sutura, adesivo, fita), com pouca perda tecidual e cicatriz mínima. Segunda intenção: a ferida é deixada aberta e fecha por granulação, contração e epitelização; é usada em feridas contaminadas, com perda de tecido ou infectadas, e gera cicatriz maior. Terceira intenção (fechamento primário retardado): a ferida contaminada é deixada aberta por 3 a 5 dias e, sem sinais de infecção, é fechada.",
+"Em ferimentos traumáticos, feridas limpas podem ser suturadas em geral até 6 a 8 horas (na face, por sua vascularização, aceita-se intervalo maior, até 24 horas). Mordeduras de mamíferos, exceto em face e mãos com critérios favoráveis, costumam não ser suturadas primariamente.",
+"A escolha do material também é cobrada. Fios absorvíveis (poliglactina, poliglecaprona, polidioxanona) são usados em planos profundos e em suturas intradérmicas; fios inabsorvíveis (náilon, polipropileno) em pele e em estruturas que exigem resistência prolongada, como aponeurose e anastomoses vasculares. Em geral, retiram-se os pontos da face em 3 a 5 dias, do couro cabeludo e do tronco em 7 a 10 dias e de membros e áreas de tensão em 10 a 14 dias. Adesivos tissulares e fitas são boas opções para lacerações lineares, sem tensão, sobretudo em crianças."
+]
+},
+{
+"t": "Fatores que prejudicam a cicatrização",
+"itens": [
+"Locais: infecção (o mais importante), isquemia/hipóxia, tensão, corpo estranho, hematoma, radiação prévia.",
+"Sistêmicos: diabetes descompensado, desnutrição (proteína, vitamina C, zinco), tabagismo, idade avançada, obesidade.",
+"Medicamentos: corticoide (inibe inflamação), quimioterápicos, imunossupressores.",
+"Corticoide prejudica a cicatrização; a vitamina A pode reverter parcialmente esse efeito."
+],
+"caixas": [
+{
+"tipo": "atencao",
+"texto": "Escorbuto (deficiência de vitamina C) prejudica a hidroxilação de prolina e lisina — colágeno instável. Zinco e ferro também são cofatores. Pegadinha: vitamina A, e não vitamina C, é a que reverte o efeito do corticoide."
+}
+]
+},
+{
+"t": "Cicatrizes patológicas",
+"texto": [
+"A cicatriz hipertrófica fica restrita aos limites da ferida original, surge nas primeiras semanas, é comum em áreas de tensão e flexão e tende a regredir parcialmente com o tempo. O queloide ultrapassa os limites da ferida, surge meses depois, não regride, é mais frequente em pessoas de pele negra (tema relevante na Bahia, de população majoritariamente negra), em lóbulo de orelha, região pré-esternal e ombros, e recidiva muito após excisão isolada."
+],
+"tabela": {
+"cab": [
+"Característica",
+"Hipertrófica",
+"Queloide"
+],
+"linhas": [
+[
+"Limites",
+"Dentro da ferida",
+"Ultrapassa a ferida"
+],
+[
+"Início",
+"Semanas",
+"Meses"
+],
+[
+"Regressão",
+"Pode regredir",
+"Não regride"
+],
+[
+"Recidiva após excisão",
+"Baixa",
+"Alta (> 50% se isolada)"
+],
+[
+"Tratamento",
+"Compressão, silicone, corticoide intralesional",
+"Corticoide intralesional, silicone; excisão + corticoide ou radioterapia"
+]
+]
+}
+},
+{
+"t": "Úlceras crônicas",
+"texto": [
+"Úlcera venosa: a mais comum dos membros inferiores, no maleolar medial, com dermatite ocre, edema e lipodermatoesclerose; tratamento central é a terapia compressiva (bota de Unna, bandagens) após excluir doença arterial pelo índice tornozelo-braquial. Úlcera arterial: dolorosa, em extremidades e pontos de pressão, bordas nítidas, pulsos ausentes; compressão é contraindicada. Úlcera neuropática (pé diabético): indolor, plantar, em áreas de pressão, com calosidade; tratamento inclui alívio de carga, desbridamento e controle glicêmico.",
+"Lesão por pressão (classificação NPIAP 2019): estágio 1, eritema que não embranquece com pele íntegra; estágio 2, perda parcial da espessura com derme exposta; estágio 3, perda total da pele com gordura visível; estágio 4, exposição de fáscia, músculo, tendão ou osso; além das não classificáveis e da lesão tissular profunda. A Úlcera de Marjolin é o carcinoma espinocelular que surge em cicatriz crônica (queimadura, úlcera antiga)."
+]
+},
+{
+"t": "Profilaxia do tétano em ferimentos",
+"texto": [
+"Toda ferida exige avaliação da situação vacinal. Ferimentos de alto risco (sujos, profundos, perfurantes, com tecido desvitalizado, mordeduras, queimaduras) em pessoas com esquema incompleto ou desconhecido recebem vacina e imunização passiva (soro antitetânico ou imunoglobulina humana antitetânica). Com esquema completo, considera-se reforço conforme o tempo desde a última dose (5 anos para ferimento de alto risco, 10 anos para baixo risco). Confira o quadro do Guia de Vigilância em Saúde vigente, que detalha cada situação."
+],
+"caixas": [
+{
+"tipo": "dica",
+"texto": "Limpeza abundante com soro fisiológico e desbridamento de tecido desvitalizado são mais importantes do que antisséptico para prevenir infecção da ferida."
+}
+]
+},
+{
+"t": "Curativos e manejo local",
+"texto": [
+"O princípio do curativo moderno é manter o leito da ferida úmido, limpo e protegido, controlando o exsudato e a carga bacteriana. Feridas secas cicatrizam mais devagar porque a epitelização depende de um meio úmido. A escolha do curativo segue o tipo de tecido: hidrogel para hidratar e promover desbridamento autolítico em tecido seco; alginato de cálcio e espumas para feridas muito exsudativas (o alginato também tem efeito hemostático); hidrocoloide para feridas superficiais pouco exsudativas; prata e outros antimicrobianos tópicos para feridas com colonização crítica; e terapia por pressão negativa para feridas complexas, deiscências e preparo de leito para enxerto.",
+"Necrose e esfacelo devem ser removidos, pois mantêm inflamação e infecção: o desbridamento pode ser cirúrgico, autolítico, enzimático (colagenase, papaína) ou mecânico. Uma exceção clássica é a escara seca e estável no calcâneo de paciente com doença arterial, que pode ser mantida até avaliação vascular. Antissépticos citotóxicos aplicados repetidamente sobre tecido de granulação (como iodo e água oxigenada) atrasam a cicatrização e não devem ser rotina."
+]
+},
+{
+"t": "Como cai na prova",
+"texto": [
+"As bancas cobram: célula essencial (macrófago), tipo de colágeno por fase, diferença entre queloide e cicatriz hipertrófica, fatores que atrasam a cicatrização, tipo de fechamento adequado para ferida contaminada (terceira intenção) e conduta de profilaxia antitetânica em caso clínico. Questões discursivas pedem o tratamento da úlcera venosa ou a explicação da úlcera de Marjolin."
+]
+}
+],
+"refs": [
+"Sabiston Textbook of Surgery, 21ª ed. — Wound Healing",
+"Schwartz's Principles of Surgery, 11ª ed.",
+"National Pressure Injury Advisory Panel (NPIAP). Pressure injury stages, 2019",
+"Ministério da Saúde. Guia de Vigilância em Saúde, 6ª ed. revisada, 2024 — Tétano acidental",
+"Sociedade Brasileira de Angiologia e Cirurgia Vascular. Diretrizes de insuficiência venosa crônica"
+]
+},
+{
+"tema": "Equilíbrio hidroeletrolítico cirúrgico",
+"area": "Cirurgia",
+"atualizado": "01/12/2026",
+"blocos": [
+{
+"t": "Compartimentos e necessidades basais",
+"texto": [
+"A água corporal total corresponde a cerca de 60% do peso no homem adulto e 50% na mulher (mais no recém-nascido, menos no idoso e no obeso). Dois terços estão no intracelular e um terço no extracelular, que se divide em intersticial (3/4) e plasma (1/4). O sódio é o principal cátion extracelular; o potássio, o principal intracelular.",
+"A manutenção pode ser calculada pela regra de Holliday-Segar (4-2-1 mL/kg/h): 4 mL/kg/h para os primeiros 10 kg, 2 mL/kg/h para os 10 kg seguintes e 1 mL/kg/h para cada kg acima de 20. No adulto, uma estimativa prática é 25 a 30 mL/kg/dia de água, 1 mEq/kg/dia de sódio e de potássio e 50 a 100 g/dia de glicose para reduzir cetose. Um adulto de 70 kg precisa de cerca de 110 mL/h (4-2-1)."
+],
+"caixas": [
+{
+"tipo": "mnemonico",
+"texto": "4-2-1: 10 kg × 4 = 40; 10 kg × 2 = 20; restante × 1. Para 70 kg: 40 + 20 + 50 = 110 mL/h."
+}
+]
+},
+{
+"t": "Soluções disponíveis",
+"texto": [
+"O soro fisiológico a 0,9% tem 154 mEq/L de sódio e de cloro: em grande volume causa acidose metabólica hiperclorêmica e pode piorar a função renal. As soluções balanceadas (Ringer lactato, Plasma-Lyte) têm composição mais próxima do plasma e são preferidas na reanimação de grande volume, com base em estudos como SMART (2018). O soro glicosado a 5% é, na prática, água livre: não serve para expandir volemia."
+],
+"tabela": {
+"cab": [
+"Solução",
+"Na (mEq/L)",
+"Cl (mEq/L)",
+"K (mEq/L)",
+"Observação"
+],
+"linhas": [
+[
+"SF 0,9%",
+"154",
+"154",
+"0",
+"Acidose hiperclorêmica em grande volume"
+],
+[
+"Ringer lactato",
+"130",
+"109",
+"4",
+"Lactato vira bicarbonato no fígado; contém cálcio"
+],
+[
+"Plasma-Lyte",
+"140",
+"98",
+"5",
+"Acetato e gliconato como tampões"
+],
+[
+"SG 5%",
+"0",
+"0",
+"0",
+"Água livre; não expande volume"
+],
+[
+"NaCl 3%",
+"513",
+"513",
+"0",
+"Hiponatremia grave sintomática"
+]
+]
+},
+"caixas": [
+{
+"tipo": "atencao",
+"texto": "Ringer lactato contém cálcio: não deve correr na mesma via que hemoderivados com citrato. Não é contraindicado na insuficiência hepática ou na hipercalemia leve, ao contrário do mito."
+}
+]
+},
+{
+"t": "Perdas gastrointestinais e reposição",
+"texto": [
+"O tipo de perda define o distúrbio. Vômitos e drenagem por sonda nasogástrica perdem ácido clorídrico: causam alcalose metabólica hipoclorêmica e hipocalêmica, com acidúria paradoxal quando a hipovolemia leva o rim a reabsorver sódio trocando por hidrogênio e potássio. O tratamento é repor volume com soro fisiológico e potássio. Diarreia e fístulas de intestino delgado, pâncreas e via biliar perdem bicarbonato: causam acidose metabólica hiperclorêmica (ânion gap normal)."
+],
+"tabela": {
+"cab": [
+"Perda",
+"Distúrbio típico",
+"Reposição"
+],
+"linhas": [
+[
+"Vômito / SNG",
+"Alcalose metabólica hipoclorêmica, hipocalemia",
+"SF 0,9% + KCl"
+],
+[
+"Diarreia",
+"Acidose metabólica com AG normal, hipocalemia",
+"Solução balanceada + K; bicarbonato se grave"
+],
+[
+"Fístula pancreática/biliar/duodenal",
+"Acidose metabólica (perda de HCO3)",
+"Ringer lactato ou balanceada; repor volume medido"
+],
+[
+"Ileostomia de alto débito",
+"Hipovolemia, hiponatremia, hipomagnesemia",
+"Soluções isotônicas, Mg, reduzir débito"
+]
+]
+}
+},
+{
+"t": "Sódio",
+"texto": [
+"A hiponatremia é o distúrbio eletrolítico mais comum no pós-operatório, favorecida pelo ADH elevado da resposta ao trauma e pela infusão de soluções hipotônicas. Por isso, a manutenção pós-operatória deve usar soluções isotônicas ou próximas disso, sobretudo em crianças. Na hiponatremia grave sintomática (convulsão, rebaixamento), usa-se NaCl 3% em bolus (100–150 mL, repetível), com meta de elevar 4 a 6 mEq/L nas primeiras horas e limite de correção de 8 a 10 mEq/L em 24 horas para evitar desmielinização osmótica.",
+"A hipernatremia ocorre por perda de água livre (febre, queimaduras, diabetes insípido pós-neurocirurgia, diurese osmótica) ou falta de acesso à água. A correção deve ser gradual nas formas crônicas, com redução não superior a cerca de 10 mEq/L em 24 horas, para evitar edema cerebral.",
+"No pós-operatório de neurocirurgia, duas causas de hiponatremia precisam ser diferenciadas: a síndrome da secreção inapropriada de ADH (euvolêmica, tratada com restrição hídrica) e a síndrome perdedora de sal cerebral (hipovolêmica, tratada com reposição de volume e sódio). Restringir água no perdedor de sal agrava a hipovolemia e pode causar isquemia cerebral."
+]
+},
+{
+"t": "Potássio, cálcio e magnésio",
+"itens": [
+"Hipocalemia: comum por perdas gastrointestinais e diuréticos; causa íleo, fraqueza e arritmias. Reposição venosa periférica habitual até 10 mEq/h (acesso central e monitorização para taxas maiores).",
+"Hipocalemia refratária: corrigir antes o magnésio.",
+"Hipercalemia: lesão tecidual, rabdomiólise, insuficiência renal, succinilcolina em queimado/denervado. Gluconato de cálcio estabiliza a membrana; insulina com glicose e beta-2 agonista deslocam o K para dentro da célula.",
+"Hipocalcemia pós-tireoidectomia: sinais de Chvostek e Trousseau; tratar com gluconato de cálcio IV se sintomática.",
+"Síndrome de realimentação: hipofosfatemia, hipocalemia e hipomagnesemia ao reiniciar nutrição em desnutrido — iniciar devagar e repor fósforo e tiamina."
+],
+"caixas": [
+{
+"tipo": "atencao",
+"texto": "Potássio nunca em bolus IV. Na hipocalemia com alcalose por vômitos, sem repor cloreto (SF) o rim não corrige a alcalose."
+}
+]
+},
+{
+"t": "Avaliação da volemia no paciente cirúrgico",
+"texto": [
+"Diurese é o parâmetro mais simples: meta de pelo menos 0,5 mL/kg/h no adulto e 1 mL/kg/h na criança. Somam-se frequência cardíaca, pressão arterial, perfusão periférica, lactato e, no paciente crítico, testes de responsividade a volume (elevação passiva das pernas, variação de pressão de pulso). A estratégia atual no perioperatório é evitar tanto a hipovolemia quanto a sobrecarga: balanço positivo excessivo aumenta edema de alça, íleo, deiscência de anastomose e complicações pulmonares.",
+"A reposição no perioperatório soma três componentes: manutenção, déficit prévio (jejum, vômitos, sequestro em terceiro espaço de obstrução intestinal) e perdas correntes (sangramento, sondas, drenos, fístulas). As perdas por sonda e fístula devem ser medidas e repostas volume a volume com solução de composição semelhante. O antigo conceito de repor generosamente o \"terceiro espaço\" durante a cirurgia foi abandonado, por causar edema e complicações. No pós-operatório, a tendência atual é suspender a hidratação venosa assim que o paciente tolera a via oral."
+]
+},
+{
+"t": "Particularidades na criança",
+"texto": [
+"Na criança, a proporção de água corporal é maior e as reservas são menores, de modo que a desidratação se instala mais rápido. A Sociedade Brasileira de Pediatria e a Academia Americana de Pediatria recomendam solução isotônica na hidratação venosa de manutenção de crianças hospitalizadas, porque as soluções hipotônicas tradicionais (como as de sódio 30 a 40 mEq/L) estão associadas a hiponatremia iatrogênica, com casos de encefalopatia e óbito no pós-operatório. A meta de diurese na criança é de pelo menos 1 mL/kg/h, e no lactente pode ser maior. Em neonatos e lactentes, a glicose deve ser incluída para evitar hipoglicemia."
+]
+},
+{
+"t": "Como cai na prova",
+"texto": [
+"Clássicos: paciente com estenose pilórica ou vômitos incoercíveis e gasometria com alcalose metabólica hipoclorêmica e hipocalêmica, perguntando o tratamento (SF 0,9% + KCl); cálculo de manutenção pelo 4-2-1; escolha de solução para reanimação (balanceada); limite de correção do sódio; e qual distúrbio provoca íleo paralítico no pós-operatório (hipocalemia)."
+],
+"caixas": [
+{
+"tipo": "dica",
+"texto": "Acidúria paradoxal: urina ácida apesar da alcalose sanguínea, porque o rim prioriza reter sódio (volume) e troca por H+ e K+. Só corrige com volume e cloreto."
+}
+]
+}
+],
+"refs": [
+"Sabiston Textbook of Surgery, 21ª ed. — Fluid and Electrolyte Management",
+"Holliday MA, Segar WE. The maintenance need for water in parenteral fluid therapy. Pediatrics, 1957",
+"Semler MW et al. Balanced crystalloids versus saline in critically ill adults (SMART). N Engl J Med, 2018",
+"NICE CG174. Intravenous fluid therapy in adults in hospital, atualizada 2017",
+"Spasovski G et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol, 2014",
+"Sociedade Brasileira de Pediatria. Hidratação venosa de manutenção com solução isotônica, documento científico"
+]
+},
+{
+"tema": "Infecção de sítio cirúrgico",
+"area": "Cirurgia",
+"atualizado": "01/12/2026",
+"blocos": [
+{
+"t": "Definição e vigilância no Brasil",
+"texto": [
+"Infecção de sítio cirúrgico (ISC) é uma das infecções relacionadas à assistência à saúde (IRAS) mais frequentes e de notificação nacional obrigatória para procedimentos selecionados. No Brasil, os critérios diagnósticos são publicados anualmente pela Anvisa; para 2026 vale a Nota Técnica GVIMS/GGTES/DIRE3/Anvisa nº 03/2026 (republicada em 14/07/2026), que revisou justamente os critérios de ISC e incluiu critérios de sítios específicos classificáveis como ISC de órgão/cavidade.",
+"O tempo de vigilância depende do procedimento, não da classificação da infecção: 90 dias para implante de prótese mamária, artroplastia primária de quadril e joelho, revascularização do miocárdio, derivação interna neurológica e cirurgia de catarata; 30 dias para cesariana e para os demais procedimentos sem implante. Havendo mais de uma incisão, considera-se ISC em qualquer uma delas."
+]
+},
+{
+"t": "Classificação anatômica",
+"texto": [
+"A ISC é dividida conforme a profundidade. A incisional superficial acomete pele e subcutâneo. A incisional profunda envolve fáscia e/ou músculo. A de órgão/cavidade acomete qualquer estrutura mais profunda que fáscia e músculo manipulada na cirurgia (por exemplo, abscesso intra-abdominal após colectomia, mediastinite após cirurgia cardíaca, infecção de prótese articular) e exige critério de sítio específico."
+],
+"tabela": {
+"cab": [
+"Tipo",
+"Estruturas",
+"Exemplos de critério (basta um)"
+],
+"linhas": [
+[
+"Incisional superficial",
+"Pele e subcutâneo",
+"Drenagem purulenta da incisão; cultura positiva de material obtido de forma asséptica; abertura da incisão pelo cirurgião com sinais flogísticos; diagnóstico médico"
+],
+[
+"Incisional profunda",
+"Fáscia e músculo",
+"Drenagem purulenta da parte profunda; deiscência espontânea ou abertura com febre/dor localizada; abscesso"
+],
+[
+"Órgão/cavidade",
+"Órgãos e espaços manipulados",
+"Drenagem purulenta por dreno; cultura de material do órgão/espaço; abscesso em imagem ou reoperação + critério de sítio específico"
+]
+]
+},
+"caixas": [
+{
+"tipo": "atencao",
+"texto": "Inflamação mínima restrita aos pontos de sutura (abscesso de ponto) não é ISC. Confira os critérios detalhados na nota técnica vigente da Anvisa antes de notificar."
+}
+]
+},
+{
+"t": "Classificação da ferida operatória e risco",
+"texto": [
+"O potencial de contaminação é dividido em quatro classes. Junto com o escore ASA e a duração da cirurgia (acima do percentil 75 para o procedimento), compõe o índice de risco NNIS, usado para estratificar a taxa esperada de ISC."
+],
+"tabela": {
+"cab": [
+"Classe",
+"Definição",
+"Exemplos",
+"Profilaxia"
+],
+"linhas": [
+[
+"Limpa",
+"Sem abertura de tratos respiratório, digestivo, genital ou urinário; sem inflamação",
+"Herniorrafia, tireoidectomia, mastectomia",
+"Só se implante ou se ISC for catastrófica (cardíaca, ortopédica com prótese, neurocirurgia)"
+],
+[
+"Potencialmente contaminada",
+"Abertura controlada desses tratos, sem extravasamento",
+"Colecistectomia eletiva, gastrectomia, histerectomia",
+"Sim"
+],
+[
+"Contaminada",
+"Extravasamento grosseiro do TGI, quebra de técnica, ferida traumática recente, inflamação aguda sem pus",
+"Apendicite não perfurada, colectomia com derramamento",
+"Sim"
+],
+[
+"Infectada (suja)",
+"Pus, víscera perfurada, ferida traumática antiga com tecido desvitalizado",
+"Peritonite fecal, abscesso",
+"Tratamento antibiótico (não é profilaxia)"
+]
+]
+}
+},
+{
+"t": "Fatores de risco e microbiologia",
+"texto": [
+"Fatores do paciente: diabetes e hiperglicemia perioperatória, obesidade, tabagismo, desnutrição, imunossupressão, idade avançada, colonização por S. aureus e infecção em outro sítio. Fatores do procedimento: tricotomia com lâmina, duração prolongada, hipotermia, hipóxia, transfusão, técnica cirúrgica traumática, drenos e corpos estranhos.",
+"Staphylococcus aureus é o agente mais comum nas cirurgias limpas; estafilococos coagulase-negativos predominam em próteses. Em cirurgias do trato digestivo, predominam enterobactérias e anaeróbios (Bacteroides fragilis). ISC precoce (24–48 h) com dor desproporcional, crepitação, bolhas e toxemia sugere infecção necrosante por Streptococcus pyogenes ou Clostridium — urgência cirúrgica.",
+"A cirurgia em paciente com infecção ativa em outro sítio (urinária, cutânea, dentária) deve ser adiada quando eletiva, pois aumenta o risco de ISC por disseminação hematogênica. O tabagismo prejudica a oxigenação tecidual, e a interrupção por algumas semanas antes da cirurgia reduz complicações de ferida. Em cirurgia colorretal eletiva, a combinação de preparo mecânico com antibiótico oral (por exemplo, neomicina e metronidazol) na véspera é recomendada por várias sociedades para reduzir ISC, além da profilaxia venosa."
+]
+},
+{
+"t": "Prevenção: medidas com evidência",
+"itens": [
+"Banho pré-operatório com sabão (com ou sem clorexidina) na noite anterior ou no dia.",
+"Não remover pelos de rotina; se necessário, usar tricotomizador elétrico imediatamente antes da cirurgia — nunca lâmina.",
+"Antissepsia da pele com solução alcoólica (clorexidina alcoólica preferida).",
+"Antibiótico profilático nos 60 minutos antes da incisão (120 min para vancomicina e fluoroquinolonas).",
+"Glicemia perioperatória < 200 mg/dL em diabéticos e não diabéticos.",
+"Normotermia e oxigenação adequada.",
+"Descolonização nasal com mupirocina em portadores de S. aureus para cirurgia cardíaca e ortopédica.",
+"Não prolongar a profilaxia depois do fechamento da ferida (no máximo 24 horas)."
+],
+"caixas": [
+{
+"tipo": "chave",
+"texto": "Profilaxia padrão: cefazolina 2 g IV (3 g se ≥ 120 kg), 30–60 min antes da incisão, repetida a cada 4 horas de cirurgia ou se sangramento > 1.500 mL. Em cirurgia colorretal, associar cobertura anaeróbia (metronidazol)."
+}
+]
+},
+{
+"t": "Tratamento",
+"texto": [
+"O tratamento da ISC superficial é essencialmente a abertura da ferida, drenagem, limpeza e curativo, com cicatrização por segunda intenção; antibiótico sistêmico entra quando há celulite extensa, sinais sistêmicos (febre, leucocitose) ou imunossupressão. ISC profunda e de órgão/cavidade exigem drenagem (percutânea guiada por imagem ou cirúrgica) e antibiótico com espectro guiado pelo sítio e pela microbiologia local. Infecções necrosantes exigem desbridamento extenso imediato associado a antibiótico de amplo espectro com clindamicina."
+]
+},
+{
+"t": "Bundle e indicadores",
+"texto": [
+"Os serviços de controle de infecção trabalham com pacotes de medidas (bundles) auditados por lista de verificação: momento correto do antibiótico, remoção adequada de pelos, controle glicêmico, normotermia e antissepsia com solução alcoólica. A adesão ao pacote, e não apenas a taxa de ISC, é monitorada. A taxa de ISC é calculada por procedimento (número de ISC dividido pelo número de cirurgias do tipo, multiplicado por 100) e deve ser comparada estratificando por risco, já que hospitais de referência como os da rede estadual da Bahia operam pacientes mais graves.",
+"A Lista de Verificação de Segurança Cirúrgica da OMS (Cirurgia Segura Salva Vidas), adotada pelo Programa Nacional de Segurança do Paciente, inclui a confirmação da administração do antibiótico profilático nos 60 minutos anteriores à incisão. A vigilância pós-alta é essencial: grande parte das ISC aparece depois que o paciente deixa o hospital, e por isso telefonemas ou retornos programados fazem parte da busca ativa."
+],
+"caixas": [
+{
+"tipo": "chave",
+"texto": "Pacote mínimo de prevenção de ISC: antibiótico no momento certo (até 60 min antes), remoção de pelos só com tricotomizador, glicemia < 200 mg/dL, normotermia e antissepsia com solução alcoólica."
+}
+]
+},
+{
+"t": "Como cai na prova",
+"texto": [
+"As bancas pedem: classificar a ferida (colecistectomia eletiva = potencialmente contaminada; apendicite perfurada = infectada), indicar ou não profilaxia (herniorrafia sem tela: não; com tela: aceita-se), o momento ideal (até 60 min antes da incisão), o antibiótico (cefazolina) e o tempo máximo (24 h). Em discursivas, cobram o prazo de vigilância com implante (90 dias) e as medidas do bundle de prevenção."
+],
+"caixas": [
+{
+"tipo": "dica",
+"texto": "Pegadinha: tricotomia com lâmina no dia anterior aumenta a ISC por microlesões. E antibiótico após o fechamento da pele não reduz infecção — só aumenta resistência e C. difficile."
+}
+]
+}
+],
+"refs": [
+"Anvisa. Nota Técnica GVIMS/GGTES/DIRE3/Anvisa nº 03/2026 — Critérios diagnósticos das IRAS de notificação nacional obrigatória, 2026 (republicada em 14/07/2026)",
+"Anvisa. Medidas de prevenção de infecção relacionada à assistência à saúde, 2017",
+"Berríos-Torres SI et al. CDC Guideline for the Prevention of Surgical Site Infection, JAMA Surg, 2017",
+"World Health Organization. Global guidelines for the prevention of surgical site infection, 2ª ed., 2018",
+"Bratzler DW et al. Clinical practice guidelines for antimicrobial prophylaxis in surgery (ASHP/IDSA/SIS/SHEA), 2013",
+"Stevens DL et al. IDSA Practice Guidelines for Skin and Soft Tissue Infections, 2014"
+]
+},
+{
+"tema": "Anestesia para o generalista",
+"area": "Cirurgia",
+"atualizado": "01/12/2026",
+"blocos": [
+{
+"t": "Regulação e avaliação pré-anestésica",
+"texto": [
+"No Brasil, a prática da anestesia é regulamentada pela Resolução CFM nº 2.174/2017, que define as condições mínimas de segurança (monitorização, equipamentos, fármacos obrigatórios), a documentação pré, intra e pós-operatória, a responsabilidade do diretor técnico e as regras da sala de recuperação pós-anestésica (SRPA). A avaliação pré-anestésica, preferencialmente em consulta prévia para procedimentos eletivos, avalia comorbidades, via aérea, jejum, alergias e medicações, e registra a classificação ASA.",
+"A classificação do estado físico da ASA não é um escore de risco cirúrgico propriamente dito, mas é preditora de complicações e obrigatória no prontuário. O sufixo \"E\" indica cirurgia de emergência."
+],
+"tabela": {
+"cab": [
+"ASA",
+"Definição",
+"Exemplo"
+],
+"linhas": [
+[
+"I",
+"Saudável",
+"Adulto sem doença, não fumante"
+],
+[
+"II",
+"Doença sistêmica leve",
+"HAS ou DM controlados, tabagista, gestante, obesidade 30–40, etilismo social"
+],
+[
+"III",
+"Doença sistêmica grave",
+"DM ou HAS mal controlados, DPOC, obesidade ≥ 40, hepatite ativa, diálise regular, IAM > 3 meses"
+],
+[
+"IV",
+"Doença sistêmica grave, ameaça constante à vida",
+"IAM ou AVC < 3 meses, isquemia ativa, disfunção valvar grave, sepse"
+],
+[
+"V",
+"Moribundo, não sobrevive sem a cirurgia",
+"Aneurisma roto, trauma maciço"
+],
+[
+"VI",
+"Morte encefálica, doador de órgãos",
+"—"
+]
+]
+}
+},
+{
+"t": "Avaliação da via aérea",
+"texto": [
+"Prever via aérea difícil é obrigatório. A classificação de Mallampati (paciente sentado, boca aberta, língua protrusa, sem fonação) varia de I (palato mole, fauces, úvula e pilares visíveis) a IV (só palato duro). Somam-se distância tireomentoniana menor que 6 cm, abertura bucal menor que 3 cm, mobilidade cervical reduzida, pescoço curto e grosso, retrognatia, obesidade e apneia do sono. Cormack-Lehane descreve a visão na laringoscopia (grau I: glote toda visível; IV: nem epiglote)."
+],
+"caixas": [
+{
+"tipo": "mnemonico",
+"texto": "Mallampati PUFP: classe I vê Pilares, Úvula, Fauces e Palato; II perde os pilares; III vê só a base da úvula e palato mole; IV só palato duro."
+}
+]
+},
+{
+"t": "Tipos de anestesia e fármacos",
+"texto": [
+"A anestesia geral combina hipnose, analgesia, imobilidade e controle de reflexos. Indutores venosos: propofol (mais usado; hipotensão, antiemético), etomidato (estabilidade hemodinâmica; supressão adrenal transitória), cetamina (broncodilatadora, mantém pressão; útil no choque e no asmático; aumenta secreções e pode causar alucinações). Bloqueadores neuromusculares: succinilcolina (despolarizante, início rápido) e rocurônio (adespolarizante, revertido pelo sugamadex).",
+"Na sequência rápida de intubação (estômago cheio, emergência), pré-oxigena-se, administra-se indutor e bloqueador de início rápido sem ventilação com pressão positiva entre a indução e a intubação, quando possível. A anestesia regional inclui raquianestesia (espaço subaracnoide, dose pequena, bloqueio rápido e denso), peridural (espaço peridural, dose maior, permite cateter e analgesia contínua) e bloqueios de nervos periféricos."
+],
+"tabela": {
+"cab": [
+"Característica",
+"Raquianestesia",
+"Peridural"
+],
+"linhas": [
+[
+"Espaço",
+"Subaracnoide (abaixo de L2 no adulto)",
+"Peridural (qualquer nível)"
+],
+[
+"Volume de anestésico",
+"Pequeno",
+"Grande"
+],
+[
+"Início",
+"Rápido",
+"Lento"
+],
+[
+"Cateter contínuo",
+"Raro",
+"Comum (analgesia pós-operatória, trabalho de parto)"
+],
+[
+"Complicação típica",
+"Cefaleia pós-punção (postural)",
+"Injeção intravascular ou subaracnoide inadvertida"
+]
+]
+},
+"caixas": [
+{
+"tipo": "atencao",
+"texto": "Succinilcolina é contraindicada em hipercalemia, grandes queimados e trauma por esmagamento após as primeiras 24–48 h, lesão medular/denervação, doenças neuromusculares e história de hipertermia maligna."
+}
+]
+},
+{
+"t": "Anestésicos locais e toxicidade",
+"texto": [
+"Os anestésicos locais são amidas (lidocaína, bupivacaína, ropivacaína — todos com \"i\" antes de \"caína\") ou ésteres (procaína, tetracaína, benzocaína). Ésteres são mais alergênicos (metabólito PABA). As doses máximas usuais citadas nos textos de referência são lidocaína 4,5 mg/kg sem vasoconstritor e 7 mg/kg com adrenalina, e bupivacaína 2,5 mg/kg; confira a bula e o protocolo da instituição. Adrenalina é evitada em extremidades com circulação terminal apenas por tradição — estudos mostram segurança em dedos, mas siga o serviço.",
+"A intoxicação sistêmica (LAST) começa com sintomas neurológicos — gosto metálico, zumbido, parestesia perioral, agitação — e evolui com convulsões e colapso cardiovascular (bupivacaína é a mais cardiotóxica). Tratamento: interromper a injeção, via aérea e oxigênio, benzodiazepínico para convulsão e emulsão lipídica a 20%; na PCR, reduzir a dose de adrenalina."
+],
+"caixas": [
+{
+"tipo": "mnemonico",
+"texto": "Amidas têm dois \"i\": lIdocaÍna, bupIvacaÍna, ropIvacaÍna. Ésteres têm um só: procaína, tetracaína."
+}
+]
+},
+{
+"t": "Complicações graves",
+"itens": [
+"Hipertermia maligna: herança autossômica dominante (RYR1), desencadeada por halogenados e succinilcolina; sinal precoce é aumento do CO2 expirado, depois rigidez, taquicardia, hipertermia, rabdomiólise e hipercalemia. Tratamento: suspender o agente, hiperventilar com O2 a 100% e dantroleno 2,5 mg/kg IV, repetido até controle.",
+"Broncoaspiração: prevenir com jejum adequado e sequência rápida em estômago cheio.",
+"Náuseas e vômitos pós-operatórios: risco pelo escore de Apfel (mulher, não fumante, história de NVPO/cinetose, opioide pós-operatório); profilaxia multimodal (dexametasona, ondansetrona).",
+"Cefaleia pós-raqui: piora em pé e melhora deitado; tratamento conservador e, se refratária, tampão sanguíneo peridural."
+]
+},
+{
+"t": "Recuperação pós-anestésica",
+"texto": [
+"A Resolução CFM nº 2.174/2017 tornou obrigatória a monitorização na SRPA, incluindo movimento dos membros após anestesia regional, temperatura com meios para manter normotermia e controle de náuseas e vômitos, e permitiu que a alta da SRPA seja dada também pelo médico plantonista da unidade. A alta usa critérios objetivos; o mais cobrado é o índice de Aldrete-Kroulik (atividade, respiração, circulação, consciência e saturação de O2, cada um de 0 a 2), com alta geralmente a partir de 9 ou 10 pontos.",
+"Na SRPA, as intercorrências mais frequentes são náuseas e vômitos, dor, hipotermia com tremores, hipoxemia por depressão respiratória residual ou obstrução da via aérea superior, hipotensão por sangramento ou efeito residual de bloqueio neuroaxial e agitação ao despertar (delirium de emergência, mais comum em crianças e idosos). O bloqueio neuromuscular residual é causa importante de hipoxemia e broncoaspiração: a monitorização quantitativa com sequência de quatro estímulos e a reversão adequada (neostigmina ou sugamadex) reduzem esse risco."
+]
+},
+{
+"t": "Sedação e analgesia fora do centro cirúrgico",
+"texto": [
+"O generalista frequentemente faz sedação para procedimentos (redução de luxação, cardioversão, drenagem de abscesso) em pronto atendimento. A sedação é um contínuo — mínima, moderada, profunda e anestesia geral — e o paciente pode passar de um nível para outro sem intenção. Por isso, a regra é estar preparado para resgatar o nível imediatamente mais profundo: material de via aérea, oxigênio, aspiração, monitorização com oximetria e, idealmente, capnografia, além de uma pessoa dedicada só à monitorização. Fármacos comuns: midazolam (reverte com flumazenil), fentanil (reverte com naloxona), cetamina (preserva reflexos e respiração) e propofol (curta duração, maior risco de depressão respiratória).",
+"Na analgesia pós-operatória, a estratégia é multimodal: dipirona e/ou paracetamol, anti-inflamatório quando não houver contraindicação, anestesia regional ou infiltração da ferida, e opioide apenas para dor de resgate. Isso reduz náuseas, íleo, sedação e risco de dependência."
+],
+"caixas": [
+{
+"tipo": "atencao",
+"texto": "Flumazenil e naloxona têm meia-vida mais curta que muitos sedativos e opioides: após a reversão, o paciente pode voltar a deprimir a respiração. Mantenha observação."
+}
+]
+},
+{
+"t": "Como cai na prova",
+"texto": [
+"Clássicos: classificar ASA em caso clínico; reconhecer hipertermia maligna (aumento do EtCO2 e rigidez após halogenado) e prescrever dantroleno; escolher cetamina para indução no choque ou no asmático; diferenciar raqui de peridural; identificar intoxicação por anestésico local e indicar emulsão lipídica; e reconhecer cefaleia pós-punção."
+],
+"caixas": [
+{
+"tipo": "dica",
+"texto": "Gestante é ASA II por definição. Obesidade com IMC ≥ 40 já é ASA III."
+}
+]
+}
+],
+"refs": [
+"Conselho Federal de Medicina. Resolução CFM nº 2.174/2017 — prática do ato anestésico (vigente)",
+"American Society of Anesthesiologists. ASA Physical Status Classification System, atualização 2020",
+"Apfelbaum JL et al. 2022 ASA Practice Guidelines for Management of the Difficult Airway",
+"Neal JM et al. ASRA Practice Advisory on Local Anesthetic Systemic Toxicity, 2020",
+"Gan TJ et al. Fourth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting, 2020",
+"Miller's Anesthesia, 9ª ed.",
+"Manica J. Anestesiologia, 4ª ed."
+]
+}
+],
+"questoes": [
+{
+"id": "f-preop01",
+"area": "cir",
+"tema": "Pré e pós-operatório",
+"tipo": "mc",
+"estilo": "SUS-BA",
+"fonte": "autoral",
+"caso": "Homem de 64 anos, hipertenso e diabético em uso de metformina e dapagliflozina, será submetido a colecistectomia videolaparoscópica eletiva no Hospital Roberto Santos. Sobe dois lances de escada sem sintomas. ECG de repouso normal; creatinina 1,1 mg/dL.",
+"enunciado": "Qual a conduta pré-operatória mais adequada?",
+"alternativas": [
+"Solicitar cintilografia miocárdica antes da cirurgia",
+"Suspender a dapagliflozina 3 a 4 dias antes e manter a programação cirúrgica",
+"Iniciar betabloqueador na manhã da cirurgia",
+"Suspender a metformina 30 dias antes",
+"Solicitar ecocardiograma de estresse com dobutamina"
+],
+"correta": 1,
+"comentario": "Capacidade funcional ≥ 4 MET e ausência de condição cardíaca ativa dispensam testes adicionais (AHA/ACC 2024: teste de estresse só em selecionados com capacidade ruim/desconhecida e risco elevado). A diretriz recomenda suspender iSGLT2 3–4 dias antes pelo risco de cetoacidose euglicêmica (classe 1). Betabloqueador não deve ser iniciado no dia da cirurgia."
+},
+{
+"id": "f-preop02",
+"area": "cir",
+"tema": "Pré e pós-operatório",
+"tipo": "mc",
+"estilo": "ENARE",
+"fonte": "autoral",
+"caso": "Mulher de 58 anos submetida a colectomia direita por adenocarcinoma apresenta, no 6º dia de pós-operatório, febre de 38,6 °C, taquicardia de 118 bpm, dor abdominal difusa e saída de secreção fecaloide pelo dreno.",
+"enunciado": "A hipótese mais provável é:",
+"alternativas": [
+"Atelectasia",
+"Infecção urinária associada a sonda",
+"Deiscência de anastomose",
+"Reação febril à transfusão",
+"Flebite de acesso periférico"
+],
+"correta": 2,
+"comentario": "Febre entre o 5º e o 7º dia com taquicardia, dor e conteúdo entérico pelo dreno caracteriza deiscência de anastomose (cronologia dos 5 W — Sabiston). Conduta: reanimação, antibiótico e avaliação para reabordagem ou drenagem."
+},
+{
+"id": "f-preop03",
+"area": "cir",
+"tema": "Pré e pós-operatório",
+"tipo": "curta",
+"estilo": "SUS-BA",
+"fonte": "autoral",
+"caso": "Paciente de 70 anos com fibrilação atrial em uso de apixabana, sem AVC prévio, será submetido a hernioplastia inguinal eletiva. Não tem prótese valvar.",
+"enunciado": "Deve ser feita ponte com heparina durante a suspensão do anticoagulante? Justifique.",
+"resposta": "Não. Basta suspender o anticoagulante antes da cirurgia sem ponte; a ponte com heparina aumenta sangramento sem reduzir eventos e fica reservada a alto risco trombótico (prótese mitral mecânica, trombo em VE recente, FA com AVC recente).",
+"comentario": "A AHA/ACC 2024 classifica a ponte com heparina como potencialmente danosa (classe 3) na maioria dos anticoagulados e a admite (2a) apenas em alto risco trombótico."
+},
+{
+"id": "f-remt01",
+"area": "cir",
+"tema": "Resposta endócrino-metabólica ao trauma",
+"tipo": "mc",
+"estilo": "SUS-BA",
+"fonte": "autoral",
+"caso": "Homem de 30 anos, vítima de acidente de moto na BR-324, está no 3º dia de internação no Hospital Geral do Estado após laparotomia por lesão esplênica e fratura de fêmur. Não é diabético, mas tem glicemias entre 180 e 220 mg/dL.",
+"enunciado": "Qual hormônio NÃO está aumentado nessa fase da resposta ao trauma?",
+"alternativas": [
+"Cortisol",
+"Glucagon",
+"Hormônio antidiurético",
+"Testosterona",
+"Adrenalina"
+],
+"correta": 3,
+"comentario": "Na REMT aumentam cortisol, catecolaminas, glucagon, GH, ADH e aldosterona; caem testosterona, T3 e a ação da insulina (resistência periférica), o que explica a hiperglicemia do estresse (Sabiston, 21ª ed.)."
+},
+{
+"id": "f-remt02",
+"area": "cir",
+"tema": "Resposta endócrino-metabólica ao trauma",
+"tipo": "mc",
+"estilo": "ENARE",
+"fonte": "autoral",
+"caso": "Paciente séptico no 5º dia de UTI após peritonite fecal mantém perda importante de massa muscular apesar de receber glicose intravenosa.",
+"enunciado": "Sobre a resposta metabólica desse paciente, é correto afirmar:",
+"alternativas": [
+"A proteólise é suprimida pela oferta de glicose, como no jejum simples",
+"A principal fonte de glicose após esgotamento do glicogênio é a gliconeogênese a partir de aminoácidos musculares",
+"A cetogênese é mais intensa que no jejum simples",
+"O balanço nitrogenado é positivo",
+"O gasto energético está reduzido, característico da fase de fluxo"
+],
+"correta": 1,
+"comentario": "No trauma/sepse, a proteólise muscular persiste apesar da oferta de glicose, fornecendo alanina e glutamina para gliconeogênese; o balanço nitrogenado é negativo e a fase de fluxo é hipermetabólica (Sabiston; ESPEN UTI 2019)."
+},
+{
+"id": "f-remt03",
+"area": "cir",
+"tema": "Resposta endócrino-metabólica ao trauma",
+"tipo": "curta",
+"estilo": "SUS-BA",
+"fonte": "autoral",
+"caso": "No primeiro dia de pós-operatório de gastrectomia, a paciente apresenta diurese de 0,5 mL/kg/h, sódio sérico de 133 mEq/L e potássio de 4,6 mEq/L, hemodinamicamente estável.",
+"enunciado": "Cite os dois hormônios responsáveis pela retenção hídrica e de sódio nessa fase e uma medida de prescrição para evitar hiponatremia.",
+"resposta": "ADH (vasopressina) e aldosterona. Evitar soluções hipotônicas na manutenção, preferindo soluções isotônicas/balanceadas com volume ajustado.",
+"comentario": "A REMT eleva ADH e aldosterona, causando oligúria e tendência à hiponatremia dilucional nas primeiras 24–48 h (Sabiston; NICE CG174)."
+},
+{
+"id": "f-cicat01",
+"area": "cir",
+"tema": "Cicatrização e feridas",
+"tipo": "mc",
+"estilo": "SUS-BA",
+"fonte": "autoral",
+"caso": "Mulher negra de 25 anos, de Salvador, procura a UBS por lesão endurecida e pruriginosa em lóbulo da orelha que surgiu meses após colocação de brinco e ultrapassa os limites da perfuração original. Já foi excisada uma vez e recidivou.",
+"enunciado": "O diagnóstico e o tratamento mais adequados são:",
+"alternativas": [
+"Cicatriz hipertrófica; observação, pois regride espontaneamente",
+"Queloide; corticoide intralesional, podendo associar excisão com corticoide ou radioterapia",
+"Queloide; nova excisão isolada",
+"Carcinoma espinocelular; amputação do lóbulo",
+"Granuloma piogênico; cauterização química"
+],
+"correta": 1,
+"comentario": "Queloide ultrapassa os limites da ferida, surge tardiamente, não regride e recidiva muito após excisão isolada; o tratamento é corticoide intralesional, com excisão associada a terapia adjuvante (Sabiston, Wound Healing)."
+},
+{
+"id": "f-cicat02",
+"area": "cir",
+"tema": "Cicatrização e feridas",
+"tipo": "mc",
+"estilo": "ENARE",
+"fonte": "autoral",
+"caso": "Residente de cirurgia estuda a fase proliferativa da cicatrização de uma laparotomia.",
+"enunciado": "Assinale a alternativa correta:",
+"alternativas": [
+"O neutrófilo é a célula indispensável à cicatrização",
+"O colágeno tipo I predomina nas primeiras semanas",
+"A força tênsil da cicatriz madura atinge 100% da pele normal",
+"O miofibroblasto é responsável pela contração da ferida",
+"A vitamina C reverte o efeito do corticoide sobre a cicatrização"
+],
+"correta": 3,
+"comentario": "Macrófago é a célula indispensável; colágeno III predomina inicialmente e é substituído pelo tipo I; a força tênsil máxima é cerca de 80%; a vitamina A, e não a C, reverte parcialmente o efeito do corticoide (Sabiston)."
+},
+{
+"id": "f-cicat03",
+"area": "cir",
+"tema": "Cicatrização e feridas",
+"tipo": "curta",
+"estilo": "SUS-BA",
+"fonte": "autoral",
+"caso": "Lavrador de 45 anos chega à UPA de Vitória da Conquista com ferimento perfurocontuso em pé por prego enferrujado há 10 horas. Não sabe informar a vacinação antitetânica.",
+"enunciado": "Qual a profilaxia antitetânica indicada?",
+"resposta": "Limpeza e desbridamento da ferida, iniciar/completar esquema vacinal (dT) e administrar imunização passiva (soro antitetânico ou imunoglobulina humana antitetânica), por ser ferimento de alto risco com vacinação desconhecida.",
+"comentario": "Conforme o Guia de Vigilância em Saúde (MS, 2024), ferimento de alto risco em pessoa com vacinação incerta exige vacina e imunização passiva, além do cuidado local."
+},
+{
+"id": "f-hidro01",
+"area": "cir",
+"tema": "Equilíbrio hidroeletrolítico cirúrgico",
+"tipo": "mc",
+"estilo": "SUS-BA",
+"fonte": "autoral",
+"caso": "Homem de 52 anos com estenose pilórica por úlcera péptica vomita há 7 dias. Está desidratado. Gasometria: pH 7,54, HCO3 38 mEq/L; Na 132, K 2,8, Cl 82 mEq/L. Urina com pH 5,5.",
+"enunciado": "A conduta inicial mais adequada é:",
+"alternativas": [
+"Bicarbonato de sódio IV",
+"Soro glicosado 5% e furosemida",
+"Soro fisiológico 0,9% com reposição de cloreto de potássio",
+"Acetazolamida isolada",
+"Ringer lactato e restrição de potássio"
+],
+"correta": 2,
+"comentario": "Alcalose metabólica hipoclorêmica e hipocalêmica com acidúria paradoxal por perda de HCl e hipovolemia: corrige-se com volume e cloreto (SF 0,9%) e reposição de KCl (Sabiston, Fluid and Electrolyte Management)."
+},
+{
+"id": "f-hidro02",
+"area": "cir",
+"tema": "Equilíbrio hidroeletrolítico cirúrgico",
+"tipo": "mc",
+"estilo": "ENARE",
+"fonte": "autoral",
+"caso": "Paciente politraumatizado recebe reanimação volêmica de grande volume na sala de emergência.",
+"enunciado": "Em relação às soluções cristaloides, é correto afirmar:",
+"alternativas": [
+"O soro glicosado 5% é a melhor opção para expandir a volemia",
+"Grandes volumes de SF 0,9% podem causar acidose metabólica hiperclorêmica",
+"O Ringer lactato é contraindicado em qualquer hepatopatia",
+"O SF 0,9% tem composição mais próxima do plasma que o Plasma-Lyte",
+"O Ringer lactato não contém cálcio"
+],
+"correta": 1,
+"comentario": "O SF 0,9% tem 154 mEq/L de cloro e, em grande volume, causa acidose hiperclorêmica; soluções balanceadas são preferidas (estudo SMART, NEJM 2018). O SG 5% é água livre e o Ringer contém cálcio."
+},
+{
+"id": "f-hidro03",
+"area": "cir",
+"tema": "Equilíbrio hidroeletrolítico cirúrgico",
+"tipo": "curta",
+"estilo": "SUS-BA",
+"fonte": "autoral",
+"caso": "Adulto de 70 kg ficará em dieta zero por 24 horas após cirurgia, sem perdas anormais.",
+"enunciado": "Calcule a necessidade horária de manutenção hídrica pela regra 4-2-1 e cite a necessidade diária aproximada de potássio.",
+"resposta": "110 mL/h (40 + 20 + 50). Potássio cerca de 1 mEq/kg/dia, aproximadamente 70 mEq/dia.",
+"comentario": "Regra de Holliday-Segar (4-2-1 mL/kg/h) e necessidade basal de 1 mEq/kg/dia de Na e K (Sabiston; NICE CG174)."
+},
+{
+"id": "f-isc01",
+"area": "cir",
+"tema": "Infecção de sítio cirúrgico",
+"tipo": "mc",
+"estilo": "SUS-BA",
+"fonte": "autoral",
+"caso": "Paciente de 48 anos será submetida a colecistectomia videolaparoscópica eletiva por colelitíase sintomática. Pesa 72 kg e não tem alergias.",
+"enunciado": "Quanto à classificação da ferida e à antibioticoprofilaxia, é correto:",
+"alternativas": [
+"Limpa; não há indicação de profilaxia em nenhum caso",
+"Potencialmente contaminada; cefazolina 2 g IV até 60 minutos antes da incisão, dose única",
+"Contaminada; ceftriaxona por 7 dias",
+"Infectada; tratamento com piperacilina-tazobactam",
+"Potencialmente contaminada; cefazolina iniciada após o fechamento da pele e mantida por 5 dias"
+],
+"correta": 1,
+"comentario": "Abertura controlada da via biliar é ferida potencialmente contaminada; a profilaxia é cefazolina 2 g nos 60 minutos antes da incisão, sem estender além de 24 h (ASHP/IDSA 2013; CDC 2017; OMS 2018). Em colecistectomia laparoscópica de baixo risco, alguns serviços dispensam a profilaxia."
+},
+{
+"id": "f-isc02",
+"area": "cir",
+"tema": "Infecção de sítio cirúrgico",
+"tipo": "mc",
+"estilo": "ENARE",
+"fonte": "autoral",
+"caso": "Comissão de Controle de Infecção Hospitalar de hospital em Ilhéus revisa o protocolo de prevenção de ISC.",
+"enunciado": "Qual medida está de acordo com as recomendações vigentes?",
+"alternativas": [
+"Tricotomia com lâmina na noite anterior à cirurgia",
+"Manter antibiótico profilático por 72 horas após cirurgia limpa com prótese",
+"Antissepsia da pele com solução alcoólica de clorexidina",
+"Glicemia perioperatória alvo abaixo de 80 mg/dL",
+"Profilaxia administrada 3 horas antes da incisão"
+],
+"correta": 2,
+"comentario": "CDC 2017 e OMS 2018 recomendam antissepsia com solução alcoólica (clorexidina), remoção de pelos só se necessária e com tricotomizador, antibiótico até 60 min antes da incisão e sem prolongar após o fechamento, e glicemia < 200 mg/dL."
+},
+{
+"id": "f-isc03",
+"area": "cir",
+"tema": "Infecção de sítio cirúrgico",
+"tipo": "curta",
+"estilo": "SUS-BA",
+"fonte": "autoral",
+"caso": "Paciente submetida a artroplastia primária de quadril apresenta, 60 dias após a cirurgia, dor, drenagem purulenta pela ferida e coleção periprotética na imagem.",
+"enunciado": "Esse caso entra como infecção de sítio cirúrgico para notificação? Justifique e classifique.",
+"resposta": "Sim. Artroplastia primária de quadril tem vigilância de 90 dias; trata-se de ISC de órgão/cavidade (infecção periprotética).",
+"comentario": "A Nota Técnica Anvisa nº 03/2026 estabelece 90 dias de vigilância para artroplastia primária de quadril e joelho, entre outros procedimentos com implante, e 30 dias para os demais."
+},
+{
+"id": "f-anest01",
+"area": "cir",
+"tema": "Anestesia para o generalista",
+"tipo": "mc",
+"estilo": "SUS-BA",
+"fonte": "autoral",
+"caso": "Durante colecistectomia sob anestesia geral com sevoflurano e succinilcolina, paciente de 22 anos evolui com aumento progressivo do CO2 expirado, taquicardia, rigidez do masseter e, depois, temperatura de 39,5 °C.",
+"enunciado": "Além de suspender o agente desencadeante e hiperventilar com O2 a 100%, a conduta específica é:",
+"alternativas": [
+"Paracetamol IV",
+"Dantroleno 2,5 mg/kg IV, repetido conforme resposta",
+"Rocurônio para relaxamento",
+"Emulsão lipídica a 20%",
+"Bicarbonato isolado"
+],
+"correta": 1,
+"comentario": "Quadro clássico de hipertermia maligna (halogenado + succinilcolina; sinal precoce é aumento do EtCO2). Tratamento específico: dantroleno 2,5 mg/kg IV, repetido até controle (Miller's Anesthesia, 9ª ed.)."
+},
+{
+"id": "f-anest02",
+"area": "cir",
+"tema": "Anestesia para o generalista",
+"tipo": "mc",
+"estilo": "ENARE",
+"fonte": "autoral",
+"caso": "Mulher de 50 anos, hipertensa controlada com losartana e com IMC de 42 kg/m², será submetida a herniorrafia umbilical eletiva.",
+"enunciado": "Qual a classificação do estado físico pela ASA?",
+"alternativas": [
+"ASA I",
+"ASA II",
+"ASA III",
+"ASA IV",
+"ASA II E"
+],
+"correta": 2,
+"comentario": "Obesidade com IMC ≥ 40 é exemplo de ASA III na classificação da ASA (atualização 2020), independentemente da hipertensão controlada. O sufixo E é reservado à emergência."
+},
+{
+"id": "f-anest03",
+"area": "cir",
+"tema": "Anestesia para o generalista",
+"tipo": "curta",
+"estilo": "SUS-BA",
+"fonte": "autoral",
+"caso": "Durante sutura de laceração extensa com lidocaína sem vasoconstritor em UPA de Juazeiro, paciente de 60 kg refere gosto metálico e parestesia perioral e logo depois apresenta convulsão.",
+"enunciado": "Qual o diagnóstico e o tratamento específico?",
+"resposta": "Intoxicação sistêmica por anestésico local (LAST). Interromper a injeção, garantir via aérea e oxigênio, benzodiazepínico para a convulsão e emulsão lipídica a 20%.",
+"comentario": "A ASRA 2020 orienta emulsão lipídica a 20% na LAST, com suporte de via aérea e benzodiazepínico; na PCR, reduzir a dose de adrenalina."
+}
+],
+"flashcards": [
+{
+"id": "c-preop01",
+"a": "cir",
+"tema": "Pré e pós-operatório",
+"f": "Quais os 6 itens do RCRI (Lee)?",
+"v": "Cirurgia de alto risco, doença coronariana, IC, AVC/AIT, DM com insulina, creatinina > 2 mg/dL."
+},
+{
+"id": "c-preop02",
+"a": "cir",
+"tema": "Pré e pós-operatório",
+"f": "Capacidade funcional que dispensa testes adicionais no pré-operatório?",
+"v": "≥ 4 MET (subir 2 lances de escada sem sintomas)."
+},
+{
+"id": "c-preop03",
+"a": "cir",
+"tema": "Pré e pós-operatório",
+"f": "Quando suspender iSGLT2 antes de cirurgia eletiva (AHA/ACC 2024)?",
+"v": "3 a 4 dias antes (risco de cetoacidose euglicêmica)."
+},
+{
+"id": "c-preop04",
+"a": "cir",
+"tema": "Pré e pós-operatório",
+"f": "Jejum mínimo para líquidos claros e refeição leve (ASA)?",
+"v": "Líquidos claros 2 h; leite materno 4 h; refeição leve 6 h; gordurosa 8 h."
+},
+{
+"id": "c-preop05",
+"a": "cir",
+"tema": "Pré e pós-operatório",
+"f": "Quem precisa de ponte com heparina ao suspender anticoagulante?",
+"v": "Só alto risco trombótico: prótese mitral mecânica, trombo em VE recente, FA com AVC recente."
+},
+{
+"id": "c-preop06",
+"a": "cir",
+"tema": "Pré e pós-operatório",
+"f": "Febre no 5º–7º dia de pós-operatório de cirurgia abdominal: pensar em?",
+"v": "Infecção de sítio cirúrgico e deiscência de anastomose."
+},
+{
+"id": "c-remt01",
+"a": "cir",
+"tema": "Resposta endócrino-metabólica ao trauma",
+"f": "Hormônios que caem na REMT?",
+"v": "Insulina (ação), testosterona, T3, LH/FSH."
+},
+{
+"id": "c-remt02",
+"a": "cir",
+"tema": "Resposta endócrino-metabólica ao trauma",
+"f": "Fases de Cuthbertson da REMT?",
+"v": "Refluxo (ebb, 24–48 h, hipometabólica), fluxo (flow, catabólica) e anabólica."
+},
+{
+"id": "c-remt03",
+"a": "cir",
+"tema": "Resposta endócrino-metabólica ao trauma",
+"f": "Principal fonte de glicose após 24 h de trauma?",
+"v": "Gliconeogênese hepática a partir de aminoácidos musculares (alanina, glutamina), lactato e glicerol."
+},
+{
+"id": "c-remt04",
+"a": "cir",
+"tema": "Resposta endócrino-metabólica ao trauma",
+"f": "Diferença da proteólise no jejum simples e no trauma?",
+"v": "Jejum: proteólise suprimida/adaptada; trauma: persiste apesar da oferta de glicose."
+},
+{
+"id": "c-remt05",
+"a": "cir",
+"tema": "Resposta endócrino-metabólica ao trauma",
+"f": "Por que há oligúria no pós-operatório imediato?",
+"v": "ADH e aldosterona elevados retêm água e sódio."
+},
+{
+"id": "c-remt06",
+"a": "cir",
+"tema": "Resposta endócrino-metabólica ao trauma",
+"f": "Tipo de anestesia que atenua a REMT?",
+"v": "Regional (raqui/peridural), por bloquear a via aferente."
+},
+{
+"id": "c-cicat01",
+"a": "cir",
+"tema": "Cicatrização e feridas",
+"f": "Célula indispensável à fase inflamatória da cicatrização?",
+"v": "Macrófago."
+},
+{
+"id": "c-cicat02",
+"a": "cir",
+"tema": "Cicatrização e feridas",
+"f": "Colágeno da fase inicial e da cicatriz madura?",
+"v": "Tipo III inicialmente; substituído por tipo I na maturação."
+},
+{
+"id": "c-cicat03",
+"a": "cir",
+"tema": "Cicatrização e feridas",
+"f": "Força tênsil máxima da cicatriz?",
+"v": "Cerca de 80% da pele normal."
+},
+{
+"id": "c-cicat04",
+"a": "cir",
+"tema": "Cicatrização e feridas",
+"f": "Queloide x cicatriz hipertrófica: limite da ferida?",
+"v": "Queloide ultrapassa; hipertrófica fica dentro dos limites."
+},
+{
+"id": "c-cicat05",
+"a": "cir",
+"tema": "Cicatrização e feridas",
+"f": "O que é fechamento por terceira intenção?",
+"v": "Fechamento primário retardado: ferida contaminada aberta 3–5 dias e depois suturada."
+},
+{
+"id": "c-cicat06",
+"a": "cir",
+"tema": "Cicatrização e feridas",
+"f": "O que é úlcera de Marjolin?",
+"v": "Carcinoma espinocelular em cicatriz crônica (queimadura, úlcera antiga)."
+},
+{
+"id": "c-hidro01",
+"a": "cir",
+"tema": "Equilíbrio hidroeletrolítico cirúrgico",
+"f": "Regra de Holliday-Segar?",
+"v": "4 mL/kg/h nos primeiros 10 kg, 2 mL/kg/h nos 10 seguintes, 1 mL/kg/h acima de 20 kg."
+},
+{
+"id": "c-hidro02",
+"a": "cir",
+"tema": "Equilíbrio hidroeletrolítico cirúrgico",
+"f": "Distúrbio ácido-base dos vômitos/SNG?",
+"v": "Alcalose metabólica hipoclorêmica e hipocalêmica (com acidúria paradoxal)."
+},
+{
+"id": "c-hidro03",
+"a": "cir",
+"tema": "Equilíbrio hidroeletrolítico cirúrgico",
+"f": "Sódio e cloro do SF 0,9%?",
+"v": "154 mEq/L de cada."
+},
+{
+"id": "c-hidro04",
+"a": "cir",
+"tema": "Equilíbrio hidroeletrolítico cirúrgico",
+"f": "Limite de correção da hiponatremia em 24 h?",
+"v": "8–10 mEq/L (risco de desmielinização osmótica)."
+},
+{
+"id": "c-hidro05",
+"a": "cir",
+"tema": "Equilíbrio hidroeletrolítico cirúrgico",
+"f": "Hipocalemia refratária: o que corrigir antes?",
+"v": "Magnésio."
+},
+{
+"id": "c-hidro06",
+"a": "cir",
+"tema": "Equilíbrio hidroeletrolítico cirúrgico",
+"f": "Distúrbios da síndrome de realimentação?",
+"v": "Hipofosfatemia, hipocalemia, hipomagnesemia (e deficiência de tiamina)."
+},
+{
+"id": "c-isc01",
+"a": "cir",
+"tema": "Infecção de sítio cirúrgico",
+"f": "Prazo de vigilância de ISC com implante (Anvisa 2026)?",
+"v": "90 dias para procedimentos listados (ex.: artroplastia de quadril/joelho, prótese mamária); 30 dias nos demais."
+},
+{
+"id": "c-isc02",
+"a": "cir",
+"tema": "Infecção de sítio cirúrgico",
+"f": "Momento da antibioticoprofilaxia cirúrgica?",
+"v": "Até 60 min antes da incisão (120 min para vancomicina/fluoroquinolona)."
+},
+{
+"id": "c-isc03",
+"a": "cir",
+"tema": "Infecção de sítio cirúrgico",
+"f": "Dose de cefazolina profilática e repique?",
+"v": "2 g IV (3 g se ≥ 120 kg); repetir a cada 4 h ou se sangramento > 1.500 mL."
+},
+{
+"id": "c-isc04",
+"a": "cir",
+"tema": "Infecção de sítio cirúrgico",
+"f": "Colecistectomia eletiva: classe da ferida?",
+"v": "Potencialmente contaminada."
+},
+{
+"id": "c-isc05",
+"a": "cir",
+"tema": "Infecção de sítio cirúrgico",
+"f": "Agente mais comum de ISC em cirurgia limpa?",
+"v": "Staphylococcus aureus."
+},
+{
+"id": "c-isc06",
+"a": "cir",
+"tema": "Infecção de sítio cirúrgico",
+"f": "Tratamento da ISC incisional superficial?",
+"v": "Abrir, drenar e limpar a ferida; antibiótico só se celulite extensa ou sinais sistêmicos."
+},
+{
+"id": "c-anest01",
+"a": "cir",
+"tema": "Anestesia para o generalista",
+"f": "Resolução CFM que regula a prática anestésica?",
+"v": "Resolução CFM nº 2.174/2017."
+},
+{
+"id": "c-anest02",
+"a": "cir",
+"tema": "Anestesia para o generalista",
+"f": "Sinal mais precoce da hipertermia maligna?",
+"v": "Aumento do CO2 expirado (EtCO2)."
+},
+{
+"id": "c-anest03",
+"a": "cir",
+"tema": "Anestesia para o generalista",
+"f": "Tratamento específico da hipertermia maligna?",
+"v": "Dantroleno 2,5 mg/kg IV, repetido até controle."
+},
+{
+"id": "c-anest04",
+"a": "cir",
+"tema": "Anestesia para o generalista",
+"f": "Indutor de escolha no choque ou no asmático?",
+"v": "Cetamina."
+},
+{
+"id": "c-anest05",
+"a": "cir",
+"tema": "Anestesia para o generalista",
+"f": "Antídoto da intoxicação por anestésico local?",
+"v": "Emulsão lipídica a 20%."
+},
+{
+"id": "c-anest06",
+"a": "cir",
+"tema": "Anestesia para o generalista",
+"f": "Classe ASA da gestante saudável e do obeso com IMC ≥ 40?",
+"v": "Gestante ASA II; IMC ≥ 40 ASA III."
+}
+]
+}
