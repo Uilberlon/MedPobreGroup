@@ -1,0 +1,1598 @@
+{
+ "resumos": [
+  {
+   "tema": "Doença diverticular",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Conceitos e epidemiologia",
+     "texto": [
+      "Divertículo colônico é uma herniação da mucosa e da submucosa através da camada muscular, nos pontos fracos onde os vasos retos penetram a parede. Por não conter todas as camadas, é um pseudodivertículo (divertículo falso ou de pulsão). A presença de divertículos sem sintomas é a diverticulose; quando há sintomas ou complicações (inflamação, sangramento), fala-se em doença diverticular.",
+      "No Ocidente, a doença predomina no sigmoide e no cólon esquerdo, ligada a dieta pobre em fibras, aumento da pressão intraluminal, obesidade, sedentarismo, tabagismo e uso de AINE e opioides. Nos asiáticos, o cólon direito é o mais acometido. A prevalência cresce com a idade, mas a diverticulite tem aparecido cada vez mais em adultos jovens, que tendem a ter mais recorrências ao longo da vida, e não necessariamente doença mais grave.",
+      "A maioria das pessoas com diverticulose nunca terá diverticulite: o risco de um episódio ao longo da vida é baixo (cerca de 4–5% nas séries mais recentes). O sangramento diverticular é a causa mais comum de hemorragia digestiva baixa volumosa no idoso e é um problema distinto da inflamação: costuma ser indolor e, curiosamente, vem mais do cólon direito."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Diverticulose = divertículos sem sintomas. Diverticulite = inflamação/microperfuração de um divertículo. Sangramento diverticular = hemorragia indolor, sem inflamação. São três cenários com condutas diferentes."
+      }
+     ]
+    },
+    {
+     "t": "Quadro clínico e diagnóstico da diverticulite",
+     "texto": [
+      "O quadro típico é dor contínua em fossa ilíaca esquerda (a 'apendicite do lado esquerdo'), febre, alteração do hábito intestinal e massa ou empastamento palpável. Náuseas e sintomas urinários podem ocorrer por contiguidade. Pneumatúria e fecalúria sugerem fístula colovesical, a fístula mais comum da doença, mais frequente em homens (na mulher, o útero protege a bexiga, e a fístula colovaginal aparece sobretudo após histerectomia).",
+      "A tomografia computadorizada de abdome e pelve com contraste é o exame de escolha: confirma o diagnóstico, classifica a gravidade, mostra abscesso, ar livre e fístula e ajuda no diferencial com neoplasia, apendicite, doença inflamatória e causas ginecológicas. A ultrassonografia é alternativa aceitável em mãos experientes, útil em gestantes e jovens."
+     ],
+     "itens": [
+      "Laboratório: leucocitose e PCR elevada ajudam a estimar gravidade; PCR muito alta sugere forma complicada.",
+      "Na fase aguda, colonoscopia e enema baritado são evitados pelo risco de perfuração.",
+      "Diferencial importante no idoso: carcinoma de sigmoide perfurado ou bloqueado pode simular diverticulite."
+     ]
+    },
+    {
+     "t": "Classificação de Hinchey",
+     "texto": [
+      "A classificação de Hinchey (com a modificação de Wasvary) organiza a diverticulite complicada e é a mais cobrada nas provas brasileiras. Ela parte do conceito de que a diverticulite é complicada quando há abscesso, peritonite, fístula, obstrução ou perfuração; sem isso, é não complicada. Classificações tomográficas mais modernas (como a WSES) seguem a mesma lógica: ar extraluminal localizado, abscesso pequeno ou grande, ar à distância e líquido difuso."
+     ],
+     "tabela": {
+      "cab": [
+       "Estágio",
+       "Achado",
+       "Conduta habitual"
+      ],
+      "linhas": [
+       [
+        "0",
+        "Diverticulite clínica leve",
+        "Tratamento clínico"
+       ],
+       [
+        "Ia",
+        "Inflamação pericólica ou fleimão confinado",
+        "Tratamento clínico (antibiótico em selecionados)"
+       ],
+       [
+        "Ib",
+        "Abscesso pericólico ou mesocólico",
+        "Antibiótico; drenagem percutânea se abscesso grande (≈ ≥ 3–4 cm)"
+       ],
+       [
+        "II",
+        "Abscesso pélvico, intra-abdominal ou retroperitoneal à distância",
+        "Drenagem percutânea guiada por imagem + antibiótico"
+       ],
+       [
+        "III",
+        "Peritonite purulenta generalizada",
+        "Cirurgia (ressecção; Hartmann ou anastomose primária)"
+       ],
+       [
+        "IV",
+        "Peritonite fecal generalizada",
+        "Cirurgia de urgência (Hartmann em instáveis)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Hinchey sobe de 'perto' para 'longe' e de 'pus' para 'fezes': I pericólico, II à distância, III purulenta, IV fecal."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento da diverticulite não complicada",
+     "texto": [
+      "A grande mudança da última década é que a diverticulite aguda não complicada, em paciente imunocompetente e clinicamente estável, pode ser tratada sem antibiótico. Ensaios como o AVOD e o DIABOLO mostraram que o antibiótico não acelera a recuperação nem reduz complicações ou recorrência nesse grupo. A diretriz do American College of Gastroenterology de 2026 e a atualização EAES-SAGES de 2026 reafirmam o uso seletivo: reservar antibiótico para quem tem sinais de resposta inflamatória sistêmica, imunossupressão, comorbidade importante, idade avançada frágil, doença complicada ou falha da observação.",
+      "O tratamento ambulatorial é a regra quando o paciente tolera via oral, tem dor controlada com analgésicos simples, não tem comorbidade descompensada e tem suporte para retornar se piorar. Internação fica para intolerância oral, dor intensa, sepse, imunossupressão, doença complicada ou ausência de suporte domiciliar. Quando indicado, o antibiótico cobre gram-negativos e anaeróbios (por exemplo, amoxicilina-clavulanato ou ciprofloxacino com metronidazol), em geral por curso curto."
+     ],
+     "itens": [
+      "Dieta: líquida ou leve na fase aguda, liberada conforme tolerância.",
+      "Prevenção: dieta rica em fibras, atividade física, perda de peso e cessar tabagismo; nozes, sementes e milho não precisam ser evitados.",
+      "Mesalazina não previne recorrência de diverticulite; pode ser considerada só na doença diverticular sintomática não complicada (evidência fraca)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha clássica: 'todo paciente com diverticulite deve receber antibiótico' está ERRADO para a forma não complicada em imunocompetente estável. Imunossuprimido, séptico ou complicado: antibiótico sim."
+      }
+     ]
+    },
+    {
+     "t": "Diverticulite complicada e cirurgia de urgência",
+     "texto": [
+      "Abscessos pequenos (menores que cerca de 3–4 cm) costumam responder só ao antibiótico. Abscessos maiores devem ser drenados por via percutânea guiada por TC ou ultrassonografia, o que permite resolver a sepse e, se necessário, operar depois de forma eletiva, em um só tempo.",
+      "Peritonite generalizada (Hinchey III e IV) exige cirurgia. A operação de Hartmann (sigmoidectomia, colostomia terminal e fechamento do coto retal) continua sendo a escolha no paciente instável, em choque séptico, frágil, imunossuprimido ou quando falta experiência. Em paciente estável e com cirurgião experiente, a ressecção com anastomose primária, com ou sem ileostomia de proteção, tem resultados semelhantes e maior chance de reconstrução do trânsito. A lavagem laparoscópica sem ressecção pode ser opção em Hinchey III selecionado, mas tem mais falha e reintervenção e não deve ser usada na peritonite fecal."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Instável, Hinchey IV, imunossuprimido → Hartmann. Estável, centro experiente → ressecção com anastomose primária ± ileostomia de proteção."
+      }
+     ]
+    },
+    {
+     "t": "Cirurgia eletiva e seguimento",
+     "texto": [
+      "O número de episódios deixou de ser critério isolado para indicar colectomia: a antiga regra de operar após dois episódios foi abandonada. A decisão é individual, considerando sintomas persistentes, impacto na qualidade de vida, recorrências frequentes, complicações e risco cirúrgico. Indicações mais aceitas de sigmoidectomia eletiva: fístula (colovesical, colovaginal), estenose, sintomas persistentes ou recorrentes que comprometem a vida do paciente, e após episódio complicado com abscesso tratado (sobretudo em pacientes não frágeis). Imunossuprimidos e transplantados merecem limiar mais baixo para cirurgia.",
+      "A colonoscopia após o episódio serve para excluir neoplasia. Ela é recomendada após diverticulite complicada (risco maior de câncer associado) e quando não há colonoscopia recente de qualidade; após episódio não complicado confirmado por TC em paciente com rastreamento em dia, as diretrizes mais recentes não exigem colonoscopia de rotina, e o paciente segue o rastreamento habitual. No SUS, o rastreamento de risco habitual é feito com pesquisa de sangue oculto imunoquímica bienal dos 50 aos 75 anos (Diretrizes Brasileiras de 2026)."
+     ],
+     "itens": [
+      "Realizar a colonoscopia 6–8 semanas após a resolução do quadro.",
+      "Margem distal da sigmoidectomia: reto superior (anastomose no reto, não no sigmoide distal), para reduzir recorrência.",
+      "Fístula colovesical: diagnóstico por TC (ar na bexiga) e cistoscopia; tratamento com ressecção do sigmoide e reparo vesical."
+     ]
+    },
+    {
+     "t": "Sangramento diverticular",
+     "texto": [
+      "O sangramento diverticular resulta da ruptura dos vasos retos no colo do divertículo e se apresenta como hematoquezia volumosa e indolor, geralmente autolimitada (cerca de 75–80% param espontaneamente). A abordagem segue a da hemorragia digestiva baixa: reanimação, avaliação da estabilidade, exclusão de fonte alta quando há instabilidade (endoscopia digestiva alta), colonoscopia após preparo em até 24 horas no paciente estável e angiotomografia quando há sangramento ativo com instabilidade, seguida de embolização. Cirurgia (colectomia segmentar se o ponto for localizado) fica para falha das demais medidas."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Caso de idoso com dor em fossa ilíaca esquerda, febre e leucocitose → TC com contraste; nunca colonoscopia na fase aguda.",
+      "Diverticulite não complicada em imunocompetente estável → tratamento ambulatorial, antibiótico seletivo.",
+      "Abscesso ≥ 3–4 cm (Hinchey Ib/II) → drenagem percutânea.",
+      "Peritonite fecal em paciente chocado → Hartmann.",
+      "Pneumatúria e fecalúria em homem → fístula colovesical.",
+      "Sangramento volumoso indolor em idoso → divertículo, mais à direita.",
+      "Indicação de cirurgia eletiva não é mais 'dois episódios'."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Nas questões SUS-BA de resposta curta, costuma-se pedir o estágio de Hinchey e a conduta correspondente: escreva os dois (por exemplo, 'Hinchey II – drenagem percutânea guiada por TC e antibioticoterapia')."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "American College of Gastroenterology. Acute Diverticulitis: A Guideline from the American College of Gastroenterology. Am J Gastroenterol, 2026 (lido via resumo NEJM Journal Watch, 19/08/2026)",
+    "Huo B et al. EAES-SAGES Clinical Practice Guideline Update on diverticulitis. Surg Endosc, out/2026 (lido via resumo Epocrates)",
+    "Hall J et al. ASCRS Clinical Practice Guidelines for the Management of Left-sided Colonic Diverticulitis. Dis Colon Rectum, 2020;63(6):728-747",
+    "Sartelli M et al. WSES guidelines for the management of acute left sided colonic diverticulitis in the emergency setting. World J Emerg Surg, 2020;15:32",
+    "Brasil. Ministério da Saúde. Diretrizes Brasileiras do Rastreamento do Câncer de Cólon e Reto — Portaria Conjunta SAES/SCTIE nº 104/2026",
+    "Sabiston Textbook of Surgery, 21ª ed."
+   ]
+  },
+  {
+   "tema": "Doenças orificiais",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Anatomia que explica a clínica",
+     "texto": [
+      "A linha pectínea (denteada) divide o canal anal em duas metades com origem, inervação e drenagem diferentes. Acima dela, o epitélio é colunar, a inervação é visceral (pouca dor) e a drenagem venosa vai para o sistema porta; abaixo, o anoderma é escamoso, rico em inervação somática (muita dor) e drena para a circulação sistêmica. Essa divisão explica por que hemorroidas internas sangram sem doer e por que fissuras, trombose externa e abscessos doem muito.",
+      "No nível da linha pectínea ficam as criptas anais, onde desembocam as glândulas anais. A infecção dessas glândulas (teoria criptoglandular) é a origem da maioria dos abscessos e fístulas. O esfíncter interno é músculo liso involuntário e responde pelo tônus de repouso; o externo é estriado e voluntário."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Dor anal intensa à evacuação + sangue vivo no papel = fissura até prova em contrário. Sangramento indolor que goteja no vaso = hemorroida interna."
+      }
+     ]
+    },
+    {
+     "t": "Doença hemorroidária",
+     "texto": [
+      "Os coxins hemorroidários são estruturas normais que ajudam na continência. Doença hemorroidária é o seu deslizamento e ingurgitamento sintomático, favorecido por constipação, esforço evacuatório, tempo prolongado no vaso, gestação e dieta pobre em fibras. As internas ficam acima da linha pectínea e se manifestam por sangramento vermelho vivo, indolor, e prolapso; as externas ficam abaixo e se manifestam sobretudo por trombose dolorosa.",
+      "As hemorroidas internas são graduadas pelo prolapso (classificação de Goligher), que orienta o tratamento. Diante de sangramento retal, é obrigatório lembrar que a hemorroida não exclui outra causa: pacientes com sinais de alarme, anemia, alteração do hábito intestinal, idade de rastreamento ou história familiar devem fazer colonoscopia."
+     ],
+     "tabela": {
+      "cab": [
+       "Grau (internas)",
+       "Prolapso",
+       "Tratamento preferencial"
+      ],
+      "linhas": [
+       [
+        "I",
+        "Não prolapsa, só sangra",
+        "Fibras, água, ajuste do hábito; ligadura elástica se persistir"
+       ],
+       [
+        "II",
+        "Prolapsa e reduz espontaneamente",
+        "Clínico + ligadura elástica (procedimento ambulatorial de escolha)"
+       ],
+       [
+        "III",
+        "Prolapsa e exige redução manual",
+        "Ligadura elástica em casos selecionados ou hemorroidectomia"
+       ],
+       [
+        "IV",
+        "Prolapso irredutível",
+        "Hemorroidectomia"
+       ]
+      ]
+     },
+     "itens": [
+      "Base para todos: fibras (psyllium) e líquidos — reduzem sintomas em mais da metade dos pacientes; tratar a constipação; evitar esforço e permanência longa no vaso.",
+      "Tópicos (hidrocortisona, anestésicos) e flavonoides orais aliviam dor e prurido por curto prazo.",
+      "Procedimentos ambulatoriais (ligadura elástica, escleroterapia, fotocoagulação por infravermelho) são preferidos à cirurgia quando possível: benefício semelhante, menos complicações.",
+      "Hemorroidectomia excisional (Milligan-Morgan aberta ou Ferguson fechada): graus III–IV, mistas volumosas, falha da ligadura. Técnicas alternativas: desarterialização guiada por Doppler, PPH (grampeador)."
+     ]
+    },
+    {
+     "t": "Trombose hemorroidária externa",
+     "texto": [
+      "A trombose externa se apresenta como nódulo perianal arroxeado, duro e muito doloroso, de início súbito, geralmente após esforço. A dor é máxima nas primeiras 48–72 horas e depois regride espontaneamente. Por isso a regra clássica: se o paciente chega nas primeiras 72 horas, a excisão do trombo com o nódulo (e não só a incisão) sob anestesia local alivia rapidamente e reduz recidiva; após 72 horas, tratamento conservador com analgesia, banhos de assento, fibras e emolientes fecais."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Ligadura elástica é para hemorroida INTERNA (acima da linha pectínea, sem dor). Ligadura abaixo da linha pectínea causa dor intensa. Na trombose externa, excisão (até 72 h) — não ligadura."
+      }
+     ]
+    },
+    {
+     "t": "Fissura anal",
+     "texto": [
+      "Fissura é uma ruptura linear do anoderma, quase sempre na linha média posterior (às 6 horas, em posição de litotomia), menos frequentemente anterior. A tríade clínica é dor intensa durante e após a evacuação, sangue vivo em pequena quantidade e espasmo do esfíncter interno. O espasmo reduz o fluxo sanguíneo local e cria um ciclo de isquemia que impede a cicatrização.",
+      "A fissura aguda tem menos de 6–8 semanas e bordas finas; a crônica tem mais de 6–8 semanas e sinais de cronicidade: plicoma sentinela, papila hipertrófica e fibras do esfíncter interno visíveis no fundo. Fissuras laterais, múltiplas ou indolores levantam suspeita de doença de Crohn, HIV, sífilis, tuberculose ou câncer e exigem investigação."
+     ],
+     "itens": [
+      "Aguda: banhos de assento, fibras e emolientes — cicatrizam quase metade das fissuras agudas.",
+      "Crônica, 1ª linha: esfincterotomia química com nitrato tópico (cicatriza cerca de metade; cefaleia em ≥ 30%) ou bloqueador de canal de cálcio tópico (diltiazem, nifedipino), tão eficaz quanto o nitrato e com menos efeitos adversos.",
+      "Toxina botulínica: eficácia semelhante à terapia tópica; incontinência transitória em cerca de 5%.",
+      "Esfincterotomia lateral interna: padrão-ouro cirúrgico, cicatrização ≥ 88%, com risco de incontinência (até 30%, em geral para gases); evitar em doença inflamatória intestinal, cirurgia anorretal prévia ou lesão esfincteriana — nesses casos, retalho anocutâneo."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Fissura crônica = 'tríade de Brodie': plicoma sentinela + papila hipertrófica + úlcera com fibras do esfíncter interno."
+      }
+     ]
+    },
+    {
+     "t": "Abscesso anorretal",
+     "texto": [
+      "O abscesso resulta da infecção de uma glândula anal que se propaga pelos espaços anatômicos. Classifica-se em perianal (o mais comum), isquiorretal (isquioanal), interesfincteriano e supraelevador. Manifesta-se com dor perianal contínua, latejante, que piora ao sentar, febre e abaulamento com flutuação; nos abscessos profundos (interesfincteriano, supraelevador) pode não haver sinal externo, e o toque retal ou a imagem (TC, RM, ultrassonografia endoanal) fazem o diagnóstico.",
+      "O tratamento é a drenagem cirúrgica imediata, sem esperar flutuação. Antibiótico isolado não trata abscesso. Antibioticoterapia complementar é indicada em celulite extensa, imunossupressão, diabetes descompensado, sepse, valvopatia de risco ou prótese. A doença pode evoluir com fístula em cerca de um terço dos pacientes."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Diabético ou imunossuprimido com dor perineal desproporcional, crepitação e toxemia: pensar em gangrena de Fournier — desbridamento amplo de urgência + antibiótico de amplo espectro."
+      }
+     ]
+    },
+    {
+     "t": "Fístula anal",
+     "texto": [
+      "A fístula é o trajeto crônico entre a cripta (orifício interno) e a pele perianal (orifício externo), com saída intermitente de secreção purulenta. A classificação de Parks se baseia na relação com o esfíncter: interesfinctérica (mais comum), transesfinctérica, supraesfinctérica e extraesfinctérica. A regra de Goodsall ajuda a prever o orifício interno: orifícios externos anteriores à linha transversa do ânus seguem trajeto radial reto; posteriores seguem trajeto curvo até a linha média posterior (exceto os anteriores distantes mais de 3 cm, que podem se comportar como posteriores).",
+      "O tratamento é cirúrgico e busca equilibrar cura e continência. Fístulas simples (interesfinctéricas e transesfinctéricas baixas, sem fatores de risco) são tratadas com fistulotomia. Fístulas complexas (envolvem mais de 30% do esfíncter externo, anteriores na mulher, recidivadas, associadas a Crohn, radiação ou incontinência prévia) exigem técnicas preservadoras de esfíncter: sedenho (seton), retalho de avanço endorretal, LIFT (ligadura do trajeto interesfinctérico). A RM de pelve é o exame de escolha para fístulas complexas."
+     ],
+     "tabela": {
+      "cab": [
+       "Condição",
+       "Achado-chave",
+       "Tratamento de escolha"
+      ],
+      "linhas": [
+       [
+        "Hemorroida interna",
+        "Sangramento indolor, prolapso",
+        "Fibras; ligadura elástica; hemorroidectomia nos graus III–IV"
+       ],
+       [
+        "Trombose externa",
+        "Nódulo roxo doloroso, súbito",
+        "Excisão até 72 h; depois conservador"
+       ],
+       [
+        "Fissura anal",
+        "Dor à evacuação, linha média posterior",
+        "Tópico (nitrato/BCC); esfincterotomia lateral interna na falha"
+       ],
+       [
+        "Abscesso",
+        "Dor contínua, febre, abaulamento",
+        "Drenagem imediata"
+       ],
+       [
+        "Fístula",
+        "Secreção crônica por orifício externo",
+        "Fistulotomia (simples); seton, retalho ou LIFT (complexa)"
+       ],
+       [
+        "Cisto pilonidal",
+        "Abscesso/sinus sacrococcígeo em jovem",
+        "Drenagem na fase aguda; excisão eletiva, depilação"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Doença pilonidal e outras",
+     "texto": [
+      "A doença pilonidal sacrococcígea é uma afecção adquirida, ligada à penetração de pelos na pele do sulco interglúteo, típica de homens jovens, obesos e com muitos pelos (antigamente chamada 'doença do jipe'). A forma aguda é o abscesso, tratado com drenagem lateral à linha média; a forma crônica é tratada com excisão, com fechamento por segunda intenção, primário fora da linha média ou retalhos (Karydakis, Limberg). Depilação reduz recidiva.",
+      "Prurido anal, condilomas (HPV), doença de Crohn perianal e carcinoma do canal anal completam o diferencial. Lesão anal ulcerada, endurecida ou que não cicatriza deve ser biopsiada: o carcinoma epidermoide do canal anal, mais frequente em pessoas que vivem com HIV, é tratado com quimiorradioterapia (esquema de Nigro), e não com cirurgia inicialmente."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Dor lancinante à evacuação + sangue no papel + fissura posterior → tratamento tópico; falha → esfincterotomia lateral interna.",
+      "Fissura lateral ou múltipla → investigar Crohn, IST, HIV, tuberculose, câncer.",
+      "Hemorroida interna grau II sintomática → ligadura elástica.",
+      "Grau IV ou mista volumosa → hemorroidectomia.",
+      "Trombose externa com 24 h → excisão sob anestesia local.",
+      "Abscesso perianal → drenagem já; antibiótico só como adjuvante em situações específicas.",
+      "Fístula com orifício externo posterior → trajeto curvo até a linha média posterior (Goodsall).",
+      "Carcinoma epidermoide do canal anal → quimiorradioterapia (Nigro)."
+     ]
+    }
+   ],
+   "refs": [
+    "ASCRS. The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Hemorrhoids. Dis Colon Rectum, 2024 (resumo: Am Fam Physician 2025;112(6):694-695)",
+    "Stewart DB et al. The ASCRS Clinical Practice Guidelines for the Management of Anal Fissures. Dis Colon Rectum, 2023 (resumo: Am Fam Physician 2024;109(2):188-189)",
+    "Gaertner WB et al. The ASCRS Clinical Practice Guidelines for the Management of Anorectal Abscess, Fistula-in-Ano, and Rectovaginal Fistula. Dis Colon Rectum, 2022;65(8):964-985",
+    "Wald A et al. ACG Clinical Guidelines: Management of Benign Anorectal Disorders. Am J Gastroenterol, 2021;116(10):1987-2008",
+    "Sabiston Textbook of Surgery, 21ª ed."
+   ]
+  },
+  {
+   "tema": "Urologia (litíase, HPB, câncer de próstata)",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Litíase urinária: quadro e diagnóstico",
+     "texto": [
+      "A cólica nefrética é dor lombar súbita, intensa, em cólica, que irradia para flanco, fossa ilíaca e genitália, acompanhada de náuseas, vômitos e inquietação (o paciente não para quieto, ao contrário do peritonítico). Hematúria micro ou macroscópica está presente na maioria. Cálculos no ureter distal causam sintomas irritativos vesicais (urgência, polaciúria). Os cálculos de oxalato de cálcio são os mais comuns; os de estruvita (fosfato amoníaco-magnesiano) se associam a infecção por bactérias produtoras de urease (Proteus) e formam coraliformes; os de ácido úrico são radiotransparentes.",
+      "A tomografia sem contraste de baixa dose é o exame de maior acurácia e o padrão na emergência para adultos. A ultrassonografia é a primeira escolha em gestantes e crianças e uma alternativa razoável inicial em adultos, sobretudo jovens, para reduzir radiação. Exames laboratoriais: urina tipo 1 e urocultura, creatinina, hemograma e PCR quando há suspeita de infecção."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Cálculo obstrutivo + febre/sinais de infecção = emergência urológica. Desobstruir JÁ (cateter duplo J ou nefrostomia percutânea) + antibiótico. Tratamento definitivo do cálculo só depois que a infecção resolver."
+      }
+     ]
+    },
+    {
+     "t": "Litíase: tratamento",
+     "texto": [
+      "Na cólica, a analgesia de primeira escolha é o AINE (diclofenaco, cetorolaco), salvo contraindicação (doença renal, gestação); opioide fica como resgate. Hidratação venosa vigorosa não ajuda na eliminação do cálculo. A conduta depois da dor depende do tamanho, da localização, da infecção, da função renal e dos sintomas."
+     ],
+     "tabela": {
+      "cab": [
+       "Situação",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Cálculo ureteral ≤ 5 mm, sem complicação",
+        "Observação: alta chance de eliminação espontânea"
+       ],
+       [
+        "Cálculo ureteral distal > 5 mm (até ~10 mm), sem complicação",
+        "Terapia expulsiva com alfabloqueador (tansulosina) por até 4–6 semanas, com seguimento"
+       ],
+       [
+        "Cálculo ureteral > 10 mm, dor refratária, falha da expulsiva",
+        "Ureterolitotripsia (ureteroscopia) ou LECO"
+       ],
+       [
+        "Cálculo renal < 20 mm",
+        "LECO ou ureteroscopia flexível"
+       ],
+       [
+        "Cálculo renal > 20 mm ou coraliforme",
+        "Nefrolitotripsia percutânea"
+       ],
+       [
+        "Obstrução + infecção, rim único obstruído, anúria, LRA",
+        "Desobstrução urgente (duplo J ou nefrostomia)"
+       ]
+      ]
+     },
+     "itens": [
+      "Prevenção (todos): ingesta hídrica para diurese > 2–2,5 L/dia, dieta com pouco sal e proteína animal moderada; não restringir cálcio da dieta (aumenta a absorção de oxalato).",
+      "Investigação metabólica (urina de 24 h) em recorrentes, crianças, rim único e casos de alto risco.",
+      "Citrato de potássio: hipocitratúria e litíase de ácido úrico (alcaliniza a urina, dissolve o cálculo úrico). Tiazídico: hipercalciúria. Alopurinol: hiperuricosúria com litíase de cálcio recorrente."
+     ]
+    },
+    {
+     "t": "Hiperplasia prostática benigna (HPB)",
+     "texto": [
+      "A HPB é o crescimento não maligno da zona de transição da próstata, dependente de di-hidrotestosterona, muito prevalente após os 50 anos. Causa sintomas do trato urinário inferior (STUI): de esvaziamento (jato fraco, hesitação, gotejamento, esvaziamento incompleto) e de armazenamento (noctúria, urgência, polaciúria). A intensidade é medida pelo IPSS (escore internacional de sintomas prostáticos): leve 0–7, moderado 8–19, grave 20–35. O tamanho da próstata não se correlaciona bem com os sintomas.",
+      "A avaliação inicial inclui anamnese, IPSS, toque retal, urina tipo 1, creatinina e PSA (quando o resultado mudar a conduta e após decisão compartilhada). Fluxometria, resíduo pós-miccional por ultrassonografia e diário miccional completam a avaliação conforme o caso."
+     ],
+     "itens": [
+      "Sintomas leves ou pouco incômodos: espera vigilante e medidas comportamentais (reduzir líquidos à noite, cafeína e álcool).",
+      "Alfabloqueador (tansulosina, doxazosina): alívio rápido dos sintomas, em dias; efeitos: hipotensão postural, ejaculação retrógrada, síndrome da íris flácida na cirurgia de catarata.",
+      "Inibidor da 5-alfarredutase (finasterida, dutasterida): reduz o volume prostático em ~20–30% e o risco de retenção e cirurgia; age em meses; indicado em próstatas aumentadas (> 30–40 mL); reduz o PSA à metade.",
+      "Combinação alfabloqueador + 5-ARI: próstatas grandes com sintomas moderados a graves e risco de progressão.",
+      "Anticolinérgico ou beta-3 agonista: sintomas de armazenamento persistentes com resíduo baixo. Tadalafila: STUI com disfunção erétil."
+     ]
+    },
+    {
+     "t": "HPB: quando operar",
+     "texto": [
+      "A cirurgia é indicada nas complicações da obstrução e na falha do tratamento clínico. A ressecção transuretral da próstata (RTU) segue como referência para próstatas de volume moderado (30–80 mL); a enucleação com laser (HoLEP) serve a qualquer volume; a prostatectomia aberta ou robótica é reservada a glândulas muito grandes (> 80–100 mL) quando não há enucleação endoscópica. A síndrome pós-RTU, causada pela absorção do líquido de irrigação hipotônico (glicina), provoca hiponatremia dilucional, confusão e bradicardia; é menos comum com a RTU bipolar em soro fisiológico."
+     ],
+     "tabela": {
+      "cab": [
+       "Indicação cirúrgica absoluta na HPB",
+       "Comentário"
+      ],
+      "linhas": [
+       [
+        "Retenção urinária refratária",
+        "Falha da retirada da sonda após alfabloqueador"
+       ],
+       [
+        "Infecção urinária de repetição",
+        "Por resíduo pós-miccional elevado"
+       ],
+       [
+        "Hematúria macroscópica recorrente de origem prostática",
+        "Após excluir outras causas"
+       ],
+       [
+        "Litíase vesical",
+        "Sinal de estase crônica"
+       ],
+       [
+        "Insuficiência renal por obstrução",
+        "Hidronefrose bilateral"
+       ],
+       [
+        "Divertículo vesical volumoso",
+        "Por obstrução crônica"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Câncer de próstata: epidemiologia e rastreamento",
+     "texto": [
+      "O câncer de próstata é o tumor maligno mais incidente no homem brasileiro (excluído pele não melanoma) e uma das principais causas de morte por câncer masculino. A idade, a raça negra e a história familiar (sobretudo mutações BRCA2) são os principais fatores de risco — relevante na Bahia, estado com grande proporção de população negra.",
+      "Rastreamento é o ponto mais cobrado e mais polêmico. O Ministério da Saúde e o INCA NÃO recomendam rastreamento populacional com PSA (Nota Técnica Conjunta de 2023, que reafirma a de 2015): os homens que pedirem o exame devem receber informação sobre benefícios e riscos (sobrediagnóstico, sobretratamento, incontinência e disfunção erétil) em decisão compartilhada, e homens com sintomas devem ser investigados. Já a Sociedade Brasileira de Urologia e as Diretrizes Brasileiras Conjuntas das Sociedades lançadas em novembro de 2026 recomendam detecção precoce individualizada a partir dos 50 anos, dos 45 em negros e com história familiar, e dos 40 em portadores de mutação BRCA, com conduta individualizada após os 75 anos."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Na prova de Preventiva/SUS: Ministério da Saúde → não rastrear população assintomática; decisão compartilhada para quem pede; investigar quem tem sintomas. Na prova de Urologia/sociedades: detecção precoce individualizada 50 anos (45 em negros/história familiar)."
+      }
+     ]
+    },
+    {
+     "t": "Câncer de próstata: diagnóstico e tratamento",
+     "texto": [
+      "A maioria é adenocarcinoma originado na zona periférica, por isso palpável no toque retal como nódulo endurecido. PSA elevado ou toque alterado levam à ressonância magnética multiparamétrica (classificação PI-RADS) antes da biópsia, que pode ser dirigida (fusão ou cognitiva), de preferência por via transperineal, com menor risco de infecção. O grau histológico usa o escore de Gleason, hoje agrupado em grupos de grau ISUP 1 a 5.",
+      "A estratificação de risco (PSA, grupo ISUP e estádio T) define o tratamento. Doença de baixo risco com expectativa de vida acima de 10 anos: vigilância ativa é a conduta preferencial (PSA, toque, RM e rebiópsia periódicos). Risco intermediário e alto: prostatectomia radical ou radioterapia (com bloqueio hormonal por tempo definido no intermediário desfavorável e no alto risco). Doença metastática: privação androgênica (castração cirúrgica ou medicamentosa) associada a intensificação com antiandrogênios de nova geração e/ou docetaxel. A prostatectomia robótica foi incorporada ao SUS para doença localizada ou localmente avançada (Portaria SECTICS/MS nº 72/2025), e o PCDT do adenocarcinoma de próstata passou por consulta pública em 2026 (conferir a versão publicada)."
+     ],
+     "itens": [
+      "Metástase óssea típica: osteoblástica, coluna lombar e pelve; fosfatase alcalina elevada.",
+      "Compressão medular por metástase: dexametasona + RM urgente + radioterapia/cirurgia descompressiva.",
+      "Ao iniciar análogo de LHRH, usar antiandrogênio nas primeiras semanas para evitar o 'flare' de testosterona."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Cólica + febre + hidronefrose → desobstrução urgente (duplo J/nefrostomia) + antibiótico.",
+      "Cálculo ureteral distal de 6 mm sem complicação → tansulosina e observação.",
+      "Cálculo radiotransparente → ácido úrico → alcalinizar a urina (citrato de potássio).",
+      "Restringir cálcio da dieta na litíase: ERRADO.",
+      "HPB com sintomas moderados e próstata grande → alfabloqueador + inibidor da 5-alfarredutase.",
+      "Finasterida reduz PSA pela metade: multiplicar por 2 para interpretar.",
+      "Homem assintomático pede PSA na USF → decisão compartilhada (posição do MS), não rastreamento populacional.",
+      "Baixo risco com boa expectativa de vida → vigilância ativa."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Questões SUS-BA de Preventiva adoram o rastreamento de próstata como exemplo de prevenção quaternária: evitar sobrediagnóstico e sobretratamento."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Ministério da Saúde/INCA. Nota Técnica Conjunta nº 9/2023 — rastreamento do câncer de próstata (reafirma a NT SAS/MS-INCA nº 1/2015); notícia INCA 26/10/2023",
+    "Diretrizes Brasileiras Conjuntas das Sociedades para o tratamento do Câncer da Próstata (SBU e outras), nov/2026 — lidas via reportagem",
+    "Brasil. Conitec. Consulta Pública nº 86/2026 — PCDT do Adenocarcinoma de Próstata; Portaria SECTICS/MS nº 72/2025 (prostatectomia robótica)",
+    "Brasil. INCA. Estimativa 2026: incidência de câncer no Brasil",
+    "EAU Guidelines on Urolithiasis, 2025",
+    "EAU Guidelines on Management of Non-neurogenic Male LUTS, 2025",
+    "AUA Guideline: Management of LUTS Attributed to BPH, 2023",
+    "Campbell-Walsh-Wein Urology, 12ª ed."
+   ]
+  },
+  {
+   "tema": "Cirurgia vascular (DAOP, TVP, aneurisma)",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Doença arterial obstrutiva periférica (DAOP): quadro",
+     "texto": [
+      "A DAOP é a manifestação aterosclerótica nos membros inferiores e compartilha os fatores de risco da doença coronariana: tabagismo (o mais forte), diabetes, hipertensão, dislipidemia e idade. A maioria dos pacientes é assintomática; o sintoma clássico é a claudicação intermitente — dor em panturrilha, coxa ou nádega que surge com a caminhada, sempre na mesma distância, e alivia com o repouso em poucos minutos. O nível da dor indica o nível da obstrução: panturrilha (femoropoplítea), coxa e nádega (aortoilíaca).",
+      "A síndrome de Leriche é a obstrução aortoilíaca com claudicação glútea, disfunção erétil e pulsos femorais diminuídos. A isquemia crônica que ameaça o membro (CLTI) se manifesta por dor em repouso (pior à noite, alivia com o pé pendente), úlceras isquêmicas ou gangrena e exige revascularização."
+     ],
+     "tabela": {
+      "cab": [
+       "Fontaine",
+       "Rutherford",
+       "Clínica"
+      ],
+      "linhas": [
+       [
+        "I",
+        "0",
+        "Assintomático"
+       ],
+       [
+        "IIa / IIb",
+        "1–3",
+        "Claudicação leve (> 200 m) / moderada a grave (< 200 m)"
+       ],
+       [
+        "III",
+        "4",
+        "Dor em repouso"
+       ],
+       [
+        "IV",
+        "5–6",
+        "Úlcera ou gangrena (perda tecidual)"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "DAOP: diagnóstico e tratamento",
+     "texto": [
+      "O índice tornozelo-braquial (ITB) é o exame inicial: a pressão sistólica do tornozelo dividida pela maior pressão braquial. ITB ≤ 0,90 confirma DAOP; 0,91–0,99 é limítrofe; acima de 1,40 indica artérias incompressíveis (calcificação, comum em diabéticos e renais crônicos), e então se usa o índice hálux-braquial. O ITB também é um marcador de alto risco cardiovascular global. Duplex, angio-TC e angio-RM planejam a revascularização.",
+      "O tratamento tem dois objetivos: reduzir eventos cardiovasculares e melhorar a marcha. Todo paciente com DAOP sintomática deve receber antiagregante, estatina de alta intensidade, controle pressórico e glicêmico e cessação do tabagismo. A Diretriz ESC 2024 passou a recomendar LDL < 55 mg/dL com redução > 50% e PAS 120–129 mmHg quando tolerado. Na claudicação, o exercício supervisionado é a principal medida para aumentar a distância de marcha; cilostazol é opção para sintomas persistentes (contraindicado na insuficiência cardíaca). Em pacientes de alto risco isquêmico e baixo risco de sangramento, rivaroxabana em dose vascular (2,5 mg 2x/dia) associada ao AAS reduz eventos cardiovasculares e do membro."
+     ],
+     "itens": [
+      "Revascularização na claudicação: só se limitação importante persistente após tratamento clínico e exercício.",
+      "CLTI: revascularização sempre que possível (endovascular ou cirúrgica conforme anatomia, veia safena disponível e condições clínicas); amputação quando não há opção ou há infecção extensa.",
+      "Diabético com úlcera: pensar em neuropatia + isquemia + infecção; pulsos e ITB sempre."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Cilostazol é contraindicado em insuficiência cardíaca de qualquer classe. Pentoxifilina tem benefício pequeno e não é preferida."
+      }
+     ]
+    },
+    {
+     "t": "Isquemia arterial aguda",
+     "texto": [
+      "A oclusão arterial aguda de membro é uma emergência; a etiologia clássica é embolia (fonte cardíaca, sobretudo fibrilação atrial) ou trombose sobre placa aterosclerótica prévia. A embolia tem início abrupto, sem história de claudicação, com pulsos contralaterais normais; a trombose ocorre em quem já claudicava, com pulsos contralaterais diminuídos e colaterais que tornam o quadro menos dramático. Os 6 Ps resumem a clínica: dor (pain), palidez, ausência de pulso, parestesia, paralisia e frialdade (poikilothermia). Parestesia e paralisia indicam membro ameaçado.",
+      "A conduta imediata é heparina não fracionada em dose plena e avaliação vascular urgente. A classificação de Rutherford para isquemia aguda orienta: membro viável → exames e revascularização eletiva-urgente; ameaçado → revascularização imediata (embolectomia com cateter de Fogarty, trombólise dirigida por cateter ou cirurgia); irreversível (rigidez, paralisia completa) → amputação primária. Após revascularização de isquemia prolongada, vigiar a síndrome compartimental (fasciotomia) e a síndrome de reperfusão (hipercalemia, acidose, mioglobinúria)."
+     ]
+    },
+    {
+     "t": "Trombose venosa profunda (TVP)",
+     "texto": [
+      "A TVP se apresenta com edema unilateral, dor e empastamento da panturrilha, às vezes com cianose. Os fatores de risco seguem a tríade de Virchow (estase, lesão endotelial, hipercoagulabilidade): cirurgia, imobilização, câncer, gestação e puerpério, estrogênios, trombofilias. O diagnóstico combina probabilidade clínica (escore de Wells) e exames: na probabilidade baixa, D-dímero normal exclui; na alta, ou com D-dímero positivo, faz-se ultrassonografia com compressão (duplex venoso), o exame de escolha.",
+      "O tratamento é anticoagulação por pelo menos 3 meses. Os anticoagulantes orais diretos (rivaroxabana, apixabana) são preferidos pelas diretrizes internacionais na maioria dos pacientes, inclusive com câncer, exceto em insuficiência renal grave, síndrome antifosfolípide, gestação e interações importantes. No SUS, o esquema mais disponível ainda é heparina (não fracionada ou de baixo peso molecular) com transição para varfarina, mantendo a sobreposição por pelo menos 5 dias e até INR 2–3 por 24 horas (conferir a disponibilidade local de DOAC). Na gestação, a escolha é a heparina de baixo peso molecular, pois a varfarina é teratogênica."
+     ],
+     "tabela": {
+      "cab": [
+       "Situação",
+       "Duração da anticoagulação"
+      ],
+      "linhas": [
+       [
+        "TVP provocada por fator transitório (cirurgia, trauma)",
+        "3 meses"
+       ],
+       [
+        "TVP não provocada (sem fator identificável)",
+        "Considerar prolongada/indefinida se baixo risco de sangramento"
+       ],
+       [
+        "TVP associada a câncer ativo",
+        "Enquanto o câncer estiver ativo (≥ 3–6 meses)"
+       ],
+       [
+        "TVP distal isolada sem sintomas graves",
+        "Opção de US seriado em 2 semanas ou anticoagular"
+       ]
+      ]
+     },
+     "itens": [
+      "Filtro de veia cava: só quando há contraindicação absoluta à anticoagulação com TVP proximal aguda.",
+      "Trombólise dirigida por cateter: phlegmasia cerulea dolens (membro ameaçado) e casos selecionados.",
+      "Profilaxia: risco avaliado por Caprini (cirúrgicos) ou Padua (clínicos); HBPM ou heparina não fracionada, deambulação precoce, compressão pneumática se risco de sangramento."
+     ]
+    },
+    {
+     "t": "Aneurisma da aorta abdominal (AAA)",
+     "texto": [
+      "AAA é a dilatação da aorta abdominal ≥ 3,0 cm (ou > 50% do diâmetro normal), quase sempre infrarrenal. Fatores de risco: tabagismo (o principal), sexo masculino, idade, história familiar e aterosclerose; diabetes é fator protetor. A maioria é assintomática e descoberta em exame de imagem; o exame físico pode revelar massa pulsátil. O risco de ruptura cresce com o diâmetro e a velocidade de crescimento e é maior em mulheres e fumantes.",
+      "O rastreamento com ultrassonografia é recomendado para homens com 65 anos ou mais e história de tabagismo (USPSTF; ESC 2024 inclui também todos os homens ≥ 75 anos e mulheres ≥ 75 anos fumantes ou hipertensas) e para parentes de primeiro grau de portadores, a partir dos 50 anos. Não há rastreamento organizado de AAA no SUS."
+     ],
+     "tabela": {
+      "cab": [
+       "Diâmetro/situação",
+       "Conduta (ESVS 2024 / ESC 2024)"
+      ],
+      "linhas": [
+       [
+        "2,5–2,9 cm (subaneurisma)",
+        "US a cada 5 anos"
+       ],
+       [
+        "3,0–5,4 cm (homem) / 3,0–4,9 cm (mulher)",
+        "Vigilância com US, intervalo encurta conforme o diâmetro; cessar tabagismo, estatina, controle pressórico"
+       ],
+       [
+        "≥ 5,5 cm (homem) / ≥ 5,0 cm (mulher)",
+        "Considerar correção eletiva (EVAR ou aberta)"
+       ],
+       [
+        "Crescimento rápido (≈ > 1 cm/ano) ou sintomático",
+        "Correção (sintomático: urgente)"
+       ],
+       [
+        "Rompido",
+        "Cirurgia de emergência; EVAR é a primeira opção quando a anatomia permite"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Tríade da ruptura de AAA: dor abdominal ou lombar súbita + hipotensão + massa pulsátil. Paciente instável com a tríade vai direto para o centro cirúrgico, sem TC. Hipotensão permissiva até o controle da aorta."
+      }
+     ]
+    },
+    {
+     "t": "AAA: escolha do reparo e seguimento",
+     "texto": [
+      "O reparo endovascular (EVAR) tem menor mortalidade perioperatória que a cirurgia aberta e é a modalidade preferida para a maioria dos pacientes com anatomia adequada, mas os resultados a longo prazo se igualam e o EVAR exige vigilância por imagem permanente por causa de endoleaks (vazamentos) e migração. A cirurgia aberta é durável e indicada em jovens de baixo risco, anatomia desfavorável ao EVAR ou falha da endoprótese. O endoleak tipo II (fluxo retrógrado por lombares ou mesentérica inferior) é o mais comum e muitas vezes só é observado; os tipos I e III exigem correção.",
+      "Após EVAR, a ESC 2024 recomenda angio-TC em 1 mês, duplex em 12 meses e depois anual; após reparo aberto, imagem em até 1 ano e depois a cada 5 anos. Crescimento do saco aneurismático acima de 10 mm após EVAR indica falha."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Claudicação na panturrilha, ITB 0,6 → AAS + estatina + cessar tabagismo + exercício supervisionado; cilostazol se persistir e sem IC.",
+      "ITB > 1,4 em diabético → artéria incompressível; usar índice hálux-braquial.",
+      "Dor súbita, palidez, ausência de pulso e FA → embolia arterial: heparina + embolectomia com Fogarty.",
+      "Edema unilateral pós-operatório → duplex; anticoagular 3 meses (TVP provocada).",
+      "Gestante com TVP → HBPM; varfarina não.",
+      "AAA 5,6 cm em homem → correção eletiva, EVAR se anatomia favorável.",
+      "Dor lombar + choque + massa pulsátil → centro cirúrgico, sem TC."
+     ]
+    }
+   ],
+   "refs": [
+    "Mazzolai L et al. 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Eur Heart J, 2024;45(36):3538-3700 (pontos-chave ACC)",
+    "Wanhainen A et al. ESVS 2024 Clinical Practice Guidelines on the Management of Abdominal Aorto-iliac Artery Aneurysms. Eur J Vasc Endovasc Surg, 2024;67(2):192-331",
+    "Conte MS et al. Global Vascular Guidelines on the Management of Chronic Limb-Threatening Ischemia. J Vasc Surg, 2019",
+    "Björck M et al. ESVS 2020 Clinical Practice Guidelines on the Management of Acute Limb Ischaemia. Eur J Vasc Endovasc Surg, 2020",
+    "Ortel TL et al. ASH 2020 guidelines for management of venous thromboembolism: treatment of DVT and PE. Blood Adv, 2020",
+    "Stevens SM et al. CHEST Guideline: Antithrombotic Therapy for VTE Disease, 2ª atualização, 2021",
+    "USPSTF. Abdominal Aortic Aneurysm: Screening, 2019",
+    "Sabiston Textbook of Surgery, 21ª ed."
+   ]
+  },
+  {
+   "tema": "Cirurgia pediátrica",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "A cirurgia pediátrica cai nas provas por meio de poucas doenças, cada uma com uma 'assinatura' clínica e uma idade típica. Saber a idade de apresentação e o achado-chave resolve a maioria das questões: vômito não bilioso em jato no lactente de 1 mês é estenose hipertrófica do piloro; vômito bilioso no recém-nascido é má rotação até prova em contrário; dor em cólica com 'geleia de groselha' no lactente é invaginação.",
+      "Uma regra importante atravessa todo o tema: vômito bilioso no recém-nascido é emergência cirúrgica até que se exclua volvo de intestino médio, porque minutos fazem diferença entre salvar e perder todo o intestino delgado."
+     ],
+     "tabela": {
+      "cab": [
+       "Doença",
+       "Idade típica",
+       "Achado-chave",
+       "Exame"
+      ],
+      "linhas": [
+       [
+        "Estenose hipertrófica do piloro",
+        "2–8 semanas",
+        "Vômito não bilioso em jato, 'oliva' palpável",
+        "Ultrassonografia"
+       ],
+       [
+        "Má rotação com volvo",
+        "Neonato (1º mês)",
+        "Vômito bilioso súbito",
+        "Seriografia EED (ou US Doppler)"
+       ],
+       [
+        "Atresia duodenal",
+        "Neonato",
+        "Vômito bilioso, 'dupla bolha', associação com Down",
+        "Radiografia simples"
+       ],
+       [
+        "Invaginação intestinal",
+        "3 meses–3 anos",
+        "Cólica, fezes em 'geleia de groselha', massa em 'salsicha'",
+        "Ultrassonografia (alvo)"
+       ],
+       [
+        "Doença de Hirschsprung",
+        "Neonato",
+        "Atraso na eliminação de mecônio > 48 h",
+        "Biópsia retal (ausência de células ganglionares)"
+       ],
+       [
+        "Divertículo de Meckel",
+        "< 2 anos",
+        "Sangramento retal indolor volumoso",
+        "Cintilografia com tecnécio"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Estenose hipertrófica do piloro (EHP)",
+     "texto": [
+      "A EHP é a hipertrofia da musculatura pilórica que obstrui a saída gástrica, mais comum em meninos primogênitos, entre a 2ª e a 8ª semana de vida. O uso de eritromicina ou azitromicina nas primeiras semanas aumenta o risco. O quadro é de vômitos não biliosos, em jato, logo após as mamadas, com a criança faminta logo depois; ao exame, pode-se palpar a 'oliva' pilórica no epigástrio e ver ondas peristálticas gástricas.",
+      "A perda de suco gástrico gera a alcalose metabólica hipoclorêmica e hipocalêmica, com acidúria paradoxal (o rim troca sódio por hidrogênio para poupar volume). O diagnóstico é pela ultrassonografia (espessura muscular ≥ 3–4 mm e comprimento do canal ≥ 15–17 mm). A piloromiotomia (Fredet-Ramstedt, aberta ou laparoscópica) é o tratamento, mas NÃO é urgente: primeiro se corrige a desidratação e os distúrbios eletrolíticos."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "EHP não é emergência cirúrgica: corrigir alcalose, cloro e potássio ANTES da piloromiotomia (alcalose não corrigida aumenta o risco de apneia pós-anestésica)."
+      }
+     ]
+    },
+    {
+     "t": "Obstruções neonatais",
+     "texto": [
+      "A atresia de esôfago com fístula traqueoesofágica distal (tipo C de Gross, a mais comum, cerca de 85%) se manifesta com polidrâmnio na gestação, salivação excessiva, engasgos e cianose às mamadas e impossibilidade de passar a sonda para o estômago; ar no abdome na radiografia indica fístula distal. Faz parte da associação VACTERL (vertebral, anorretal, cardíaca, traqueoesofágica, renal, membros).",
+      "A atresia duodenal dá vômitos biliosos (a obstrução é geralmente distal à ampola) nas primeiras horas, com sinal da 'dupla bolha' sem ar distal; associa-se à síndrome de Down. A má rotação intestinal com volvo do intestino médio causa vômito bilioso súbito em neonato que estava bem; a seriografia esôfago-estômago-duodeno mostra o duodeno sem cruzar a linha média e o aspecto em 'saca-rolhas'. O tratamento é a cirurgia de Ladd de urgência. A doença de Hirschsprung (aganglionose do reto e segmentos variáveis do cólon) leva a atraso na eliminação do mecônio, distensão e constipação grave; o toque retal pode provocar saída explosiva de fezes e gases. O diagnóstico definitivo é a biópsia retal por sucção, e a complicação temida é a enterocolite."
+     ],
+     "itens": [
+      "Gastrosquise: defeito à direita do umbigo, sem saco, alças expostas, raramente associada a outras malformações.",
+      "Onfalocele: defeito central com saco (membrana), associada a anomalias cromossômicas e cardíacas (pesquisar trissomias, Beckwith-Wiedemann).",
+      "Hérnia diafragmática congênita: mais à esquerda (Bochdalek), abdome escavado, desconforto respiratório; intubar e não ventilar com máscara e balão."
+     ]
+    },
+    {
+     "t": "Invaginação intestinal",
+     "texto": [
+      "A invaginação (intussuscepção) é a principal causa de obstrução intestinal entre 3 meses e 3 anos. A forma típica é ileocólica e idiopática, associada à hiperplasia linfoide de Peyer após infecções virais. Em crianças maiores ou recorrentes, procura-se uma 'cabeça' patológica (divertículo de Meckel, pólipo, linfoma, púrpura de Henoch-Schönlein).",
+      "O quadro clássico é dor abdominal em cólica intermitente, com a criança encolhendo as pernas e chorando, intercalada com períodos de letargia, vômitos e fezes em 'geleia de groselha' (sinal tardio). Palpa-se massa em 'salsicha' no hipocôndrio direito, com fossa ilíaca direita vazia (sinal de Dance). A ultrassonografia é o exame de escolha (imagem em alvo ou 'pseudorrim'). Sem peritonite, perfuração ou instabilidade, o tratamento é a redução por enema hidrostático ou pneumático guiado por imagem; cirurgia na falha ou na presença de contraindicações."
+     ]
+    },
+    {
+     "t": "Hérnias, testículo e escroto",
+     "texto": [
+      "A hérnia inguinal da criança é indireta (persistência do conduto peritoneovaginal), mais comum em meninos e prematuros, e deve ser operada assim que diagnosticada, pelo risco alto de encarceramento, maior no primeiro ano de vida. A hérnia umbilical, ao contrário, fecha espontaneamente na maioria até 4–5 anos; opera-se se persistir após essa idade, se o anel for maior que 1,5–2 cm ou se encarcerar. A hidrocele comunicante (varia de volume ao longo do dia) é tratada como hérnia; a não comunicante costuma regredir até 1–2 anos.",
+      "A criptorquidia (testículo fora da bolsa) deve ser tratada com orquidopexia entre 6 e 18 meses de vida (ideal até 12 meses), pois o descenso espontâneo depois dos 6 meses é raro e o atraso prejudica a fertilidade e aumenta o risco de câncer. Testículo não palpável: laparoscopia diagnóstica; terapia hormonal não é recomendada de rotina. Testículo retrátil não precisa de cirurgia, mas de seguimento."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Escroto agudo no adolescente: torção testicular até prova em contrário. Dor súbita, testículo horizontalizado e elevado, reflexo cremastérico ausente → exploração cirúrgica imediata (idealmente < 6 h), sem esperar Doppler se a suspeita é alta; fixação também do contralateral."
+      }
+     ]
+    },
+    {
+     "t": "Outras doenças cobradas",
+     "itens": [
+      "Apendicite na criança: mesma conduta do adulto, porém maior taxa de perfuração em menores de 5 anos; US como 1º exame; escores pediátricos (PAS, Alvarado).",
+      "Divertículo de Meckel (regra dos 2): 2% da população, 2 pés (~60 cm) da válvula ileocecal, 2 tipos de mucosa ectópica (gástrica, pancreática), sintomas antes dos 2 anos; sangramento indolor volumoso → cintilografia com pertecnetato de tecnécio-99m.",
+      "Atresia de vias biliares: icterícia colestática (acolia, colúria) que persiste após 2 semanas de vida → investigar já; cirurgia de Kasai idealmente antes de 60 dias de vida.",
+      "Tumores abdominais: neuroblastoma (cruza a linha média, calcificações, catecolaminas urinárias, mais grave, < 2 anos) × tumor de Wilms (não cruza a linha média, criança saudável, 3–4 anos, associação com aniridia e hemi-hipertrofia).",
+      "Fimose fisiológica: comum até a idade escolar; corticoide tópico é a 1ª linha; postectomia em balanopostites de repetição, ITU recorrente com anomalia urinária ou fimose patológica (cicatricial)."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Lactente de 4 semanas com vômito não bilioso em jato e alcalose hipoclorêmica → EHP: hidratar e corrigir eletrólitos, depois piloromiotomia.",
+      "Neonato com vômito bilioso → volvo até prova em contrário: seriografia urgente/cirurgia de Ladd.",
+      "Dupla bolha em neonato com Down → atresia duodenal.",
+      "Lactente com cólica, letargia e geleia de groselha → US e redução por enema.",
+      "Hérnia inguinal na criança → operar eletivamente logo após o diagnóstico.",
+      "Hérnia umbilical em criança de 2 anos com anel de 1 cm → observar.",
+      "Criptorquidia → orquidopexia entre 6 e 18 meses.",
+      "Dor escrotal súbita no adolescente → exploração cirúrgica imediata."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Wilms 'W' de 'well' (criança bem) e não cruza; Neuroblastoma 'N' de 'não está bem', cruza a linha média e calcifica."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Sociedade Brasileira de Pediatria. Tratado de Pediatria, 5ª ed., 2022",
+    "Holcomb and Ashcraft's Pediatric Surgery, 7ª ed., 2019",
+    "Kolon TF et al. Evaluation and treatment of cryptorchidism: AUA guideline, 2014 (reafirmada)",
+    "EAU/ESPU Guidelines on Paediatric Urology, 2025",
+    "Nelson Textbook of Pediatrics, 22ª ed., 2024",
+    "Sabiston Textbook of Surgery, 21ª ed."
+   ]
+  },
+  {
+   "tema": "Nódulo de tireoide e cabeça e pescoço",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Nódulo de tireoide: abordagem inicial",
+     "texto": [
+      "Nódulos tireoidianos são muito comuns: palpáveis em cerca de 5% dos adultos e encontrados em até metade das ultrassonografias, mais em mulheres e idosos. Apenas cerca de 5–10% são malignos. O desafio é identificar quem precisa de punção e evitar o sobrediagnóstico de microcarcinomas indolentes, problema documentado em vários países após a difusão da ultrassonografia.",
+      "O primeiro passo é dosar o TSH. TSH suprimido sugere nódulo hiperfuncionante: faz-se cintilografia, e o nódulo 'quente' raramente é maligno, dispensando punção. TSH normal ou elevado leva à ultrassonografia de tireoide e cervical, que define a indicação de punção aspirativa por agulha fina (PAAF) com base no padrão de risco e no tamanho."
+     ],
+     "itens": [
+      "Fatores de risco clínicos: radiação cervical na infância, história familiar de câncer de tireoide ou NEM 2, crescimento rápido, nódulo endurecido e fixo, rouquidão (paralisia de corda vocal), linfonodo cervical aumentado, extremos de idade e sexo masculino.",
+      "Calcitonina sérica: considerar na suspeita de carcinoma medular (história familiar, diarreia, flushing).",
+      "Tireoglobulina NÃO serve para diagnosticar câncer no nódulo; é marcador de seguimento após tireoidectomia total."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Nódulo de tireoide: TSH primeiro. Suprimido → cintilografia (nódulo quente = não punciona). Normal/alto → US e PAAF conforme padrão e tamanho."
+      }
+     ]
+    },
+    {
+     "t": "Ultrassonografia e indicação de PAAF",
+     "texto": [
+      "Os achados ultrassonográficos de suspeição são: hipoecogenicidade acentuada, margens irregulares ou infiltrativas, microcalcificações, forma mais alta que larga (diâmetro anteroposterior maior que o transverso) e extensão extratireoidiana. Nódulos puramente císticos são benignos; espongiformes têm risco muito baixo. O ACR TI-RADS (2017) pontua composição, ecogenicidade, forma, margens e focos ecogênicos e define, para cada categoria, o tamanho mínimo para punção ou seguimento."
+     ],
+     "tabela": {
+      "cab": [
+       "ACR TI-RADS",
+       "Risco",
+       "PAAF se",
+       "Seguimento por US se"
+      ],
+      "linhas": [
+       [
+        "TR1 (benigno)",
+        "Muito baixo",
+        "Não puncionar",
+        "Não"
+       ],
+       [
+        "TR2 (não suspeito)",
+        "Baixo",
+        "Não puncionar",
+        "Não"
+       ],
+       [
+        "TR3 (levemente suspeito)",
+        "Intermediário-baixo",
+        "≥ 2,5 cm",
+        "≥ 1,5 cm"
+       ],
+       [
+        "TR4 (moderadamente suspeito)",
+        "Intermediário",
+        "≥ 1,5 cm",
+        "≥ 1,0 cm"
+       ],
+       [
+        "TR5 (altamente suspeito)",
+        "Alto",
+        "≥ 1,0 cm",
+        "≥ 0,5 cm"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Nódulo < 1 cm, mesmo suspeito, em geral não é puncionado de rotina (exceto com linfonodo suspeito, extensão extratireoidiana ou alto risco): o seguimento ultrassonográfico evita sobrediagnóstico."
+      }
+     ]
+    },
+    {
+     "t": "Citologia: Sistema Bethesda (3ª edição, 2023)",
+     "texto": [
+      "O resultado da PAAF é laudado pelo Sistema Bethesda, cuja 3ª edição (2023) manteve as seis categorias, unificou a categoria III como 'atipia de significado indeterminado' (AUS) e incorporou estimativas de risco de malignidade (ROM) e conduta. Nas categorias indeterminadas (III e IV), testes moleculares podem refinar o risco onde disponíveis, mas não são rotina no SUS."
+     ],
+     "tabela": {
+      "cab": [
+       "Bethesda",
+       "Categoria",
+       "Conduta habitual"
+      ],
+      "linhas": [
+       [
+        "I",
+        "Não diagnóstica",
+        "Repetir PAAF guiada por US"
+       ],
+       [
+        "II",
+        "Benigna",
+        "Seguimento clínico e ultrassonográfico"
+       ],
+       [
+        "III",
+        "Atipia de significado indeterminado (AUS)",
+        "Repetir PAAF, teste molecular ou lobectomia diagnóstica"
+       ],
+       [
+        "IV",
+        "Neoplasia folicular",
+        "Lobectomia diagnóstica (ou teste molecular)"
+       ],
+       [
+        "V",
+        "Suspeito de malignidade",
+        "Cirurgia (lobectomia ou tireoidectomia total)"
+       ],
+       [
+        "VI",
+        "Maligno",
+        "Cirurgia (extensão conforme risco)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Neoplasia folicular (Bethesda IV) não se diferencia de carcinoma na citologia: o diagnóstico de carcinoma folicular depende de invasão capsular ou vascular, vista só na histologia."
+      }
+     ]
+    },
+    {
+     "t": "Câncer diferenciado de tireoide",
+     "texto": [
+      "O carcinoma papilífero é o mais comum (cerca de 80–90%), tem excelente prognóstico, dissemina por via linfática para linfonodos cervicais e mostra núcleos em 'vidro fosco', corpos psamomatosos e pseudoinclusões nucleares. O folicular dissemina por via hematogênica (osso, pulmão) e é mais comum em áreas de carência de iodo. Ambos captam iodo e produzem tireoglobulina.",
+      "A diretriz da American Thyroid Association de 2025 ampliou o espaço da lobectomia: em carcinoma restrito a um lobo, ≤ 2 cm, sem extensão extratireoidiana e sem metástase linfonodal, a lobectomia é a recomendação; entre 2 e 4 cm, com os mesmos critérios, lobectomia ou tireoidectomia total por decisão compartilhada (cerca de 20% acabam precisando de totalização); acima de 4 cm, extensão extratireoidiana macroscópica ou metástases, tireoidectomia total com esvaziamento dos linfonodos comprometidos. Microcarcinomas de baixo risco podem ser acompanhados em vigilância ativa em centros com experiência. A radioiodoterapia é reservada ao risco intermediário e alto (e não é rotina no baixo risco), e a supressão de TSH é ajustada ao risco de recorrência e à resposta ao tratamento."
+     ],
+     "itens": [
+      "Seguimento após tireoidectomia total: tireoglobulina e anticorpo antitireoglobulina + US cervical.",
+      "Complicações da tireoidectomia: hipoparatireoidismo (hipocalcemia — sinais de Chvostek e Trousseau), lesão do nervo laríngeo recorrente (rouquidão; bilateral → estridor e obstrução da via aérea), lesão do ramo externo do laríngeo superior (perda de agudos na voz) e hematoma cervical compressivo (abrir a ferida à beira do leito)."
+     ]
+    },
+    {
+     "t": "Carcinoma medular e anaplásico",
+     "texto": [
+      "O carcinoma medular origina-se das células C parafoliculares, produz calcitonina e CEA, não capta iodo e não responde a radioiodo nem a supressão de TSH. Cerca de 25% são hereditários, por mutação do proto-oncogene RET, nas síndromes NEM 2A (medular, feocromocitoma, hiperparatireoidismo) e NEM 2B (medular, feocromocitoma, neuromas mucosos, hábito marfanoide). Antes de operar um carcinoma medular, sempre excluir feocromocitoma (metanefrinas). O tratamento é tireoidectomia total com esvaziamento do compartimento central; portadores de mutação RET fazem tireoidectomia profilática em idade definida pelo risco da mutação.",
+      "O carcinoma anaplásico é raro, ocorre em idosos, cresce muito rapidamente, com compressão de via aérea, e tem prognóstico ruim; a pesquisa de BRAF V600E orienta terapia-alvo."
+     ]
+    },
+    {
+     "t": "Cabeça e pescoço: massas cervicais e câncer",
+     "texto": [
+      "Na criança, massa cervical é geralmente inflamatória (linfadenite) ou congênita: o cisto do ducto tireoglosso é a massa congênita cervical mais comum, na linha média, e sobe à protrusão da língua; o tratamento é a cirurgia de Sistrunk (ressecção do cisto com a porção média do osso hioide). O cisto branquial é lateral, na borda anterior do esternocleidomastóideo. No adulto, especialmente acima de 40 anos, tabagista e etilista, massa cervical lateral persistente por mais de 2–3 semanas é neoplasia até prova em contrário — muitas vezes metástase linfonodal de carcinoma epidermoide de vias aerodigestivas superiores.",
+      "A investigação começa com exame completo da cavidade oral, orofaringe e laringe (nasofibrolaringoscopia), seguida de PAAF do linfonodo e imagem; a biópsia excisional do linfonodo antes de procurar o primário deve ser evitada. O câncer de boca e o de laringe estão ligados a tabaco e álcool; o de orofaringe tem forte associação com HPV (sobretudo tipo 16) e melhor prognóstico. Rouquidão persistente por mais de 3 semanas em fumante exige laringoscopia."
+     ],
+     "tabela": {
+      "cab": [
+       "Massa cervical",
+       "Localização",
+       "Pista"
+      ],
+      "linhas": [
+       [
+        "Cisto do ducto tireoglosso",
+        "Linha média",
+        "Move com a deglutição e protrusão da língua; Sistrunk"
+       ],
+       [
+        "Cisto branquial",
+        "Lateral (borda anterior do ECM)",
+        "Jovem, infecções de repetição"
+       ],
+       [
+        "Linfonodo metastático",
+        "Lateral, adulto",
+        "Tabagista/etilista; buscar primário em VADS"
+       ],
+       [
+        "Linfoma",
+        "Múltiplas cadeias",
+        "Sintomas B, linfonodos elásticos"
+       ],
+       [
+        "Tuberculose ganglionar (escrófula)",
+        "Cervical, unilateral",
+        "Fistulização; comum em PVHIV"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Nódulo com TSH suprimido → cintilografia; nódulo quente não precisa de PAAF.",
+      "TR5 de 1,2 cm → PAAF.",
+      "Bethesda II → seguimento; Bethesda IV → lobectomia diagnóstica; Bethesda VI → cirurgia.",
+      "Carcinoma papilífero de 1,5 cm, restrito a um lobo, sem linfonodo → lobectomia (ATA 2025).",
+      "Carcinoma medular → calcitonina/CEA, pesquisar RET e excluir feocromocitoma antes da cirurgia.",
+      "Hipocalcemia no pós-operatório de tireoidectomia total → hipoparatireoidismo (gluconato de cálcio se sintomática).",
+      "Massa cervical na linha média que sobe com a língua → cisto tireoglosso (Sistrunk).",
+      "Linfonodo cervical em tabagista de 60 anos → nasofibrolaringoscopia e PAAF, não biópsia excisional inicial."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Pegadinha: tireoglobulina sérica não diferencia nódulo benigno de maligno. Ela só tem valor no seguimento após tireoidectomia total (com ou sem radioiodo)."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Ringel MD, Sosa JA et al. 2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer. Thyroid, 2025;35(8):841-985",
+    "Ali SZ et al. The 2023 Bethesda System for Reporting Thyroid Cytopathology, 3ª ed. Thyroid, 2023;33(9):1039-1044",
+    "Tessler FN et al. ACR Thyroid Imaging, Reporting and Data System (TI-RADS). J Am Coll Radiol, 2017;14(5):587-595",
+    "Haugen BR et al. 2015 ATA Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer. Thyroid, 2016;26(1):1-133",
+    "Wells SA Jr et al. Revised ATA Guidelines for the Management of Medullary Thyroid Carcinoma. Thyroid, 2015;25(6):567-610",
+    "NCCN Guidelines: Head and Neck Cancers, 2025",
+    "Sabiston Textbook of Surgery, 21ª ed."
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-div01",
+   "area": "cir",
+   "tema": "Doença diverticular",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 58 anos, previamente hígido, procura UPA em Feira de Santana com dor em fossa ilíaca esquerda há 2 dias, temperatura 37,6 °C, FC 88 bpm, PA 128x80 mmHg, tolerando dieta. TC com contraste: espessamento do sigmoide com densificação da gordura pericólica, sem abscesso ou ar extraluminal.",
+   "enunciado": "Qual a conduta mais adequada segundo as diretrizes atuais?",
+   "alternativas": [
+    "Internação, jejum e ceftriaxona com metronidazol por 10 dias",
+    "Colonoscopia de urgência para excluir neoplasia",
+    "Tratamento ambulatorial com analgesia, dieta conforme tolerância e antibiótico apenas se surgirem sinais sistêmicos ou piora, com retorno garantido",
+    "Sigmoidectomia laparoscópica na mesma internação",
+    "Drenagem percutânea guiada por TC"
+   ],
+   "correta": 2,
+   "comentario": "Diverticulite aguda não complicada em imunocompetente estável e sem resposta inflamatória sistêmica: diretriz do ACG 2026 e EAES-SAGES 2026 (na linha da ASCRS 2020) recomendam uso seletivo de antibiótico e manejo ambulatorial. Colonoscopia na fase aguda é evitada pelo risco de perfuração; drenagem só se abscesso; cirurgia não está indicada."
+  },
+  {
+   "id": "f-div02",
+   "area": "cir",
+   "tema": "Doença diverticular",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 72 anos, diabética, chega com dor abdominal difusa há 24 h, PA 82x50 mmHg após 2 L de cristaloide, lactato 5 mmol/L. TC: pneumoperitônio, líquido livre difuso e conteúdo fecal na cavidade, com origem no sigmoide.",
+   "enunciado": "Qual o estágio de Hinchey e a cirurgia mais adequada?",
+   "alternativas": [
+    "Hinchey II; drenagem percutânea",
+    "Hinchey III; lavagem laparoscópica",
+    "Hinchey IV; retossigmoidectomia com colostomia terminal (Hartmann)",
+    "Hinchey IV; colectomia total com ileorretoanastomose",
+    "Hinchey Ib; antibiótico e observação"
+   ],
+   "correta": 2,
+   "comentario": "Peritonite fecal generalizada é Hinchey IV. Em paciente em choque séptico, a WSES 2020 e a ASCRS 2020 recomendam a operação de Hartmann (controle de dano). Lavagem laparoscópica não é opção na peritonite fecal; anastomose primária fica para pacientes estáveis em centros experientes."
+  },
+  {
+   "id": "f-div03",
+   "area": "cir",
+   "tema": "Doença diverticular",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 64 anos, tratado há 2 meses de diverticulite com abscesso pélvico de 6 cm drenado por via percutânea, refere agora saída de gás e fezes pela urina e infecções urinárias de repetição.",
+   "enunciado": "Qual a complicação mais provável e qual o tratamento definitivo?",
+   "resposta": "Fístula colovesical (complicação de diverticulite); tratamento definitivo: sigmoidectomia eletiva com fechamento/reparo da bexiga, após colonoscopia para excluir neoplasia.",
+   "comentario": "Pneumatúria, fecalúria e ITU de repetição em homem com diverticulite prévia indicam fístula colovesical, a fístula mais comum da doença. A ASCRS 2020 indica ressecção do segmento acometido com reparo vesical; a colonoscopia pré-operatória exclui carcinoma, que também pode fistulizar."
+  },
+  {
+   "id": "f-orif01",
+   "area": "cir",
+   "tema": "Doenças orificiais",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 29 anos, puérpera há 2 meses, refere dor anal 'em rasgão' durante e por horas após evacuar, com raias de sangue vivo no papel há 3 meses. Ao afastar as nádegas: úlcera na linha média posterior com plicoma sentinela; toque retal adiado pela dor.",
+   "enunciado": "Qual a conduta inicial mais adequada?",
+   "alternativas": [
+    "Hemorroidectomia de Milligan-Morgan",
+    "Esfincterotomia lateral interna imediata",
+    "Fibras, banhos de assento e bloqueador de canal de cálcio tópico (ou nitrato tópico)",
+    "Ligadura elástica",
+    "Fistulotomia"
+   ],
+   "correta": 2,
+   "comentario": "Fissura anal crônica (> 6–8 semanas, plicoma sentinela). A diretriz da ASCRS 2023 recomenda iniciar com medidas gerais e esfincterotomia química (BCC tópico, tão eficaz quanto nitrato e mais bem tolerado) ou toxina botulínica; esfincterotomia lateral interna fica para falha, com consentimento sobre risco de incontinência — sobretudo em mulher jovem pós-parto."
+  },
+  {
+   "id": "f-orif02",
+   "area": "cir",
+   "tema": "Doenças orificiais",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 45 anos, diabético, com dor perianal contínua e latejante há 3 dias, piora ao sentar, febre de 38,3 °C. Exame: abaulamento hiperemiado e endurecido a 3 cm da borda anal, sem flutuação evidente.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Antibiótico oral e reavaliar quando houver flutuação",
+    "Drenagem cirúrgica imediata, com antibiótico complementar pelo diabetes e celulite",
+    "Banhos de assento e analgésico",
+    "Fistulotomia no mesmo tempo, com pesquisa ativa do orifício interno",
+    "Colonoscopia antes de qualquer procedimento"
+   ],
+   "correta": 1,
+   "comentario": "Abscesso perianal deve ser drenado prontamente, sem esperar flutuação (ASCRS 2022). Antibiótico isolado não trata abscesso, mas está indicado como complemento em diabéticos, imunossuprimidos, celulite extensa ou sepse. Fistulotomia primária não é rotina, pois a fístula só aparece em parte dos casos e a busca agressiva do orifício interno pode lesar o esfíncter."
+  },
+  {
+   "id": "f-orif03",
+   "area": "cir",
+   "tema": "Doenças orificiais",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 38 anos procura a USF com nódulo perianal arroxeado, endurecido e muito doloroso, surgido há 36 horas após esforço evacuatório intenso.",
+   "enunciado": "Qual o diagnóstico e qual o tratamento mais indicado neste momento?",
+   "resposta": "Trombose hemorroidária externa com menos de 72 h: excisão do nódulo trombosado sob anestesia local (não apenas incisão), associada a medidas gerais.",
+   "comentario": "Na trombose externa, a diretriz da ASCRS 2024 indica excisão quando o paciente chega nas primeiras 72 h, com alívio mais rápido e menos recidiva; depois disso, tratamento conservador, pois a dor já está regredindo. Ligadura elástica não se aplica a hemorroidas externas."
+  },
+  {
+   "id": "f-uro01",
+   "area": "cir",
+   "tema": "Urologia (litíase, HPB, câncer de próstata)",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 34 anos com cólica lombar direita há 12 h, temperatura 38,9 °C, calafrios, FC 112 bpm. TC sem contraste: cálculo de 7 mm no ureter proximal direito com hidronefrose moderada.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Tansulosina e analgesia, com retorno em 2 semanas",
+    "Litotripsia extracorpórea imediata",
+    "Ureteroscopia com fragmentação a laser imediata",
+    "Antibiótico de amplo espectro e desobstrução urgente com cateter duplo J ou nefrostomia percutânea",
+    "Hidratação venosa vigorosa para forçar a eliminação"
+   ],
+   "correta": 3,
+   "comentario": "Cálculo obstrutivo com infecção é emergência: a EAU 2025 recomenda descompressão urgente (duplo J ou nefrostomia) e antibiótico, adiando o tratamento definitivo do cálculo até a resolução da infecção. Terapia expulsiva e litotripsia são contraindicadas na vigência de obstrução infectada; hiper-hidratação não ajuda."
+  },
+  {
+   "id": "f-uro02",
+   "area": "cir",
+   "tema": "Urologia (litíase, HPB, câncer de próstata)",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 55 anos, negro, assintomático, sem história familiar, vai à USF em Salvador durante o Novembro Azul pedindo 'o exame de próstata'.",
+   "enunciado": "Segundo a orientação do Ministério da Saúde/INCA, qual a conduta do médico de família?",
+   "alternativas": [
+    "Solicitar PSA e toque retal anualmente a partir de agora",
+    "Negar o exame, pois o rastreamento é proibido no SUS",
+    "Explicar benefícios e riscos do rastreamento (sobrediagnóstico, sobretratamento, efeitos adversos) e decidir de forma compartilhada",
+    "Encaminhar diretamente ao urologista para biópsia",
+    "Solicitar ressonância magnética multiparamétrica de próstata"
+   ],
+   "correta": 2,
+   "comentario": "O MS/INCA não recomenda rastreamento populacional e orienta decisão compartilhada com o homem que solicita o exame (Nota Técnica Conjunta 2023). Não é proibido pedir: o ponto é informar. As sociedades de urologia defendem detecção precoce individualizada a partir dos 45 anos em homens negros, o que reforça a necessidade de conversar."
+  },
+  {
+   "id": "f-uro03",
+   "area": "cir",
+   "tema": "Urologia (litíase, HPB, câncer de próstata)",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 68 anos com jato fraco, noctúria 3 vezes, IPSS 18, próstata de 60 mL na ultrassonografia, PSA 2,1 ng/mL, creatinina normal e resíduo pós-miccional de 60 mL.",
+   "enunciado": "Qual o tratamento clínico mais indicado e por quê?",
+   "resposta": "Terapia combinada: alfabloqueador (tansulosina/doxazosina) + inibidor da 5-alfarredutase (finasterida/dutasterida), por sintomas moderados com próstata aumentada (> 30–40 mL) e risco de progressão.",
+   "comentario": "A AUA 2023 e a EAU 2025 indicam a combinação para sintomas moderados a graves com próstata aumentada: o alfabloqueador alivia rápido e o 5-ARI reduz volume, retenção urinária aguda e necessidade de cirurgia. Lembrar que o 5-ARI reduz o PSA em cerca de 50%."
+  },
+  {
+   "id": "f-cvas01",
+   "area": "cir",
+   "tema": "Cirurgia vascular (DAOP, TVP, aneurisma)",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 66 anos, tabagista de 40 maços-ano, hipertenso, com dor em panturrilha direita após caminhar 2 quarteirões, que alivia em 3 minutos de repouso. Pulsos poplíteo e distais diminuídos à direita. ITB direito 0,62; esquerdo 0,88. Tem insuficiência cardíaca com fração de ejeção reduzida.",
+   "enunciado": "Qual a conduta inicial mais adequada?",
+   "alternativas": [
+    "Angioplastia femoropoplítea imediata",
+    "Cilostazol, estatina e AAS",
+    "AAS, estatina de alta intensidade, controle pressórico, cessação do tabagismo e programa de exercício supervisionado",
+    "Varfarina com alvo de INR 2–3",
+    "Pentoxifilina isolada"
+   ],
+   "correta": 2,
+   "comentario": "Claudicação intermitente (Fontaine IIb) com ITB < 0,90. A ESC 2024 recomenda terapia antitrombótica, estatina com meta de LDL < 55 mg/dL, controle pressórico, cessar tabagismo e exercício supervisionado. Cilostazol é contraindicado na insuficiência cardíaca; revascularização na claudicação só após falha do tratamento clínico; anticoagulação plena não é indicada."
+  },
+  {
+   "id": "f-cvas02",
+   "area": "cir",
+   "tema": "Cirurgia vascular (DAOP, TVP, aneurisma)",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 71 anos, ex-tabagista, com AAA infrarrenal de 4,6 cm em US há 1 ano. Novo US mostra 5,7 cm. Assintomático, bom estado funcional; angio-TC com colo proximal de 2 cm, sem angulação importante.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Manter vigilância anual com US",
+    "Repetir US em 6 meses",
+    "Indicar correção eletiva, preferencialmente endovascular (EVAR), com seguimento por imagem",
+    "Cirurgia de emergência",
+    "Iniciar betabloqueador para reduzir o crescimento e reavaliar em 1 ano"
+   ],
+   "correta": 2,
+   "comentario": "AAA ≥ 5,5 cm em homem (e crescimento > 1 cm/ano) é indicação de reparo eletivo pela ESVS 2024. Com anatomia adequada, o EVAR é a modalidade preferida na maioria, por menor mortalidade perioperatória, exigindo vigilância por imagem. Betabloqueador não reduz o crescimento do aneurisma."
+  },
+  {
+   "id": "f-cvas03",
+   "area": "cir",
+   "tema": "Cirurgia vascular (DAOP, TVP, aneurisma)",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 74 anos com fibrilação atrial sem anticoagulação apresenta, há 3 horas, dor súbita intensa na perna esquerda, palidez, frialdade, ausência de pulsos femoral e distais à esquerda, com parestesia do pé e força preservada. Pulsos à direita normais.",
+   "enunciado": "Qual o diagnóstico mais provável e as duas medidas imediatas?",
+   "resposta": "Oclusão arterial aguda por embolia (FA) com membro ameaçado; heparinização plena imediata e revascularização de urgência (embolectomia com cateter de Fogarty).",
+   "comentario": "Início súbito, fonte embólica e pulsos contralaterais normais indicam embolia. Parestesia sem paralisia define membro ameaçado (Rutherford IIa/IIb), que, segundo a ESVS 2020 para isquemia aguda, exige heparina e revascularização imediata; depois, investigar e anticoagular a FA e vigiar síndrome compartimental."
+  },
+  {
+   "id": "f-cped01",
+   "area": "cir",
+   "tema": "Cirurgia pediátrica",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Lactente masculino de 5 semanas, primogênito, com vômitos em jato não biliosos após as mamadas há 6 dias, ávido para mamar. Desidratado. Gasometria: pH 7,52, HCO3 34 mEq/L; Na 132, K 2,9, Cl 86 mEq/L. US: músculo pilórico de 5 mm de espessura.",
+   "enunciado": "Qual a conduta correta?",
+   "alternativas": [
+    "Piloromiotomia de urgência imediata",
+    "Hidratação venosa com soro fisiológico e reposição de potássio, corrigindo a alcalose antes da piloromiotomia",
+    "Seriografia esôfago-estômago-duodeno para confirmar",
+    "Eritromicina oral como procinético",
+    "Cirurgia de Ladd"
+   ],
+   "correta": 1,
+   "comentario": "Estenose hipertrófica do piloro com alcalose metabólica hipoclorêmica e hipocalêmica. Pelos textos de referência (Tratado de Pediatria SBP; Holcomb e Ashcraft), a piloromiotomia não é emergência: deve-se primeiro restaurar volume, cloro e potássio, pois a alcalose aumenta o risco de apneia pós-anestésica. A US já confirma o diagnóstico; eritromicina é fator de risco."
+  },
+  {
+   "id": "f-cped02",
+   "area": "cir",
+   "tema": "Cirurgia pediátrica",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Lactente de 9 meses com episódios de choro intenso e encolhimento das pernas a cada 15–20 minutos, intercalados com sonolência, há 10 horas; vomitou 3 vezes e evacuou fezes com muco e sangue. Massa alongada em hipocôndrio direito. Estável, sem sinais de peritonite.",
+   "enunciado": "Qual a sequência mais adequada?",
+   "alternativas": [
+    "Laparotomia exploradora imediata",
+    "Ultrassonografia abdominal e, se confirmada, redução por enema hidrostático ou pneumático guiado por imagem",
+    "Colonoscopia",
+    "Enema baritado sob anestesia geral como primeira medida diagnóstica",
+    "Antibiótico e observação por 24 h"
+   ],
+   "correta": 1,
+   "comentario": "Quadro clássico de invaginação intestinal ileocólica. A US é o exame de escolha (imagem em alvo) e, sem peritonite, perfuração ou instabilidade, a redução por enema guiado por imagem é o tratamento de primeira linha (Tratado de Pediatria SBP; Nelson). Cirurgia fica para falha da redução ou contraindicações."
+  },
+  {
+   "id": "f-cped03",
+   "area": "cir",
+   "tema": "Cirurgia pediátrica",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Na puericultura de um menino de 8 meses, nascido a termo, o médico de família da USF palpa o testículo esquerdo no canal inguinal, sem conseguir trazê-lo à bolsa. O direito está tópico.",
+   "enunciado": "Qual a conduta e em que idade deve ser feito o tratamento?",
+   "resposta": "Encaminhar ao cirurgião pediátrico para orquidopexia, idealmente entre 6 e 18 meses de vida (preferencialmente até 12 meses); terapia hormonal não é indicada de rotina.",
+   "comentario": "Após os 6 meses o descenso espontâneo é raro. As diretrizes da AUA (2014) e EAU/ESPU recomendam orquidopexia entre 6 e 18 meses para preservar a fertilidade e permitir vigilância do risco de neoplasia."
+  },
+  {
+   "id": "f-tireo01",
+   "area": "cir",
+   "tema": "Nódulo de tireoide e cabeça e pescoço",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 42 anos, assintomática, com nódulo de tireoide de 2,0 cm palpado em consulta na USF. TSH 0,05 mUI/L (suprimido), T4 livre no limite superior.",
+   "enunciado": "Qual o próximo passo?",
+   "alternativas": [
+    "PAAF guiada por US imediata",
+    "Tireoidectomia total",
+    "Cintilografia de tireoide",
+    "Dosagem de tireoglobulina sérica",
+    "Levotiroxina em dose supressiva"
+   ],
+   "correta": 2,
+   "comentario": "Com TSH suprimido, as diretrizes da ATA (2015/2025) indicam cintilografia: nódulo hiperfuncionante ('quente') tem risco muito baixo de malignidade e não precisa de PAAF. Tireoglobulina não diferencia benigno de maligno; supressão com levotiroxina não é indicada."
+  },
+  {
+   "id": "f-tireo02",
+   "area": "cir",
+   "tema": "Nódulo de tireoide e cabeça e pescoço",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 36 anos submetida a PAAF de nódulo TI-RADS 5 de 1,6 cm, restrito ao lobo direito, sem linfonodos suspeitos ao US e sem extensão extratireoidiana. Citologia: Bethesda VI (carcinoma papilífero). Lobo esquerdo normal.",
+   "enunciado": "Segundo a diretriz da ATA de 2025, qual a extensão cirúrgica recomendada?",
+   "alternativas": [
+    "Tireoidectomia total com esvaziamento cervical bilateral profilático",
+    "Lobectomia direita (hemitireoidectomia)",
+    "Tireoidectomia total seguida obrigatoriamente de radioiodo",
+    "Apenas radioiodoterapia",
+    "Nodulectomia"
+   ],
+   "correta": 1,
+   "comentario": "A ATA 2025 recomenda lobectomia para carcinoma diferenciado ≤ 2 cm, unilateral, sem extensão extratireoidiana e sem metástase linfonodal; entre 2 e 4 cm, lobectomia ou total por decisão compartilhada. Esvaziamento profilático e radioiodo de rotina não são indicados no baixo risco; nodulectomia não é cirurgia oncológica adequada."
+  },
+  {
+   "id": "f-tireo03",
+   "area": "cir",
+   "tema": "Nódulo de tireoide e cabeça e pescoço",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 30 anos com nódulo tireoidiano de 2,5 cm; calcitonina sérica muito elevada. O pai teve 'tumor de tireoide' e crise hipertensiva grave durante uma cirurgia.",
+   "enunciado": "Qual a principal hipótese diagnóstica e o que deve ser investigado antes da tireoidectomia?",
+   "resposta": "Carcinoma medular de tireoide no contexto de NEM 2 (mutação RET); excluir feocromocitoma (metanefrinas plasmáticas ou urinárias) antes da cirurgia, além de cálcio/PTH e teste genético RET.",
+   "comentario": "Calcitonina elevada indica carcinoma medular. A história familiar sugere NEM 2A. A diretriz da ATA para carcinoma medular (2015) orienta pesquisar e tratar primeiro um feocromocitoma (adrenalectomia antes da tireoidectomia), para evitar crise hipertensiva intraoperatória."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-div01",
+   "a": "cir",
+   "tema": "Doença diverticular",
+   "f": "Exame de escolha na suspeita de diverticulite aguda?",
+   "v": "TC de abdome e pelve com contraste."
+  },
+  {
+   "id": "c-div02",
+   "a": "cir",
+   "tema": "Doença diverticular",
+   "f": "Hinchey II?",
+   "v": "Abscesso pélvico/à distância — drenagem percutânea + antibiótico."
+  },
+  {
+   "id": "c-div03",
+   "a": "cir",
+   "tema": "Doença diverticular",
+   "f": "Hinchey IV?",
+   "v": "Peritonite fecal — cirurgia de urgência (Hartmann se instável)."
+  },
+  {
+   "id": "c-div04",
+   "a": "cir",
+   "tema": "Doença diverticular",
+   "f": "Antibiótico na diverticulite não complicada?",
+   "v": "Seletivo: dispensável no imunocompetente estável sem sinais sistêmicos."
+  },
+  {
+   "id": "c-div05",
+   "a": "cir",
+   "tema": "Doença diverticular",
+   "f": "Fístula mais comum da doença diverticular?",
+   "v": "Colovesical (pneumatúria, fecalúria), mais em homens."
+  },
+  {
+   "id": "c-div06",
+   "a": "cir",
+   "tema": "Doença diverticular",
+   "f": "Sangramento diverticular: características?",
+   "v": "Hematoquezia volumosa, indolor, autolimitada na maioria; mais no cólon direito."
+  },
+  {
+   "id": "c-orif01",
+   "a": "cir",
+   "tema": "Doenças orificiais",
+   "f": "Localização mais comum da fissura anal?",
+   "v": "Linha média posterior."
+  },
+  {
+   "id": "c-orif02",
+   "a": "cir",
+   "tema": "Doenças orificiais",
+   "f": "Cirurgia de escolha na fissura crônica refratária?",
+   "v": "Esfincterotomia lateral interna."
+  },
+  {
+   "id": "c-orif03",
+   "a": "cir",
+   "tema": "Doenças orificiais",
+   "f": "Procedimento ambulatorial de escolha na hemorroida interna grau II?",
+   "v": "Ligadura elástica."
+  },
+  {
+   "id": "c-orif04",
+   "a": "cir",
+   "tema": "Doenças orificiais",
+   "f": "Janela para excisão da trombose hemorroidária externa?",
+   "v": "Até 72 h do início."
+  },
+  {
+   "id": "c-orif05",
+   "a": "cir",
+   "tema": "Doenças orificiais",
+   "f": "Regra de Goodsall: orifício externo posterior?",
+   "v": "Trajeto curvo até a linha média posterior."
+  },
+  {
+   "id": "c-orif06",
+   "a": "cir",
+   "tema": "Doenças orificiais",
+   "f": "Tratamento inicial do carcinoma epidermoide do canal anal?",
+   "v": "Quimiorradioterapia (Nigro)."
+  },
+  {
+   "id": "c-uro01",
+   "a": "cir",
+   "tema": "Urologia (litíase, HPB, câncer de próstata)",
+   "f": "Exame padrão na cólica nefrética do adulto?",
+   "v": "TC sem contraste (baixa dose); US em gestantes e crianças."
+  },
+  {
+   "id": "c-uro02",
+   "a": "cir",
+   "tema": "Urologia (litíase, HPB, câncer de próstata)",
+   "f": "Cálculo radiotransparente e tratamento clínico?",
+   "v": "Ácido úrico — alcalinizar a urina com citrato de potássio."
+  },
+  {
+   "id": "c-uro03",
+   "a": "cir",
+   "tema": "Urologia (litíase, HPB, câncer de próstata)",
+   "f": "Cálculo + obstrução + infecção?",
+   "v": "Desobstrução urgente (duplo J ou nefrostomia) + antibiótico."
+  },
+  {
+   "id": "c-uro04",
+   "a": "cir",
+   "tema": "Urologia (litíase, HPB, câncer de próstata)",
+   "f": "Efeito da finasterida no PSA?",
+   "v": "Reduz cerca de 50% (multiplicar por 2)."
+  },
+  {
+   "id": "c-uro05",
+   "a": "cir",
+   "tema": "Urologia (litíase, HPB, câncer de próstata)",
+   "f": "Posição do MS sobre rastreamento de câncer de próstata?",
+   "v": "Não recomenda rastreamento populacional; decisão compartilhada para quem pede."
+  },
+  {
+   "id": "c-uro06",
+   "a": "cir",
+   "tema": "Urologia (litíase, HPB, câncer de próstata)",
+   "f": "Conduta preferencial no câncer de próstata de baixo risco?",
+   "v": "Vigilância ativa (expectativa de vida > 10 anos)."
+  },
+  {
+   "id": "c-cvas01",
+   "a": "cir",
+   "tema": "Cirurgia vascular (DAOP, TVP, aneurisma)",
+   "f": "ITB que confirma DAOP?",
+   "v": "≤ 0,90 (> 1,40 = artéria incompressível)."
+  },
+  {
+   "id": "c-cvas02",
+   "a": "cir",
+   "tema": "Cirurgia vascular (DAOP, TVP, aneurisma)",
+   "f": "Contraindicação clássica do cilostazol?",
+   "v": "Insuficiência cardíaca."
+  },
+  {
+   "id": "c-cvas03",
+   "a": "cir",
+   "tema": "Cirurgia vascular (DAOP, TVP, aneurisma)",
+   "f": "6 Ps da isquemia arterial aguda?",
+   "v": "Dor, palidez, ausência de pulso, parestesia, paralisia, frialdade."
+  },
+  {
+   "id": "c-cvas04",
+   "a": "cir",
+   "tema": "Cirurgia vascular (DAOP, TVP, aneurisma)",
+   "f": "Exame de escolha para TVP?",
+   "v": "Ultrassonografia com compressão (duplex venoso)."
+  },
+  {
+   "id": "c-cvas05",
+   "a": "cir",
+   "tema": "Cirurgia vascular (DAOP, TVP, aneurisma)",
+   "f": "Limiar de correção do AAA (ESVS 2024)?",
+   "v": "≥ 5,5 cm em homens; ≥ 5,0 cm em mulheres."
+  },
+  {
+   "id": "c-cvas06",
+   "a": "cir",
+   "tema": "Cirurgia vascular (DAOP, TVP, aneurisma)",
+   "f": "Endoleak mais comum após EVAR?",
+   "v": "Tipo II (retrógrado por lombares/mesentérica inferior)."
+  },
+  {
+   "id": "c-cped01",
+   "a": "cir",
+   "tema": "Cirurgia pediátrica",
+   "f": "Distúrbio ácido-base da estenose hipertrófica do piloro?",
+   "v": "Alcalose metabólica hipoclorêmica e hipocalêmica (acidúria paradoxal)."
+  },
+  {
+   "id": "c-cped02",
+   "a": "cir",
+   "tema": "Cirurgia pediátrica",
+   "f": "Vômito bilioso no neonato: o que excluir primeiro?",
+   "v": "Má rotação com volvo de intestino médio (emergência)."
+  },
+  {
+   "id": "c-cped03",
+   "a": "cir",
+   "tema": "Cirurgia pediátrica",
+   "f": "Sinal radiológico da atresia duodenal?",
+   "v": "Dupla bolha; associação com síndrome de Down."
+  },
+  {
+   "id": "c-cped04",
+   "a": "cir",
+   "tema": "Cirurgia pediátrica",
+   "f": "Tratamento de 1ª linha da invaginação sem peritonite?",
+   "v": "Redução por enema hidrostático/pneumático guiado por imagem."
+  },
+  {
+   "id": "c-cped05",
+   "a": "cir",
+   "tema": "Cirurgia pediátrica",
+   "f": "Idade ideal da orquidopexia?",
+   "v": "6 a 18 meses (preferencialmente até 12)."
+  },
+  {
+   "id": "c-cped06",
+   "a": "cir",
+   "tema": "Cirurgia pediátrica",
+   "f": "Exame para divertículo de Meckel com sangramento?",
+   "v": "Cintilografia com pertecnetato de tecnécio-99m."
+  },
+  {
+   "id": "c-tireo01",
+   "a": "cir",
+   "tema": "Nódulo de tireoide e cabeça e pescoço",
+   "f": "Primeiro exame laboratorial no nódulo de tireoide?",
+   "v": "TSH."
+  },
+  {
+   "id": "c-tireo02",
+   "a": "cir",
+   "tema": "Nódulo de tireoide e cabeça e pescoço",
+   "f": "Tamanho para PAAF no ACR TI-RADS 5?",
+   "v": "≥ 1,0 cm."
+  },
+  {
+   "id": "c-tireo03",
+   "a": "cir",
+   "tema": "Nódulo de tireoide e cabeça e pescoço",
+   "f": "Conduta no Bethesda IV?",
+   "v": "Lobectomia diagnóstica (ou teste molecular)."
+  },
+  {
+   "id": "c-tireo04",
+   "a": "cir",
+   "tema": "Nódulo de tireoide e cabeça e pescoço",
+   "f": "Marcadores do carcinoma medular?",
+   "v": "Calcitonina e CEA."
+  },
+  {
+   "id": "c-tireo05",
+   "a": "cir",
+   "tema": "Nódulo de tireoide e cabeça e pescoço",
+   "f": "Complicação metabólica mais comum após tireoidectomia total?",
+   "v": "Hipocalcemia por hipoparatireoidismo."
+  },
+  {
+   "id": "c-tireo06",
+   "a": "cir",
+   "tema": "Nódulo de tireoide e cabeça e pescoço",
+   "f": "Cirurgia do cisto do ducto tireoglosso?",
+   "v": "Sistrunk (com a porção média do hioide)."
+  }
+ ]
+}
