@@ -1,0 +1,1517 @@
+{
+ "resumos": [
+  {
+   "tema": "Cirurgia torácica",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "A cirurgia torácica que cai nas provas de acesso direto é a do generalista: reconhecer e drenar um pneumotórax, conduzir o derrame parapneumônico até o empiema, investigar o nódulo pulmonar e saber quando o câncer de pulmão é operável. A maior parte das questões traz um caso clínico de pronto-socorro ou de ambulatório e cobra a próxima conduta.",
+      "O denominador comum é a pleura. O espaço pleural normal tem pressão negativa e poucos mililitros de líquido; ar ou líquido em excesso colapsam o pulmão e, se houver efeito valvular, deslocam o mediastino e reduzem o retorno venoso. A drenagem pleural fechada em selo d'água é o procedimento-chave, e a escolha entre observar, aspirar, drenar ou operar depende do quadro clínico mais do que do tamanho na imagem."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Pneumotórax hipertensivo é diagnóstico clínico: dispneia, hipotensão, turgência jugular, desvio da traqueia e murmúrio abolido. Descompressão imediata, sem esperar radiografia."
+      }
+     ]
+    },
+    {
+     "t": "Pneumotórax: classificação e conduta",
+     "texto": [
+      "O pneumotórax espontâneo primário (PEP) acontece em pessoas sem doença pulmonar conhecida, tipicamente homens jovens, altos, magros e fumantes, pela ruptura de blebs apicais. O secundário (PES) ocorre sobre pulmão doente — DPOC, fibrose, tuberculose, pneumocistose — e é mais grave porque a reserva respiratória é pequena. O traumático e o iatrogênico (punção venosa central, biópsia, ventilação mecânica) completam a classificação.",
+      "A diretriz de doença pleural da British Thoracic Society (BTS 2023) mudou o foco do tamanho para os sintomas: no PEP com poucos sintomas, o manejo conservador pode ser considerado independentemente do tamanho; o manejo ambulatorial com dispositivos pequenos é opção em centros com experiência; e, quando conservador ou ambulatorial não servem, faz-se aspiração por agulha ou dreno. Cirurgia na primeira apresentação é considerada quando prevenir recidiva é prioridade (pneumotórax hipertensivo, profissões de risco como pilotos e mergulhadores). Após o primeiro episódio, a cirurgia (videotoracoscopia com ressecção de blebs e pleurodese) deve ser considerada no segundo episódio ipsilateral ou no primeiro contralateral."
+     ],
+     "tabela": {
+      "cab": [
+       "Situação",
+       "Perfil",
+       "Conduta habitual"
+      ],
+      "linhas": [
+       [
+        "PEP pouco sintomático",
+        "Jovem, sem doença pulmonar",
+        "Observação (independentemente do tamanho, BTS 2023) ou manejo ambulatorial"
+       ],
+       [
+        "PEP sintomático",
+        "Dispneia, dor importante",
+        "Aspiração por agulha ou dreno de pequeno calibre"
+       ],
+       [
+        "PES",
+        "DPOC, fibrose, TB",
+        "Internar; dreno na maioria; pleurodese para prevenir recidiva"
+       ],
+       [
+        "Hipertensivo",
+        "Instabilidade hemodinâmica",
+        "Descompressão por agulha/toracostomia digital e depois dreno"
+       ],
+       [
+        "Recidiva ou contralateral",
+        "2º episódio",
+        "Videotoracoscopia (bulectomia + pleurodese)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Vazamento aéreo persistente (fístula broncopleural) sem condição cirúrgica: a BTS 2023 sugere pleurodese com sangue autólogo ou válvulas endobrônquicas."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Na descompressão de urgência, o ATLS 10ª ed. passou a indicar, no adulto, o 4º–5º espaço intercostal entre as linhas axilares anterior e média; em crianças, mantém-se o 2º EIC na linha hemiclavicular. Confira no ATLS 11 se houve mudança."
+      }
+     ]
+    },
+    {
+     "t": "Derrame parapneumônico e empiema",
+     "texto": [
+      "Todo derrame pleural com espessura relevante em paciente com pneumonia deve ser puncionado. A pergunta é se ele vai resolver só com antibiótico (derrame não complicado) ou se precisa de drenagem (derrame complicado ou empiema). O critério mais forte é o pH do líquido, medido imediatamente em gasômetro.",
+      "Pela BTS 2023, pus franco indica drenagem; se não houver pus, mede-se o pH: ≤ 7,2 é alto risco e indica dreno; entre 7,2 e 7,4 o risco é intermediário, e LDH > 900 UI/L reforça a drenagem; ≥ 7,4 é baixo risco. Sem pH disponível, glicose < 3,3 mmol/L (≈ 60 mg/dL) sugere derrame complicado. O dreno recomendado é de pequeno calibre (14 F ou menor), e, se a drenagem parar com coleção residual, a terapia intrapleural com alteplase associada a DNase deve ser considerada. Estreptoquinase ou um dos agentes isolados não são recomendados. Falha clínica leva à videotoracoscopia (preferida à toracotomia) para desbridamento e decorticação."
+     ],
+     "itens": [
+      "Critérios de Light (exsudato se ≥ 1): proteína pleural/sérica > 0,5; LDH pleural/sérica > 0,6; LDH pleural > 2/3 do limite superior sérico.",
+      "Fases do empiema: exsudativa (fluido livre), fibrinopurulenta (loculações, pH e glicose caem) e organizada (casca pleural, encarceramento pulmonar).",
+      "Enviar líquido para Gram, cultura (inclusive em frasco de hemocultura), citologia e, em área endêmica como a Bahia, ADA para tuberculose pleural."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Empiema = PUS: Pus franco, pH baixo (≤ 7,2), Uma bactéria no Gram ou cultura — qualquer um deles pede drenagem."
+      }
+     ]
+    },
+    {
+     "t": "Drenagem torácica na prática",
+     "texto": [
+      "O dreno é inserido no triângulo de segurança: borda lateral do peitoral maior, borda anterior do grande dorsal e linha horizontal na altura do mamilo (5º espaço intercostal), sempre na borda superior da costela inferior para poupar o feixe vasculonervoso. É conectado a selo d'água com a extremidade submersa cerca de 2 cm; a oscilação da coluna confirma a perviedade, e o borbulhamento indica escape aéreo."
+     ],
+     "itens": [
+      "Nunca clampear um dreno que borbulha: risco de pneumotórax hipertensivo.",
+      "Retirada: pulmão expandido, sem borbulhamento e débito baixo (no derrame, em geral < 200 mL/24 h, conforme o serviço).",
+      "No hemotórax traumático, drenagem inicial ≥ 1.500 mL ou > 200 mL/h por 2–4 h sugere toracotomia (critérios clássicos do ATLS 10)."
+     ]
+    },
+    {
+     "t": "Nódulo pulmonar solitário",
+     "texto": [
+      "Nódulo é opacidade arredondada de até 3 cm, circundada por parênquima; acima disso é massa e presume-se neoplasia. A probabilidade de malignidade cresce com idade, tabagismo, tamanho, contorno espiculado, localização em lobo superior e crescimento. Calcificação central, laminada, difusa ou em pipoca e estabilidade de tamanho por 2 anos (sólido) falam a favor de benignidade — no Brasil, granulomas por tuberculose e histoplasmose são causas frequentes.",
+      "Para nódulos achados incidentalmente, as recomendações da Fleischner Society (2017) orientam: nódulo sólido < 6 mm em baixo risco não precisa de seguimento; 6–8 mm, TC em 6–12 meses; > 8 mm, considerar TC em 3 meses, PET-CT ou biópsia. Nódulos subsólidos (vidro fosco) crescem devagar e exigem seguimento mais longo."
+     ]
+    },
+    {
+     "t": "Câncer de pulmão: rastreamento, estadiamento e cirurgia",
+     "texto": [
+      "O câncer de pulmão é a principal causa de morte por câncer no mundo. O rastreamento com TC de baixa dose anual reduziu mortalidade nos estudos NLST e NELSON, e é recomendado nos EUA (USPSTF 2021) para pessoas de 50 a 80 anos com carga ≥ 20 maços-ano que fumam ou pararam há menos de 15 anos — critérios também adotados pelo consenso SBCT/SBPT/CBR. No SUS, porém, o rastreamento ainda não integra diretrizes nacionais: em abril de 2026 o INCA iniciou um estudo de viabilidade no Rio de Janeiro, e o relatório preliminar do novo PCDT do câncer de pulmão (Conitec, consulta pública de 2026) declara a incorporação do rastreamento fora de seu escopo.",
+      "O estadiamento usa a 9ª edição do TNM. No carcinoma não pequenas células, o estádio I é tratado com ressecção — lobectomia preferencialmente, segmentectomia ou cunha em casos selecionados — ou radioterapia estereotáxica ablativa (SBRT) quando o paciente é inoperável. No estádio II, ressecção seguida de quimioterapia adjuvante. No estádio III irressecável, quimiorradioterapia concomitante e consolidação com durvalumabe, incorporado ao SUS em 2024. O carcinoma de pequenas células raramente é cirúrgico."
+     ],
+     "itens": [
+      "Operabilidade funcional: espirometria e DLCO; VEF1 e DLCO previstos pós-operatórios > 60% liberam a cirurgia; valores menores pedem teste cardiopulmonar.",
+      "Mediastino: PET-CT e, se linfonodo suspeito, EBUS ou mediastinoscopia antes da ressecção.",
+      "Síndromes associadas: Pancoast (Horner + dor no ombro), veia cava superior, hipercalcemia (escamoso), SIADH e Cushing ectópico (pequenas células)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: rastreamento com radiografia de tórax não reduz mortalidade. E TC de baixa dose não é política do SUS até o momento — a questão pode cobrar exatamente isso."
+      }
+     ]
+    },
+    {
+     "t": "Mediastino e hemoptise maciça",
+     "texto": [
+      "As massas do mediastino anterior seguem os 4 T: timoma, teratoma (e outros tumores germinativos), 'terrível' linfoma e tireoide mergulhante. No médio predominam cistos broncogênicos e linfonodos; no posterior, tumores neurogênicos. Timoma associa-se a miastenia gravis, e a timectomia é parte do tratamento.",
+      "Hemoptise maciça (em geral > 100–600 mL em 24 h, ou qualquer volume com instabilidade) mata por asfixia. A conduta é proteger a via aérea, deitar o paciente sobre o lado que sangra, intubar com tubo calibroso, fazer broncoscopia para localizar e tratar e, como terapia definitiva mais usada, embolização das artérias brônquicas. Na Bahia, tuberculose ativa ou sequelar e bronquiectasias são causas frequentes."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Jovem longilíneo com dor pleurítica súbita e hipertimpanismo: PEP — a resposta moderna para pouco sintomático é observar.",
+      "Instabilidade + desvio de traqueia: descompressão antes de qualquer exame.",
+      "Derrame parapneumônico com pH 7,0: drenar; se loculado e drenagem insuficiente, alteplase + DNase ou videotoracoscopia.",
+      "Nódulo sólido de 5 mm em não fumante: sem seguimento (Fleischner).",
+      "Rastreamento com TC de baixa dose: critérios 50–80 anos e ≥ 20 maços-ano, mas não é programa do SUS.",
+      "Estádio I com bom VEF1: lobectomia; inoperável: SBRT."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Questões dissertativas do SUS-BA costumam pedir a interpretação do líquido pleural (Light + pH) e a indicação de drenagem. Treine escrever o critério e a conduta em uma linha."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Roberts ME et al. British Thoracic Society Guideline for Pleural Disease. Thorax, 2023;78(11):1143-1156",
+    "Brasil. Conitec. Relatório preliminar — PCDT do Câncer de Pulmão (consulta pública), set/2026",
+    "INCA. Estudo de viabilidade do rastreamento do câncer de pulmão — Agência Brasil, 01/04/2026",
+    "US Preventive Services Task Force. Lung Cancer Screening, 2021",
+    "MacMahon H et al. Guidelines for Management of Incidental Pulmonary Nodules (Fleischner Society). Radiology, 2017",
+    "American College of Surgeons. ATLS — Advanced Trauma Life Support, 10ª ed., 2018",
+    "Sabiston Textbook of Surgery, 21ª ed."
+   ]
+  },
+  {
+   "tema": "Pré-natal e exames",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral e Rede Alyne",
+     "texto": [
+      "O pré-natal é a ação de saúde com maior impacto sobre a mortalidade materna e neonatal, e boa parte das mortes maternas no Brasil — hipertensão, hemorragia, infecção — é evitável com acompanhamento adequado. Desde 2024 o cuidado materno-infantil no SUS é organizado pela Rede Alyne (Portaria GM/MS nº 5.350/2024), que substituiu a Rede Cegonha e leva o nome de Alyne Pimentel, mulher negra cuja morte evitável no pós-parto levou à primeira condenação do Brasil por morte materna em comitê da ONU.",
+      "A Rede Alyne define pré-natal na UBS com captação oportuna (até 12 semanas) e no mínimo sete consultas intercaladas entre médicos e enfermeiros, acesso aos exames de risco habitual e de alto risco com resultado em tempo oportuno, estratificação de risco, rastreamento e tratamento de sífilis, HIV e hepatites, atualização vacinal e vinculação da gestante à maternidade desde o pré-natal. A Caderneta Brasileira da Gestante, edição 2026, integra a rede."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Números do MS: início até a 12ª semana; mínimo de 7 consultas + pelo menos 1 consulta odontológica; consultas mensais até 28 semanas, quinzenais de 28 a 36 e semanais a partir de 36; pelo menos 2 consultas de puerpério (na 1ª semana e por volta de 30 dias)."
+      }
+     ]
+    },
+    {
+     "t": "Primeira consulta",
+     "texto": [
+      "A primeira consulta estabelece a idade gestacional, o risco e o vínculo. A data provável do parto pela regra de Naegele soma 7 dias e 9 meses à data da última menstruação (ou subtrai 3 meses). Quando a DUM é incerta, a ultrassonografia do 1º trimestre (comprimento cabeça-nádega) é o método mais preciso de datação e deve prevalecer em caso de discrepância relevante.",
+      "A anamnese investiga antecedentes obstétricos (G, P, A; cesáreas; pré-eclâmpsia, prematuridade, óbito fetal), doenças crônicas, medicamentos, uso de álcool, tabaco e outras drogas, violência e condições sociais. O exame físico inclui peso e IMC pré-gestacional, PA, exame das mamas, altura uterina (a partir de cerca de 12 semanas palpável acima da sínfise; na cicatriz umbilical por volta de 20 semanas) e ausculta dos batimentos fetais com Sonar Doppler a partir de 10–12 semanas."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Altura uterina entre 18 e 32 semanas ≈ idade gestacional em cm. Diferença > 3 cm pede investigação: erro de datas, restrição de crescimento, macrossomia, polidrâmnio ou oligoâmnio."
+      }
+     ]
+    },
+    {
+     "t": "Exames por trimestre",
+     "texto": [
+      "A lista abaixo segue a Caderneta da Gestante 2026 e os exames cofinanciados pela Rede Alyne. Testes rápidos (gravidez, sífilis, HIV, hepatites B e C) devem ser feitos já na primeira consulta, na própria UBS, para permitir tratamento imediato."
+     ],
+     "tabela": {
+      "cab": [
+       "Momento",
+       "Exames"
+      ],
+      "linhas": [
+       [
+        "1º trimestre / 1ª consulta",
+        "Hemograma; tipagem ABO/Rh (Coombs indireto se Rh negativo); eletroforese de hemoglobina; glicemia de jejum; sífilis, HIV, hepatites B e C; toxoplasmose IgG/IgM; HTLV; urina tipo 1 e urocultura; USG obstétrica (idealmente 7–12 semanas)"
+       ],
+       [
+        "2º trimestre",
+        "TOTG 75 g entre 24 e 28 semanas; Coombs indireto (Rh negativo); toxoplasmose se suscetível; USG morfológica quando disponível"
+       ],
+       [
+        "3º trimestre",
+        "Hemograma; glicemia de jejum; sífilis e HIV; toxoplasmose se suscetível; urina e urocultura; Coombs indireto (Rh negativo); rastreio do estreptococo do grupo B conforme protocolo local"
+       ],
+       [
+        "Situações específicas",
+        "Malária em área endêmica; Chagas se suspeita epidemiológica; proteinúria, plaquetas, função renal e hepática no alto risco"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Bacteriúria assintomática na gestação sempre se trata, guiada pela urocultura, pelo risco de pielonefrite e parto prematuro. Fora da gestação, não se trata."
+      },
+      {
+       "tipo": "chave",
+       "texto": "Contexto baiano: a Bahia tem alta prevalência de doença falciforme e de HTLV-1 (Salvador está entre as capitais com maior soroprevalência do país). Eletroforese de hemoglobina e sorologia para HTLV no pré-natal permitem orientar a gestante, evitar o aleitamento materno quando a mãe é HTLV positiva e acompanhar o recém-nascido."
+      }
+     ]
+    },
+    {
+     "t": "Sífilis, HIV e outras infecções no pré-natal",
+     "texto": [
+      "A sífilis congênita ainda é um marcador da qualidade do pré-natal no país. Teste rápido reagente na gestante leva ao início imediato da penicilina benzatina, sem esperar o VDRL, que é colhido para acompanhamento. A parceria sexual deve ser testada e tratada. O detalhamento dos esquemas está no tema de infecções na gestação; aqui importa que a testagem é feita na 1ª consulta, no 3º trimestre e no parto, e após exposição de risco.",
+      "Na toxoplasmose, a gestante suscetível (IgG negativa) recebe orientação de higiene alimentar e repete a sorologia, idealmente a cada trimestre ou conforme o protocolo local. IgM positiva pede teste de avidez de IgG se a gestação tiver menos de 16 semanas; alta avidez indica infecção anterior à gravidez."
+     ]
+    },
+    {
+     "t": "Suplementação e ganho de peso",
+     "itens": [
+      "Ácido fólico 0,4 mg/dia desde pelo menos 30 dias antes da concepção até 12 semanas (dose maior, 4–5 mg, se defeito do tubo neural prévio ou uso de anticonvulsivante, conforme protocolo).",
+      "Ferro: o Programa Nacional de Suplementação de Ferro (MS, 2013) preconiza 40 mg de ferro elementar ao dia durante a gestação e até o 3º mês pós-parto; anemia (Hb < 11 g/dL) pede dose de tratamento e investigação.",
+      "Cálcio: a OMS recomenda 1,5–2 g/dia de cálcio elementar a partir de 20 semanas em populações de baixa ingestão, para prevenir pré-eclâmpsia — conferir o protocolo vigente do MS.",
+      "Ganho de peso: a Caderneta usa as curvas brasileiras (Kac et al., 2021), com faixas por IMC pré-gestacional — aproximadamente 9,7–12,2 kg no baixo peso, 8–12 kg na eutrofia, 7–9 kg no sobrepeso e 5–7,2 kg na obesidade (conferir na caderneta)."
+     ]
+    },
+    {
+     "t": "Vacinas da gestante (calendário MS 2026)",
+     "tabela": {
+      "cab": [
+       "Vacina",
+       "Quando",
+       "Observação"
+      ],
+      "linhas": [
+       [
+        "dTpa",
+        "1 dose a cada gestação a partir de 20 semanas",
+        "Completar esquema com dT se atrasado; se não feita, até 45 dias pós-parto"
+       ],
+       [
+        "Hepatite B",
+        "Qualquer fase",
+        "Iniciar ou completar 3 doses; não revacinar quem completou esquema"
+       ],
+       [
+        "Influenza",
+        "Qualquer fase, dose da temporada",
+        "Até 45 dias pós-parto se não vacinou"
+       ],
+       [
+        "COVID-19",
+        "1 dose a cada gestação, qualquer fase",
+        "Intervalo de 6 meses da última dose"
+       ],
+       [
+        "VSR (A e B recombinante)",
+        "Dose única a partir de 28 semanas, em cada gestação",
+        "Todas as gestantes; no SUS desde nov/2025; protege o lactente contra bronquiolite"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Vacinas de vírus vivo (tríplice viral, febre amarela, varicela) são contraindicadas na gestação. Febre amarela pode ser avaliada em surto, pesando risco e benefício."
+      }
+     ]
+    },
+    {
+     "t": "Gestante Rh negativo e estratificação de risco",
+     "texto": [
+      "Na gestante Rh negativo, solicita-se Coombs indireto. Se negativo, ele é repetido ao longo da gestação; a imunoglobulina anti-D é feita em até 72 h após o parto de recém-nascido Rh positivo e após sangramentos, abortamento, gravidez ectópica e procedimentos invasivos. A profilaxia rotineira com 28 semanas é recomendada pela Febrasgo e pelo Manual de Gestação de Alto Risco, conforme disponibilidade. Coombs indireto positivo define aloimunização e encaminhamento ao alto risco (Doppler da artéria cerebral média).",
+      "A estratificação de risco é contínua: hipertensão crônica, diabetes, doença falciforme, HIV, gemelaridade, pré-eclâmpsia ou prematuridade prévias, restrição de crescimento, idade extrema e vulnerabilidade social estão entre as condições que pedem pré-natal de alto risco — sem perder o vínculo com a equipe da atenção primária."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Número mínimo de consultas: 7 (MS/Rede Alyne) — não confundir com as 6 consultas da antiga Rede Cegonha.",
+      "Teste rápido de sífilis reagente: tratar no mesmo dia com penicilina benzatina.",
+      "dTpa a partir de 20 semanas em toda gestação; VSR a partir de 28 semanas.",
+      "Bacteriúria assintomática: tratar e repetir urocultura de controle.",
+      "Toxoplasmose IgG− IgM−: suscetível, orientar e repetir sorologia.",
+      "Rh negativo com Coombs indireto negativo: imunoglobulina anti-D nas situações de risco e no pós-parto de RN Rh+."
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Ministério da Saúde. Portaria GM/MS nº 5.350, de 12/09/2024 — Rede Alyne",
+    "Brasil. Ministério da Saúde/SAPS. Caderneta Brasileira da Gestante, 2026",
+    "Agência Gov. Pré-natal: cuidados desde as primeiras semanas — 15/08/2026",
+    "Brasil. Ministério da Saúde. Calendário Técnico Nacional de Vacinação — Gestante (atualizado em 30/01/2026)",
+    "Brasil. Ministério da Saúde. Estratégia de vacinação contra o vírus sincicial respiratório em gestantes, 2025",
+    "Brasil. Ministério da Saúde. Manual de Gestação de Alto Risco, 2022",
+    "Brasil. Ministério da Saúde. Programa Nacional de Suplementação de Ferro — Manual de Condutas Gerais, 2013",
+    "Kac G et al. Gestational weight gain charts for Brazilian women. PLoS One, 2021",
+    "OMS. WHO recommendations on antenatal care for a positive pregnancy experience, 2016",
+    "Brasil. Ministério da Saúde. Cadernos de Atenção Básica nº 32 — Atenção ao pré-natal de baixo risco, 2012"
+   ]
+  },
+  {
+   "tema": "Sangramentos da 1ª metade",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Sangramento vaginal antes de 20 semanas é queixa comum no pronto atendimento obstétrico e tem três grandes causas que as provas cobram: abortamento, gravidez ectópica e doença trofoblástica gestacional. A abordagem inicial é sempre a mesma: estabilidade hemodinâmica, exame especular e toque (colo aberto ou fechado), beta-hCG quantitativo e ultrassonografia transvaginal. Na gestante Rh negativo, lembrar da imunoglobulina anti-D.",
+      "A primeira pergunta é se a paciente está estável. Instabilidade com beta-hCG positivo e líquido livre na pelve é ectópica rota até prova em contrário e vai para cirurgia. Estável, segue-se a investigação: a ultrassonografia define se há gestação intrauterina, se ela é viável e se o útero está vazio."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Toda mulher em idade fértil com sangramento ou dor pélvica deve ter beta-hCG. Gestação de localização desconhecida não é diagnóstico de abortamento completo até que o beta-hCG caia adequadamente."
+      }
+     ]
+    },
+    {
+     "t": "Abortamento: formas clínicas",
+     "texto": [
+      "Abortamento é a interrupção da gestação antes de 20–22 semanas ou com feto abaixo de 500 g. A maioria das perdas precoces decorre de alterações cromossômicas do embrião. A classificação clínica orienta a conduta e depende do colo, do sangramento e da ultrassonografia."
+     ],
+     "tabela": {
+      "cab": [
+       "Forma",
+       "Colo",
+       "Quadro / USG",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Ameaça",
+        "Fechado",
+        "Sangramento discreto, embrião vivo",
+        "Expectante, repouso relativo, analgesia; sem benefício comprovado de progesterona de rotina"
+       ],
+       [
+        "Inevitável",
+        "Aberto",
+        "Sangramento maior, cólicas, conteúdo intrauterino",
+        "Esvaziamento uterino"
+       ],
+       [
+        "Incompleto",
+        "Aberto (ou entreaberto)",
+        "Restos ovulares; eco endometrial espesso",
+        "Misoprostol, AMIU ou expectante, conforme estabilidade e desejo"
+       ],
+       [
+        "Completo",
+        "Fechado",
+        "Útero vazio, eco fino, sangramento cessando",
+        "Expectante; confirmar queda do beta-hCG"
+       ],
+       [
+        "Retido",
+        "Fechado",
+        "Embrião sem BCF ou saco vazio",
+        "Misoprostol, AMIU ou expectante"
+       ],
+       [
+        "Infectado",
+        "Variável",
+        "Febre, secreção fétida, dor, manipulação prévia",
+        "Antibiótico de amplo espectro + esvaziamento logo após início"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Critérios ultrassonográficos de gestação não viável (SRU 2013): CCN ≥ 7 mm sem BCF ou saco gestacional com diâmetro médio ≥ 25 mm sem embrião. Abaixo disso, repetir USG em 7–14 dias antes de concluir."
+      }
+     ]
+    },
+    {
+     "t": "Esvaziamento uterino",
+     "texto": [
+      "Até 12 semanas, a aspiração manual intrauterina (AMIU) é preferida à curetagem: menos perfuração, menos sinéquias e pode ser feita com anestesia local. Acima de 12 semanas, com partes fetais, primeiro se faz a expulsão com misoprostol e depois se completa o esvaziamento.",
+      "As doses do misoprostol isolado seguem o quadro da FIGO 2023: abortamento retido até 12 semanas, 800 µg por via vaginal, sublingual ou bucal a cada 3 horas até a expulsão; abortamento incompleto até 12 semanas, dose única de 600 µg via oral, 400 µg sublingual ou 800 µg bucal; óbito fetal de 13 a 24 semanas, 400 µg a cada 3 horas. Evitar via vaginal se houver sangramento importante. Aspiração de rotina após aborto medicamentoso não é necessária."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Abortamento infectado: antibiótico (por exemplo, clindamicina + gentamicina, ou ampicilina associada) e esvaziamento uterino sem demora. Choque séptico ou peritonite podem exigir histerectomia."
+      }
+     ]
+    },
+    {
+     "t": "Aborto previsto em lei",
+     "texto": [
+      "O Código Penal (art. 128) não pune o aborto praticado por médico quando não há outro meio de salvar a vida da gestante ou quando a gravidez resulta de estupro; a ADPF 54 do STF (2012) acrescentou a anencefalia. Nos casos de violência sexual, não é exigido boletim de ocorrência nem autorização judicial — o atendimento segue a norma técnica do MS e a palavra da mulher tem presunção de veracidade. O médico pode alegar objeção de consciência, exceto quando não houver outro profissional ou houver risco de vida, situação em que deve garantir o atendimento."
+     ]
+    },
+    {
+     "t": "Gravidez ectópica",
+     "texto": [
+      "A gravidez ectópica implanta-se fora da cavidade, 95% na tuba (ampola). Fatores de risco: ectópica prévia, cirurgia tubária, doença inflamatória pélvica (clamídia), DIU in situ, reprodução assistida e tabagismo. A tríade atraso menstrual, dor abdominal e sangramento é clássica, mas inconstante.",
+      "O diagnóstico combina beta-hCG e USG transvaginal. Com beta-hCG acima da zona discriminatória (valor a partir do qual a gestação intrauterina deveria ser vista; a ACOG sugere até 3.500 mUI/mL para evitar interromper gestação viável) e útero vazio, a suspeita de ectópica é alta. Em gestação inicial viável, o beta-hCG sobe pelo menos cerca de 35–50% em 48 horas; queda ou platô sugerem gestação inviável."
+     ],
+     "tabela": {
+      "cab": [
+       "Conduta",
+       "Critérios principais"
+      ],
+      "linhas": [
+       [
+        "Expectante",
+        "Estável, beta-hCG baixo (em geral < 1.500–2.000) e em queda, sem embrião"
+       ],
+       [
+        "Metotrexato (50 mg/m² IM, dose única)",
+        "Estável, íntegra, massa < 3,5–4 cm, sem BCF, beta-hCG preferencialmente < 5.000, adesão ao seguimento; controle no 4º e 7º dia (queda ≥ 15%)"
+       ],
+       [
+        "Cirurgia (laparoscopia)",
+        "Instabilidade, rotura, BCF presente, contraindicação ou falha do MTX; salpingectomia se tuba contralateral normal"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Contraindicações ao metotrexato: instabilidade, rotura, amamentação, imunodeficiência, hepatopatia, nefropatia, discrasias sanguíneas, úlcera péptica ativa e gestação intrauterina coexistente."
+      },
+      {
+       "tipo": "mnemonico",
+       "texto": "MTX no 'D4-D7': dose no dia 1, beta no 4º e no 7º dia; precisa cair ≥ 15% entre eles. Se não cair, nova dose ou cirurgia."
+      }
+     ]
+    },
+    {
+     "t": "Doença trofoblástica gestacional",
+     "texto": [
+      "A mola hidatiforme completa é diploide (46,XX, quase sempre androgenética), sem embrião, com beta-hCG muito elevado, útero maior que a idade gestacional, hiperêmese, pré-eclâmpsia precoce, hipertireoidismo e cistos tecaluteínicos; a USG mostra o padrão em 'flocos de neve'. A parcial é triploide (69,XXY), com feto malformado e beta-hCG menos elevado. O risco de evoluir para neoplasia trofoblástica é maior na completa (cerca de 15–20%) que na parcial (1–5%).",
+      "O tratamento é o esvaziamento por aspiração a vácuo, com ocitocina após o esvaziamento, e histopatológico. Segue-se dosagem seriada de beta-hCG semanal até normalizar e depois mensal pelo período definido pelo centro de referência, com anticoncepção eficaz (anticoncepcional oral é permitido). Os critérios FIGO de neoplasia trofoblástica pós-molar incluem platô do beta-hCG em 4 dosagens por 3 semanas, elevação ≥ 10% em 3 dosagens por 2 semanas e diagnóstico histológico de coriocarcinoma."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Neoplasia trofoblástica de baixo risco (escore FIGO/OMS ≤ 6) responde a monoquimioterapia (metotrexato ou actinomicina D); alto risco (≥ 7) pede poliquimioterapia (EMA-CO). Seguimento sempre em centro de referência."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Sangramento, colo fechado, embrião com BCF: ameaça de abortamento — conduta expectante.",
+      "Colo aberto com restos: incompleto — AMIU (até 12 semanas) ou misoprostol.",
+      "Beta-hCG 4.000, útero vazio, massa anexial de 3 cm sem BCF, estável: metotrexato.",
+      "Instável com líquido livre: laparoscopia/laparotomia imediata.",
+      "Útero maior que a IG, hiperêmese, beta-hCG > 100.000 e 'flocos de neve': mola completa — aspiração e seguimento com beta-hCG.",
+      "Violência sexual: aborto legal sem BO nem autorização judicial.",
+      "Rh negativo com sangramento ou esvaziamento: imunoglobulina anti-D."
+     ]
+    }
+   ],
+   "refs": [
+    "FIGO. Misoprostol-only recommended regimens (dosing chart), 2023",
+    "Brasil. Ministério da Saúde. Atenção humanizada ao abortamento — norma técnica, 2ª ed., 2011",
+    "Brasil. Ministério da Saúde. Prevenção e tratamento dos agravos resultantes da violência sexual contra mulheres e adolescentes — norma técnica, 2012",
+    "Brasil. Código Penal, art. 128; STF, ADPF 54 (2012)",
+    "ACOG Practice Bulletin nº 193 — Tubal Ectopic Pregnancy, 2018",
+    "Doubilet PM et al. Diagnostic criteria for nonviable pregnancy early in the first trimester (SRU). N Engl J Med, 2013",
+    "Ngan HYS et al. FIGO Cancer Report 2021 — Diagnosis and management of gestational trophoblastic disease. Int J Gynaecol Obstet, 2021",
+    "Febrasgo. Protocolos de doença trofoblástica gestacional e gravidez ectópica",
+    "Zugaib Obstetrícia, 5ª ed."
+   ]
+  },
+  {
+   "tema": "Sangramentos da 2ª metade",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Sangramento vaginal após 20 semanas é uma emergência obstétrica: a hemorragia é uma das principais causas de morte materna no Brasil, e o feto pode morrer em minutos se a placenta se separar. As causas que as provas cobram são placenta prévia, descolamento prematuro de placenta (DPP), rotura uterina e vasa prévia, além de causas menores como rotura do seio marginal, lesões do colo e sangramento do início do trabalho de parto.",
+      "A regra de ouro: não fazer toque vaginal antes de afastar placenta prévia por ultrassonografia. O exame especular é permitido. A avaliação inicial inclui estabilidade materna, vitalidade fetal (cardiotocografia), tônus uterino, hemograma, tipagem e coagulograma, com dois acessos calibrosos se houver sangramento importante."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Indolor, vermelho vivo, de repetição e útero relaxado: placenta prévia. Doloroso, escuro, útero hipertônico e sofrimento fetal: DPP."
+      }
+     ]
+    },
+    {
+     "t": "Comparação das principais causas",
+     "tabela": {
+      "cab": [
+       "",
+       "Placenta prévia",
+       "DPP",
+       "Rotura uterina",
+       "Vasa prévia"
+      ],
+      "linhas": [
+       [
+        "Dor",
+        "Ausente",
+        "Presente, súbita",
+        "Intensa, depois alívio",
+        "Ausente"
+       ],
+       [
+        "Sangue",
+        "Vermelho vivo, de repetição",
+        "Escuro; pode estar oculto",
+        "Variável, choque",
+        "Na amniotomia/rotura das membranas"
+       ],
+       [
+        "Útero",
+        "Relaxado",
+        "Hipertônico, 'lenhoso'",
+        "Partes fetais palpáveis no abdome",
+        "Normal"
+       ],
+       [
+        "Feto",
+        "Em geral bem",
+        "Sofrimento ou óbito",
+        "Bradicardia, perda da apresentação",
+        "Sofrimento agudo (sangue é fetal)"
+       ],
+       [
+        "Fator de risco",
+        "Cesárea prévia, multiparidade, idade, tabagismo",
+        "Hipertensão, cocaína, trauma, rotura prematura, tabagismo",
+        "Cesárea prévia, ocitocina, parto obstruído",
+        "Inserção velamentosa, placenta bilobada, FIV"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Placenta prévia e acretismo",
+     "texto": [
+      "Placenta prévia é a placenta implantada sobre o orifício interno do colo após 20 semanas. A classificação atual simplificou a antiga (total, parcial, marginal): fala-se em placenta prévia quando cobre o orifício interno e em placenta de inserção baixa quando a borda está a menos de 2 cm dele. Como a placenta 'migra' com o crescimento do segmento inferior, o diagnóstico de 2º trimestre deve ser confirmado por USG transvaginal por volta de 32 semanas.",
+      "A conduta depende da idade gestacional e do sangramento. Sangramento intenso ou instabilidade materna levam à cesárea em qualquer idade gestacional. Com sangramento controlado em gestação pré-termo, a conduta é conservadora: internação, corticoide para maturação pulmonar entre 24 e 34 semanas, sulfato de magnésio para neuroproteção se parto iminente abaixo de 32 semanas e reserva de sangue. Na placenta prévia sem intercorrências, programa-se cesárea entre 36 e 37 semanas e 6 dias (ACOG).",
+      "O espectro do acretismo placentário (acreta, increta, percreta) é a complicação mais temida da placenta prévia em útero com cesárea anterior: o risco cresce a cada cesárea. O diagnóstico é por USG com Doppler (perda da zona hipoecoica retroplacentária, lacunas, hipervascularização) e ressonância em casos duvidosos. O parto deve ser planejado em centro de referência, com cesárea-histerectomia sem tentar remover a placenta, geralmente entre 34 e 35 semanas e 6 dias."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: na placenta prévia o toque vaginal é proibido, mas o especular pode ser feito para excluir causas cervicais."
+      }
+     ]
+    },
+    {
+     "t": "Descolamento prematuro de placenta",
+     "texto": [
+      "DPP é a separação da placenta normalmente inserida antes da expulsão fetal. A causa mais associada é a hipertensão (pré-eclâmpsia, hipertensão crônica); outros fatores são uso de cocaína ou crack, tabagismo, trauma abdominal (inclusive violência doméstica), descompressão súbita do útero (rotura de membranas no polidrâmnio, parto do 1º gemelar) e DPP prévio.",
+      "O quadro é de dor súbita, hipertonia uterina e sangramento escuro, que pode ser pouco visível porque o hematoma fica retroplacentário. O diagnóstico é clínico — a ultrassonografia tem baixa sensibilidade e não deve atrasar a conduta. Complicações maternas: choque hemorrágico, coagulação intravascular disseminada (a placenta libera tromboplastina), útero de Couvelaire (infiltração do miométrio por sangue, com atonia) e lesão renal aguda."
+     ],
+     "itens": [
+      "Feto vivo e viável: via de parto mais rápida — em geral cesárea; parto vaginal só se iminente.",
+      "Feto morto com mãe estável: preferir parto vaginal, com amniotomia (reduz a pressão intrauterina e a passagem de tromboplastina) e ocitocina; cesárea se instabilidade ou demora.",
+      "Sempre: reposição volêmica, hemoderivados guiados por coagulograma e fibrinogênio, sondagem vesical para diurese.",
+      "Útero de Couvelaire com atonia: uterotônicos e medidas conservadoras; histerectomia se falharem."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "DPP: Dor, Pressão alta, Placenta descolada, Pedra (útero lenhoso). Feto vivo → nasce rápido; feto morto → amniotomia e via vaginal se mãe estável."
+      }
+     ]
+    },
+    {
+     "t": "Rotura uterina",
+     "texto": [
+      "A rotura uterina ocorre sobretudo em útero com cicatriz (cesárea anterior, miomectomia) durante o trabalho de parto, especialmente com indução, uso de prostaglandina em útero cicatricial ou parto obstruído. A iminência de rotura se anuncia pela síndrome de Bandl-Frommel: anel de Bandl (útero em ampulheta, com o segmento inferior distendido) e ligamentos redondos retesados (sinal de Frommel), além de dor intensa e contrações vigorosas. Consumada a rotura, há dor súbita seguida de parada das contrações, perda da altura da apresentação, partes fetais palpáveis sob a pele, bradicardia fetal e choque. A conduta é laparotomia imediata, com reparo do útero ou histerectomia."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "O sinal mais precoce e frequente de rotura em trabalho de parto após cesárea é a alteração da frequência cardíaca fetal (bradicardia ou desacelerações) — vigiar com cardiotocografia contínua."
+      }
+     ]
+    },
+    {
+     "t": "Vasa prévia e outras causas",
+     "texto": [
+      "Na vasa prévia, vasos fetais desprotegidos correm nas membranas sobre o orifício interno, geralmente por inserção velamentosa do cordão ou lobo placentário acessório. Quando as membranas se rompem, os vasos se rompem junto e o sangramento é fetal: pequena perda de volume causa bradicardia, padrão sinusoidal e óbito. O diagnóstico ideal é pré-natal, por USG transvaginal com Doppler; nesses casos programa-se cesárea antes do trabalho de parto (por volta de 34–37 semanas) com corticoide. Diante de sangramento à amniotomia com sofrimento fetal agudo, cesárea de emergência."
+     ],
+     "itens": [
+      "Rotura do seio marginal: sangramento discreto, indolor, útero normal, placenta normoinserida — diagnóstico de exclusão, conduta expectante.",
+      "Causas cervicais e vaginais (pólipo, ectrópio, câncer de colo, trauma) identificadas no especular."
+     ]
+    },
+    {
+     "t": "Princípios comuns de manejo",
+     "itens": [
+      "Corticoide antenatal (betametasona 12 mg IM, 2 doses com 24 h de intervalo) entre 24 e 34 semanas se parto provável em 7 dias.",
+      "Sulfato de magnésio para neuroproteção fetal se parto iminente abaixo de 32 semanas.",
+      "Imunoglobulina anti-D na gestante Rh negativo com sangramento.",
+      "Hemorragia volumosa: protocolo de transfusão maciça, ácido tranexâmico conforme protocolo de hemorragia obstétrica e equipe de referência.",
+      "Na Bahia, a regulação para maternidade de alto risco deve ser acionada cedo, pois o tempo de transferência do interior para Salvador ou polos regionais é longo."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Sangramento indolor, vermelho vivo, de repetição, útero relaxado e feto bem: placenta prévia — USG antes de qualquer toque.",
+      "Hipertensa com dor súbita, útero lenhoso e BCF de 90: DPP com feto vivo — cesárea imediata.",
+      "DPP com óbito fetal e mãe estável: amniotomia e parto vaginal; vigiar coagulação.",
+      "Cesárea prévia em trabalho de parto com dor súbita, parada das contrações e subida da apresentação: rotura uterina.",
+      "Sangramento na amniotomia com bradicardia fetal imediata: vasa prévia.",
+      "Placenta prévia anterior sobre cicatriz de duas cesáreas: pensar em acretismo e planejar cesárea-histerectomia em centro de referência."
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Ministério da Saúde. Manual de Gestação de Alto Risco, 2022",
+    "Febrasgo. Protocolos — Placenta prévia e acretismo; Descolamento prematuro de placenta",
+    "Jauniaux E et al. Placenta Praevia and Placenta Accreta: Diagnosis and Management (RCOG Green-top Guideline nº 27a), 2018",
+    "ACOG Committee Opinion nº 831 — Medically Indicated Late-Preterm and Early-Term Deliveries, 2021",
+    "Jauniaux E et al. FIGO consensus guidelines on placenta accreta spectrum disorders, 2018",
+    "Society for Maternal-Fetal Medicine. Diagnosis and management of vasa previa (Consult Series nº 37), 2015",
+    "OPAS. Recomendações assistenciais para prevenção, diagnóstico e tratamento da hemorragia obstétrica, 2018",
+    "Zugaib Obstetrícia, 5ª ed.; Rezende Obstetrícia, 14ª ed."
+   ]
+  },
+  {
+   "tema": "Diabetes gestacional",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "O diabetes mellitus gestacional (DMG) é a hiperglicemia detectada pela primeira vez na gravidez, com níveis que não atingem os critérios de diabetes fora da gestação. Afeta cerca de uma em cada seis a sete gestantes no Brasil e decorre da resistência insulínica progressiva causada pelos hormônios placentários (lactogênio placentário, progesterona, cortisol), que se acentua a partir do 2º trimestre.",
+      "A importância está nas consequências: macrossomia, distocia de ombro, tocotraumatismo, polidrâmnio, pré-eclâmpsia, cesárea, hipoglicemia, hipocalcemia, policitemia e hiperbilirrubinemia neonatais. O estudo HAPO mostrou relação contínua entre glicemia materna e desfechos adversos, base dos pontos de corte atuais. A longo prazo, a mulher com DMG tem risco muito aumentado de diabetes tipo 2, e o filho, de obesidade."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Diabetes diagnosticado na gestação com critérios de diabetes fora dela (jejum ≥ 126, glicemia ao acaso ≥ 200 com sintomas ou HbA1c ≥ 6,5%) não é DMG: é diabetes prévio não diagnosticado (overt diabetes), com risco de malformações e manejo como diabetes pré-gestacional."
+      }
+     ]
+    },
+    {
+     "t": "Rastreamento e diagnóstico no Brasil",
+     "texto": [
+      "O documento conjunto OPAS/MS/Febrasgo/SBD (2017) definiu o rastreamento universal em duas situações. Onde há viabilidade financeira e técnica total, todas as gestantes fazem glicemia de jejum na primeira consulta (idealmente até 20 semanas) e, se normal, TOTG com 75 g entre 24 e 28 semanas. Se o pré-natal começar após 20 semanas, faz-se o TOTG direto. Basta um valor alterado para o diagnóstico.",
+      "Onde a viabilidade é parcial (TOTG indisponível), usa-se apenas a glicemia de jejum: na primeira consulta e, se normal, repetida entre 24 e 28 semanas, com os mesmos pontos de corte. Esse cenário é relevante no interior da Bahia, onde o acesso ao TOTG nem sempre é garantido."
+     ],
+     "tabela": {
+      "cab": [
+       "Exame",
+       "Normal",
+       "DMG",
+       "Diabetes prévio (overt)"
+      ],
+      "linhas": [
+       [
+        "Jejum na 1ª consulta",
+        "< 92 mg/dL",
+        "92–125 mg/dL",
+        "≥ 126 mg/dL"
+       ],
+       [
+        "TOTG 75 g — jejum",
+        "< 92",
+        "92–125",
+        "≥ 126"
+       ],
+       [
+        "TOTG 75 g — 1 hora",
+        "< 180",
+        "≥ 180",
+        "—"
+       ],
+       [
+        "TOTG 75 g — 2 horas",
+        "< 153",
+        "153–199",
+        "≥ 200"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha clássica: jejum de 95 mg/dL na primeira consulta já é DMG — não se pede TOTG para 'confirmar'. E um único valor alterado no TOTG basta."
+      },
+      {
+       "tipo": "dica",
+       "texto": "HbA1c não serve para diagnosticar DMG nem para reclassificar no pós-parto; só ajuda a identificar diabetes prévio no início da gestação (≥ 6,5%)."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento não farmacológico e metas",
+     "texto": [
+      "O tratamento começa com orientação nutricional individualizada (fracionamento em 3 refeições e 2–3 lanches, carboidratos de baixo índice glicêmico, sem dietas muito restritivas), atividade física regular na ausência de contraindicação obstétrica e automonitorização da glicemia capilar. Cerca de 70–85% das gestantes controlam a glicemia apenas com essas medidas.",
+      "Segundo o documento de tratamento OPAS/MS/Febrasgo/SBD (2019), as metas de glicemia capilar são jejum < 95 mg/dL, 1 hora pós-prandial < 140 mg/dL e 2 horas pós-prandial < 120 mg/dL, evitando hipoglicemia (glicemias abaixo de 70 mg/dL). Considera-se o controle adequado quando ao menos cerca de 70% das medidas estão na meta."
+     ],
+     "tabela": {
+      "cab": [
+       "Momento",
+       "Meta (mg/dL)"
+      ],
+      "linhas": [
+       [
+        "Jejum",
+        "< 95"
+       ],
+       [
+        "1 h após refeição",
+        "< 140"
+       ],
+       [
+        "2 h após refeição",
+        "< 120"
+       ],
+       [
+        "Pré-prandial / madrugada",
+        "< 100"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tratamento farmacológico",
+     "texto": [
+      "A insulina é a primeira escolha quando as metas não são atingidas após cerca de 1–2 semanas de medidas não farmacológicas, ou quando a ultrassonografia mostra crescimento fetal acelerado (circunferência abdominal acima do percentil 75) mesmo com glicemias limítrofes. A dose inicial habitual é de 0,3–0,5 UI/kg/dia de NPH, dividida em duas a três aplicações, com insulina regular ou análogo rápido para hiperglicemia pós-prandial. Ajustes são feitos a cada 1–2 semanas, e com mais frequência no 3º trimestre, quando a necessidade aumenta.",
+      "A metformina atravessa a placenta, mas não é teratogênica. No Brasil é considerada quando não há acesso à insulina ou a gestante não consegue usá-la, e como adjuvante em gestantes com resistência insulínica importante (doses altas de insulina). A glibenclamida não é recomendada, por maior risco de hipoglicemia e macrossomia neonatais."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "DMG fora da meta: 'Insulina primeiro, Metformina se não der, Glibenclamida nunca'."
+      }
+     ]
+    },
+    {
+     "t": "Vigilância fetal e parto",
+     "itens": [
+      "USG para avaliar crescimento fetal e líquido amniótico a partir de 28 semanas, com intervalo conforme controle glicêmico.",
+      "Avaliação de vitalidade (cardiotocografia, perfil biofísico) a partir de 32–34 semanas nas gestantes em uso de medicação ou com mau controle.",
+      "DMG bem controlado só com dieta: não induzir antes de 39 semanas; aguardar até 40 semanas e 6 dias.",
+      "DMG com medicação e bom controle: resolução entre 39 e 39 semanas e 6 dias (ou até 40, conforme protocolo).",
+      "Mau controle, polidrâmnio ou macrossomia: individualizar, a partir de 37 semanas.",
+      "DMG não é indicação de cesárea; peso fetal estimado muito elevado (por exemplo, ≥ 4.500 g) pode justificá-la pelo risco de distocia de ombro.",
+      "Intraparto: glicemia capilar horária na gestante com insulina, meta entre 70 e 120–140 mg/dL; suspender insulina após o parto na maioria dos casos de DMG."
+     ]
+    },
+    {
+     "t": "Pós-parto e reclassificação",
+     "texto": [
+      "Após o parto, a resistência insulínica desaparece rapidamente e a maioria das mulheres volta à normoglicemia. O aleitamento materno deve ser estimulado, pois reduz o risco materno de diabetes tipo 2 e o de obesidade na criança. A reclassificação é feita com TOTG 75 g (jejum e 2 horas) cerca de 6 semanas após o parto, usando os critérios da população não gestante: normal (jejum < 100 e 2 h < 140), pré-diabetes (jejum 100–125 ou 2 h 140–199) ou diabetes (jejum ≥ 126 ou 2 h ≥ 200). Se normal, rastrear anualmente ou a cada 1–3 anos conforme o risco, e orientar mudança de estilo de vida."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "A recorrência de DMG em gestação futura é alta (30–50%). Rastrear precocemente nas próximas gestações."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Jejum de 98 mg/dL com 10 semanas: DMG — iniciar dieta e automonitorização, sem TOTG.",
+      "Jejum de 130 mg/dL na primeira consulta: diabetes prévio (overt) — rastrear malformações e manejar como pré-gestacional.",
+      "TOTG 24 semanas: 88 / 185 / 140 → DMG (1 hora ≥ 180).",
+      "Fora da meta após 2 semanas de dieta: insulina NPH.",
+      "Reclassificação: TOTG 75 g com 6 semanas pós-parto; HbA1c não.",
+      "Neonato de mãe com DMG: hipoglicemia, hipocalcemia, policitemia, icterícia, desconforto respiratório."
+     ]
+    }
+   ],
+   "refs": [
+    "OPAS; Ministério da Saúde; Febrasgo; SBD. Rastreamento e diagnóstico de diabetes mellitus gestacional no Brasil, 2017",
+    "OPAS; Ministério da Saúde; Febrasgo; SBD. Tratamento do diabetes mellitus gestacional no Brasil, 2019",
+    "Brasil. Ministério da Saúde. Manual de Gestação de Alto Risco, 2022",
+    "Secretaria de Estado da Saúde de Goiás. Protocolo de Diabetes Gestacional, 2025",
+    "HAPO Study Cooperative Research Group. Hyperglycemia and adverse pregnancy outcomes. N Engl J Med, 2008",
+    "American Diabetes Association. Standards of Care in Diabetes — Management of Diabetes in Pregnancy, 2025",
+    "Zugaib Obstetrícia, 5ª ed."
+   ]
+  },
+  {
+   "tema": "Trabalho de parto e partograma",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "O trabalho de parto é cobrado em três frentes: o mecanismo e os períodos clínicos, as boas práticas de assistência ao parto normal e a interpretação do partograma para identificar distocias. No Brasil, a referência oficial é a Diretriz Nacional de Assistência ao Parto Normal (MS/Conitec, 2017), alinhada às recomendações da OMS de 2018 sobre cuidados intraparto para uma experiência positiva de parto.",
+      "O país ainda tem uma das maiores taxas de cesárea do mundo, e as provas valorizam a assistência baseada em evidências: acompanhante de livre escolha, liberdade de posição, dieta leve, métodos não farmacológicos de alívio da dor e ausência de intervenções de rotina como episiotomia, manobra de Kristeller, amniotomia e ocitocina sem indicação."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "A Lei nº 11.108/2005 garante à parturiente um acompanhante de sua escolha durante trabalho de parto, parto e pós-parto imediato no SUS."
+      }
+     ]
+    },
+    {
+     "t": "Períodos clínicos do parto",
+     "texto": [
+      "O primeiro período (dilatação) divide-se em fase latente — contrações dolorosas e modificações do colo até cerca de 4 cm, que podem durar muitas horas — e fase ativa, com contrações regulares e dilatação progressiva. A diretriz brasileira considera fase ativa a partir de 4 cm; a OMS (2018) passou a defini-la a partir de 5 cm e deixou de usar a velocidade mínima de 1 cm/h como critério isolado de distocia, porque muitas mulheres dilatam mais devagar e têm parto normal.",
+      "O segundo período (expulsivo) vai da dilatação completa ao nascimento; o terceiro (dequitação) vai do nascimento à saída da placenta; e o quarto período (de Greenberg) corresponde à primeira hora após a dequitação, de maior risco de hemorragia."
+     ],
+     "tabela": {
+      "cab": [
+       "Período",
+       "Duração esperada (DNAPN 2017)",
+       "Conduta-chave"
+      ],
+      "linhas": [
+       [
+        "Fase ativa",
+        "Nulípara: média de ~8 h, raramente > 18 h; multípara: ~5 h, raramente > 12 h",
+        "Avaliar progresso a cada 4 h; amniotomia/ocitocina só se progresso lento"
+       ],
+       [
+        "Expulsivo",
+        "Prolongado na nulípara se > 3 h com analgesia ou > 2 h sem; na multípara > 2 h com ou > 1 h sem",
+        "Puxos espontâneos, posição de escolha"
+       ],
+       [
+        "Dequitação",
+        "Prolongada se > 30 min com manejo ativo",
+        "Ocitocina 10 UI IM logo após o nascimento"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Ausculta fetal intermitente no risco habitual: a cada 15–30 minutos na fase ativa e a cada 5 minutos no expulsivo, por 1 minuto após a contração. Cardiotocografia contínua de rotina não melhora desfechos e aumenta cesáreas."
+      }
+     ]
+    },
+    {
+     "t": "Mecanismo do parto",
+     "texto": [
+      "Na apresentação cefálica fletida (occipitopúbica), o feto realiza uma sequência de movimentos para atravessar a bacia: insinuação (o diâmetro biparietal ultrapassa o estreito superior — plano zero de De Lee), descida, rotação interna (o occipital gira para a sínfise púbica), desprendimento da cabeça por deflexão, rotação externa (restituição), desprendimento dos ombros e do corpo. Flexão e descida ocorrem durante todo o processo.",
+      "A altura da apresentação é medida pelos planos de De Lee, em centímetros acima (negativos) ou abaixo (positivos) das espinhas isquiáticas. A variedade de posição é descrita pelo ponto de referência fetal (lambda na cefálica fletida) em relação à pelve materna, por exemplo occípito-esquerda-anterior (OEA), a mais comum."
+     ]
+    },
+    {
+     "t": "O partograma",
+     "texto": [
+      "O partograma é o registro gráfico do trabalho de parto, aberto no início da fase ativa. Registra dilatação (eixo das ordenadas, em cm) e altura da apresentação ao longo do tempo, além de contrações, frequência cardíaca fetal, estado das membranas e do líquido, medicações e sinais vitais maternos. No modelo clássico da OMS, a primeira marcação é feita na linha de alerta; a linha de ação fica 4 horas à direita. Cruzar a linha de alerta pede reavaliação; atingir a linha de ação pede intervenção (amniotomia, ocitocina, analgesia ou avaliação de desproporção).",
+      "Em 2020, a OMS lançou o Labour Care Guide (LCG), que substitui as linhas por limites de tempo por centímetro a partir de 5 cm e incorpora acompanhante, alívio da dor, posição e decisões compartilhadas. Em 2025, a FIGO publicou posicionamento sobre o uso do LCG em comparação com o partograma tradicional. No Brasil, o partograma clássico segue amplamente usado e é o que aparece nas provas."
+     ],
+     "tabela": {
+      "cab": [
+       "Distocia no partograma",
+       "Achado",
+       "Causa / conduta"
+      ],
+      "linhas": [
+       [
+        "Fase ativa prolongada",
+        "Dilatação < 1 cm/h, cruzando a linha de alerta",
+        "Contrações ineficientes → amniotomia e/ou ocitocina"
+       ],
+       [
+        "Parada secundária da dilatação",
+        "Mesma dilatação em 2 toques com 2 h de intervalo, com boas contrações",
+        "Desproporção cefalopélvica → cesárea"
+       ],
+       [
+        "Parto precipitado (taquitócico)",
+        "Dilatação e expulsão em < 4 h",
+        "Hiperatividade uterina; risco de lacerações e hemorragia"
+       ],
+       [
+        "Período pélvico prolongado",
+        "Descida lenta no expulsivo",
+        "Contrações fracas ou má posição → ocitocina, posição, fórceps/vácuo se indicado"
+       ],
+       [
+        "Parada secundária da descida",
+        "Apresentação parada em 2 toques com 1 h de intervalo, dilatação completa",
+        "Desproporção → fórceps se critérios, senão cesárea"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Parada = desProporção (cesárea). Prolongado = Pouca contração (ocitocina/amniotomia)."
+      }
+     ]
+    },
+    {
+     "t": "Boas práticas e intervenções",
+     "itens": [
+      "Recomendados: acompanhante, líquidos e dieta leve, liberdade de posição e deambulação, métodos não farmacológicos (banho, massagem, bola), analgesia peridural quando desejada.",
+      "Não recomendados de rotina: enema, tricotomia, jejum absoluto, amniotomia e ocitocina precoces, posição supina, episiotomia e manobra de Kristeller (contraindicada).",
+      "Clampeamento oportuno do cordão (após 1 minuto, ou quando parar de pulsar) no recém-nascido que nasce bem, com contato pele a pele e amamentação na primeira hora.",
+      "Manejo ativo do 3º período: ocitocina 10 UI IM logo após o nascimento, tração controlada do cordão por profissional treinado e vigilância do tônus uterino."
+     ]
+    },
+    {
+     "t": "Indução e avaliação do colo",
+     "texto": [
+      "O índice de Bishop avalia a favorabilidade do colo pela dilatação, apagamento, altura da apresentação, consistência e posição do colo. Escore ≥ 7 (ou > 6, conforme a fonte) indica colo favorável e boa chance de sucesso com ocitocina; colo desfavorável pede preparo com misoprostol (25 µg via vaginal a cada 4–6 horas, conforme protocolo) ou métodos mecânicos como sonda de Foley. Misoprostol é contraindicado em gestante com cesárea anterior no 3º trimestre pelo risco de rotura uterina; nesses casos prefere-se Foley e ocitocina."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Partograma com dilatação estacionada em 7 cm por 2 h com contrações adequadas: parada secundária da dilatação — desproporção, cesárea.",
+      "Dilatação cruzando a linha de alerta com contrações fracas: fase ativa prolongada — amniotomia/ocitocina.",
+      "Dilatação completa e apresentação parada em +1 por 1 h: parada secundária da descida.",
+      "Ausculta intermitente: 15–30 min na fase ativa, 5 min no expulsivo.",
+      "Episiotomia de rotina e Kristeller: não fazer.",
+      "Ocitocina 10 UI IM no 3º período para prevenir hemorragia pós-parto.",
+      "Acompanhante: direito garantido pela Lei 11.108/2005."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "No SUS-BA, questões dissertativas costumam trazer um partograma descrito em texto: identifique o momento em que a fase ativa começou, se cruzou alerta/ação e se houve parada (2 h na dilatação, 1 h na descida)."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Ministério da Saúde/Conitec. Diretriz Nacional de Assistência ao Parto Normal, 2017",
+    "OMS. WHO recommendations: intrapartum care for a positive childbirth experience, 2018",
+    "OMS. WHO Labour Care Guide: user's manual, 2020",
+    "FIGO position statement on the use of the WHO labor care guide versus the partograph. Int J Gynaecol Obstet, 2025",
+    "FIGO. Misoprostol-only recommended regimens (dosing chart), 2023",
+    "Brasil. Lei nº 11.108, de 07/04/2005 (acompanhante no parto)",
+    "Zugaib Obstetrícia, 5ª ed.; Rezende Obstetrícia, 14ª ed."
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-tor01",
+   "area": "cir",
+   "tema": "Cirurgia torácica",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 22 anos, alto e magro, tabagista, com dor torácica direita súbita há 6 horas e dispneia leve. SpO2 97%, FC 88, PA 120x80. Radiografia: pneumotórax à direita com distância ápice-cúpula de 4 cm. Sem doença pulmonar prévia.",
+   "enunciado": "Segundo a diretriz de doença pleural da BTS 2023, qual conduta pode ser adotada?",
+   "alternativas": [
+    "Toracotomia com pleurodese imediata",
+    "Manejo conservador com observação e reavaliação, mesmo com pneumotórax volumoso, por ser pouco sintomático",
+    "Drenagem com dreno 36 F obrigatória pelo tamanho",
+    "Intubação orotraqueal",
+    "Pleurodese química pelo dreno no primeiro episódio"
+   ],
+   "correta": 1,
+   "comentario": "A BTS 2023 permite manejo conservador no pneumotórax espontâneo primário com sintomas mínimos, independentemente do tamanho. Aspiração ou dreno ficam para quem não é candidato a conservador/ambulatorial; cirurgia é reservada para recidiva, contralateral ou risco ocupacional."
+  },
+  {
+   "id": "f-tor02",
+   "area": "cir",
+   "tema": "Cirurgia torácica",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 58 anos, internada por pneumonia há 4 dias, mantém febre. US mostra derrame pleural moderado septado. Toracocentese: líquido turvo, não purulento, pH 7,05, glicose 35 mg/dL, LDH 1.800 UI/L.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Manter antibiótico e repetir toracocentese em 7 dias",
+    "Trocar antibiótico apenas",
+    "Drenagem pleural; se houver coleção residual, considerar alteplase + DNase intrapleural ou videotoracoscopia",
+    "Estreptoquinase intrapleural isolada",
+    "Decorticação por toracotomia como primeira conduta"
+   ],
+   "correta": 2,
+   "comentario": "pH ≤ 7,2 indica derrame parapneumônico complicado e drenagem (BTS 2023). Se a drenagem não resolve, a terapia intrapleural combinada (alteplase + DNase) ou a videotoracoscopia são os próximos passos; agentes isolados e estreptoquinase não são recomendados."
+  },
+  {
+   "id": "f-tor03",
+   "area": "cir",
+   "tema": "Cirurgia torácica",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 63 anos, tabagista de 40 maços-ano, pergunta na USF de Feira de Santana se deve fazer tomografia para 'prevenir câncer de pulmão'.",
+   "enunciado": "Cite os critérios de elegibilidade usados internacionalmente para o rastreamento com TC de baixa dose e diga se ele é programa do SUS hoje.",
+   "resposta": "50 a 80 anos, carga tabágica ≥ 20 maços-ano, fumante atual ou que parou há menos de 15 anos; TC de baixa dose anual. No SUS ainda não há programa nem diretriz nacional de rastreamento (INCA iniciou estudo de viabilidade em 2026).",
+   "comentario": "Critérios USPSTF 2021, adotados pelo consenso SBCT/SBPT/CBR. O relatório preliminar do PCDT do câncer de pulmão (Conitec 2026) deixa o rastreamento fora de escopo; a decisão deve ser compartilhada e a cessação do tabagismo é a intervenção prioritária."
+  },
+  {
+   "id": "f-pnat01",
+   "area": "go",
+   "tema": "Pré-natal e exames",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Gestante de 24 anos, G1, 10 semanas, primeira consulta na USF em Camaçari. Teste rápido para sífilis reagente; HIV e hepatites não reagentes.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Aguardar o VDRL para confirmar antes de tratar",
+    "Iniciar penicilina benzatina no mesmo dia, colher VDRL, notificar e convocar a parceria para testagem e tratamento",
+    "Tratar com azitromicina por ser gestante",
+    "Encaminhar ao infectologista e tratar só após a consulta",
+    "Repetir o teste rápido no 3º trimestre"
+   ],
+   "correta": 1,
+   "comentario": "Na gestante, teste rápido reagente justifica tratamento imediato com penicilina benzatina (PCDT-IST/MS), com VDRL para seguimento, notificação e abordagem da parceria. Azitromicina não trata o feto; esperar exames atrasa o tratamento e aumenta o risco de sífilis congênita."
+  },
+  {
+   "id": "f-pnat02",
+   "area": "go",
+   "tema": "Pré-natal e exames",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Gestante de 30 semanas, vacinada com dTpa nesta gestação, pergunta sobre vacina para proteger o bebê contra bronquiolite.",
+   "enunciado": "Segundo o calendário do Ministério da Saúde em 2026, qual a orientação?",
+   "alternativas": [
+    "Não há vacina para gestante; o bebê recebe nirsevimabe apenas",
+    "Vacina VSR em dose única a partir de 28 semanas, em cada gestação, disponível para todas as gestantes",
+    "Vacina VSR apenas para gestantes com mais de 35 anos",
+    "Vacina VSR entre 20 e 24 semanas",
+    "Vacina VSR somente no pós-parto"
+   ],
+   "correta": 1,
+   "comentario": "O calendário técnico da gestante (MS, 2026) e a estratégia de vacinação contra VSR indicam dose única a partir da 28ª semana em todas as gestantes, sem limite de idade materna, em cada gestação; oferta no SUS desde novembro de 2025."
+  },
+  {
+   "id": "f-pnat03",
+   "area": "go",
+   "tema": "Pré-natal e exames",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Enfermeira da USF pergunta qual é, segundo a Rede Alyne, o número mínimo de consultas de pré-natal e até quando deve ser a captação.",
+   "enunciado": "Responda e cite a periodicidade das consultas recomendada pelo Ministério da Saúde.",
+   "resposta": "Mínimo de 7 consultas, intercaladas entre médico e enfermeiro, com captação até 12 semanas; mensais até 28 semanas, quinzenais de 28 a 36 e semanais após 36.",
+   "comentario": "Portaria GM/MS nº 5.350/2024 (Rede Alyne) e Caderneta da Gestante 2026. Soma-se pelo menos uma consulta odontológica e duas consultas de puerpério."
+  },
+  {
+   "id": "f-sg1m01",
+   "area": "go",
+   "tema": "Sangramentos da 1ª metade",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 27 anos, atraso menstrual de 7 semanas, dor em fossa ilíaca esquerda e sangramento discreto. PA 118x76, FC 84. Beta-hCG 3.800 mUI/mL. USG transvaginal: útero vazio, massa anexial esquerda de 2,8 cm sem embrião, pouco líquido livre. Exames hepáticos, renais e hemograma normais.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Curetagem uterina",
+    "Metotrexato 50 mg/m² IM em dose única, com beta-hCG no 4º e no 7º dia",
+    "Laparotomia de urgência",
+    "Repetir USG em 4 semanas sem outra conduta",
+    "Misoprostol vaginal"
+   ],
+   "correta": 1,
+   "comentario": "Ectópica íntegra, paciente estável, massa < 3,5 cm, sem BCF e beta-hCG < 5.000: candidata a metotrexato (ACOG 2018). Seguimento com queda ≥ 15% entre o 4º e o 7º dia. Cirurgia fica para instabilidade, rotura ou falha."
+  },
+  {
+   "id": "f-sg1m02",
+   "area": "go",
+   "tema": "Sangramentos da 1ª metade",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Gestante de 19 anos, 11 semanas pela DUM, com sangramento, hiperêmese intensa e PA 150x95. Útero palpável próximo à cicatriz umbilical. Beta-hCG 350.000 mUI/mL. USG: material ecogênico com múltiplas áreas císticas, sem embrião.",
+   "enunciado": "Qual o diagnóstico e o tratamento?",
+   "alternativas": [
+    "Mola parcial — histerectomia",
+    "Mola completa — esvaziamento por aspiração a vácuo e seguimento com beta-hCG seriado",
+    "Abortamento retido — misoprostol e alta",
+    "Gemelar — pré-natal de alto risco",
+    "Coriocarcinoma — quimioterapia imediata sem esvaziamento"
+   ],
+   "correta": 1,
+   "comentario": "Útero maior que a IG, beta-hCG muito alto, pré-eclâmpsia precoce, hiperêmese e padrão em 'flocos de neve' sem embrião indicam mola completa. Tratamento: aspiração a vácuo, histopatológico e beta-hCG semanal até normalizar, depois mensal, com anticoncepção (FIGO 2021)."
+  },
+  {
+   "id": "f-sg1m03",
+   "area": "go",
+   "tema": "Sangramentos da 1ª metade",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Gestante de 9 semanas com sangramento moderado e colo aberto ao toque. USG: restos ovulares, eco endometrial de 25 mm. Estável, deseja resolver no mesmo dia. Tipagem: O negativo.",
+   "enunciado": "Cite o método de esvaziamento preferido nessa idade gestacional e a medicação adicional necessária.",
+   "resposta": "Aspiração manual intrauterina (AMIU), preferida à curetagem até 12 semanas; administrar imunoglobulina anti-D por ser Rh negativo.",
+   "comentario": "Norma técnica do MS (Atenção humanizada ao abortamento) e FIGO 2023: AMIU tem menos complicações que a curetagem. Misoprostol (600 µg VO ou 400 µg SL dose única) é alternativa no incompleto. Toda gestante Rh negativo com abortamento recebe anti-D."
+  },
+  {
+   "id": "f-sg2m01",
+   "area": "go",
+   "tema": "Sangramentos da 2ª metade",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Gestante de 33 semanas, hipertensa crônica sem acompanhamento, chega à maternidade de Juazeiro com dor abdominal súbita intensa e pequeno sangramento escuro. PA 160x110, útero hipertônico e doloroso, BCF 95 bpm.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Toque vaginal e aguardar evolução",
+    "USG para confirmar antes de decidir",
+    "Cesárea imediata, com estabilização materna e preparo para hemotransfusão",
+    "Tocólise com nifedipino",
+    "Indução com misoprostol"
+   ],
+   "correta": 2,
+   "comentario": "Quadro clássico de DPP com feto vivo e viável em sofrimento: resolução pela via mais rápida, em geral cesárea. A USG tem baixa sensibilidade e não deve atrasar a conduta; tocólise é contraindicada (Manual de Gestação de Alto Risco, MS 2022)."
+  },
+  {
+   "id": "f-sg2m02",
+   "area": "go",
+   "tema": "Sangramentos da 2ª metade",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Gestante de 30 semanas, duas cesáreas anteriores, com sangramento vermelho vivo, indolor, em moderada quantidade, hemodinamicamente estável. Útero relaxado, BCF 140. USG: placenta anterior cobrindo o orifício interno, perda da zona hipoecoica retroplacentária e múltiplas lacunas vasculares.",
+   "enunciado": "Qual a melhor conduta?",
+   "alternativas": [
+    "Cesárea imediata com tentativa de extração manual da placenta",
+    "Internação, corticoide, reserva de sangue e planejamento de cesárea-histerectomia em centro de referência, idealmente com 34–35+6 semanas",
+    "Parto vaginal induzido",
+    "Alta com retorno em 2 semanas",
+    "Toque vaginal para avaliar dilatação"
+   ],
+   "correta": 1,
+   "comentario": "Placenta prévia com sinais de acretismo em útero com duas cesáreas. Estável e pré-termo: conduta conservadora com corticoide e planejamento multiprofissional; cesárea-histerectomia sem tentar remover a placenta (FIGO 2018, RCOG 2018)."
+  },
+  {
+   "id": "f-sg2m03",
+   "area": "go",
+   "tema": "Sangramentos da 2ª metade",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Gestante a termo com DPP; ao chegar, BCF ausente confirmado por USG. PA 110x70, FC 96, colo com 4 cm, fibrinogênio 250 mg/dL.",
+   "enunciado": "Qual a via de parto preferencial e qual procedimento deve ser feito para acelerá-la?",
+   "resposta": "Parto vaginal, com amniotomia (e ocitocina se necessário), mantendo vigilância hemodinâmica e da coagulação; cesárea se instabilidade ou demora.",
+   "comentario": "Com feto morto e mãe estável, a via vaginal evita a morbidade cirúrgica em paciente sob risco de coagulopatia; a amniotomia reduz a pressão intrauterina e a passagem de tromboplastina (Manual de Gestação de Alto Risco, MS 2022; Zugaib)."
+  },
+  {
+   "id": "f-dmg01",
+   "area": "go",
+   "tema": "Diabetes gestacional",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Gestante de 31 anos, IMC 32, 11 semanas, glicemia de jejum na primeira consulta de 99 mg/dL. Sem diabetes prévio conhecido.",
+   "enunciado": "Qual a interpretação e a conduta?",
+   "alternativas": [
+    "Normal; TOTG com 24–28 semanas",
+    "Diabetes prévio; iniciar insulina",
+    "DMG; orientação nutricional, atividade física e automonitorização glicêmica",
+    "Repetir glicemia de jejum para confirmar antes de qualquer conduta",
+    "Solicitar HbA1c para diagnóstico"
+   ],
+   "correta": 2,
+   "comentario": "Jejum entre 92 e 125 mg/dL em qualquer momento da gestação define DMG (OPAS/MS/Febrasgo/SBD 2017); não é preciso TOTG nem repetição. Começa-se pelo tratamento não farmacológico com automonitorização."
+  },
+  {
+   "id": "f-dmg02",
+   "area": "go",
+   "tema": "Diabetes gestacional",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Gestante de 30 semanas com DMG, há 2 semanas em dieta e atividade física. Perfil: jejum 98–104 mg/dL, 1 h pós-prandial 135–150 mg/dL em 45% das medidas. USG: circunferência abdominal fetal no percentil 85.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Manter dieta e reavaliar em 4 semanas",
+    "Iniciar glibenclamida",
+    "Iniciar insulina NPH (cerca de 0,3–0,5 UI/kg/dia), ajustando com regular se necessário",
+    "Indicar cesárea com 32 semanas",
+    "Restringir carboidratos a menos de 100 g/dia"
+   ],
+   "correta": 2,
+   "comentario": "Metas não atingidas após medidas não farmacológicas e crescimento fetal acelerado indicam insulina, primeira escolha (Tratamento do DMG no Brasil, 2019). Glibenclamida não é recomendada; dietas muito restritivas causam cetose."
+  },
+  {
+   "id": "f-dmg03",
+   "area": "go",
+   "tema": "Diabetes gestacional",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Puérpera de 35 dias, teve DMG controlado com insulina. Pergunta se ainda tem diabetes.",
+   "enunciado": "Qual exame e quando deve ser feito para reclassificação? Cite o critério de normalidade.",
+   "resposta": "TOTG 75 g (jejum e 2 h) por volta de 6 semanas pós-parto; normal se jejum < 100 mg/dL e 2 h < 140 mg/dL.",
+   "comentario": "Reclassificação com critérios da população não gestante (Tratamento do DMG no Brasil, 2019; protocolos estaduais). HbA1c não é recomendada no pós-parto imediato. Se normal, rastrear periodicamente pelo alto risco de DM2."
+  },
+  {
+   "id": "f-tpp01",
+   "area": "go",
+   "tema": "Trabalho de parto e partograma",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Primigesta de 39 semanas, admitida com 5 cm. Partograma: 7 cm às 2 h de admissão; às 4 h e às 6 h, ainda 7 cm, com 4 contrações fortes em 10 minutos. Bolsa rota, líquido claro. Apresentação em −1, bossa serossanguínea, BCF normal.",
+   "enunciado": "Qual a distocia e a conduta?",
+   "alternativas": [
+    "Fase ativa prolongada — ocitocina",
+    "Parada secundária da dilatação por provável desproporção cefalopélvica — cesárea",
+    "Fase latente prolongada — sedação",
+    "Parto precipitado — tocólise",
+    "Período pélvico prolongado — fórceps"
+   ],
+   "correta": 1,
+   "comentario": "Dilatação inalterada em dois toques com 2 h de intervalo, apesar de contrações adequadas, define parada secundária da dilatação, sugestiva de desproporção (bossa reforça). A conduta é cesárea; ocitocina seria inadequada com dinâmica já eficaz (DNAPN 2017; Zugaib)."
+  },
+  {
+   "id": "f-tpp02",
+   "area": "go",
+   "tema": "Trabalho de parto e partograma",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Parturiente de risco habitual, 6 cm, em uma maternidade de Salvador. O plantonista solicita cardiotocografia contínua, jejum absoluto e episiotomia no expulsivo.",
+   "enunciado": "Segundo a Diretriz Nacional de Assistência ao Parto Normal, qual prática está correta?",
+   "alternativas": [
+    "Cardiotocografia contínua de rotina",
+    "Jejum absoluto durante o trabalho de parto",
+    "Episiotomia de rotina em primíparas",
+    "Ausculta intermitente a cada 15–30 min na fase ativa e a cada 5 min no expulsivo",
+    "Manobra de Kristeller para abreviar o expulsivo"
+   ],
+   "correta": 3,
+   "comentario": "No risco habitual, a DNAPN (MS 2017) recomenda ausculta intermitente; CTG contínua de rotina, jejum, episiotomia de rotina e Kristeller não são recomendados (Kristeller é contraindicada)."
+  },
+  {
+   "id": "f-tpp03",
+   "area": "go",
+   "tema": "Trabalho de parto e partograma",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Multípara acaba de dar à luz um recém-nascido vigoroso em uma maternidade do interior da Bahia.",
+   "enunciado": "Qual a medida farmacológica recomendada no 3º período para prevenir hemorragia pós-parto, com dose e via?",
+   "resposta": "Ocitocina 10 UI intramuscular logo após o nascimento (manejo ativo do 3º período).",
+   "comentario": "Recomendação da OMS (2018) e da DNAPN (2017); a ocitocina é o uterotônico de escolha. Associar tração controlada do cordão por profissional treinado e vigilância do tônus uterino no 4º período."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-tor01",
+   "a": "cir",
+   "tema": "Cirurgia torácica",
+   "f": "PEP pouco sintomático e volumoso: conduta pela BTS 2023?",
+   "v": "Manejo conservador pode ser considerado independentemente do tamanho."
+  },
+  {
+   "id": "c-tor02",
+   "a": "cir",
+   "tema": "Cirurgia torácica",
+   "f": "Quando indicar cirurgia no pneumotórax espontâneo primário?",
+   "v": "2º episódio ipsilateral, 1º contralateral, fístula persistente ou profissão de risco/hipertensivo."
+  },
+  {
+   "id": "c-tor03",
+   "a": "cir",
+   "tema": "Cirurgia torácica",
+   "f": "pH do líquido pleural que indica drenagem no parapneumônico?",
+   "v": "≤ 7,2 (ou pus franco)."
+  },
+  {
+   "id": "c-tor04",
+   "a": "cir",
+   "tema": "Cirurgia torácica",
+   "f": "Terapia intrapleural recomendada no empiema com coleção residual?",
+   "v": "Alteplase + DNase combinadas (não isoladas)."
+  },
+  {
+   "id": "c-tor05",
+   "a": "cir",
+   "tema": "Cirurgia torácica",
+   "f": "Critérios de Light para exsudato?",
+   "v": "Proteína P/S > 0,5; LDH P/S > 0,6; LDH pleural > 2/3 do limite superior sérico."
+  },
+  {
+   "id": "c-tor06",
+   "a": "cir",
+   "tema": "Cirurgia torácica",
+   "f": "4 T das massas de mediastino anterior?",
+   "v": "Timoma, teratoma, 'terrível' linfoma, tireoide."
+  },
+  {
+   "id": "c-pnat01",
+   "a": "go",
+   "tema": "Pré-natal e exames",
+   "f": "Mínimo de consultas de pré-natal (Rede Alyne)?",
+   "v": "7 consultas, captação até 12 semanas."
+  },
+  {
+   "id": "c-pnat02",
+   "a": "go",
+   "tema": "Pré-natal e exames",
+   "f": "Regra de Naegele?",
+   "v": "DUM + 7 dias e + 9 meses (ou − 3 meses)."
+  },
+  {
+   "id": "c-pnat03",
+   "a": "go",
+   "tema": "Pré-natal e exames",
+   "f": "Quando aplicar dTpa na gestante?",
+   "v": "1 dose a cada gestação, a partir de 20 semanas."
+  },
+  {
+   "id": "c-pnat04",
+   "a": "go",
+   "tema": "Pré-natal e exames",
+   "f": "Quando aplicar a vacina VSR na gestante (SUS)?",
+   "v": "Dose única a partir de 28 semanas, em cada gestação."
+  },
+  {
+   "id": "c-pnat05",
+   "a": "go",
+   "tema": "Pré-natal e exames",
+   "f": "Ferro profilático na gestação (PNSF)?",
+   "v": "40 mg de ferro elementar/dia, até 3 meses pós-parto."
+  },
+  {
+   "id": "c-pnat06",
+   "a": "go",
+   "tema": "Pré-natal e exames",
+   "f": "Por que pedir HTLV e eletroforese de Hb no pré-natal na Bahia?",
+   "v": "Alta prevalência de HTLV-1 (evitar aleitamento) e de doença falciforme."
+  },
+  {
+   "id": "c-sg1m01",
+   "a": "go",
+   "tema": "Sangramentos da 1ª metade",
+   "f": "Ameaça de abortamento: colo e USG?",
+   "v": "Colo fechado, embrião vivo."
+  },
+  {
+   "id": "c-sg1m02",
+   "a": "go",
+   "tema": "Sangramentos da 1ª metade",
+   "f": "Critérios USG de gestação não viável (SRU)?",
+   "v": "CCN ≥ 7 mm sem BCF ou saco ≥ 25 mm sem embrião."
+  },
+  {
+   "id": "c-sg1m03",
+   "a": "go",
+   "tema": "Sangramentos da 1ª metade",
+   "f": "Misoprostol no abortamento retido ≤ 12 semanas (FIGO 2023)?",
+   "v": "800 µg vaginal/SL/bucal a cada 3 h até expulsão."
+  },
+  {
+   "id": "c-sg1m04",
+   "a": "go",
+   "tema": "Sangramentos da 1ª metade",
+   "f": "Critérios para metotrexato na ectópica?",
+   "v": "Estável, íntegra, massa < 3,5 cm, sem BCF, beta-hCG < 5.000, seguimento possível."
+  },
+  {
+   "id": "c-sg1m05",
+   "a": "go",
+   "tema": "Sangramentos da 1ª metade",
+   "f": "Cariótipo da mola completa e da parcial?",
+   "v": "Completa 46,XX (androgenética); parcial triploide 69,XXY."
+  },
+  {
+   "id": "c-sg1m06",
+   "a": "go",
+   "tema": "Sangramentos da 1ª metade",
+   "f": "Exige BO para aborto legal após estupro?",
+   "v": "Não; nem autorização judicial."
+  },
+  {
+   "id": "c-sg2m01",
+   "a": "go",
+   "tema": "Sangramentos da 2ª metade",
+   "f": "Placenta prévia: características do sangramento?",
+   "v": "Indolor, vermelho vivo, de repetição, útero relaxado."
+  },
+  {
+   "id": "c-sg2m02",
+   "a": "go",
+   "tema": "Sangramentos da 2ª metade",
+   "f": "Principal fator de risco do DPP?",
+   "v": "Hipertensão (pré-eclâmpsia/crônica)."
+  },
+  {
+   "id": "c-sg2m03",
+   "a": "go",
+   "tema": "Sangramentos da 2ª metade",
+   "f": "O que é útero de Couvelaire?",
+   "v": "Infiltração hemorrágica do miométrio no DPP, com risco de atonia."
+  },
+  {
+   "id": "c-sg2m04",
+   "a": "go",
+   "tema": "Sangramentos da 2ª metade",
+   "f": "Síndrome de iminência de rotura uterina?",
+   "v": "Bandl-Frommel: anel de Bandl + ligamentos redondos retesados."
+  },
+  {
+   "id": "c-sg2m05",
+   "a": "go",
+   "tema": "Sangramentos da 2ª metade",
+   "f": "Sangramento na amniotomia com bradicardia fetal súbita?",
+   "v": "Vasa prévia — cesárea de emergência."
+  },
+  {
+   "id": "c-sg2m06",
+   "a": "go",
+   "tema": "Sangramentos da 2ª metade",
+   "f": "Placenta de inserção baixa (classificação atual)?",
+   "v": "Borda a menos de 2 cm do orifício interno, sem cobri-lo."
+  },
+  {
+   "id": "c-dmg01",
+   "a": "go",
+   "tema": "Diabetes gestacional",
+   "f": "Pontos de corte do TOTG 75 g para DMG?",
+   "v": "Jejum ≥ 92; 1 h ≥ 180; 2 h ≥ 153 (um valor basta)."
+  },
+  {
+   "id": "c-dmg02",
+   "a": "go",
+   "tema": "Diabetes gestacional",
+   "f": "Jejum na 1ª consulta que indica diabetes prévio (overt)?",
+   "v": "≥ 126 mg/dL."
+  },
+  {
+   "id": "c-dmg03",
+   "a": "go",
+   "tema": "Diabetes gestacional",
+   "f": "Metas glicêmicas no DMG?",
+   "v": "Jejum < 95; 1 h < 140; 2 h < 120 mg/dL."
+  },
+  {
+   "id": "c-dmg04",
+   "a": "go",
+   "tema": "Diabetes gestacional",
+   "f": "Primeira escolha farmacológica no DMG?",
+   "v": "Insulina (metformina se sem acesso/adjuvante; glibenclamida não)."
+  },
+  {
+   "id": "c-dmg05",
+   "a": "go",
+   "tema": "Diabetes gestacional",
+   "f": "DMG controlado só com dieta: quando resolver a gestação?",
+   "v": "Não induzir antes de 39 sem; aguardar até 40 sem e 6 dias."
+  },
+  {
+   "id": "c-dmg06",
+   "a": "go",
+   "tema": "Diabetes gestacional",
+   "f": "Rastreamento quando o TOTG não está disponível (viabilidade parcial)?",
+   "v": "Glicemia de jejum na 1ª consulta e repetida com 24–28 semanas."
+  },
+  {
+   "id": "c-tpp01",
+   "a": "go",
+   "tema": "Trabalho de parto e partograma",
+   "f": "Início da fase ativa: DNAPN 2017 x OMS 2018?",
+   "v": "4 cm (DNAPN) x 5 cm (OMS)."
+  },
+  {
+   "id": "c-tpp02",
+   "a": "go",
+   "tema": "Trabalho de parto e partograma",
+   "f": "Distância entre linhas de alerta e de ação no partograma?",
+   "v": "4 horas."
+  },
+  {
+   "id": "c-tpp03",
+   "a": "go",
+   "tema": "Trabalho de parto e partograma",
+   "f": "Parada secundária da dilatação?",
+   "v": "Mesma dilatação em 2 toques com 2 h de intervalo, com boa dinâmica — desproporção."
+  },
+  {
+   "id": "c-tpp04",
+   "a": "go",
+   "tema": "Trabalho de parto e partograma",
+   "f": "Parada secundária da descida?",
+   "v": "Apresentação parada em 2 toques com 1 h, dilatação completa."
+  },
+  {
+   "id": "c-tpp05",
+   "a": "go",
+   "tema": "Trabalho de parto e partograma",
+   "f": "Ausculta intermitente no risco habitual?",
+   "v": "A cada 15–30 min na fase ativa; a cada 5 min no expulsivo."
+  },
+  {
+   "id": "c-tpp06",
+   "a": "go",
+   "tema": "Trabalho de parto e partograma",
+   "f": "Quarto período de Greenberg?",
+   "v": "1ª hora após a dequitação — maior risco de hemorragia."
+  }
+ ]
+}
