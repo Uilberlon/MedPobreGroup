@@ -1,0 +1,1398 @@
+{
+ "resumos": [
+  {
+   "tema": "Apendicite aguda",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa e como começa",
+     "texto": [
+      "A apendicite aguda é a causa mais comum de abdome agudo cirúrgico no mundo e a cirurgia abdominal de urgência mais realizada. O pico de incidência ocorre entre 10 e 30 anos, mas a doença acontece em qualquer idade — e é justamente nos extremos (crianças pequenas e idosos) e na gestante que o diagnóstico atrasa e a perfuração é mais frequente.",
+      "A fisiopatologia clássica é a obstrução da luz do apêndice (hiperplasia linfoide no jovem, fecalito/apendicolito, mais raramente tumor, parasitas ou corpo estranho). A secreção mucosa continua, a pressão intraluminal sobe, a drenagem venosa e depois a irrigação arterial ficam comprometidas, há proliferação bacteriana e, se o processo não for interrompido, necrose e perfuração, em geral após 24 a 48 horas de sintomas.",
+      "Na prática, a doença é dividida em apendicite não complicada (inflamação sem necrose, perfuração ou abscesso) e complicada (gangrena, perfuração, abscesso ou peritonite). Essa divisão orienta tudo: escolha entre antibiótico isolado e cirurgia, tempo de antibiótico no pós-operatório e conduta diante de massa ou abscesso."
+     ]
+    },
+    {
+     "t": "Quadro clínico e exame físico",
+     "texto": [
+      "A sequência típica é dor periumbilical ou epigástrica vaga (dor visceral) que, em algumas horas, migra para a fossa ilíaca direita quando o peritônio parietal é irritado (dor somática), acompanhada de anorexia, náuseas e vômitos que surgem depois da dor, e febre baixa. Vômitos que precedem a dor fazem pensar em gastroenterite.",
+      "A posição do apêndice muda o quadro: retrocecal dá dor lombar ou em flanco e sinal do psoas; pélvico dá disúria, polaciúria, tenesmo e diarreia (pode levar a erro diagnóstico de infecção urinária ou gastroenterite), com dor ao toque retal e sinal do obturador."
+     ],
+     "itens": [
+      "Blumberg: dor à descompressão brusca no ponto de McBurney (peritonite localizada).",
+      "Rovsing: dor na fossa ilíaca direita ao comprimir a fossa ilíaca esquerda.",
+      "Psoas: dor à extensão passiva da coxa direita (apêndice retrocecal).",
+      "Obturador: dor à rotação interna da coxa flexionada (apêndice pélvico).",
+      "Dunphy: piora da dor com a tosse; Lenander: temperatura retal maior que a axilar em mais de 1 °C."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Melhora súbita da dor seguida de piora difusa sugere perfuração. Na criança menor de 5 anos e no idoso, a perfuração na apresentação é frequente porque o quadro é atípico e a procura por atendimento é tardia."
+      }
+     ]
+    },
+    {
+     "t": "Escores clínicos",
+     "texto": [
+      "Os escores não substituem a avaliação clínica, mas ajudam a decidir quem vai direto para cirurgia, quem precisa de imagem e quem pode ter alta com reavaliação. A diretriz WSES de Jerusalém (edição 2025, publicada no JAMA Surgery em 2026) reforça que escores clínicos somados à imagem aumentam a acurácia e reduzem apendicectomias negativas. Os mais usados são Alvarado, AIR (Appendicitis Inflammatory Response) e AAS (Adult Appendicitis Score); em crianças, o PAS (Pediatric Appendicitis Score).",
+      "O escore de Alvarado (mnemônico MANTRELS) soma 10 pontos: Migração da dor (1), Anorexia (1), Náuseas/vômitos (1), dor à palpação da fossa ilíaca direita — Tenderness (2), descompressão dolorosa — Rebound (1), Elevação da temperatura (1), Leucocitose (2) e desvio à esquerda — Shift (1). É ótimo para afastar (escore baixo) e menos específico para confirmar, sobretudo em mulheres."
+     ],
+     "tabela": {
+      "cab": [
+       "Alvarado",
+       "Probabilidade",
+       "Conduta habitual"
+      ],
+      "linhas": [
+       [
+        "0–4",
+        "Baixa",
+        "Considerar outros diagnósticos; alta com orientação e reavaliação"
+       ],
+       [
+        "5–6",
+        "Intermediária",
+        "Exame de imagem (US/TC) ou observação com reavaliação seriada"
+       ],
+       [
+        "7–10",
+        "Alta",
+        "Avaliação cirúrgica; imagem conforme o perfil (mulher, idoso, dúvida)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "MANTRELS: Migração, Anorexia, Náusea, Tenderness (2), Rebound, Elevação da temperatura, Leucocitose (2), Shift. Os dois itens que valem 2 são dor na FID e leucocitose."
+      }
+     ]
+    },
+    {
+     "t": "Exames de imagem",
+     "texto": [
+      "Em homens jovens com quadro típico e escore alto, a imagem pode ser dispensada. Nos casos duvidosos, a ultrassonografia é o primeiro exame em crianças, gestantes e adultos jovens magros, por não usar radiação; achados de apendicite incluem apêndice não compressível com diâmetro acima de 6 mm, apendicolito, aumento da ecogenicidade da gordura e líquido periapendicular. A tomografia com contraste é o exame mais acurado no adulto e o mais útil para identificar complicações (abscesso, perfuração) e diagnósticos alternativos.",
+      "Na gestante, a sequência é ultrassonografia e, se inconclusiva, ressonância magnética sem gadolínio. O apêndice é deslocado para cima pelo útero a partir do segundo trimestre, de modo que a dor pode estar no flanco ou hipocôndrio direito. Perfuração na gestação aumenta muito o risco de perda fetal, por isso a suspeita não deve ser adiada."
+     ]
+    },
+    {
+     "t": "Tratamento: cirurgia ou antibiótico",
+     "texto": [
+      "A apendicectomia continua sendo o tratamento padrão, e a via laparoscópica é a abordagem de escolha segundo a WSES 2025: menos infecção de ferida, menos dor, alta mais precoce e melhor avaliação diagnóstica (especialmente em mulheres e obesos). A via aberta (incisão de McBurney ou Rocky-Davis) continua válida onde não há laparoscopia, realidade de parte dos hospitais do interior da Bahia.",
+      "Na apendicite não complicada, a WSES 2025 admite que a cirurgia seja feita dentro de 24 horas, sem aumento de complicações, desde que o paciente já esteja recebendo antibiótico — atrasos maiores aumentam o risco de perfuração. Antibioticoprofilaxia em dose única (por exemplo, cefazolina com metronidazol) é suficiente na não complicada; na complicada, o antibiótico pós-operatório deve ser curto, de 2 a 3 dias, após controle do foco.",
+      "O tratamento não operatório com antibióticos é seguro e eficaz em pacientes selecionados com apendicite não complicada confirmada por imagem. O paciente deve ser informado de que parte deles terá recidiva nos anos seguintes e precisará de cirurgia. A presença de apendicolito à tomografia está associada a mais falha do tratamento clínico e mais complicação, e pesa a favor da cirurgia."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Tratamento não operatório: só na apendicite NÃO complicada, confirmada por imagem, em paciente informado sobre a chance de recidiva. Apendicolito pesa a favor da cirurgia."
+      }
+     ]
+    },
+    {
+     "t": "Plastrão, abscesso e situações especiais",
+     "texto": [
+      "O paciente que chega com vários dias de evolução e massa palpável na fossa ilíaca direita geralmente tem um plastrão (fleimão bloqueado por omento e alças) ou abscesso periapendicular. Operar de imediato nessas condições pode significar ressecção ileocecal desnecessária. A conduta habitual é antibiótico e, se houver abscesso drenável, drenagem percutânea guiada por imagem, com cirurgia se houver falha ou peritonite difusa.",
+      "Depois do tratamento não operatório da apendicite complicada com abscesso, o seguimento é essencial para detectar neoplasia de apêndice ou de cólon, que pode se apresentar dessa forma em adultos (WSES 2025). A apendicectomia de intervalo não é rotina para todos; a indicação, o limite de idade e a investigação com colonoscopia ou tomografia devem ser conferidos no texto integral da diretriz e individualizados."
+     ],
+     "tabela": {
+      "cab": [
+       "Situação",
+       "Conduta habitual"
+      ],
+      "linhas": [
+       [
+        "Não complicada, adulto",
+        "Apendicectomia laparoscópica em até 24 h ou antibiótico em selecionados"
+       ],
+       [
+        "Complicada com peritonite difusa",
+        "Reanimação, antibiótico e cirurgia de urgência"
+       ],
+       [
+        "Abscesso bloqueado",
+        "Antibiótico + drenagem percutânea; seguimento para excluir neoplasia"
+       ],
+       [
+        "Gestante",
+        "US → RM; cirurgia (laparoscopia é segura em qualquer trimestre)"
+       ],
+       [
+        "Idoso",
+        "TC precoce; perfuração e neoplasia mais frequentes"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Achado cirúrgico de tumor carcinoide (neuroendócrino) pequeno, menor que 1–2 cm e na ponta do apêndice, costuma ser resolvido com a apendicectomia; tumores maiores ou na base pedem avaliação para hemicolectomia direita."
+      }
+     ]
+    },
+    {
+     "t": "Diagnóstico diferencial",
+     "texto": [
+      "Na mulher em idade fértil, sempre afaste gravidez ectópica (beta-hCG), doença inflamatória pélvica, torção e cisto ovariano roto. Em crianças, a linfadenite mesentérica (geralmente após quadro viral) e a gastroenterite são os principais diagnósticos alternativos; o divertículo de Meckel inflamado pode ser indistinguível. No idoso, considere diverticulite do ceco ou do sigmoide redundante, neoplasia de ceco e isquemia mesentérica. Ileíte por Crohn, Yersinia, cólica nefrética direita e pielonefrite completam a lista."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Caso típico com dor migratória e Alvarado alto em homem jovem: cirurgia sem necessidade de TC.",
+      "Gestante com dor no flanco direito: US e, se inconclusiva, RM sem gadolínio — não esperar.",
+      "Massa em FID com 5–7 dias de evolução: antibiótico ± drenagem percutânea, não cirurgia imediata.",
+      "Antibiótico pós-operatório na complicada: curto (2–3 dias, WSES 2025); na não complicada, só profilaxia.",
+      "Mulher jovem com dor em FID: pedir beta-hCG antes de qualquer conduta.",
+      "Sinais semiológicos (Rovsing, psoas, obturador) relacionados à posição do apêndice."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: leucograma normal não exclui apendicite, e disúria com leucocitúria discreta pode ser apêndice pélvico encostado na bexiga."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Podda M et al. Diagnosis and Treatment of Acute Appendicitis: 2025 Edition of the WSES Jerusalem Guidelines. JAMA Surg 2026;161(3):283-295 (lido o resumo)",
+    "Di Saverio S et al. WSES Jerusalem guidelines — 2020 update. World J Emerg Surg 2020",
+    "Sabiston Textbook of Surgery, 21ª ed., 2022",
+    "CODA Collaborative. Antibiotics versus appendectomy for acute appendicitis. N Engl J Med 2020"
+   ]
+  },
+  {
+   "tema": "Colecistite e coledocolitíase",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Doença calculosa biliar: o panorama",
+     "texto": [
+      "A colelitíase é muito prevalente, sobretudo em mulheres, multíparas, obesos, pessoas acima de 40 anos e em quem perdeu peso rapidamente (inclusive após cirurgia bariátrica). Na Bahia, a doença falciforme — de alta prevalência no estado — é causa importante de cálculos pigmentares (bilirrubinato de cálcio) já em crianças e adolescentes, e deve ser lembrada diante de colelitíase em pessoa jovem.",
+      "A maioria dos portadores de cálculo é assintomática e não precisa de cirurgia. A partir do primeiro episódio de dor biliar típica, a chance de novos episódios e complicações justifica a colecistectomia. As complicações principais são colecistite aguda, coledocolitíase, colangite e pancreatite biliar — esta tratada em tema próprio."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Colecistectomia em assintomático é exceção: considerar em vesícula em porcelana, pólipo ≥ 1 cm, cálculo > 2,5–3 cm, anemia hemolítica (falciforme) e populações de alto risco de câncer de vesícula."
+      }
+     ]
+    },
+    {
+     "t": "Cólica biliar × colecistite aguda",
+     "texto": [
+      "A cólica biliar é a dor em epigástrio ou hipocôndrio direito, contínua apesar do nome, que dura de 30 minutos a algumas horas, muitas vezes após refeição gordurosa, e cede espontaneamente; não há febre nem leucocitose. Quando a obstrução do ducto cístico persiste, instala-se inflamação química e depois bacteriana da parede: é a colecistite aguda, com dor que passa de 6 horas, febre, leucocitose e o sinal de Murphy (parada da inspiração à palpação do hipocôndrio direito).",
+      "A ultrassonografia é o exame de escolha: cálculo impactado no infundíbulo, espessamento de parede acima de 4 mm, líquido perivesicular, distensão e Murphy ultrassonográfico. A cintilografia de vias biliares (HIDA) é o exame mais sensível e específico, mas pouco disponível. A colecistite alitiásica ocorre em pacientes críticos (UTI, queimados, nutrição parenteral, pós-trauma) e tem alta mortalidade.",
+      "Os exames laboratoriais mostram leucocitose e PCR elevada; aumento discreto de bilirrubina e enzimas canaliculares pode ocorrer por inflamação do cístico, mas icterícia franca sugere coledocolitíase associada ou síndrome de Mirizzi. Em idosos e diabéticos, febre e leucocitose podem faltar, e a colecistite pode ser gangrenosa já na apresentação."
+     ]
+    },
+    {
+     "t": "Critérios de Tóquio (TG18)",
+     "texto": [
+      "As Diretrizes de Tóquio de 2018 continuam sendo a referência para diagnóstico e gravidade (não há edição posterior publicada até a revisão deste resumo). O diagnóstico usa três grupos: A — sinais locais (Murphy, massa, dor ou defesa no hipocôndrio direito); B — sinais sistêmicos (febre, PCR elevada, leucocitose); C — imagem compatível. Suspeita: A + B; diagnóstico definitivo: A + B + C."
+     ],
+     "tabela": {
+      "cab": [
+       "Grau (TG18)",
+       "Critérios",
+       "Conduta-base"
+      ],
+      "linhas": [
+       [
+        "I — leve",
+        "Não preenche II nem III",
+        "Colecistectomia laparoscópica precoce"
+       ],
+       [
+        "II — moderada",
+        "Leucócitos > 18.000; massa palpável dolorosa; sintomas > 72 h; inflamação local grave (gangrena, abscesso, colecistite enfisematosa)",
+        "Colecistectomia precoce em centro experiente; se risco alto, drenagem"
+       ],
+       [
+        "III — grave",
+        "Disfunção orgânica (hipotensão com vasopressor, rebaixamento, PaO2/FiO2 < 300, oligúria/creatinina > 2, INR > 1,5, plaquetas < 100.000)",
+        "Suporte, antibiótico; colecistectomia se paciente tolerar, senão drenagem (colecistostomia)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Grau II = '18-72-massa': leucócitos > 18 mil, mais de 72 h de sintomas, massa palpável ou inflamação local grave."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento da colecistite",
+     "texto": [
+      "A base é jejum, hidratação, analgesia e antibiótico com cobertura para gram-negativos e anaeróbios (por exemplo, ceftriaxona com metronidazol nos casos comunitários, ajustando à gravidade e à flora local). O tratamento definitivo é a colecistectomia laparoscópica precoce, idealmente na mesma internação e o quanto antes — dentro de 72 horas do início dos sintomas é o ideal clássico, mas a WSES 2020 admite a cirurgia precoce até 7 a 10 dias de sintomas. Adiar para 6 semanas aumenta reinternações e não reduz complicações.",
+      "Em pacientes de altíssimo risco cirúrgico ou grau III sem condição de cirurgia, a colecistostomia percutânea guiada por imagem (ou drenagem endoscópica, em centros com ecoendoscopia) controla o foco. A colecistectomia subtotal é a saída segura quando o triângulo hepatocístico não pode ser dissecado — o objetivo é evitar lesão de via biliar, a complicação mais temida."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Visão crítica de segurança (Strasberg): triângulo hepatocístico dissecado, terço inferior da vesícula separado do leito hepático e apenas duas estruturas entrando na vesícula. Sem ela, não se clipa nada."
+      }
+     ]
+    },
+    {
+     "t": "Coledocolitíase: quem vai para CPRE?",
+     "texto": [
+      "Cálculos no colédoco podem migrar da vesícula (secundários, mais comuns) ou formar-se no próprio ducto (primários, associados a estase). Apresentam-se com icterícia flutuante, colúria, acolia e dor, ou permanecem silenciosos. O risco de coledocolitíase define a investigação, segundo a estratificação da ASGE (2019):"
+     ],
+     "tabela": {
+      "cab": [
+       "Risco (ASGE 2019)",
+       "Critérios",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Alto",
+        "Cálculo no colédoco à US/TC; ou colangite; ou bilirrubina total > 4 mg/dL com colédoco dilatado",
+        "CPRE pré-operatória (ou exploração do colédoco na cirurgia)"
+       ],
+       [
+        "Intermediário",
+        "Provas hepáticas alteradas; idade > 55 anos; colédoco dilatado à US",
+        "Colangiorressonância ou ecoendoscopia (ou colangiografia intraoperatória)"
+       ],
+       [
+        "Baixo",
+        "Nenhum preditor",
+        "Colecistectomia direto"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Colangite aguda",
+     "texto": [
+      "Colangite é infecção da via biliar obstruída, com alta mortalidade se a drenagem atrasar. A tríade de Charcot (febre, icterícia e dor em hipocôndrio direito) é específica mas pouco sensível; a pêntade de Reynolds acrescenta hipotensão e confusão mental e indica colangite grave. Pelo TG18, o diagnóstico usa inflamação sistêmica (A), colestase (B) e imagem com dilatação ou causa (C).",
+      "O tratamento é antibiótico e drenagem biliar, preferencialmente por CPRE com papilotomia e extração ou prótese. O momento depende da gravidade: grau III (disfunção orgânica) — drenagem assim que o paciente for estabilizado; grau II — drenagem precoce; grau I — drenagem se não responder ao antibiótico em 24 horas, ou junto com o tratamento da causa. Se a CPRE falhar ou não estiver disponível, drenagem percutânea trans-hepática."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Colangite com hipotensão e confusão (Reynolds) não espera o dia seguinte: estabilizar, antibiótico e drenagem biliar urgente. Na Bahia, isso geralmente exige regulação para centro com endoscopia biliar."
+      }
+     ]
+    },
+    {
+     "t": "Outras complicações e diferenciais",
+     "itens": [
+      "Síndrome de Mirizzi: cálculo impactado no infundíbulo ou cístico comprime o ducto hepático comum, causando icterícia; pode haver fístula colecistobiliar.",
+      "Íleo biliar: fístula colecistoentérica com cálculo obstruindo o íleo terminal; tríade de Rigler — pneumobilia, obstrução de delgado e cálculo ectópico.",
+      "Colecistite enfisematosa: gás na parede, mais em diabéticos e homens idosos, por clostrídios; risco de gangrena e perfuração.",
+      "Icterícia indolor com vesícula palpável (sinal de Courvoisier-Terrier): pensar em neoplasia periampular, não em cálculo."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Classificar a gravidade da colecistite pelo TG18 (> 18 mil, > 72 h, massa → grau II; disfunção orgânica → grau III).",
+      "Idoso grave e frágil com colecistite grau III: colecistostomia percutânea.",
+      "Paciente com cálculo no colédoco à US: alto risco → CPRE; provas alteradas apenas: colangiorressonância.",
+      "Charcot × Reynolds e o tempo de drenagem biliar.",
+      "Jovem com doença falciforme e colelitíase: indicar colecistectomia eletiva."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: colecistectomia 'tardia, após esfriar, em 6 semanas' não é a conduta preferida — a precoce na mesma internação é a recomendação."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Yokoe M et al. Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis. J Hepatobiliary Pancreat Sci 2018;25(1):41-54",
+    "Kiriyama S et al. Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholangitis. J Hepatobiliary Pancreat Sci 2018",
+    "Pisano M et al. 2020 WSES updated guidelines for the diagnosis and treatment of acute calculus cholecystitis. World J Emerg Surg 2020",
+    "ASGE Standards of Practice Committee. ASGE guideline on the role of endoscopy in the evaluation and management of choledocholithiasis. Gastrointest Endosc 2019",
+    "Fugazzola P et al. Clinical update on acute cholecystitis and biliary pancreatitis. eClinicalMedicine 2024;77:102880",
+    "Sabiston Textbook of Surgery, 21ª ed., 2022"
+   ]
+  },
+  {
+   "tema": "Obstrução intestinal",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Conceito e fisiopatologia",
+     "texto": [
+      "Obstrução intestinal é a interrupção da progressão do conteúdo intestinal. Pode ser mecânica (há uma barreira física) ou funcional (íleo paralítico e pseudo-obstrução, em que o intestino não contrai). Acima do ponto obstruído, o intestino distende com gás deglutido e secreções; a parede edemacia, há sequestro de líquido para a luz e para o terceiro espaço, vômitos e desidratação com alcalose metabólica hipoclorêmica e hipocalemia nas obstruções altas.",
+      "O grande risco é o sofrimento vascular — a estrangulação. Quando a irrigação é comprometida (alça em alça fechada, volvo, hérnia encarcerada), a isquemia evolui para necrose, translocação bacteriana, perfuração e sepse. Por isso, toda a abordagem gira em torno de uma pergunta: há sinais de isquemia ou não?"
+     ]
+    },
+    {
+     "t": "Causas: delgado × cólon",
+     "texto": [
+      "No intestino delgado do adulto, a causa mais comum são as bridas (aderências) de cirurgias abdominais prévias, seguidas das hérnias — que passam a ser a primeira causa em quem nunca foi operado (examine sempre as regiões inguinais, femorais e umbilical). Tumores, doença de Crohn, íleo biliar, intussuscepção e bezoar completam a lista.",
+      "No cólon, a principal causa é o câncer colorretal, seguido do volvo e da doença diverticular. Na Bahia e em áreas endêmicas de doença de Chagas, o megacólon chagásico é causa clássica de volvo de sigmoide em adultos, e fecaloma é complicação frequente desses pacientes.",
+      "A obstrução do cólon com válvula ileocecal competente forma uma alça fechada entre a válvula e o ponto obstruído: o ceco distende progressivamente e pode perfurar, mesmo com o tumor no sigmoide. No câncer obstrutivo do cólon esquerdo, as opções são ressecção com anastomose (com ou sem estoma de proteção), operação de Hartmann ou, em centros com experiência, prótese endoscópica como ponte para cirurgia eletiva."
+     ],
+     "tabela": {
+      "cab": [
+       "Característica",
+       "Delgado (alta)",
+       "Cólon (baixa)"
+      ],
+      "linhas": [
+       [
+        "Causa principal",
+        "Bridas (operados) / hérnias (não operados)",
+        "Câncer colorretal; volvo de sigmoide"
+       ],
+       [
+        "Dor",
+        "Cólica precoce, periumbilical",
+        "Mais insidiosa, em baixo ventre"
+       ],
+       [
+        "Vômitos",
+        "Precoces e abundantes; fecaloides se distal",
+        "Tardios"
+       ],
+       [
+        "Distensão",
+        "Menor (alta) a moderada",
+        "Acentuada"
+       ],
+       [
+        "Radiografia",
+        "Níveis hidroaéreos, alças centrais com pregas coniventes (empilhamento de moedas)",
+        "Alças periféricas com haustrações; 'grão de café' no volvo"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Quadro clínico e sinais de estrangulação",
+     "texto": [
+      "A tétrade clássica é dor em cólica, distensão, vômitos e parada de eliminação de flatos e fezes. Na obstrução parcial ou no início, o paciente pode ainda eliminar gases. O exame mostra distensão, ruídos hidroaéreos aumentados com timbre metálico no início e diminuídos na fase avançada, e timpanismo.",
+      "Suspeite de estrangulação quando a dor vira contínua, surgem febre, taquicardia, sinais de peritonite, leucocitose acentuada, acidose metabólica e lactato elevado. Nenhum dado isolado é confiável o bastante para excluir isquemia — por isso a tomografia tem papel central."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Dor contínua, febre, taquicardia e irritação peritoneal em paciente obstruído = estrangulação até prova em contrário: cirurgia de urgência, sem 'teste' com contraste."
+      }
+     ]
+    },
+    {
+     "t": "Imagem",
+     "texto": [
+      "A radiografia simples (abdome em pé e deitado e tórax em pé) mostra distensão, níveis hidroaéreos e pneumoperitônio. A tomografia com contraste venoso é o exame de escolha nas diretrizes de Bologna (WSES): confirma a obstrução, localiza o ponto de transição, sugere a causa e detecta sinais de isquemia — redução do realce da parede, espessamento, líquido livre e edema mesentérico, alça fechada, sinal do redemoinho (volvo), pneumatose e gás portal.",
+      "Na avaliação inicial, os exames laboratoriais servem para medir o impacto sistêmico e preparar a cirurgia: hemograma, eletrólitos (potássio, cloro, magnésio), função renal, gasometria e lactato. Leucocitose acentuada, acidose e lactato elevado reforçam a suspeita de sofrimento de alça, mas valores normais não excluem isquemia. A reposição volêmica com cristaloide e a correção da hipocalemia são prioridades, porque o paciente costuma chegar desidratado e a hipocalemia piora o íleo."
+     ]
+    },
+    {
+     "t": "Obstrução por bridas: tratamento",
+     "texto": [
+      "Sem sinais de estrangulação ou peritonite, o tratamento inicial é não operatório: jejum, sonda nasogástrica para descompressão, hidratação venosa com correção de eletrólitos e observação clínica seriada. Pelas diretrizes de Bologna (WSES 2017), esse manejo pode ser mantido por até 72 horas; sem resolução, está indicada a cirurgia.",
+      "O contraste hidrossolúvel (diatrizoato, Gastrografin) tem valor diagnóstico e terapêutico: administrado por sonda, se aparecer no cólon em radiografia entre 4 e 24 horas, prediz resolução sem cirurgia; se não chegar ao cólon em 24 horas, a chance de precisar de cirurgia é alta. Também reduz o tempo de internação.",
+      "A cirurgia — laparoscópica em casos selecionados, por equipe experiente, ou aberta — consiste em lise da brida e avaliação da viabilidade da alça (cor, peristalse, pulso mesentérico), com ressecção do segmento necrosado."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Bridas sem sinais de isquemia: SNG + hidratação + contraste hidrossolúvel. Contraste no cólon em até 24 h → tende a resolver. Sem resolução em 72 h → cirurgia (Bologna/WSES)."
+      }
+     ]
+    },
+    {
+     "t": "Volvos e outras causas especiais",
+     "texto": [
+      "O volvo de sigmoide aparece em idosos, institucionalizados, constipados crônicos e chagásicos. A radiografia mostra a imagem em 'grão de café' ou 'U invertido'. Sem sinais de isquemia ou perfuração, a conduta é descompressão endoscópica (retossigmoidoscopia ou colonoscopia), com recidiva alta; por isso, recomenda-se sigmoidectomia eletiva na mesma internação. Com necrose ou perfuração, cirurgia de urgência, em geral com operação de Hartmann.",
+      "O volvo de ceco ocorre em pacientes mais jovens, não responde à descompressão endoscópica e exige cirurgia (colectomia direita). O íleo biliar acomete idosas e é resolvido com enterotomia e retirada do cálculo. Na criança, a intussuscepção é idiopática e reduzida com enema; no adulto, quase sempre há uma lesão que funciona como cabeça (tumor) e o tratamento é ressecção."
+     ]
+    },
+    {
+     "t": "Obstrução funcional: íleo e síndrome de Ogilvie",
+     "texto": [
+      "O íleo paralítico é comum após cirurgia abdominal, em distúrbios eletrolíticos (hipocalemia, hipomagnesemia), opioides, sepse e processos inflamatórios retroperitoneais. A distensão é difusa, com gás em delgado e cólon, e não há ponto de transição. Trata-se a causa.",
+      "A pseudo-obstrução colônica aguda (síndrome de Ogilvie) é uma dilatação maciça do cólon sem obstrução mecânica, em idosos acamados, pós-operatório ortopédico ou doentes graves. Ceco acima de 12 cm aumenta o risco de perfuração. O tratamento começa com medidas de suporte; sem resposta, neostigmina venosa com monitorização cardíaca (risco de bradicardia, com atropina disponível), depois descompressão colonoscópica e, se perfuração, cirurgia."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Paciente com laparotomia prévia, vômitos e distensão, estável, sem peritonite: SNG, hidratação e contraste hidrossolúvel.",
+      "Paciente nunca operado com obstrução de delgado: procure hérnia encarcerada.",
+      "Idoso chagásico com distensão e 'grão de café': descompressão endoscópica e sigmoidectomia eletiva.",
+      "Distúrbio hidroeletrolítico típico dos vômitos: alcalose metabólica hipoclorêmica e hipocalêmica.",
+      "Ogilvie com ceco > 12 cm sem resposta ao suporte: neostigmina com monitor cardíaco."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: idosa com obstrução de delgado e ar nas vias biliares não tem 'colangite' — é íleo biliar (tríade de Rigler)."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Ten Broek RPG et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update (WSES). World J Emerg Surg 2018;13:24",
+    "Kaplan LJ et al. Small bowel obstruction outcomes according to compliance with the WSES Bologna guidelines (SnapSBO). Br J Surg 2025;112(4):znaf080 (resumo)",
+    "ASCRS Clinical Practice Guidelines for the Management of Colonic Volvulus and Acute Colonic Pseudo-Obstruction. Dis Colon Rectum 2021",
+    "Sabiston Textbook of Surgery, 21ª ed., 2022"
+   ]
+  },
+  {
+   "tema": "Abdome agudo perfurativo",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Conceito e causas",
+     "texto": [
+      "Abdome agudo perfurativo é a perfuração de víscera oca com extravasamento de conteúdo para a cavidade peritoneal, causando peritonite química (suco gástrico, bile) e depois bacteriana. É uma emergência cirúrgica com mortalidade que cresce a cada hora de atraso, sobretudo em idosos.",
+      "A causa clássica é a úlcera péptica perfurada (duodenal anterior mais que gástrica), associada a anti-inflamatórios não esteroides, tabagismo e Helicobacter pylori. Outras causas: diverticulite perfurada, perfuração de neoplasia colorretal (no tumor ou no ceco distendido a montante), apendicite perfurada, corpo estranho, iatrogenia (colonoscopia, CPRE), trauma e, em áreas com saneamento precário, perfuração de íleo na febre tifoide."
+     ]
+    },
+    {
+     "t": "Quadro clínico",
+     "texto": [
+      "A úlcera perfurada se apresenta com dor epigástrica súbita, de forte intensidade ('em punhalada'), que rapidamente se difunde pelo abdome. O paciente fica imóvel, com abdome em tábua (rigidez involuntária) e descompressão dolorosa difusa. O sinal de Jobert (timpanismo na área de macicez hepática) indica ar livre. Com as horas, surgem febre, taquicardia, distensão e sinais de sepse.",
+      "Idosos, imunossuprimidos, usuários de corticoide e pacientes em UTI podem ter pouca dor e pouca rigidez, o que atrasa o diagnóstico. Uma perfuração posterior pode drenar para o retroperitônio ou para a retrocavidade, com quadro menos exuberante.",
+      "A dor da úlcera perfurada evolui em três fases clássicas: a fase química inicial, de dor intensa e rigidez; uma fase de aparente melhora após algumas horas, quando o líquido peritoneal dilui o conteúdo gástrico e engana o examinador; e a fase de peritonite bacteriana, com febre, íleo, distensão e sepse. A dor pode irradiar para os ombros por irritação diafragmática, e o escoamento do conteúdo pela goteira parietocólica direita pode simular apendicite (síndrome de Valentino)."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Na história, pergunte sempre por anti-inflamatórios (dipirona não conta; diclofenaco, ibuprofeno, nimesulida sim), uso de AAS e dor epigástrica prévia."
+      }
+     ]
+    },
+    {
+     "t": "Diagnóstico por imagem",
+     "texto": [
+      "A radiografia de tórax em pé (ou abdome em pé) mostra pneumoperitônio como uma lâmina de ar sob as cúpulas diafragmáticas na maioria dos casos de úlcera perfurada, mas sua ausência não exclui perfuração. Quem não fica em pé faz decúbito lateral esquerdo com raios horizontais. A tomografia é mais sensível, detecta pequenas quantidades de ar livre, sugere o local da perfuração e mostra coleções — deve ser feita quando a radiografia é negativa e a suspeita persiste, desde que não atrase a cirurgia em paciente instável.",
+      "Sinais radiológicos clássicos: Rigler (visualização das duas faces da parede da alça), sinal do ligamento falciforme e da 'bola de futebol' (grande pneumoperitônio, mais em crianças)."
+     ]
+    },
+    {
+     "t": "Tratamento da úlcera perfurada",
+     "texto": [
+      "Conforme as diretrizes da WSES para úlcera péptica perfurada e sangrante (2020), a conduta é reanimação, antibiótico de amplo espectro, inibidor de bomba de prótons venoso, sonda nasogástrica e cirurgia precoce. Para perfurações pequenas (em geral menores que 2 cm), o reparo simples com ou sem patch de omento (técnica de Graham) é suficiente; a laparoscopia é preferível quando há equipe treinada e paciente estável. Perfurações grandes ou suspeita de câncer gástrico pedem ressecção ou outras técnicas, e biópsia das bordas da úlcera gástrica é necessária.",
+      "Depois da cirurgia, o tratamento da causa é obrigatório: pesquisa e erradicação de H. pylori (conforme o V Consenso Brasileiro, 2026), suspensão de anti-inflamatórios e IBP. Cirurgias de redução ácida (vagotomias) praticamente não se usam mais na urgência."
+     ],
+     "tabela": {
+      "cab": [
+       "Perfuração",
+       "Conduta habitual"
+      ],
+      "linhas": [
+       [
+        "Úlcera duodenal pequena",
+        "Rafia com patch de omento (Graham), laparoscópica se possível; erradicar H. pylori"
+       ],
+       [
+        "Úlcera gástrica",
+        "Rafia + biópsia das bordas (excluir câncer); ressecção se grande/suspeita"
+       ],
+       [
+        "Diverticulite purulenta (Hinchey III)",
+        "Lavagem laparoscópica selecionada ou ressecção com anastomose ± estoma"
+       ],
+       [
+        "Diverticulite fecal (Hinchey IV)",
+        "Ressecção — Hartmann ou anastomose com estoma de proteção"
+       ],
+       [
+        "Perfuração por tumor de cólon",
+        "Ressecção oncológica com ou sem estoma"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Escore de Boey (choque na admissão, ASA ≥ 3, perfuração > 24 h) estima a mortalidade na úlcera perfurada. Quanto mais pontos, maior a mortalidade."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento não operatório e controle de foco",
+     "texto": [
+      "O manejo não operatório da úlcera perfurada (método de Taylor: SNG, antibiótico, IBP) só cabe em casos muito selecionados — paciente estável, jovem, sem peritonite difusa e com perfuração bloqueada demonstrada por contraste — com cirurgia se houver piora. Em idosos, falha e mortalidade são maiores.",
+      "Em qualquer peritonite secundária, o princípio é o controle do foco (fechar, ressecar ou exteriorizar a fonte) e lavagem da cavidade. Depois do controle adequado, o antibiótico pode ser curto: cerca de 4 dias foi tão eficaz quanto cursos longos no ensaio STOP-IT. Pacientes graves e instáveis podem precisar de cirurgia de controle de danos e reabordagem programada."
+     ]
+    },
+    {
+     "t": "Peritonite: classificação",
+     "itens": [
+      "Primária (peritonite bacteriana espontânea): sem perfuração; cirrótico com ascite — tratamento clínico.",
+      "Secundária: perfuração ou foco intra-abdominal — tratamento cirúrgico/controle de foco.",
+      "Terciária: persistente ou recorrente após tratamento adequado da secundária, em imunodeprimido/críticos, com germes resistentes e fungos."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pneumoperitônio após laparotomia recente pode ser residual (até cerca de uma semana). Interprete junto com a clínica — não indica reoperação por si só."
+      }
+     ]
+    },
+    {
+     "t": "Reanimação, antibiótico e contexto do SUS",
+     "texto": [
+      "Antes da sala cirúrgica, o paciente com peritonite precisa de reanimação guiada por metas: dois acessos venosos, cristaloide balanceado, sondagem vesical para monitorar a diurese, sonda nasogástrica para descomprimir o estômago e analgesia. Se houver sinais de sepse ou choque, o pacote da Surviving Sepsis Campaign 2026 se aplica: culturas, antimicrobiano na primeira hora e vasopressor se a hipotensão persistir após volume, sem que isso atrase o controle do foco.",
+      "O antibiótico empírico deve cobrir gram-negativos entéricos e anaeróbios. Nas infecções comunitárias de gravidade leve a moderada, combinações como ceftriaxona com metronidazol são usuais; em pacientes graves, com internação recente ou uso prévio de antibióticos, considera-se espectro mais amplo (por exemplo, piperacilina-tazobactam ou carbapenêmico), sempre ajustando à flora local e às culturas. Antifúngico entra em casos selecionados, como perfuração gástrica em imunodeprimido ou peritonite terciária.",
+      "No interior da Bahia, muitos pacientes chegam a hospitais sem cirurgião de plantão ou sem tomografia. A conduta correta é reanimar, iniciar antibiótico e solicitar transferência pela regulação estadual sem esperar exames que não mudarão a indicação: abdome em tábua com pneumoperitônio na radiografia já é indicação cirúrgica."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Usuário de anti-inflamatório com dor epigástrica súbita e abdome em tábua: radiografia de tórax em pé e cirurgia.",
+      "Radiografia normal com suspeita forte: tomografia (se estável).",
+      "Técnica de Graham (patch de omento) e erradicação de H. pylori no pós-operatório.",
+      "Classificar diverticulite perfurada por Hinchey e escolher Hartmann no Hinchey IV em paciente instável.",
+      "Diferenciar peritonite primária, secundária e terciária."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: idoso em uso de corticoide pode perfurar com dor discreta e sem rigidez — a ausência de abdome em tábua não exclui perfuração."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Tarasconi A et al. Perforated and bleeding peptic ulcer: WSES guidelines. World J Emerg Surg 2020;15:3",
+    "Sartelli M et al. 2017 WSES guidelines for management of intra-abdominal infections. World J Emerg Surg 2017",
+    "Sawyer RG et al. Trial of short-course antimicrobial therapy for intraabdominal infection (STOP-IT). N Engl J Med 2015",
+    "V Consenso Brasileiro sobre Infecção por H. pylori. Arq Gastroenterol 2026;63:e26043",
+    "Sartelli M et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis. World J Emerg Surg 2020",
+    "Sabiston Textbook of Surgery, 21ª ed., 2022"
+   ]
+  },
+  {
+   "tema": "Abdome agudo vascular",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Por que é tão grave",
+     "texto": [
+      "O abdome agudo vascular reúne as situações em que o fluxo sanguíneo intestinal é interrompido ou reduzido: isquemia mesentérica aguda (arterial embólica, arterial trombótica, não oclusiva e trombose venosa mesentérica) e colite isquêmica. Também entram no raciocínio diferencial do 'abdome vascular' o aneurisma de aorta abdominal roto, discutido no tema de cirurgia vascular.",
+      "A isquemia mesentérica aguda é relativamente rara, mas tem mortalidade muito alta, em boa parte porque o diagnóstico é tardio: o quadro inicial é pobre em sinais, os exames laboratoriais são inespecíficos e, quando aparecem peritonite e acidose, o intestino já está necrosado. A diretriz da Sociedade Europeia de Cirurgia Vascular (ESVS 2025) insiste em suspeitar cedo, fazer angiotomografia urgente e tratar em centros com equipe multidisciplinar disponível 24 horas."
+     ]
+    },
+    {
+     "t": "Tipos de isquemia mesentérica",
+     "tabela": {
+      "cab": [
+       "Tipo",
+       "Perfil típico",
+       "Pistas"
+      ],
+      "linhas": [
+       [
+        "Embólica",
+        "Fibrilação atrial, IAM recente, valvopatia",
+        "Início súbito; êmbolo na AMS média/distal, poupando o jejuno proximal e a cólica média"
+       ],
+       [
+        "Trombótica",
+        "Aterosclerose difusa, idoso, tabagista",
+        "Angina abdominal prévia (dor pós-prandial, medo de comer, emagrecimento); oclusão na origem da AMS"
+       ],
+       [
+        "Não oclusiva (NOMI)",
+        "Choque, baixo débito, vasopressores, diálise, pós-cirurgia cardíaca",
+        "Vasoespasmo sem oclusão; paciente de UTI que piora sem causa"
+       ],
+       [
+        "Trombose venosa mesentérica",
+        "Trombofilias, neoplasia, cirrose/hipertensão portal, pancreatite, anticoncepcional",
+        "Evolução mais insidiosa (dias); mais jovem"
+       ]
+      ]
+     },
+     "texto": [
+      "Nas séries citadas pela ESVS 2025, as oclusões arteriais se dividem em cerca de metade embólicas e metade trombóticas. Pacientes com isquemia mesentérica crônica (estenose aterosclerótica) podem descompensar com trombose sobre a placa — a chamada isquemia aguda sobre crônica."
+     ]
+    },
+    {
+     "t": "Quadro clínico e laboratório",
+     "texto": [
+      "O achado mais característico é a dor desproporcional ao exame físico: o paciente refere dor intensa, periumbilical, mas o abdome está flácido e pouco doloroso no início. Pode haver esvaziamento intestinal súbito (vômitos, diarreia) e, mais tarde, sangramento retal, distensão, peritonite, choque e acidose metabólica.",
+      "Lactato, D-dímero, leucocitose e amilase podem subir, mas nenhum deles confirma ou exclui o diagnóstico. A ESVS 2025 recomenda explicitamente não usar a dosagem isolada de lactato ou D-dímero para confirmar ou afastar isquemia mesentérica — o lactato costuma ficar normal até a necrose estar estabelecida.",
+      "Na trombose venosa mesentérica, a dor costuma evoluir ao longo de dias, com distensão e às vezes sangramento digestivo, e a investigação de trombofilia, neoplasia oculta e hipertensão portal faz parte do manejo. Já na isquemia não oclusiva, o paciente geralmente está sedado em UTI, e os sinais de alerta são distensão, intolerância à dieta enteral, sangramento, acidose inexplicada e piora hemodinâmica."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Lactato normal NÃO afasta isquemia mesentérica. Diante de dor desproporcional em idoso com fibrilação atrial, peça angiotomografia, mesmo com laboratório 'tranquilo'."
+      }
+     ]
+    },
+    {
+     "t": "Diagnóstico por imagem",
+     "texto": [
+      "A angiotomografia com fases arterial e venosa (cortes finos) é o exame de primeira linha e deve ser feita com urgência, independentemente da função renal, segundo a ESVS 2025 — o risco de não diagnosticar supera o risco do contraste. A diretriz também recomenda escrever no pedido a suspeita de isquemia mesentérica, para que o protocolo e a leitura sejam direcionados.",
+      "A tomografia mostra a oclusão (falha de enchimento na AMS ou trombo na veia mesentérica superior) e os sinais de sofrimento intestinal: ausência de realce da parede, espessamento, pneumatose intestinal, gás no sistema porta e líquido livre. A ultrassonografia com Doppler não é adequada na urgência, e a arteriografia hoje é usada principalmente como parte do tratamento endovascular."
+     ]
+    },
+    {
+     "t": "Tratamento da isquemia arterial oclusiva",
+     "texto": [
+      "Os pilares são reanimação, anticoagulação com heparina, antibiótico (recomendado pela ESVS 2025) e revascularização o mais rápido possível. A ESVS 2025 sugere revascularizar antes de ressecar o intestino, porque segmentos aparentemente comprometidos podem recuperar-se com o retorno do fluxo, e considerar o tratamento endovascular (aspiração, trombólise, angioplastia com stent) como primeira linha na oclusão embólica ou trombótica da AMS. A embolectomia aberta e as derivações continuam indicadas quando o endovascular não é possível; o stent retrógrado aberto (via laparotomia) é uma opção híbrida.",
+      "Se há peritonite ou suspeita de necrose, a laparotomia é obrigatória: ressecção do intestino inviável seguindo os princípios do controle de danos, sem anastomose primária em paciente instável, e reoperação programada (second look) em 24 a 48 horas para reavaliar a viabilidade. A fluorescência com indocianina verde pode ajudar a avaliar a perfusão da alça."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Sequência na isquemia arterial: suspeitar → angiotomografia urgente → heparina + antibiótico + reanimação → revascularizar (endovascular de preferência) → ressecar o inviável → second look."
+      }
+     ]
+    },
+    {
+     "t": "NOMI e trombose venosa mesentérica",
+     "texto": [
+      "Na isquemia não oclusiva, o tratamento é corrigir a causa: otimizar volemia e débito cardíaco e reduzir vasoconstritores sempre que possível. A ESVS 2025 admite infusão intra-arterial de vasodilatador (como papaverina ou prostaglandina) na AMS, com heparinização, e recomenda laparotomia descompressiva se houver síndrome compartimental abdominal. Necrose estabelecida exige ressecção.",
+      "Na trombose venosa mesentérica, a anticoagulação plena com heparina (não fracionada ou de baixo peso molecular) é o tratamento de primeira linha para todos (ESVS 2025). Trombólise ou trombectomia endovascular ficam para quem piora apesar da anticoagulação, e cirurgia para peritonite/necrose. Depois, anticoagulação por 3 a 6 meses quando há fator desencadeante transitório, e por tempo indeterminado quando a trombose é idiopática ou há fator de risco permanente (como trombofilia)."
+     ]
+    },
+    {
+     "t": "Colite isquêmica",
+     "texto": [
+      "É a forma mais comum de isquemia intestinal. Atinge idosos, geralmente por hipoperfusão transitória, e acomete áreas de circulação colateral pobre: flexura esplênica (ponto de Griffiths) e junção retossigmoide (ponto de Sudeck). Também ocorre após correção de aneurisma de aorta (ligadura da artéria mesentérica inferior, sobretudo após ruptura). O quadro típico é dor em cólica em fossa ilíaca esquerda seguida, em até 24 horas, de diarreia com sangue.",
+      "A tomografia mostra espessamento segmentar da parede, e a colonoscopia (com pouca insuflação) confirma o diagnóstico. A maioria dos casos é leve e se resolve com suporte, hidratação e correção da causa; antibiótico é usado nas formas moderadas e graves. Cirurgia (colectomia) é indicada se houver peritonite, gangrena, perfuração ou piora clínica."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Idoso com fibrilação atrial, dor abdominal intensa e abdome flácido: embolia de AMS → angiotomografia.",
+      "Lactato normal na suspeita: não exclui; prosseguir investigação (ESVS 2025).",
+      "Paciente em choque com noradrenalina em dose alta, sem oclusão na TC: NOMI.",
+      "Trombose venosa mesentérica: heparina para todos; 3–6 meses se fator transitório, indefinida se idiopática.",
+      "Colite isquêmica após correção de aneurisma roto: lembrar da ligadura da mesentérica inferior.",
+      "Second look em 24–48 h após ressecção por isquemia."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: 'aguardar peritonite para indicar cirurgia' é erro — na isquemia mesentérica, peritonite já significa necrose."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Koelemay MJ et al. ESVS 2025 Clinical Practice Guidelines on the Management of Diseases of the Mesenteric and Renal Arteries and Veins. Eur J Vasc Endovasc Surg 2025;70(2):153-218",
+    "Bala M et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2022",
+    "Brandt LJ et al. ACG Clinical Guideline: epidemiology, risk factors, patterns of presentation, diagnosis, and management of colon ischemia. Am J Gastroenterol 2015",
+    "Sabiston Textbook of Surgery, 21ª ed., 2022"
+   ]
+  },
+  {
+   "tema": "Pancreatite aguda",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Conceito e causas",
+     "texto": [
+      "Pancreatite aguda é a inflamação aguda do pâncreas por ativação precoce das enzimas dentro da glândula, com autodigestão, resposta inflamatória local e, nos casos graves, sistêmica. A maioria dos casos é leve e autolimitada; cerca de um quinto evolui com necrose ou falência orgânica, e é aí que se concentra a mortalidade.",
+      "As duas causas principais são litíase biliar (a mais comum no Brasil, sobretudo em mulheres) e álcool. Depois vêm hipertrigliceridemia (em geral com triglicerídeos acima de 1.000 mg/dL), pós-CPRE, medicamentos (azatioprina, valproato, diuréticos, entre outros), hipercalcemia, trauma, tumores e causas genéticas. Na pancreatite 'idiopática' recorrente, procure microlitíase e neoplasia (especialmente acima dos 40 anos)."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Causas — I GET SMASHED: Idiopática, Gallstones (cálculos), Etanol, Trauma, Steroids, Mumps (caxumba), Autoimune, Scorpion (escorpião), Hipertrigliceridemia/hipercalcemia, ERCP (CPRE), Drugs."
+      }
+     ]
+    },
+    {
+     "t": "Fisiopatologia em poucas linhas",
+     "texto": [
+      "O evento inicial é a ativação do tripsinogênio em tripsina dentro das células acinares, que ativa outras enzimas e desencadeia lesão celular, edema e liberação de citocinas. Na forma biliar, a passagem de cálculo pela papila provoca obstrução transitória do ducto pancreático; no álcool, há toxicidade direta e alteração da secreção. A resposta inflamatória sistêmica que se segue explica a falência orgânica precoce da primeira semana; a segunda fase, após a primeira ou segunda semana, é dominada pelas complicações locais, sobretudo a infecção da necrose."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Duas fases, dois picos de mortalidade: na 1ª semana, falência orgânica pela resposta inflamatória; depois, infecção da necrose."
+      }
+     ]
+    },
+    {
+     "t": "Diagnóstico",
+     "texto": [
+      "Pela Classificação de Atlanta revisada (2012), o diagnóstico exige 2 de 3 critérios: dor abdominal típica (epigástrica, em faixa, irradiada para o dorso), lipase ou amilase acima de 3 vezes o limite superior, e achados característicos de imagem. A lipase é mais específica e permanece elevada por mais tempo; o valor das enzimas não se correlaciona com a gravidade.",
+      "Quando dor e enzimas confirmam o diagnóstico, a tomografia não é necessária na admissão — ela é indicada na dúvida diagnóstica ou para avaliar complicações, idealmente após 72 a 96 horas, quando a necrose já está definida. A ultrassonografia de abdome deve ser feita em todos para procurar litíase biliar (e repetida se inconclusiva).",
+      "Ao exame, a dor epigástrica costuma ser intensa com defesa leve; distensão por íleo adinâmico é frequente. Sinais hemorrágicos cutâneos — equimose periumbilical (Cullen) e em flancos (Grey-Turner) — são raros e indicam pancreatite necro-hemorrágica com sangramento retroperitoneal. Na admissão, além de lipase, pedem-se hemograma, ureia, creatinina, eletrólitos com cálcio, glicemia, provas hepáticas (ALT acima de 3 vezes o normal sugere origem biliar), triglicerídeos e gasometria."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Tomografia nas primeiras 24–48 h subestima a necrose e raramente muda conduta. Peça TC precoce só se houver dúvida diagnóstica."
+      }
+     ]
+    },
+    {
+     "t": "Gravidade (Atlanta revisada)",
+     "texto": [
+      "A gravidade é definida pela falência orgânica (avaliada pelo escore de Marshall modificado — respiratório, renal e cardiovascular, com 2 ou mais pontos em algum sistema) e pelas complicações locais ou sistêmicas. Escores prognósticos como BISAP, Ranson, APACHE II e a PCR acima de 150 mg/L em 48 horas ajudam a identificar quem pode evoluir mal, mas a classificação final depende da evolução."
+     ],
+     "tabela": {
+      "cab": [
+       "Gravidade",
+       "Definição",
+       "Prognóstico"
+      ],
+      "linhas": [
+       [
+        "Leve",
+        "Sem falência orgânica e sem complicações locais/sistêmicas",
+        "Alta em poucos dias; mortalidade muito baixa"
+       ],
+       [
+        "Moderadamente grave",
+        "Falência orgânica transitória (< 48 h) e/ou complicações locais ou exacerbação de comorbidade",
+        "Mortalidade baixa, internação mais longa"
+       ],
+       [
+        "Grave",
+        "Falência orgânica persistente (> 48 h)",
+        "Mortalidade elevada, sobretudo com necrose infectada"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tratamento inicial: fluidos, dor e dieta",
+     "texto": [
+      "A reposição volêmica deve ser precoce, com Ringer lactato preferido ao soro fisiológico (ACG 2024), e moderada — não agressiva. O ensaio WATERFALL (2022) mostrou que a estratégia agressiva (bolus de 20 mL/kg e 3 mL/kg/h) causou mais sobrecarga de volume sem melhorar desfechos em relação à moderada (1,5 mL/kg/h, com bolus de 10 mL/kg só se houver hipovolemia), com reavaliação frequente. A ACG 2024 recomenda hidratação 'moderadamente agressiva' guiada por sinais vitais, diurese, ureia e hematócrito, especialmente nas primeiras 6 horas. A diretriz da IAP revisada em 2025 também trata de fluidos e nutrição — conferir os valores exatos no texto integral.",
+      "Analgesia adequada, incluindo opioides quando necessário, é parte do tratamento. A dieta oral deve ser reintroduzida cedo, em 24 a 48 horas conforme a tolerância, na pancreatite leve, começando com dieta sólida pobre em gordura, sem necessidade de passar por dieta líquida. Na grave, a nutrição enteral (oral, gástrica ou jejunal) é preferível à parenteral, por preservar a barreira intestinal e reduzir infecção."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Ringer lactato, volume moderado com reavaliação, analgesia e comida cedo. Jejum prolongado e 'hidratação agressiva' são condutas ultrapassadas."
+      }
+     ]
+    },
+    {
+     "t": "Antibiótico, CPRE e colecistectomia",
+     "texto": [
+      "Antibiótico profilático não é indicado, nem na pancreatite grave nem na necrose estéril (ACG 2024). Ele é usado quando há infecção comprovada ou fortemente suspeita — necrose infectada (gás na coleção à TC ou piora após a primeira semana) ou infecção extrapancreática (colangite, pneumonia, bacteremia). Na necrose infectada, preferem-se antibióticos com boa penetração pancreática, como carbapenêmicos, quinolonas e metronidazol.",
+      "Na pancreatite biliar, a CPRE com papilotomia é indicada em até 24 horas quando há colangite associada; em obstrução biliar persistente sem colangite, pode ser feita de forma eletiva; sem colangite nem obstrução, a CPRE precoce não traz benefício. Para prevenir recidiva, a colecistectomia deve ser feita na mesma internação na pancreatite biliar leve (ensaio PONCHO). Na grave com coleções, a cirurgia é adiada até resolução ou cerca de 6 semanas."
+     ]
+    },
+    {
+     "t": "Complicações locais e necrose",
+     "tabela": {
+      "cab": [
+       "Coleção",
+       "Antes de 4 semanas",
+       "Após 4 semanas (encapsulada)"
+      ],
+      "linhas": [
+       [
+        "Pancreatite intersticial",
+        "Coleção fluida peripancreática aguda",
+        "Pseudocisto"
+       ],
+       [
+        "Pancreatite necrosante",
+        "Coleção necrótica aguda",
+        "Necrose encapsulada (walled-off necrosis)"
+       ]
+      ]
+     },
+     "texto": [
+      "A maioria das coleções regride sozinha; drenagem é indicada para infecção ou sintomas (dor, obstrução gástrica ou biliar), não pelo tamanho. Na necrose infectada, a estratégia é escalonada (step-up, ensaio PANTER): antibiótico, depois drenagem percutânea ou endoscópica transmural e, se necessário, necrosectomia minimamente invasiva (endoscópica ou videoassistida). Sempre que possível, a intervenção é adiada até a necrose se encapsular, por volta de 4 semanas; o ensaio POINTER (2021) não mostrou benefício em drenar de imediato. Necrosectomia aberta precoce tem alta mortalidade.",
+      "Outras complicações: trombose de veia esplênica (hipertensão portal segmentar com varizes gástricas isoladas), pseudoaneurisma, síndrome compartimental abdominal, diabetes e insuficiência exócrina."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Diagnóstico com 2 de 3 critérios; TC desnecessária se dor + lipase confirmam.",
+      "Classificar a gravidade pela falência orgânica: transitória (< 48 h) = moderadamente grave; persistente = grave.",
+      "Ringer lactato moderado e dieta oral precoce na leve.",
+      "Antibiótico profilático: não. Gás na necrose: necrose infectada → antibiótico + step-up.",
+      "Pancreatite biliar leve: colecistectomia na mesma internação. Com colangite: CPRE em até 24 h.",
+      "Coleção após 4 semanas sem necrose = pseudocisto; drenar só se sintomático/infectado."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: amilase muito alta não significa pancreatite mais grave, e pseudocisto grande e assintomático não precisa ser drenado."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "IAP/APA/EPC/IPC/JPS Working Group. International Association of Pancreatology revised guidelines on acute pancreatitis 2025. Pancreatology 2025;25(6):770-814 (lido o resumo)",
+    "Tenner S et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis. Am J Gastroenterol 2024 (via resumo Healio)",
+    "Banks PA et al. Classification of acute pancreatitis — 2012: revision of the Atlanta classification. Gut 2013",
+    "de-Madaria E et al. Aggressive or moderate fluid resuscitation in acute pancreatitis (WATERFALL). N Engl J Med 2022",
+    "van Santvoort HC et al. A step-up approach or open necrosectomy (PANTER). N Engl J Med 2010; Boxhoorn L et al. POINTER. N Engl J Med 2021",
+    "da Costa DW et al. Same-admission versus interval cholecystectomy for mild gallstone pancreatitis (PONCHO). Lancet 2015"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-apend01",
+   "area": "cir",
+   "tema": "Apendicite aguda",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 22 anos procura UPA em Feira de Santana com dor periumbilical há 18 horas que migrou para a fossa ilíaca direita, anorexia e um episódio de vômito após o início da dor. Temperatura 37,8 °C. Dor à palpação e descompressão dolorosa em McBurney. Leucócitos 14.500 com 82% de neutrófilos.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Tomografia de abdome obrigatória antes de qualquer decisão",
+    "Alta com analgésico e retorno em 24 horas",
+    "Antibiótico e avaliação para apendicectomia, preferencialmente laparoscópica",
+    "Colonoscopia para afastar doença inflamatória intestinal",
+    "Ultrassonografia transvaginal"
+   ],
+   "correta": 2,
+   "comentario": "Alvarado de 10 pontos (migração, anorexia, vômito, dor em FID, descompressão, febre, leucocitose e desvio): alta probabilidade em homem jovem, cenário em que a imagem pode ser dispensada. A WSES 2025 (JAMA Surg 2026) recomenda apendicectomia laparoscópica como padrão, podendo ser feita dentro de 24 horas com antibiótico iniciado."
+  },
+  {
+   "id": "f-apend02",
+   "area": "cir",
+   "tema": "Apendicite aguda",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 34 anos refere dor em fossa ilíaca direita há 7 dias, febre e inapetência. Está estável, sem peritonite difusa. Há massa dolorosa palpável na FID. A tomografia mostra apêndice espessado envolto por coleção de 5 cm com gás, bem delimitada.",
+   "enunciado": "A conduta inicial recomendada é:",
+   "alternativas": [
+    "Laparotomia exploradora imediata com hemicolectomia direita",
+    "Antibioticoterapia e drenagem percutânea guiada por imagem",
+    "Observação sem antibiótico",
+    "Apendicectomia laparoscópica imediata em todos os casos",
+    "Colonoscopia de urgência"
+   ],
+   "correta": 1,
+   "comentario": "Abscesso periapendicular bloqueado em paciente estável: antibiótico e drenagem percutânea, deixando a cirurgia para falha ou peritonite. A WSES 2025 ressalta o seguimento após manejo não operatório da apendicite complicada com abscesso para detectar neoplasia."
+  },
+  {
+   "id": "f-apend03",
+   "area": "cir",
+   "tema": "Apendicite aguda",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Gestante de 26 semanas chega à maternidade com dor em flanco direito há 12 horas, náuseas e febre de 38 °C. A ultrassonografia abdominal não visualiza o apêndice.",
+   "enunciado": "Qual o próximo exame de imagem indicado e por que o diagnóstico não deve ser adiado?",
+   "resposta": "Ressonância magnética de abdome sem gadolínio. Atraso aumenta a chance de perfuração, que eleva muito o risco de perda fetal e parto prematuro.",
+   "comentario": "Na gestação, a sequência recomendada é US seguida de RM quando inconclusiva (WSES 2020/2025). O útero desloca o apêndice cranialmente, explicando a dor em flanco. A laparoscopia é segura em todos os trimestres."
+  },
+  {
+   "id": "f-colec01",
+   "area": "cir",
+   "tema": "Colecistite e coledocolitíase",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 58 anos, diabética, chega ao Hospital Roberto Santos com dor em hipocôndrio direito há 4 dias, febre e vômitos. Murphy positivo, massa palpável dolorosa. Leucócitos 21.000. PA 128/76 mmHg, creatinina 0,9 mg/dL, plaquetas 230.000. US: vesícula distendida, parede de 7 mm, cálculo impactado no infundíbulo e líquido perivesicular.",
+   "enunciado": "Pelos critérios de Tóquio 2018, a gravidade e a conduta mais adequada são:",
+   "alternativas": [
+    "Grau I; alta com antibiótico oral e cirurgia eletiva em 6 semanas",
+    "Grau II; antibiótico e colecistectomia laparoscópica precoce em centro experiente",
+    "Grau III; colecistostomia percutânea obrigatória",
+    "Grau II; CPRE de urgência",
+    "Grau III; tratamento clínico exclusivo"
+   ],
+   "correta": 1,
+   "comentario": "Leucocitose > 18.000, sintomas > 72 h e massa palpável definem grau II (TG18); não há disfunção orgânica (grau III). TG18 e WSES 2020 recomendam colecistectomia laparoscópica precoce na mesma internação quando o paciente tolera e há equipe experiente."
+  },
+  {
+   "id": "f-colec02",
+   "area": "cir",
+   "tema": "Colecistite e coledocolitíase",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 63 anos com colelitíase conhecida apresenta dor biliar há 2 dias. Exames: bilirrubina total 2,1 mg/dL, fosfatase alcalina 2 vezes o normal, AST/ALT 3 vezes o normal. US: vesícula com múltiplos cálculos, colédoco de 8 mm, sem cálculo visível no colédoco. Afebril.",
+   "enunciado": "Segundo a estratificação da ASGE (2019), qual o próximo passo?",
+   "alternativas": [
+    "CPRE diagnóstica e terapêutica imediata",
+    "Colecistectomia sem investigação adicional",
+    "Colangiorressonância ou ecoendoscopia antes da decisão",
+    "Drenagem biliar percutânea",
+    "Tomografia de abdome com contraste apenas"
+   ],
+   "correta": 2,
+   "comentario": "Provas hepáticas alteradas, idade > 55 anos e colédoco dilatado, sem cálculo visível, sem colangite e com bilirrubina < 4: risco intermediário. A ASGE 2019 recomenda colangiorressonância ou ecoendoscopia (ou colangiografia intraoperatória). CPRE direta fica para alto risco."
+  },
+  {
+   "id": "f-colec03",
+   "area": "cir",
+   "tema": "Colecistite e coledocolitíase",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Idosa de 80 anos é trazida com febre de 39 °C, icterícia, dor em hipocôndrio direito, PA 82/50 mmHg mesmo após volume e confusão mental. US: colédoco dilatado com cálculo distal.",
+   "enunciado": "Qual o diagnóstico sindrômico (nome da pêntade) e o tratamento definitivo do foco?",
+   "resposta": "Colangite aguda grave (pêntade de Reynolds; grau III de Tóquio). Antibiótico, suporte hemodinâmico e drenagem biliar urgente, preferencialmente por CPRE com papilotomia/prótese (percutânea se CPRE indisponível ou falhar).",
+   "comentario": "Charcot + hipotensão + alteração mental = Reynolds. TG18 recomenda drenagem biliar assim que possível após estabilização na colangite grave, com antibiótico de amplo espectro."
+  },
+  {
+   "id": "f-obstr01",
+   "area": "cir",
+   "tema": "Obstrução intestinal",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 55 anos, laparotomizado há 3 anos por trauma, chega com dor abdominal em cólica, vômitos e parada de eliminação de fezes há 24 horas. FC 92 bpm, afebril, abdome distendido, sem peritonite. Lactato normal. TC: obstrução de delgado com ponto de transição em íleo, sem sinais de isquemia.",
+   "enunciado": "Qual a conduta inicial mais adequada?",
+   "alternativas": [
+    "Laparotomia exploradora imediata",
+    "Jejum, sonda nasogástrica, hidratação e contraste hidrossolúvel com radiografia seriada",
+    "Colonoscopia descompressiva",
+    "Neostigmina venosa",
+    "Alta com laxativo osmótico"
+   ],
+   "correta": 1,
+   "comentario": "Obstrução por bridas sem sinais de estrangulação: manejo não operatório por até 72 h, com contraste hidrossolúvel diagnóstico e terapêutico (Bologna/WSES 2017). Contraste no cólon em até 24 h prediz resolução."
+  },
+  {
+   "id": "f-obstr02",
+   "area": "cir",
+   "tema": "Obstrução intestinal",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 72 anos, natural do sertão baiano, com constipação de longa data e sorologia positiva para doença de Chagas, chega com distensão abdominal volumosa e parada de eliminação de gases há 2 dias. Estável, sem peritonite, lactato normal. A radiografia mostra alça colônica muito dilatada em 'U invertido' (grão de café) partindo da pelve.",
+   "enunciado": "A conduta mais adequada é:",
+   "alternativas": [
+    "Colectomia direita de urgência",
+    "Neostigmina venosa",
+    "Descompressão endoscópica e sigmoidectomia eletiva na mesma internação",
+    "Operação de Hartmann imediata",
+    "Tratamento clínico isolado com laxativos"
+   ],
+   "correta": 2,
+   "comentario": "Volvo de sigmoide sem isquemia: descompressão endoscópica, seguida de sigmoidectomia eletiva pelo alto risco de recidiva (ASCRS 2021). Hartmann fica para necrose/perfuração. O megacólon chagásico é causa típica no Nordeste."
+  },
+  {
+   "id": "f-obstr03",
+   "area": "cir",
+   "tema": "Obstrução intestinal",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 40 anos, sem cirurgias prévias, com vômitos e distensão há 1 dia. Ao exame, abaulamento doloroso, endurecido e irredutível abaixo do ligamento inguinal direito.",
+   "enunciado": "Qual a causa provável da obstrução e a conduta?",
+   "resposta": "Hérnia femoral encarcerada (causa de obstrução de delgado em quem nunca foi operado). Conduta: cirurgia de urgência, com redução, avaliação da viabilidade da alça (ressecção se necrose) e correção da hérnia.",
+   "comentario": "Em pacientes não operados, hérnias são a principal causa de obstrução de delgado. A hérnia femoral é mais comum em mulheres e tem alto risco de estrangulamento, devendo ser operada logo (Sabiston)."
+  },
+  {
+   "id": "f-perfu01",
+   "area": "cir",
+   "tema": "Abdome agudo perfurativo",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Pedreiro de 45 anos, tabagista, usando diclofenaco há 2 semanas por lombalgia, chega com dor epigástrica súbita e intensa há 4 horas, que se espalhou por todo o abdome. Está imóvel no leito, com abdome em tábua e ausência de macicez hepática à percussão. FC 110 bpm, PA 120/80 mmHg.",
+   "enunciado": "Qual o exame inicial e o achado esperado?",
+   "alternativas": [
+    "Endoscopia digestiva alta: úlcera ativa",
+    "Radiografia de tórax em pé: pneumoperitônio sob as cúpulas",
+    "Ultrassonografia: cálculo biliar",
+    "Amilase: acima de 3 vezes o normal",
+    "Tomografia sem contraste: apendicolito"
+   ],
+   "correta": 1,
+   "comentario": "Quadro clássico de úlcera péptica perfurada (AINE, dor súbita, abdome em tábua, sinal de Jobert). Radiografia de tórax em pé mostra pneumoperitônio na maioria; TC se negativa e estável (WSES 2020). Endoscopia é contraindicada na suspeita de perfuração."
+  },
+  {
+   "id": "f-perfu02",
+   "area": "cir",
+   "tema": "Abdome agudo perfurativo",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Durante laparoscopia de um homem de 38 anos estável, encontra-se perfuração de 6 mm na parede anterior do bulbo duodenal, com peritonite química há 6 horas.",
+   "enunciado": "Qual a conduta cirúrgica e o tratamento complementar adequados?",
+   "alternativas": [
+    "Gastrectomia subtotal com reconstrução a Billroth II",
+    "Vagotomia troncular e piloroplastia",
+    "Rafia com patch de omento, lavagem e erradicação de H. pylori no pós-operatório",
+    "Apenas drenagem da cavidade",
+    "Duodenopancreatectomia"
+   ],
+   "correta": 2,
+   "comentario": "Perfurações pequenas são tratadas com reparo simples com patch de omento (Graham), por laparoscopia quando possível (WSES 2020). A cura depende de erradicar H. pylori (V Consenso Brasileiro, 2026) e suspender AINE; vagotomias raramente têm lugar hoje."
+  },
+  {
+   "id": "f-perfu03",
+   "area": "cir",
+   "tema": "Abdome agudo perfurativo",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 68 anos operado por diverticulite perfurada. Na cirurgia, há peritonite fecal difusa, e o paciente necessita de noradrenalina.",
+   "enunciado": "Qual o estágio de Hinchey e a operação mais indicada nesse contexto?",
+   "resposta": "Hinchey IV (peritonite fecal). Ressecção do sigmoide com colostomia terminal e fechamento do coto retal (operação de Hartmann), por instabilidade hemodinâmica.",
+   "comentario": "Na peritonite fecal com choque, anastomose primária é arriscada; Hartmann (ou controle de danos) é a escolha (WSES 2020 diverticulite; Sabiston). Em pacientes estáveis, ressecção com anastomose e estoma de proteção é alternativa."
+  },
+  {
+   "id": "f-avasc01",
+   "area": "cir",
+   "tema": "Abdome agudo vascular",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 78 anos, com fibrilação atrial e sem uso de anticoagulante, chega à emergência com dor abdominal periumbilical intensa iniciada há 3 horas, de início súbito, e dois episódios de diarreia. Refere dor 10/10, mas o abdome está flácido, pouco doloroso à palpação, sem descompressão dolorosa. Lactato 1,6 mmol/L; D-dímero elevado.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Alta com antiespasmódico, pois o lactato é normal",
+    "Angiotomografia de abdome com fases arterial e venosa em caráter urgente",
+    "Ultrassonografia com Doppler eletiva",
+    "Colonoscopia",
+    "Aguardar surgimento de peritonite para indicar laparotomia"
+   ],
+   "correta": 1,
+   "comentario": "Dor desproporcional ao exame em paciente com FA sugere embolia da AMS. A ESVS 2025 recomenda angiotomografia urgente (independentemente da função renal) e contraindica usar lactato ou D-dímero isolados para excluir o diagnóstico."
+  },
+  {
+   "id": "f-avasc02",
+   "area": "cir",
+   "tema": "Abdome agudo vascular",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 42 anos, com neoplasia de pâncreas recém-diagnosticada, apresenta dor abdominal difusa progressiva há 5 dias, náuseas e distensão leve. Sem peritonite, hemodinamicamente estável. A tomografia mostra trombo na veia mesentérica superior com espessamento de alças de jejuno, sem pneumatose.",
+   "enunciado": "Qual o tratamento inicial recomendado?",
+   "alternativas": [
+    "Laparotomia com ressecção de todo o segmento acometido",
+    "Anticoagulação plena com heparina",
+    "Apenas observação",
+    "Papaverina intra-arterial",
+    "Antiagregação com AAS"
+   ],
+   "correta": 1,
+   "comentario": "Trombose venosa mesentérica sem peritonite: anticoagulação com heparina não fracionada ou de baixo peso molecular como primeira linha para todos (ESVS 2025, recomendação classe I). Com fator de risco permanente (neoplasia), a anticoagulação tende a ser prolongada."
+  },
+  {
+   "id": "f-avasc03",
+   "area": "cir",
+   "tema": "Abdome agudo vascular",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 70 anos, no 2º dia após correção aberta de aneurisma de aorta abdominal roto, apresenta dor em fossa ilíaca esquerda e diarreia sanguinolenta.",
+   "enunciado": "Qual o diagnóstico mais provável e o exame que o confirma?",
+   "resposta": "Colite isquêmica (do sigmoide/cólon esquerdo, por hipoperfusão e perda da mesentérica inferior). Confirmação por retossigmoidoscopia/colonoscopia com pouca insuflação.",
+   "comentario": "A colite isquêmica é complicação conhecida da correção de aneurisma, sobretudo roto (choque e ligadura da AMI) — citada pela ESVS 2025 entre os cenários de isquemia. Peritonite ou gangrena indicam colectomia (ACG 2015)."
+  },
+  {
+   "id": "f-panc01",
+   "area": "cir",
+   "tema": "Pancreatite aguda",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 46 anos chega à emergência com dor epigástrica em faixa irradiada para o dorso há 10 horas e vômitos. Lipase 9 vezes o limite superior. US: colelitíase, colédoco de 5 mm. FC 98 bpm, PA 130/80 mmHg, SpO2 97%, creatinina 0,8 mg/dL. Bilirrubina normal.",
+   "enunciado": "Qual a conduta mais adequada neste momento?",
+   "alternativas": [
+    "Tomografia de abdome com contraste imediata para estadiar a necrose",
+    "Ringer lactato em volume moderado com reavaliação, analgesia e dieta oral precoce conforme tolerância",
+    "Imipenem profilático",
+    "CPRE nas primeiras 24 horas",
+    "Jejum até normalização da lipase"
+   ],
+   "correta": 1,
+   "comentario": "Diagnóstico firmado por dor + lipase (Atlanta 2012): TC não é necessária na admissão. ACG 2024 e WATERFALL apoiam Ringer lactato em hidratação moderada, dieta precoce e nenhum antibiótico profilático. CPRE só se colangite ou obstrução biliar persistente. Colecistectomia na mesma internação após melhora (PONCHO)."
+  },
+  {
+   "id": "f-panc02",
+   "area": "cir",
+   "tema": "Pancreatite aguda",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 50 anos, etilista, internado há 3 semanas por pancreatite aguda necrosante. Vinha melhorando, mas há 2 dias tem febre de 39 °C e leucocitose crescente. TC: coleção necrótica heterogênea com bolhas de gás, parcialmente encapsulada. Está estável hemodinamicamente.",
+   "enunciado": "Qual a melhor conduta?",
+   "alternativas": [
+    "Necrosectomia aberta imediata",
+    "Antibiótico com boa penetração pancreática e estratégia escalonada, adiando a intervenção até a encapsulação se o paciente tolerar",
+    "Apenas observação, pois gás é comum na necrose estéril",
+    "Pancreatectomia total",
+    "Nutrição parenteral total e jejum prolongado"
+   ],
+   "correta": 1,
+   "comentario": "Gás na coleção = necrose infectada. Iniciar antibiótico (ex.: carbapenêmico) e, se necessário, drenagem percutânea/endoscópica seguida de necrosectomia minimamente invasiva (step-up, PANTER), de preferência após ~4 semanas (POINTER 2021). Necrosectomia aberta precoce aumenta a mortalidade."
+  },
+  {
+   "id": "f-panc03",
+   "area": "cir",
+   "tema": "Pancreatite aguda",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Paciente com pancreatite aguda evolui com PaO2/FiO2 de 250 e creatinina de 2,2 mg/dL que persistem por 4 dias, apesar do tratamento.",
+   "enunciado": "Classifique a gravidade pela Classificação de Atlanta revisada e justifique.",
+   "resposta": "Pancreatite aguda grave, porque há falência orgânica persistente (mais de 48 horas) — respiratória e renal pelo escore de Marshall modificado.",
+   "comentario": "Atlanta 2012: leve = sem falência e sem complicações; moderadamente grave = falência transitória (< 48 h) ou complicação local; grave = falência orgânica persistente > 48 h."
+  }
+ ],
+ "flashcards": [
+  {
+   "f": "Quais itens valem 2 pontos no escore de Alvarado?",
+   "v": "Dor à palpação na fossa ilíaca direita e leucocitose.",
+   "id": "c-apend01",
+   "a": "cir",
+   "tema": "Apendicite aguda"
+  },
+  {
+   "f": "Exame de imagem inicial na criança e na gestante com suspeita de apendicite?",
+   "v": "Ultrassonografia; na gestante, se inconclusiva, RM sem gadolínio.",
+   "id": "c-apend02",
+   "a": "cir",
+   "tema": "Apendicite aguda"
+  },
+  {
+   "f": "Duração do antibiótico pós-operatório na apendicite complicada (WSES 2025)?",
+   "v": "Curso curto, de 2 a 3 dias após controle do foco.",
+   "id": "c-apend03",
+   "a": "cir",
+   "tema": "Apendicite aguda"
+  },
+  {
+   "f": "Achado tomográfico que aumenta a falha do tratamento só com antibiótico?",
+   "v": "Apendicolito.",
+   "id": "c-apend04",
+   "a": "cir",
+   "tema": "Apendicite aguda"
+  },
+  {
+   "f": "Massa em FID com 7 dias de evolução e abscesso bloqueado: conduta?",
+   "v": "Antibiótico e drenagem percutânea; seguimento para excluir neoplasia.",
+   "id": "c-apend05",
+   "a": "cir",
+   "tema": "Apendicite aguda"
+  },
+  {
+   "f": "Sinal do obturador positivo sugere apêndice em que posição?",
+   "v": "Pélvica.",
+   "id": "c-apend06",
+   "a": "cir",
+   "tema": "Apendicite aguda"
+  },
+  {
+   "f": "Critérios de colecistite grau II (TG18)?",
+   "v": "Leucócitos > 18.000, massa palpável, sintomas > 72 h ou inflamação local grave.",
+   "id": "c-colec01",
+   "a": "cir",
+   "tema": "Colecistite e coledocolitíase"
+  },
+  {
+   "f": "Conduta na colecistite em paciente sem condição cirúrgica?",
+   "v": "Antibiótico e colecistostomia percutânea (drenagem).",
+   "id": "c-colec02",
+   "a": "cir",
+   "tema": "Colecistite e coledocolitíase"
+  },
+  {
+   "f": "Três critérios da visão crítica de segurança?",
+   "v": "Triângulo hepatocístico limpo, terço inferior da vesícula solto do leito e só duas estruturas entrando na vesícula.",
+   "id": "c-colec03",
+   "a": "cir",
+   "tema": "Colecistite e coledocolitíase"
+  },
+  {
+   "f": "Alto risco de coledocolitíase (ASGE 2019)?",
+   "v": "Cálculo no colédoco à imagem, colangite, ou bilirrubina > 4 com colédoco dilatado.",
+   "id": "c-colec04",
+   "a": "cir",
+   "tema": "Colecistite e coledocolitíase"
+  },
+  {
+   "f": "Pêntade de Reynolds?",
+   "v": "Febre, icterícia, dor em HD, hipotensão e confusão mental.",
+   "id": "c-colec05",
+   "a": "cir",
+   "tema": "Colecistite e coledocolitíase"
+  },
+  {
+   "f": "Tríade de Rigler?",
+   "v": "Pneumobilia, obstrução de delgado e cálculo ectópico (íleo biliar).",
+   "id": "c-colec06",
+   "a": "cir",
+   "tema": "Colecistite e coledocolitíase"
+  },
+  {
+   "f": "Causa mais comum de obstrução de delgado no adulto operado?",
+   "v": "Bridas (aderências).",
+   "id": "c-obstr01",
+   "a": "cir",
+   "tema": "Obstrução intestinal"
+  },
+  {
+   "f": "Tempo máximo de manejo não operatório da obstrução por bridas (Bologna)?",
+   "v": "Até 72 horas.",
+   "id": "c-obstr02",
+   "a": "cir",
+   "tema": "Obstrução intestinal"
+  },
+  {
+   "f": "O que prediz o contraste hidrossolúvel chegar ao cólon em até 24 h?",
+   "v": "Resolução sem cirurgia.",
+   "id": "c-obstr03",
+   "a": "cir",
+   "tema": "Obstrução intestinal"
+  },
+  {
+   "f": "Distúrbio ácido-base dos vômitos da obstrução alta?",
+   "v": "Alcalose metabólica hipoclorêmica com hipocalemia.",
+   "id": "c-obstr04",
+   "a": "cir",
+   "tema": "Obstrução intestinal"
+  },
+  {
+   "f": "Volvo que NÃO se trata com descompressão endoscópica?",
+   "v": "Volvo de ceco — cirurgia (colectomia direita).",
+   "id": "c-obstr05",
+   "a": "cir",
+   "tema": "Obstrução intestinal"
+  },
+  {
+   "f": "Diâmetro de ceco que preocupa na síndrome de Ogilvie?",
+   "v": "Acima de 12 cm (risco de perfuração).",
+   "id": "c-obstr06",
+   "a": "cir",
+   "tema": "Obstrução intestinal"
+  },
+  {
+   "f": "Exame inicial na suspeita de úlcera perfurada?",
+   "v": "Radiografia de tórax em pé (pneumoperitônio); TC se negativa e suspeita persistir.",
+   "id": "c-perfu01",
+   "a": "cir",
+   "tema": "Abdome agudo perfurativo"
+  },
+  {
+   "f": "O que é o sinal de Jobert?",
+   "v": "Perda da macicez hepática à percussão (ar livre).",
+   "id": "c-perfu02",
+   "a": "cir",
+   "tema": "Abdome agudo perfurativo"
+  },
+  {
+   "f": "Técnica de Graham?",
+   "v": "Rafia da perfuração com patch de omento.",
+   "id": "c-perfu03",
+   "a": "cir",
+   "tema": "Abdome agudo perfurativo"
+  },
+  {
+   "f": "Componentes do escore de Boey?",
+   "v": "Choque na admissão, ASA ≥ 3 e perfuração > 24 h.",
+   "id": "c-perfu04",
+   "a": "cir",
+   "tema": "Abdome agudo perfurativo"
+  },
+  {
+   "f": "Tempo de antibiótico após controle adequado do foco em infecção intra-abdominal (STOP-IT)?",
+   "v": "Cerca de 4 dias.",
+   "id": "c-perfu05",
+   "a": "cir",
+   "tema": "Abdome agudo perfurativo"
+  },
+  {
+   "f": "Peritonite terciária?",
+   "v": "Persistente/recorrente após tratamento da secundária, em críticos, com germes resistentes e fungos.",
+   "id": "c-perfu06",
+   "a": "cir",
+   "tema": "Abdome agudo perfurativo"
+  },
+  {
+   "f": "Sinal clínico clássico da isquemia mesentérica aguda?",
+   "v": "Dor desproporcional ao exame físico.",
+   "id": "c-avasc01",
+   "a": "cir",
+   "tema": "Abdome agudo vascular"
+  },
+  {
+   "f": "Lactato/D-dímero normais excluem isquemia mesentérica (ESVS 2025)?",
+   "v": "Não — não usar biomarcador isolado para confirmar ou excluir.",
+   "id": "c-avasc02",
+   "a": "cir",
+   "tema": "Abdome agudo vascular"
+  },
+  {
+   "f": "Exame de primeira linha na suspeita?",
+   "v": "Angiotomografia com fases arterial e venosa, urgente, mesmo com disfunção renal.",
+   "id": "c-avasc03",
+   "a": "cir",
+   "tema": "Abdome agudo vascular"
+  },
+  {
+   "f": "Tratamento de primeira linha da trombose venosa mesentérica?",
+   "v": "Anticoagulação com heparina (HNF ou HBPM).",
+   "id": "c-avasc04",
+   "a": "cir",
+   "tema": "Abdome agudo vascular"
+  },
+  {
+   "f": "Pontos de fragilidade da colite isquêmica?",
+   "v": "Flexura esplênica (Griffiths) e junção retossigmoide (Sudeck).",
+   "id": "c-avasc05",
+   "a": "cir",
+   "tema": "Abdome agudo vascular"
+  },
+  {
+   "f": "Isquemia mesentérica em paciente em choque com vasopressor e sem oclusão?",
+   "v": "NOMI — isquemia não oclusiva.",
+   "id": "c-avasc06",
+   "a": "cir",
+   "tema": "Abdome agudo vascular"
+  },
+  {
+   "f": "Critérios diagnósticos da pancreatite aguda (Atlanta 2012)?",
+   "v": "2 de 3: dor típica, lipase/amilase > 3× o limite, imagem compatível.",
+   "id": "c-panc01",
+   "a": "cir",
+   "tema": "Pancreatite aguda"
+  },
+  {
+   "f": "Falência orgânica transitória (< 48 h) classifica a pancreatite como?",
+   "v": "Moderadamente grave.",
+   "id": "c-panc02",
+   "a": "cir",
+   "tema": "Pancreatite aguda"
+  },
+  {
+   "f": "Fluido preferido e estratégia de volume na pancreatite?",
+   "v": "Ringer lactato, reposição moderada com reavaliação (WATERFALL; ACG 2024).",
+   "id": "c-panc03",
+   "a": "cir",
+   "tema": "Pancreatite aguda"
+  },
+  {
+   "f": "Indicação de CPRE em até 24 h na pancreatite biliar?",
+   "v": "Colangite associada.",
+   "id": "c-panc04",
+   "a": "cir",
+   "tema": "Pancreatite aguda"
+  },
+  {
+   "f": "Quando operar a vesícula na pancreatite biliar leve?",
+   "v": "Colecistectomia na mesma internação.",
+   "id": "c-panc05",
+   "a": "cir",
+   "tema": "Pancreatite aguda"
+  },
+  {
+   "f": "Coleção após 4 semanas em pancreatite intersticial?",
+   "v": "Pseudocisto (drenar só se sintomático ou infectado).",
+   "id": "c-panc06",
+   "a": "cir",
+   "tema": "Pancreatite aguda"
+  }
+ ]
+}
