@@ -1,0 +1,1733 @@
+{
+ "resumos": [
+  {
+   "tema": "Hemorragia pós-parto e puerpério",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral e nova definição",
+     "texto": [
+      "A hemorragia pós-parto (HPP) é a principal causa evitável de morte materna no mundo e segue entre as primeiras causas de óbito materno no Brasil e na Bahia, onde a distância até um centro com banco de sangue e a demora no reconhecimento ainda pesam. Quase toda morte por HPP é evitável quando o sangramento é medido, o diagnóstico é feito cedo e a equipe age de forma organizada nos primeiros minutos.",
+      "Em outubro de 2025, a OMS, a FIGO e a ICM publicaram uma diretriz consolidada que mudou o ponto de partida: considera-se HPP a perda sanguínea objetivamente medida de 300 mL ou mais com qualquer sinal hemodinâmico anormal, ou a perda de 500 mL ou mais, o que ocorrer primeiro, nas primeiras 24 horas. A diretriz recomenda medir a perda com campo coletor calibrado em vez de estimá-la a olho, porque a estimativa visual subestima o sangramento. A HPP é primária quando ocorre até 24 horas após o parto e secundária quando ocorre entre 24 horas e 6 semanas."
+     ],
+     "tabela": {
+      "cab": [
+       "Critério",
+       "Definição clássica",
+       "OMS/FIGO/ICM 2025"
+      ],
+      "linhas": [
+       [
+        "Volume",
+        "≥ 500 mL (vaginal) ou ≥ 1.000 mL (cesárea)",
+        "≥ 500 mL, ou ≥ 300 mL com sinal hemodinâmico anormal"
+       ],
+       [
+        "Sinais de alerta",
+        "Queda de 10% do hematócrito, necessidade de transfusão",
+        "FC > 100, índice de choque > 1, PAS < 100 ou PAD < 60"
+       ],
+       [
+        "Como medir",
+        "Estimativa visual",
+        "Campo coletor calibrado (medida objetiva)"
+       ],
+       [
+        "Momento",
+        "Até 24 h = primária",
+        "Até 24 h = primária; 24 h a 6 semanas = secundária"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "A mudança de 2025 serve para agir mais cedo: 300 mL com taquicardia ou hipotensão já é HPP e já dispara o pacote de tratamento."
+      }
+     ]
+    },
+    {
+     "t": "Causas: os 4 Ts",
+     "texto": [
+      "A causa mais comum é a atonia uterina, responsável por cerca de 70% dos casos. O útero que não se contrai não comprime os vasos do leito placentário. Os outros Ts são trauma (lacerações, hematomas, rotura e inversão uterina), tecido (restos placentários, coágulos, acretismo) e trombina (coagulopatias, uso de anticoagulantes, CIVD por descolamento de placenta, embolia amniótica ou pré-eclâmpsia grave)."
+     ],
+     "tabela": {
+      "cab": [
+       "T",
+       "Frequência aproximada",
+       "Fatores de risco e pistas"
+      ],
+      "linhas": [
+       [
+        "Tônus",
+        "≈ 70%",
+        "Sobredistensão (gemelar, polidrâmnio, macrossomia), trabalho de parto prolongado ou muito rápido, uso prolongado de ocitocina, corioamnionite, multiparidade; útero amolecido acima da cicatriz umbilical"
+       ],
+       [
+        "Trauma",
+        "≈ 19%",
+        "Parto instrumental, episiotomia, feto grande; útero contraído com sangramento vivo"
+       ],
+       [
+        "Tecido",
+        "≈ 10%",
+        "Placenta incompleta, cesárea prévia com placenta prévia (acretismo); dequitação > 30 min"
+       ],
+       [
+        "Trombina",
+        "≈ 1%",
+        "DPP, HELLP, óbito fetal retido, anticoagulação; sangue que não coagula"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "4 Ts em ordem de frequência: Tônus, Trauma, Tecido, Trombina."
+      }
+     ]
+    },
+    {
+     "t": "Prevenção: manejo ativo do 3º período",
+     "texto": [
+      "Toda parturiente deve receber uterotônico profilático logo após o nascimento. A primeira escolha é ocitocina 10 UI IM (ou IV lenta), independentemente da via de parto. A carbetocina termoestável é alternativa onde disponível, e o misoprostol fica como último recurso quando não há ocitocina ou cadeia de frio confiável. Completam o manejo ativo o clampeamento tardio do cordão (1 a 3 minutos, se o RN está bem), a tração controlada do cordão por profissional treinado e a vigilância do tônus uterino a cada 15 minutos nas primeiras 2 horas."
+     ],
+     "itens": [
+      "Corrigir anemia na gestação: ferro e ácido fólico diários; ferro IV quando a correção precisa ser rápida (OMS 2025).",
+      "Estratificar o risco de HPP na admissão (baixo, médio, alto) e reservar sangue para alto risco.",
+      "Evitar episiotomia de rotina.",
+      "Placenta prévia com cesárea anterior: investigar acretismo e programar parto em centro de referência."
+     ]
+    },
+    {
+     "t": "Tratamento: pacote MOTIVE e hora de ouro",
+     "texto": [
+      "A diretriz de 2025 propõe um pacote de primeira resposta aplicado assim que o diagnóstico é feito, e não em sequência lenta: Massagem uterina, Ocitócicos, Tranexâmico, Infusão IV de fluidos, Verificação do trato genital (e da placenta) e Escalonamento do cuidado se não houver resposta. O conceito de hora de ouro, adotado pela OPAS na estratégia Zero Morte Materna por Hemorragia, determina controlar o sangramento na primeira hora após o diagnóstico.",
+      "Na prática: chamar ajuda, dois acessos calibrosos, oxigênio, sonda vesical, coleta de exames (hemograma, coagulograma, fibrinogênio, tipagem), cristaloide aquecido em volume moderado e cálculo do índice de choque (FC/PAS). O ácido tranexâmico, 1 g IV em 10 minutos, deve ser dado em todo caso de HPP, o mais cedo possível e dentro de 3 horas do parto, com segunda dose se o sangramento persistir após 30 minutos (estudo WOMAN). Depois de 3 horas não há benefício."
+     ],
+     "tabela": {
+      "cab": [
+       "Droga",
+       "Dose usual",
+       "Cuidado"
+      ],
+      "linhas": [
+       [
+        "Ocitocina",
+        "5 UI IV lenta + 20–40 UI em 500 mL de SF em infusão (manutenção por 4 h ou mais)",
+        "1ª escolha; bolus rápido causa hipotensão"
+       ],
+       [
+        "Metilergometrina",
+        "0,2 mg IM; pode repetir após 20 min",
+        "Contraindicada em hipertensão e pré-eclâmpsia"
+       ],
+       [
+        "Misoprostol",
+        "800 µg via retal ou sublingual",
+        "Efeito mais lento; febre e tremores"
+       ],
+       [
+        "Ácido tranexâmico",
+        "1 g IV em 10 min; repetir 1 g após 30 min se necessário",
+        "Só até 3 h do parto"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: metilergometrina em puérpera com pré-eclâmpsia é erro. E o tranexâmico não substitui o uterotônico: é dado junto, não depois da falha."
+      }
+     ]
+    },
+    {
+     "t": "Escalonamento: índice de choque, balão e cirurgia",
+     "texto": [
+      "O índice de choque (FC/PAS) é mais precoce que a pressão isolada, porque a gestante compensa bem a perda até descompensar de repente. Índice ≥ 0,9 sugere sangramento importante e risco de transfusão maciça; ≥ 1,4 exige ação imediata e transfusão. Pela classificação de Baskett, perdas acima de 1.500 mL costumam exigir transfusão, e acima de 2.000 mL, protocolo de transfusão maciça.",
+      "Se as drogas falham, o balão de tamponamento intrauterino reduz a necessidade de cirurgia em mais de metade dos casos e pode ser colocado por obstetra ou generalista treinado. Enquanto isso, compressão bimanual e compressão aórtica externa são pontes, e o traje antichoque não pneumático ajuda no transporte. Persistindo o sangramento, parte-se para medidas cirúrgicas em escada: suturas compressivas (B-Lynch), ligadura de artérias uterinas e hipogástricas, embolização onde houver radiologia intervencionista e, por fim, histerectomia, que não deve ser adiada na paciente instável."
+     ],
+     "itens": [
+      "Trauma: revisar canal de parto com boa iluminação e suturar; hematoma em expansão drena-se cirurgicamente.",
+      "Tecido: extração manual da placenta sob anestesia; restos → curetagem; acretismo → não forçar a dequitação.",
+      "Inversão uterina: reposicionar imediatamente (manobra de Taxe), suspender ocitocina até a reposição e depois reiniciar.",
+      "Trombina: fibrinogênio (crioprecipitado), plasma e plaquetas; transfundir em proporção equilibrada."
+     ]
+    },
+    {
+     "t": "Puerpério fisiológico",
+     "texto": [
+      "O puerpério vai do parto até cerca de 6 semanas. O útero involui rapidamente: logo após o parto está na altura da cicatriz umbilical e regride cerca de 1 cm por dia, tornando-se intrapélvico por volta de 2 semanas. Os lóquios mudam de rubros (primeiros dias) para serosos e depois brancos (alba). Lóquios com odor fétido, febre e útero doloroso e amolecido sugerem endometrite.",
+      "A Rede Alyne prevê consulta puerperal na primeira semana (visita domiciliar ou na unidade) e pelo menos duas consultas de puerpério. Nelas se avaliam sangramento, ferida operatória ou períneo, mamas e amamentação, humor, PA (pré-eclâmpsia pode surgir no puerpério), planejamento reprodutivo e vacinação."
+     ]
+    },
+    {
+     "t": "Complicações puerperais",
+     "tabela": {
+      "cab": [
+       "Quadro",
+       "Quando",
+       "Achados",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Endometrite",
+        "2º–10º dia; risco maior após cesárea",
+        "Febre, útero doloroso, lóquios fétidos",
+        "Clindamicina + gentamicina IV até 48 h afebril"
+       ],
+       [
+        "Mastite",
+        "2ª–3ª semana",
+        "Mama quente, dolorosa, febre",
+        "Manter amamentação; cefalexina ou similar; drenar se abscesso"
+       ],
+       [
+        "Tromboembolismo",
+        "Primeiras semanas",
+        "Edema de MMII, dispneia",
+        "Anticoagulação; avaliar profilaxia por fatores de risco"
+       ],
+       [
+        "Tristeza puerperal (blues)",
+        "3º–5º dia, até 2 semanas",
+        "Labilidade, choro; leve",
+        "Apoio e acompanhamento"
+       ],
+       [
+        "Depressão pós-parto",
+        "Até 1 ano",
+        "Humor deprimido > 2 semanas; EPDS ≥ 10–12",
+        "Psicoterapia; ISRS (sertralina é compatível com amamentação)"
+       ],
+       [
+        "Psicose puerperal",
+        "Primeiras 2 semanas",
+        "Delírio, alucinação, confusão",
+        "Emergência psiquiátrica; internar"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Febre puerperal (≥ 38 °C em dois dias entre o 2º e o 10º dia) exige procurar a causa: endometrite é a mais comum; lembrar também ITU, ferida, mastite e tromboflebite pélvica (febre que não cede a antibiótico)."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Caso de puérpera com útero amolecido e sangramento: atonia → massagem + ocitocina + tranexâmico ao mesmo tempo.",
+      "Definição nova (OMS 2025): 300 mL com sinal hemodinâmico anormal ou 500 mL.",
+      "Tranexâmico: 1 g IV em 10 min até 3 h; após 3 h não se usa.",
+      "Contraindicação da metilergometrina: hipertensão/pré-eclâmpsia.",
+      "Útero contraído e sangramento persistente: pensar em trauma de canal.",
+      "Índice de choque ≥ 0,9 = alerta; ≥ 1,4 = transfusão/ação imediata.",
+      "Febre puerperal após cesárea: endometrite → clindamicina + gentamicina."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "MOTIVE: Massagem, Ocitócico, Tranexâmico, Infusão, Verificar o trato genital, Escalonar."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "OMS/FIGO/ICM. Consolidated guideline on the prevention, diagnosis and treatment of postpartum haemorrhage, 2025 (comunicado OMS de 05/10/2025)",
+    "Portal de Boas Práticas IFF/Fiocruz. Atenção às mulheres: Hemorragia pós-parto, revisado em nov/2025",
+    "OPAS. Recomendações assistenciais para prevenção, diagnóstico e tratamento da hemorragia obstétrica (Zero Morte Materna por Hemorragia), 2018",
+    "WOMAN Trial Collaborators. Lancet, 2017",
+    "Ministério da Saúde. Portaria GM/MS nº 5.350/2024 (Rede Alyne)",
+    "Zugaib Obstetrícia, 5ª ed."
+   ]
+  },
+  {
+   "tema": "Infecções na gestação (sífilis, HIV, toxo, EGB)",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "As infecções de transmissão vertical estão entre os temas mais cobrados em obstetrícia porque juntam rastreamento no pré-natal, interpretação de exames e conduta medicamentosa precisa. A sífilis em gestante e a sífilis congênita seguem com taxas elevadas no Brasil, inclusive na Bahia, segundo os boletins epidemiológicos do MS; já a transmissão vertical do HIV caiu tanto que o MS publicou em 2026 o relatório de validação da sua eliminação, resultado de testagem e tratamento no pré-natal.",
+      "A base é o PCDT para Prevenção da Transmissão Vertical de HIV, Sífilis e Hepatites Virais (MS, 2022, anexo atualizado em 2024), complementado pela Nota Técnica nº 14/2023 sobre o intervalo da penicilina e pelos fluxogramas do MS para toxoplasmose. A Rede Alyne prevê testes rápidos de HIV, sífilis e hepatites B e C na primeira consulta, no 3º trimestre e no parto."
+     ],
+     "tabela": {
+      "cab": [
+       "Infecção",
+       "Quando rastrear",
+       "Exame"
+      ],
+      "linhas": [
+       [
+        "Sífilis",
+        "1ª consulta, 3º trimestre (≈ 28 sem), parto e após abortamento",
+        "Teste rápido treponêmico → VDRL"
+       ],
+       [
+        "HIV",
+        "1ª consulta, 3º trimestre e parto",
+        "Teste rápido; carga viral se positivo"
+       ],
+       [
+        "Hepatite B",
+        "1ª consulta e 3º trimestre (se suscetível)",
+        "HBsAg (teste rápido)"
+       ],
+       [
+        "Toxoplasmose",
+        "1ª consulta; suscetível repete a cada trimestre (ideal mensal) e no parto",
+        "IgG e IgM; avidez até 16 sem"
+       ],
+       [
+        "EGB",
+        "35–37 semanas onde há protocolo de cultura",
+        "Swab vaginal e retal"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Sífilis na gestação",
+     "texto": [
+      "Qualquer teste reagente na gestante leva a tratar no mesmo dia, sem esperar o segundo teste: o teste rápido treponêmico reagente já autoriza a primeira dose de benzilpenicilina benzatina, e o VDRL serve para seguimento. Sem história de tratamento adequado, a gestante é tratada como sífilis latente tardia (ou de duração ignorada): 2.400.000 UI IM por semana, por 3 semanas (7.200.000 UI). Sífilis primária, secundária ou latente recente com menos de 1 ano recebe dose única de 2.400.000 UI.",
+      "A Nota Técnica nº 14/2023 fixou que, na gestante, o intervalo entre as doses deve ser de 7 dias, tolerando até 9 dias; se passar de 9 dias, reinicia-se o esquema. A penicilina é o único tratamento que protege o feto: na alergia, a gestante é encaminhada para dessensibilização. A parceria sexual é tratada presuntivamente (dose única de 2.400.000 UI se teste não reagente, esquema completo se reagente).",
+      "O seguimento é com VDRL mensal na gestante. Aumento de duas diluições, ou ausência de queda de duas diluições em 6 meses (recente) ou 12 meses (tardia), indica retratamento. Para a criança, considera-se adequadamente tratada a gestante que recebeu benzilpenicilina benzatina em esquema completo para o estágio, iniciado até 30 dias antes do parto; o tratamento da parceria não entra mais nesse critério."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinhas: (1) não esperar o VDRL para tratar; (2) intervalo de 10 dias entre doses = reiniciar; (3) azitromicina e ceftriaxona não tratam o feto — gestante alérgica vai para dessensibilização."
+      }
+     ]
+    },
+    {
+     "t": "HIV na gestação",
+     "texto": [
+      "A gestante com HIV deve iniciar TARV o mais cedo possível, sem esperar genotipagem. O esquema preferencial é tenofovir + lamivudina + dolutegravir, que suprime a carga viral rapidamente e é seguro em qualquer idade gestacional. A carga viral é colhida na primeira consulta, 4 semanas após iniciar ou trocar a TARV e por volta de 34 semanas, para definir a via de parto.",
+      "Com carga viral abaixo de 1.000 cópias/mL a partir de 34 semanas, a via de parto é obstétrica, e o parto vaginal é preferido. Com carga viral ≥ 1.000 cópias/mL ou desconhecida, indica-se cesárea eletiva com 38 semanas, fora de trabalho de parto e com membranas íntegras. A zidovudina IV (2 mg/kg na primeira hora e 1 mg/kg/h até o clampeamento) é feita quando a carga viral não está suprimida ou é desconhecida; o PCDT de 2022 usa o corte de 1.000 cópias, e o posicionamento Febrasgo 2025 estende a indicação a carga viral detectável acima de 50 — conferir o protocolo do serviço.",
+      "A amamentação é contraindicada no Brasil: inibe-se a lactação com cabergolina 1 mg VO dose única e oferece-se fórmula infantil. O recém-nascido recebe profilaxia antirretroviral iniciada nas primeiras horas, com esquema definido pelo risco de exposição."
+     ],
+     "tabela": {
+      "cab": [
+       "Carga viral com ≥ 34 sem",
+       "Via de parto",
+       "AZT IV intraparto"
+      ],
+      "linhas": [
+       [
+        "Indetectável ou < 50",
+        "Indicação obstétrica (vaginal preferido)",
+        "Não"
+       ],
+       [
+        "50 a 999",
+        "Indicação obstétrica",
+        "Considerar (Febrasgo 2025: sim)"
+       ],
+       [
+        "≥ 1.000 ou desconhecida",
+        "Cesárea eletiva com 38 semanas",
+        "Sim (3 h antes da cesárea)"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Hepatite B",
+     "texto": [
+      "Gestante com HBsAg reagente faz carga viral e HBeAg. O PCDT indica tenofovir a partir do final do 2º trimestre (24–28 semanas) quando a carga viral é alta (≥ 200.000 UI/mL) ou o HBeAg é reagente, mantendo até o pós-parto. O recém-nascido de mãe HBsAg reagente recebe vacina contra hepatite B e imunoglobulina humana anti-hepatite B, idealmente nas primeiras 12 a 24 horas. A amamentação é permitida."
+     ]
+    },
+    {
+     "t": "Toxoplasmose",
+     "texto": [
+      "A gestante suscetível (IgG e IgM não reagentes) recebe orientação de prevenção (carne bem passada, lavar frutas e verduras, luvas para jardinagem e caixa de gato) e repete a sorologia a cada trimestre, idealmente mensalmente. IgG reagente com IgM não reagente na primeira consulta indica infecção antiga, sem risco para o feto na gestante imunocompetente.",
+      "IgG e IgM reagentes até 16 semanas pedem avidez de IgG na mesma amostra: avidez alta indica infecção anterior à gestação; avidez baixa ou intermediária indica provável infecção aguda, com espiramicina imediata, encaminhamento ao alto risco e amniocentese para PCR do líquido amniótico após 18 semanas (e pelo menos 4 semanas após a provável infecção). PCR positivo ou ultrassom alterado leva ao esquema tríplice (sulfadiazina, pirimetamina e ácido folínico) até o parto. Depois de 16 semanas, a avidez já não ajuda, e a infecção aguda provável é tratada diretamente com o esquema tríplice."
+     ],
+     "tabela": {
+      "cab": [
+       "Situação",
+       "Droga",
+       "Objetivo"
+      ],
+      "linhas": [
+       [
+        "Infecção aguda materna, feto sem infecção comprovada",
+        "Espiramicina",
+        "Reduzir a transmissão placentária"
+       ],
+       [
+        "Infecção fetal confirmada ou provável após 16–18 sem",
+        "Sulfadiazina + pirimetamina + ácido folínico",
+        "Tratar o feto"
+       ],
+       [
+        "Infecção fetal antes de 14 sem",
+        "Só sulfadiazina",
+        "Pirimetamina é teratogênica no 1º tri"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Ácido folínico (não fólico) acompanha a pirimetamina para evitar mielotoxicidade."
+      }
+     ]
+    },
+    {
+     "t": "Estreptococo do grupo B (EGB)",
+     "texto": [
+      "O EGB coloniza a vagina e o reto de 10–30% das gestantes e causa sepse neonatal precoce. Muitos serviços seguem a estratégia de cultura universal (swab vaginal e retal entre 35 e 37 semanas, ou 36–37 semanas pelo ACOG 2020); onde a cultura não está disponível, usa-se a estratégia por fatores de risco. O Ministério da Saúde não estabelece rastreamento universal por cultura como rotina nacional, e a conduta varia entre os serviços.",
+      "Profilaxia intraparto indicada: cultura positiva na gestação atual, bacteriúria por EGB em qualquer momento da gestação, filho anterior com doença invasiva por EGB e, com cultura desconhecida, parto < 37 semanas, bolsa rota ≥ 18 horas ou febre intraparto ≥ 38 °C. O esquema clássico é penicilina G cristalina 5 milhões UI IV e depois 2,5–3 milhões UI a cada 4 horas até o parto, ou ampicilina 2 g e depois 1 g a cada 4 horas; é adequada se iniciada pelo menos 4 horas antes do parto. Cesárea eletiva com bolsa íntegra e sem trabalho de parto dispensa profilaxia."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Bacteriúria por EGB na gestação: trata a ITU agora e faz profilaxia intraparto depois, sem precisar repetir a cultura com 35–37 semanas."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Teste rápido de sífilis reagente no pré-natal: 1ª dose de benzatina no mesmo dia.",
+      "Sífilis de duração ignorada: 3 doses semanais (7.200.000 UI); intervalo > 9 dias reinicia.",
+      "Tratamento adequado para fins de sífilis congênita: benzatina completa, iniciada até 30 dias antes do parto.",
+      "HIV: TDF + 3TC + DTG; carga viral ≥ 1.000 ou desconhecida com 34 sem → cesárea eletiva 38 sem + AZT IV.",
+      "HIV: não amamentar; cabergolina 1 mg.",
+      "Toxo IgG+/IgM+ até 16 sem → avidez; baixa → espiramicina e amniocentese.",
+      "EGB: penicilina cristalina ≥ 4 h antes do parto."
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. PCDT para Prevenção da Transmissão Vertical de HIV, Sífilis e Hepatites Virais, 2022 (anexo atualizado em 04/07/2024)",
+    "Ministério da Saúde. Nota Técnica nº 14/2023-DATHI/SVSA/MS — Sífilis em gestante (intervalo entre doses)",
+    "Febrasgo. Position Statement nº 10/2025 — Atualização na prevenção e manejo do HIV na gravidez",
+    "Ministério da Saúde. Fluxogramas 1 e 2 — Toxoplasmose na gestante (Protocolo de notificação e investigação: toxoplasmose gestacional e congênita, 2020)",
+    "ACOG Committee Opinion nº 797 — Prevention of Group B Streptococcal Early-Onset Disease in Newborns, 2020",
+    "Ministério da Saúde. Portaria GM/MS nº 5.350/2024 (Rede Alyne)"
+   ]
+  },
+  {
+   "tema": "Prematuridade e rotura de membranas",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Parto prematuro é o que ocorre entre 22 e 36 semanas e 6 dias. Divide-se em prematuro extremo (< 28 semanas), muito prematuro (28 a 31+6), moderado (32 a 33+6) e tardio (34 a 36+6). É a principal causa de morte neonatal e de sequelas neurológicas, e no Brasil cerca de 1 em cada 10 nascimentos é prematuro. Cerca de um terço resulta de trabalho de parto prematuro espontâneo, um terço de rotura prematura de membranas e um terço de indicação médica (pré-eclâmpsia, restrição de crescimento).",
+      "Os principais fatores de risco são parto prematuro anterior (o mais forte), colo curto na ultrassonografia transvaginal, gestação múltipla, infecções (bacteriúria, vaginose em alto risco, infecção intra-amniótica), sangramento, polidrâmnio, malformações uterinas, procedimentos cervicais, tabagismo, extremos de idade e vulnerabilidade social."
+     ]
+    },
+    {
+     "t": "Prevenção: colo curto e progesterona",
+     "texto": [
+      "A medida do colo uterino por via transvaginal entre 18 e 24 semanas identifica gestantes de risco. Colo de 25 mm ou menos (algumas diretrizes usam ≤ 20 mm) em gestação única indica progesterona natural micronizada vaginal, geralmente 200 mg à noite até 34–36 semanas; a Febrasgo (2023) classifica < 20 mm como alto risco e 20–30 mm como risco intermediário. Na gestante com parto prematuro espontâneo anterior, a progesterona também é indicada. A cerclagem é reservada à incompetência istmocervical (perdas de segundo trimestre indolores) e, em casos selecionados, ao colo curto com história de parto prematuro; o pessário é alternativa em alguns serviços."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Progesterona vaginal reduz o parto prematuro em gestação única com colo curto. Em gêmeos sem colo curto, não há benefício."
+      }
+     ]
+    },
+    {
+     "t": "Trabalho de parto prematuro: diagnóstico e conduta",
+     "texto": [
+      "O diagnóstico exige contrações regulares e dolorosas com modificação do colo. O fluxograma da Febrasgo considera trabalho de parto estabelecido com contrações regulares, dilatação > 3 cm e apagamento ≥ 80%; quadros sem modificação cervical são observados. A fibronectina fetal e a medida do colo ajudam a excluir o trabalho de parto quando negativas ou com colo longo.",
+      "Confirmado o trabalho de parto entre 24 e 34 semanas sem contraindicação, a conduta tem três pilares: corticoide antenatal, tocólise para ganhar as 48 horas do corticoide e, abaixo de 32 semanas, sulfato de magnésio para neuroproteção. Soma-se a profilaxia para estreptococo do grupo B quando a cultura é desconhecida ou positiva."
+     ],
+     "tabela": {
+      "cab": [
+       "Medida",
+       "Indicação",
+       "Esquema (Febrasgo 2023)"
+      ],
+      "linhas": [
+       [
+        "Corticoide",
+        "24 a 33+6 sem com risco de parto em 7 dias",
+        "Betametasona 12 mg IM 24/24 h, 2 doses; ou dexametasona 6 mg IM 12/12 h, 4 doses"
+       ],
+       [
+        "Nifedipina",
+        "Tocólise 1ª linha (oral, barata)",
+        "20–30 mg de ataque, depois 20 mg a cada 3–8 h"
+       ],
+       [
+        "Atosibana",
+        "Tocólise; cardiopatas, gemelares",
+        "6,75 mg EV em bolus, 18 mg/h por 3 h, 6 mg/h até 45 h"
+       ],
+       [
+        "Indometacina",
+        "Tocólise 22 a 31 sem",
+        "100 mg retal ou 50 mg VO, depois 25 mg 6/6 h por 48–72 h"
+       ],
+       [
+        "Sulfato de magnésio",
+        "Neuroproteção 24 a 32 sem com parto iminente",
+        "4 g EV em bolus + 1 g/h até o parto (máx. 24 h)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Contraindicações à tocólise: corioamnionite, sofrimento fetal, DPP/sangramento importante, pré-eclâmpsia grave, malformação letal, óbito fetal e dilatação avançada. Indometacina após 32 semanas fecha o ducto arterioso e causa oligodrâmnio."
+      }
+     ]
+    },
+    {
+     "t": "Corticoide no prematuro tardio",
+     "texto": [
+      "Entre 34 e 36+6 semanas, o benefício do corticoide é menor e aumenta o risco de hipoglicemia neonatal. Alguns protocolos (ACOG, e o protocolo de rotura de membranas do HC-UFMG/Ebserh 2024) aceitam uma série única se não houve corticoide prévio e não há diabetes pré-gestacional, enquanto outros não indicam rotineiramente. Não se repete o curso profilaticamente; um curso de resgate pode ser considerado se o primeiro foi feito há mais de 7–14 dias e a gestante segue abaixo de 34 semanas com parto provável em 7 dias."
+     ]
+    },
+    {
+     "t": "Rotura prematura de membranas: diagnóstico",
+     "texto": [
+      "Rotura prematura de membranas (RPM, ou rotura anteparto) é a perda de líquido antes do início do trabalho de parto; é pré-termo (RPMPT) quando ocorre antes de 37 semanas. O diagnóstico é clínico pelo exame especular, com visualização de líquido saindo pelo orifício cervical, eventualmente após manobra de Valsalva. Nos casos duvidosos usam-se pH vaginal (nitrazina, pH alcalino), cristalização em folha de samambaia e testes de proteínas do líquido amniótico (PAMG-1, IGFBP-1). A ultrassonografia com oligodrâmnio ajuda, mas não confirma nem exclui.",
+      "O toque vaginal deve ser evitado na RPMPT, porque aumenta o risco de infecção e encurta o período de latência."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha clássica: não fazer toque vaginal na suspeita de RPM pré-termo fora do trabalho de parto. Avalie pelo especular."
+      }
+     ]
+    },
+    {
+     "t": "Rotura prematura de membranas: conduta por idade gestacional",
+     "texto": [
+      "A grande ameaça é a infecção intra-amniótica (corioamnionite): febre, taquicardia materna e fetal, útero doloroso, líquido purulento ou fétido e leucocitose. Diante dela, em qualquer idade gestacional, dá-se antibiótico de amplo espectro (por exemplo ampicilina + gentamicina) e interrompe-se a gestação, preferindo a via vaginal. Sem infecção, a conduta depende da idade gestacional."
+     ],
+     "tabela": {
+      "cab": [
+       "IG",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "< 24 sem (periviável)",
+        "Individualizar com a família; prognóstico ruim (hipoplasia pulmonar)"
+       ],
+       [
+        "24 a 33+6 sem",
+        "Expectante em hospital: corticoide, antibiótico de latência, MgSO4 se < 32 sem e parto iminente, vigilância de infecção e vitalidade; sem tocólise de rotina"
+       ],
+       [
+        "34 a 36+6 sem",
+        "Resolução é aceitável (Febrasgo/ACOG); conduta expectante até 37 sem é opção segura em casos selecionados (PPROMT, 2016); profilaxia EGB"
+       ],
+       [
+        "≥ 37 sem",
+        "Indução do parto (ou aguardar curto período); profilaxia EGB se indicada"
+       ]
+      ]
+     },
+     "itens": [
+      "Antibiótico de latência (prolonga a gestação e reduz infecção): ampicilina 2 g EV 6/6 h por 48 h + azitromicina 1 g VO dose única, seguidos de amoxicilina 500 mg VO 8/8 h por 5 dias (7 dias no total).",
+      "Amoxicilina-clavulanato deve ser evitada: associada a enterocolite necrosante (ORACLE).",
+      "Vigilância: curva térmica, hemograma e PCR seriados, cardiotocografia e perfil biofísico."
+     ]
+    },
+    {
+     "t": "Contexto baiano",
+     "texto": [
+      "Na Bahia, muitas gestantes em trabalho de parto prematuro chegam a maternidades sem UTI neonatal. Nesses casos, a medida mais eficaz é iniciar o corticoide e o sulfato de magnésio e transferir a gestante ainda grávida (transporte intraútero) para a maternidade de referência pela Central Estadual de Regulação, em vez de transferir o recém-nascido prematuro depois."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Trabalho de parto prematuro com 30 sem: corticoide + nifedipina + MgSO4 + profilaxia EGB.",
+      "MgSO4 para neuroproteção: abaixo de 32 sem.",
+      "Indometacina: só até 32 sem (ducto arterioso).",
+      "RPMPT: especular sim, toque não.",
+      "Antibiótico de latência: ampicilina + azitromicina → amoxicilina; evitar clavulanato.",
+      "Corioamnionite: antibiótico + interromper em qualquer IG; não é indicação de cesárea por si.",
+      "Colo ≤ 25 mm entre 18–24 sem: progesterona vaginal."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Prematuro 24–34 sem: 'CTM' — Corticoide, Tocólise (48 h), Magnésio (< 32)."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Febrasgo. Fluxograma Trabalho de parto prematuro, 2023",
+    "Ebserh/HC-UFMG. Protocolo PRT-UMUL-156 — Rotura anteparto de membranas, v.3, 2024",
+    "ACOG Practice Bulletin nº 217 — Prelabor Rupture of Membranes, 2020; ACOG Practice Bulletin nº 234 — Prediction and prevention of spontaneous preterm birth, 2021",
+    "Morris JM et al. PPROMT trial. Lancet, 2016",
+    "Ministério da Saúde. Manual de Gestação de Alto Risco, 2022"
+   ]
+  },
+  {
+   "tema": "Vitalidade fetal",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Avaliar a vitalidade fetal é identificar o feto que está se adaptando mal à hipoxemia antes que ela cause acidose, lesão neurológica ou óbito. A lógica fisiológica é sempre a mesma: diante de oxigenação insuficiente, o feto centraliza a circulação (protege cérebro, coração e suprarrenais), reduz o fluxo renal (oligodrâmnio), diminui movimentos e tônus e, por fim, altera a frequência cardíaca. Os exames detectam essas etapas em momentos diferentes.",
+      "A vigilância anteparto é indicada nas gestações de risco (hipertensão, diabetes, restrição de crescimento, pós-datismo, redução de movimentos, gemelaridade, isoimunização, doença materna) e começa em geral a partir de 32 semanas, ou antes quando o risco é alto e o parto seria considerado em caso de alteração."
+     ],
+     "tabela": {
+      "cab": [
+       "Exame",
+       "O que avalia",
+       "Marcador de"
+      ],
+      "linhas": [
+       [
+        "Mobilograma",
+        "Movimentos percebidos pela mãe",
+        "Triagem simples; redução exige avaliação"
+       ],
+       [
+        "Cardiotocografia (CTG)",
+        "FCF basal, variabilidade, acelerações, desacelerações",
+        "Hipoxemia aguda"
+       ],
+       [
+        "Perfil biofísico fetal (PBF)",
+        "CTG + 4 parâmetros ultrassonográficos",
+        "Hipoxemia aguda e crônica"
+       ],
+       [
+        "Dopplervelocimetria",
+        "Artéria umbilical, ACM, ducto venoso",
+        "Insuficiência placentária e descompensação"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Cardiotocografia anteparto",
+     "texto": [
+      "A CTG basal (sem estímulo) avalia a frequência cardíaca fetal (FCF) por 20 a 40 minutos. O traçado é reativo quando há pelo menos duas acelerações em 20 minutos (a partir de 32 semanas, aumento de ≥ 15 bpm por ≥ 15 segundos; antes de 32 semanas, ≥ 10 bpm por ≥ 10 segundos). Traçado não reativo não é sinônimo de sofrimento: o feto pode estar em sono fisiológico, que dura até 40 minutos, ou sob efeito de sedativos maternos. Nesses casos prolonga-se o exame, aplica-se estímulo sonoro (buzina) ou complementa-se com perfil biofísico."
+     ],
+     "tabela": {
+      "cab": [
+       "Parâmetro",
+       "Normal",
+       "Alterado"
+      ],
+      "linhas": [
+       [
+        "FCF basal",
+        "110–160 bpm",
+        "Taquicardia > 160 (febre, infecção, hipóxia inicial); bradicardia < 110"
+       ],
+       [
+        "Variabilidade",
+        "Moderada: 6–25 bpm",
+        "Ausente ou mínima (≤ 5): hipóxia, sono, drogas; acentuada > 25"
+       ],
+       [
+        "Acelerações",
+        "Presentes (reatividade)",
+        "Ausentes"
+       ],
+       [
+        "Desacelerações",
+        "Ausentes ou precoces",
+        "Tardias, variáveis recorrentes, prolongadas"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Desacelerações e CTG intraparto",
+     "texto": [
+      "As desacelerações são classificadas pela relação com a contração. A precoce espelha a contração (nadir coincide com o pico) e resulta da compressão do polo cefálico, sendo fisiológica. A tardia começa e termina depois da contração, com nadir após o pico, e indica insuficiência uteroplacentária. A variável tem forma e momento variáveis, queda e recuperação abruptas, e decorre de compressão do cordão; preocupa quando recorrente, profunda ou com recuperação lenta.",
+      "Intraparto, a classificação em três categorias (NICHD 2008, adotada pelo ACOG e pelas diretrizes brasileiras) organiza a conduta. Categoria I é normal; categoria II é indeterminada e exige medidas de reanimação intrauterina e reavaliação; categoria III é anormal e, se não houver melhora rápida com essas medidas, exige resolução do parto pela via mais rápida."
+     ],
+     "tabela": {
+      "cab": [
+       "Categoria",
+       "Achados",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "I (normal)",
+        "Basal 110–160, variabilidade moderada, sem tardias ou variáveis; precoces podem existir",
+        "Acompanhamento de rotina"
+       ],
+       [
+        "II (indeterminada)",
+        "Tudo que não é I nem III: taquicardia, variabilidade mínima, tardias recorrentes com variabilidade preservada etc.",
+        "Reanimação intrauterina, avaliar causa, reavaliar"
+       ],
+       [
+        "III (anormal)",
+        "Variabilidade ausente + tardias recorrentes, variáveis recorrentes ou bradicardia; ou padrão sinusoidal",
+        "Reanimação intrauterina e preparar resolução imediata"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Desacelerações: Precoce = cabeça (Polo cefálico); Tardia = placenta (insuficiência); Variável = cordão."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Reanimação intrauterina: decúbito lateral esquerdo, suspender ocitocina, hidratar, corrigir hipotensão (pós-analgesia), considerar tocólise aguda na taquissistolia. Oxigênio materno de rotina não tem benefício comprovado."
+      }
+     ]
+    },
+    {
+     "t": "Perfil biofísico fetal",
+     "texto": [
+      "O perfil biofísico de Manning soma cinco parâmetros, cada um valendo 2 (normal) ou 0 (alterado): CTG reativa, movimentos respiratórios (≥ 1 episódio de 30 s em 30 min), movimentos corporais (≥ 3), tônus (≥ 1 episódio de extensão e flexão) e volume de líquido amniótico (maior bolsão vertical ≥ 2 cm). Os quatro primeiros são marcadores agudos e desaparecem na ordem inversa em que surgiram no desenvolvimento: primeiro altera a reatividade da CTG, depois os movimentos respiratórios, os movimentos corporais e, por último, o tônus. O líquido amniótico é marcador crônico."
+     ],
+     "tabela": {
+      "cab": [
+       "Nota",
+       "Interpretação",
+       "Conduta habitual"
+      ],
+      "linhas": [
+       [
+        "8–10 (líquido normal)",
+        "Normal",
+        "Repetir conforme risco"
+       ],
+       [
+        "8 com oligodrâmnio",
+        "Hipóxia crônica",
+        "Considerar parto (a termo) ou vigilância intensiva"
+       ],
+       [
+        "6",
+        "Duvidoso",
+        "A termo: resolução; pré-termo: repetir em 24 h"
+       ],
+       [
+        "0–4",
+        "Alterado (asfixia provável)",
+        "Resolução da gestação"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Ordem de perda no PBF: 'CR-MR-MC-T' — Cardiotocografia, Respiração, Movimento Corporal, Tônus (o último a sumir, o primeiro a surgir)."
+      }
+     ]
+    },
+    {
+     "t": "Dopplervelocimetria",
+     "texto": [
+      "O Doppler é o exame de escolha no feto com restrição de crescimento por insuficiência placentária. Na artéria umbilical, a resistência aumenta à medida que a placenta perde vasos: primeiro sobe o índice de pulsatilidade, depois surge diástole zero e, por fim, diástole reversa, que indica alto risco de óbito. Na artéria cerebral média, a queda da resistência mostra centralização (relação cérebro-placentária < 1). O ducto venoso traduz a função cardíaca: onda a ausente ou reversa indica descompensação e acidose iminentes."
+     ],
+     "tabela": {
+      "cab": [
+       "Achado",
+       "Significado",
+       "Conduta geral (feto com RCF)"
+      ],
+      "linhas": [
+       [
+        "IP da umbilical aumentado, diástole presente",
+        "Insuficiência placentária compensada",
+        "Vigilância; parto em torno de 37 sem"
+       ],
+       [
+        "Centralização (RCP < 1)",
+        "Redistribuição",
+        "Vigilância intensa; parto ≈ 37 sem (ou antes)"
+       ],
+       [
+        "Diástole zero na umbilical",
+        "Insuficiência grave",
+        "Parto com ≈ 34 sem (ou antes se outra alteração)"
+       ],
+       [
+        "Diástole reversa",
+        "Insuficiência gravíssima",
+        "Parto com ≈ 30–32 sem"
+       ],
+       [
+        "Ducto venoso com onda a reversa",
+        "Descompensação cardíaca/acidose",
+        "Resolução após corticoide, conforme viabilidade"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Outras situações",
+     "itens": [
+      "Redução de movimentos fetais: avaliar com CTG e ultrassom; não basta tranquilizar sem examinar.",
+      "Pós-datismo: vigilância a partir de 40–41 semanas (CTG e líquido amniótico) e indução até 41 semanas.",
+      "Padrão sinusoidal: anemia fetal grave (isoimunização, hemorragia fetomaterna) — categoria III.",
+      "Estímulo sonoro: provoca aceleração no feto saudável que estava dormindo; reduz exames falso-alterados.",
+      "Amnioscopia e pH de couro cabeludo: pouco usados hoje."
+     ],
+     "texto": [
+      "Na rotina da atenção básica, a contagem de movimentos fetais é a ferramenta mais acessível: a gestante deita em decúbito lateral após uma refeição e conta os movimentos, esperando ao menos 10 movimentos em até 2 horas (há variações entre protocolos). A percepção de redução dos movimentos deve levar a avaliação no mesmo dia, com ausculta, cardiotocografia e ultrassonografia, porque frequentemente precede o óbito fetal em gestações com insuficiência placentária. No interior da Bahia, onde a cardiotocografia nem sempre está disponível na unidade, a ausculta intermitente bem feita (antes, durante e após a contração, por 1 minuto) e o encaminhamento ágil pela regulação são as medidas que salvam o feto."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Desaceleração tardia = insuficiência uteroplacentária; variável = cordão.",
+      "CTG não reativa: primeiro estímulo sonoro ou prolongar, não cesárea imediata.",
+      "PBF 6 a termo: resolução; 0–4: resolução.",
+      "Oligodrâmnio é marcador crônico; tônus é o último parâmetro agudo a desaparecer.",
+      "Diástole reversa na artéria umbilical: alto risco de óbito → parto após corticoide.",
+      "Categoria III sem melhora: parto pela via mais rápida.",
+      "Bradicardia fetal após analgesia: lateralizar, hidratar, corrigir hipotensão."
+     ]
+    }
+   ],
+   "refs": [
+    "Macones GA et al. NICHD Workshop Report on Electronic Fetal Monitoring. Obstet Gynecol, 2008",
+    "ACOG Practice Bulletin nº 106 — Intrapartum Fetal Heart Rate Monitoring, 2009 (reafirmado)",
+    "ACOG Practice Bulletin nº 229 — Antepartum Fetal Surveillance, 2021",
+    "Ministério da Saúde. Manual de Gestação de Alto Risco, 2022",
+    "Ministério da Saúde/Conitec. Diretriz Nacional de Assistência ao Parto Normal, 2017",
+    "ISUOG Practice Guidelines — Diagnosis and management of small-for-gestational-age fetus and fetal growth restriction, 2020",
+    "Manning FA. Fetal biophysical profile. Obstet Gynecol Clin North Am, 1999",
+    "Zugaib Obstetrícia, 5ª ed."
+   ]
+  },
+  {
+   "tema": "Isoimunização Rh",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral e fisiopatologia",
+     "texto": [
+      "A isoimunização (ou aloimunização) Rh ocorre quando uma mulher RhD negativo entra em contato com hemácias RhD positivo, em geral do feto, e produz anticorpos anti-D da classe IgG. Esses anticorpos atravessam a placenta nas gestações seguintes, destroem as hemácias de fetos RhD positivo e causam a doença hemolítica perinatal: anemia, hepatoesplenomegalia, insuficiência cardíaca de alto débito e, no extremo, hidropisia fetal e óbito.",
+      "A primeira gestação raramente é afetada, porque a sensibilização costuma ocorrer no parto, e a resposta primária produz IgM, que não atravessa a placenta. Na gestação seguinte, a resposta secundária é rápida e intensa. Por isso a prevenção com imunoglobulina anti-D, que destrói as hemácias fetais antes que o sistema imune materno as reconheça, é uma das intervenções mais custo-efetivas da obstetrícia."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Só existe risco quando a mãe é RhD negativo e o feto RhD positivo. Incompatibilidade ABO (mãe O, filho A ou B) protege parcialmente contra a sensibilização Rh, porque as hemácias fetais são destruídas antes de sensibilizar."
+      }
+     ]
+    },
+    {
+     "t": "Rastreamento no pré-natal",
+     "texto": [
+      "Toda gestante faz tipagem ABO-Rh e Coombs indireto (pesquisa de anticorpos irregulares) na primeira consulta. Na gestante RhD negativo com Coombs indireto negativo (não sensibilizada), o exame é repetido ao longo da gestação; o fluxograma da Febrasgo (2023) repete com 28 semanas, antes da profilaxia, e muitos serviços brasileiros repetem mensalmente a partir de 24 semanas. Se o parceiro for RhD negativo comprovado, o feto também será negativo e não há risco.",
+      "Coombs indireto positivo exige identificar o anticorpo e titulá-lo. O anti-D é o principal, mas anti-Kell, anti-c e anti-E também causam doença grave; o anti-Kell é particularmente perigoso, porque suprime a eritropoese fetal e causa anemia grave mesmo com títulos baixos."
+     ],
+     "tabela": {
+      "cab": [
+       "Situação",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "RhD negativo, Coombs indireto negativo",
+        "Repetir Coombs (28 sem ou mensal); profilaxia anti-D nas indicações"
+       ],
+       [
+        "Coombs indireto positivo < 1:16 (anti-D)",
+        "Repetir título mensalmente"
+       ],
+       [
+        "Coombs ≥ 1:16 ou feto anterior acometido ou anti-Kell",
+        "Doppler da ACM a partir de 18–20 sem, a cada 1–2 semanas"
+       ],
+       [
+        "Parceiro RhD negativo (paternidade certa)",
+        "Sem risco de doença hemolítica por anti-D"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Título crítico do anti-D: 1:16. Acima dele, o título deixa de orientar a conduta e passa-se ao Doppler da ACM. Com história de feto acometido, vai-se direto ao Doppler."
+      }
+     ]
+    },
+    {
+     "t": "Avaliação do feto: Doppler da artéria cerebral média",
+     "texto": [
+      "O feto anêmico tem sangue menos viscoso e débito cardíaco aumentado, o que eleva a velocidade de fluxo na artéria cerebral média. O pico de velocidade sistólica (PVS) da ACM acima de 1,5 múltiplo da mediana (MoM) para a idade gestacional prediz anemia moderada a grave com boa sensibilidade e substituiu a amniocentese seriada (espectrofotometria, curva de Liley) como método de vigilância.",
+      "Pelo fluxograma da Febrasgo, PVS > 1,5 MoM antes de 34 semanas indica cordocentese para medir a hemoglobina fetal e, se houver anemia, transfusão intrauterina no mesmo procedimento; após 34 semanas, indica a resolução da gestação. O exame é repetido a cada 2 semanas e semanalmente após 32 semanas. Hidropisia (ascite, derrame pleural ou pericárdico, edema de pele) indica anemia grave e exige transfusão urgente em centro de medicina fetal."
+     ],
+     "tabela": {
+      "cab": [
+       "Exame",
+       "Uso atual"
+      ],
+      "linhas": [
+       [
+        "Coombs indireto (título)",
+        "Triagem e seguimento até o título crítico"
+       ],
+       [
+        "Doppler ACM (PVS)",
+        "Método de escolha para rastrear anemia fetal"
+       ],
+       [
+        "Cordocentese",
+        "Diagnóstico de anemia (Hb/Ht fetal) e via para transfusão"
+       ],
+       [
+        "Genotipagem RhD fetal no sangue materno",
+        "Define se o feto é RhD positivo (disponível em poucos serviços)"
+       ],
+       [
+        "Amniocentese (Liley)",
+        "Histórico; praticamente abandonada"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Profilaxia com imunoglobulina anti-D",
+     "texto": [
+      "A imunoglobulina anti-D é indicada para a gestante RhD negativo não sensibilizada (Coombs indireto negativo). A dose habitual de 300 µg IM neutraliza cerca de 30 mL de sangue fetal total. A profilaxia pós-parto deve ser feita em até 72 horas quando o recém-nascido é RhD positivo (e Coombs direto negativo), mas ainda pode ser aplicada até 28 dias se o prazo for perdido. A dose antenatal com 28 semanas, recomendada pela Febrasgo onde houver disponibilidade, reduz a sensibilização que ocorre no fim da gestação."
+     ],
+     "itens": [
+      "Pós-parto de RN RhD positivo (até 72 h; no máximo 28 dias).",
+      "28 semanas (rotina, se disponível) — repetir pós-parto se RN RhD positivo.",
+      "Abortamento, gravidez ectópica, mola hidatiforme.",
+      "Procedimentos invasivos: biópsia de vilo, amniocentese, cordocentese.",
+      "Sangramento na gestação, trauma abdominal, versão cefálica externa, óbito fetal."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Hemorragia fetomaterna grande (DPP, trauma, cesárea com manipulação): o teste de Kleihauer-Betke ou a citometria de fluxo quantifica o sangue fetal e orienta doses adicionais de anti-D."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Gestante já sensibilizada (Coombs indireto positivo por anti-D) NÃO se beneficia da imunoglobulina: o dano imunológico já ocorreu. Atenção ao Coombs positivo após dose de 28 semanas — título baixo pode ser anti-D passivo da própria profilaxia."
+      }
+     ]
+    },
+    {
+     "t": "Recém-nascido",
+     "texto": [
+      "No nascimento, colhe-se do cordão tipagem sanguínea, Coombs direto, hemoglobina e bilirrubina. O recém-nascido acometido pode apresentar anemia e icterícia precoce (nas primeiras 24 horas), que exige fototerapia intensiva e, nos casos graves, exsanguinotransfusão. Coombs direto positivo no RN confirma anticorpos maternos aderidos às hemácias. Transfundidos intraútero costumam precisar de transfusões simples de reforço nos primeiros meses.",
+      "Na prática do SUS, a imunoglobulina anti-D é dispensada pelas maternidades e pelos serviços de referência, e a falta do produto ou a alta precoce são causas frequentes de perda da profilaxia pós-parto. Por isso a tipagem do recém-nascido de mãe RhD negativo deve sair antes da alta, e a aplicação deve ser registrada na caderneta da gestante. Mulheres RhD negativo que tiveram abortamento, gravidez ectópica ou sangramento sem receber a imunoglobulina devem ter o Coombs indireto conferido na gestação seguinte, pois podem já estar sensibilizadas."
+     ]
+    },
+    {
+     "t": "Resumo comparativo: Coombs direto x indireto",
+     "tabela": {
+      "cab": [
+       "Teste",
+       "Onde procura",
+       "Uso"
+      ],
+      "linhas": [
+       [
+        "Coombs indireto",
+        "Anticorpos livres no soro materno",
+        "Rastrear e acompanhar sensibilização na gestante"
+       ],
+       [
+        "Coombs direto",
+        "Anticorpos aderidos às hemácias do RN",
+        "Confirmar doença hemolítica no recém-nascido; decidir anti-D (deve ser negativo)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Indireto = Inimigo circulando na mãe; Direto = Dentro (grudado) da hemácia do bebê."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Gestante RhD negativo, Coombs indireto negativo: repetir Coombs e fazer anti-D com 28 sem (se disponível) e até 72 h pós-parto se RN RhD positivo.",
+      "Abortamento ou ectópica em RhD negativo não sensibilizada: anti-D.",
+      "Coombs indireto positivo: não fazer anti-D; titular; ≥ 1:16 → Doppler da ACM.",
+      "PVS da ACM > 1,5 MoM: anemia fetal moderada/grave → cordocentese e transfusão intrauterina (< 34 sem) ou parto (> 34 sem).",
+      "Anti-Kell: grave mesmo com título baixo.",
+      "Padrão sinusoidal na CTG: anemia fetal grave.",
+      "Prazo perdido de 72 h: ainda aplicar até 28 dias."
+     ]
+    }
+   ],
+   "refs": [
+    "Febrasgo. Fluxograma Isoimunização (partes 1 e 2), 2023",
+    "Ministério da Saúde. Manual de Gestação de Alto Risco, 2022",
+    "Mari G et al. Noninvasive diagnosis by Doppler ultrasonography of fetal anemia. N Engl J Med, 2000",
+    "ACOG Practice Bulletin nº 192 — Management of Alloimmunization During Pregnancy, 2018",
+    "ACOG Practice Bulletin nº 181 — Prevention of Rh D Alloimmunization, 2017",
+    "Zugaib Obstetrícia, 5ª ed."
+   ]
+  },
+  {
+   "tema": "Ciclo menstrual e amenorreias",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Ciclo menstrual normal",
+     "texto": [
+      "O ciclo menstrual resulta da interação entre hipotálamo (GnRH pulsátil), hipófise (FSH e LH), ovários (estradiol, progesterona, inibinas) e endométrio. Dura em média 28 dias (normal de 24 a 38 dias pela FIGO), com fluxo de até 8 dias. A fase folicular, de duração variável, é dominada pelo FSH, que recruta folículos; o folículo dominante produz estradiol, que prolifera o endométrio e, ao atingir um limiar por cerca de 48 horas, inverte o feedback para positivo e dispara o pico de LH. A ovulação ocorre cerca de 36 horas após o início do pico de LH (10 a 12 horas após o pico).",
+      "A fase lútea é fixa, de cerca de 14 dias. O corpo lúteo produz progesterona, que transforma o endométrio em secretor e eleva a temperatura basal em cerca de 0,3–0,5 °C. Sem gravidez, o corpo lúteo regride, a progesterona cai e o endométrio descama: é a menstruação. Havendo gravidez, o hCG mantém o corpo lúteo até a placenta assumir, por volta de 8 a 10 semanas."
+     ],
+     "tabela": {
+      "cab": [
+       "Fase",
+       "Hormônio dominante",
+       "Endométrio",
+       "Ovário"
+      ],
+      "linhas": [
+       [
+        "Folicular (variável)",
+        "FSH → estradiol",
+        "Proliferativo",
+        "Recrutamento e folículo dominante"
+       ],
+       [
+        "Ovulação",
+        "Pico de LH (feedback positivo do estradiol)",
+        "Transição",
+        "Rotura folicular"
+       ],
+       [
+        "Lútea (≈ 14 dias)",
+        "Progesterona",
+        "Secretor",
+        "Corpo lúteo"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "A variação na duração do ciclo depende da fase folicular. A lútea é constante (≈ 14 dias): ovulação ≈ duração do ciclo − 14."
+      }
+     ]
+    },
+    {
+     "t": "Definições de amenorreia",
+     "texto": [
+      "Amenorreia primária é a ausência de menarca aos 15 anos com caracteres sexuais secundários presentes, ou aos 13 anos sem nenhum desenvolvimento sexual secundário (alguns protocolos também usam ausência de menarca 3–5 anos após a telarca). Amenorreia secundária é a ausência de menstruação por 3 ciclos ou 6 meses em mulher que já menstruava (ou 3 meses em quem tinha ciclos regulares).",
+      "Antes de qualquer investigação, a primeira causa a excluir é a gravidez, com beta-hCG, inclusive na amenorreia primária. A amenorreia fisiológica (gravidez, lactação, menopausa) não é doença."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: adolescente com amenorreia e caracteres sexuais presentes — o primeiro exame é o beta-hCG, mesmo que ela negue relações sexuais."
+      }
+     ]
+    },
+    {
+     "t": "Classificação por compartimentos",
+     "tabela": {
+      "cab": [
+       "Compartimento",
+       "Exemplos",
+       "Perfil hormonal"
+      ],
+      "linhas": [
+       [
+        "I — Útero e trato de saída",
+        "Síndrome de Asherman, agenesia mülleriana (Mayer-Rokitansky-Küster-Hauser), hímen imperfurado, septo vaginal transverso, insensibilidade androgênica",
+        "FSH/LH e estradiol normais"
+       ],
+       [
+        "II — Ovário",
+        "Insuficiência ovariana prematura, síndrome de Turner (45,X), disgenesia gonadal, pós-quimio/radioterapia",
+        "Hipogonadismo hipergonadotrófico: FSH alto, estradiol baixo"
+       ],
+       [
+        "III — Hipófise",
+        "Prolactinoma, síndrome de Sheehan, tumores, sela vazia",
+        "FSH/LH baixos ou normais; prolactina alta no prolactinoma"
+       ],
+       [
+        "IV — Hipotálamo",
+        "Amenorreia hipotalâmica funcional (estresse, exercício, baixo peso), síndrome de Kallmann (anosmia)",
+        "Hipogonadismo hipogonadotrófico"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Na prática, a causa mais comum de amenorreia secundária (excluída gravidez) é a síndrome dos ovários policísticos, seguida pela amenorreia hipotalâmica funcional, hiperprolactinemia e insuficiência ovariana prematura."
+      }
+     ]
+    },
+    {
+     "t": "Amenorreia primária: raciocínio",
+     "texto": [
+      "O exame físico orienta tudo. Com desenvolvimento mamário e útero ausente, as duas hipóteses principais são a agenesia mülleriana (cariótipo 46,XX, pelos pubianos normais, testosterona normal) e a insensibilidade completa aos androgênios (46,XY, pelos escassos, testosterona em níveis masculinos, gônadas que devem ser retiradas após a puberdade pelo risco de tumor). Com útero presente e sem caracteres sexuais, dosa-se FSH: alto aponta disgenesia gonadal (Turner é a causa mais comum de amenorreia primária com FSH alto); baixo aponta causa central, como atraso constitucional, Kallmann ou tumor.",
+      "Com útero presente e caracteres sexuais normais, a investigação é igual à da amenorreia secundária; não esquecer obstrução do trato de saída (hímen imperfurado com dor cíclica e hematocolpo)."
+     ],
+     "tabela": {
+      "cab": [
+       "Achado",
+       "Agenesia mülleriana",
+       "Insensibilidade androgênica completa"
+      ],
+      "linhas": [
+       [
+        "Cariótipo",
+        "46,XX",
+        "46,XY"
+       ],
+       [
+        "Mamas",
+        "Presentes",
+        "Presentes"
+       ],
+       [
+        "Pelos pubianos/axilares",
+        "Normais",
+        "Escassos ou ausentes"
+       ],
+       [
+        "Testosterona",
+        "Feminina",
+        "Masculina"
+       ],
+       [
+        "Útero",
+        "Ausente",
+        "Ausente"
+       ],
+       [
+        "Gônadas",
+        "Ovários normais",
+        "Testículos (gonadectomia após a puberdade)"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Amenorreia secundária: investigação passo a passo",
+     "texto": [
+      "Excluída a gravidez, dosam-se TSH, prolactina e FSH (com estradiol), e avalia-se clinicamente hiperandrogenismo (acne, hirsutismo) para pensar em SOP. O clássico teste da progesterona (acetato de medroxiprogesterona 10 mg/dia por 5 a 10 dias) avalia se há estrogênio suficiente e trato de saída pérvio: sangramento indica anovulação com estrogênio presente (por exemplo SOP); ausência leva ao teste com estrogênio e progestagênio. Se mesmo assim não sangrar, a causa é uterina ou de trato de saída (Asherman); se sangrar, o problema é falta de estrogênio, e o FSH separa ovário (alto) de hipotálamo-hipófise (baixo). Hoje, muitos serviços vão direto às dosagens hormonais e à ultrassonografia, mas o teste ainda cai em prova."
+     ],
+     "itens": [
+      "Prolactina alta: excluir gravidez, hipotireoidismo, drogas (antipsicóticos, metoclopramida, antidepressivos) e macroprolactina; RM de sela se persistir; agonista dopaminérgico (cabergolina) é o tratamento do prolactinoma.",
+      "Síndrome de Sheehan: amenorreia e agalactia após hemorragia pós-parto grave (necrose hipofisária).",
+      "Síndrome de Asherman: sinéquias após curetagem ou infecção; diagnóstico e tratamento por histeroscopia.",
+      "Amenorreia hipotalâmica funcional: baixo peso, exercício intenso ou estresse; estradiol baixo, risco de osteoporose; tratar a causa (recuperar energia disponível)."
+     ]
+    },
+    {
+     "t": "Insuficiência ovariana prematura",
+     "texto": [
+      "A diretriz ESHRE/ASRM/CRE/IMS de 2024 define insuficiência ovariana prematura (IOP) como perda da função ovariana antes dos 40 anos, diagnosticada por oligo ou amenorreia de pelo menos 4 meses e FSH acima de 25 UI/L; a novidade é que uma única dosagem elevada pode bastar, e o hormônio antimülleriano (AMH) pode ser usado quando o diagnóstico é incerto. Investigam-se cariótipo, pré-mutação do FMR1 (X frágil) e autoimunidade (anticorpos antitireoide e anti-adrenal). A terapia hormonal está indicada para todas, salvo contraindicação, até a idade média da menopausa (cerca de 51 anos), para proteger ossos, coração e qualidade de vida."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Na IOP, a terapia hormonal não é a mesma da menopausa: é reposição fisiológica, e o risco de câncer de mama não aumenta em relação a mulheres da mesma idade com ovários funcionantes. A gravidez espontânea ainda é possível em ~5%: orientar contracepção se não deseja engravidar."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Primeiro passo em toda amenorreia: beta-hCG.",
+      "Amenorreia primária com mamas e sem útero: agenesia mülleriana (pelos normais, 46,XX) x insensibilidade androgênica (pelos escassos, 46,XY).",
+      "Baixa estatura, pescoço alado, FSH alto: síndrome de Turner.",
+      "Anosmia + hipogonadismo hipogonadotrófico: Kallmann.",
+      "Amenorreia após curetagem: Asherman (não sangra com estrogênio + progestagênio).",
+      "Amenorreia e agalactia após HPP grave: Sheehan.",
+      "IOP: < 40 anos, ≥ 4 meses de oligo/amenorreia, FSH > 25 UI/L; terapia hormonal até ~51 anos."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Teste da progesterona: sangrou = tem estrogênio e saída; não sangrou → teste E+P: não sangrou = útero/saída; sangrou = falta estrogênio → FSH (alto = ovário; baixo = central)."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "ESHRE, ASRM, CRE, IMS. Evidence-based guideline: premature ovarian insufficiency, 2024 (Hum Reprod Open 2024; resumo AJGP abr/2026)",
+    "Febrasgo. Tratado de Ginecologia, 2019 — capítulos de fisiologia menstrual e amenorreias",
+    "Practice Committee of the ASRM. Current evaluation of amenorrhea. Fertil Steril, 2008",
+    "Endocrine Society. Diagnosis and treatment of hyperprolactinemia, 2011; Functional hypothalamic amenorrhea, 2017",
+    "FIGO. Sistemas 1 e 2 de terminologia e classificação do sangramento uterino anormal, revisão 2018",
+    "Speroff — Endocrinologia ginecológica clínica e infertilidade"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-hpp01",
+   "area": "go",
+   "tema": "Hemorragia pós-parto e puerpério",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Puérpera de 34 anos, G4P4, parto vaginal há 20 minutos em maternidade de Feira de Santana após trabalho de parto prolongado com ocitocina. Perda medida no campo coletor de 650 mL e em curso. FC 112 bpm, PA 100x60 mmHg. Útero amolecido, 2 cm acima da cicatriz umbilical. PA na gestação sempre normal.",
+   "enunciado": "Qual a conduta inicial mais adequada?",
+   "alternativas": [
+    "Aguardar 30 minutos com massagem uterina antes de qualquer medicação",
+    "Massagem uterina, ocitocina IV, ácido tranexâmico 1 g IV, acesso venoso calibroso e revisão do canal de parto, simultaneamente",
+    "Histerectomia imediata",
+    "Misoprostol isolado e observação",
+    "Balão de tamponamento antes de qualquer uterotônico"
+   ],
+   "correta": 1,
+   "comentario": "HPP por atonia. A diretriz OMS/FIGO/ICM 2025 recomenda o pacote MOTIVE aplicado logo após o diagnóstico: massagem, ocitócico, tranexâmico, infusão IV, verificação do trato genital e escalonamento. O tranexâmico é dado junto com o uterotônico, até 3 h do parto."
+  },
+  {
+   "id": "f-hpp02",
+   "area": "go",
+   "tema": "Hemorragia pós-parto e puerpério",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Puérpera com pré-eclâmpsia grave em uso de sulfato de magnésio apresenta atonia uterina após cesárea. Já recebeu ocitocina em bolus e infusão, sem resposta completa.",
+   "enunciado": "Qual uterotônico de segunda linha deve ser EVITADO?",
+   "alternativas": [
+    "Misoprostol",
+    "Metilergometrina",
+    "Carbetocina",
+    "Ácido tranexâmico",
+    "Nova dose de ocitocina"
+   ],
+   "correta": 1,
+   "comentario": "Ergotamínicos (metilergometrina) causam vasoconstrição e crise hipertensiva, sendo contraindicados em hipertensão e pré-eclâmpsia (OPAS 2018; Zugaib). Misoprostol 800 µg é a alternativa. Tranexâmico não é uterotônico, mas deve ser feito em toda HPP."
+  },
+  {
+   "id": "f-hpp03",
+   "area": "go",
+   "tema": "Hemorragia pós-parto e puerpério",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Puérpera no 5º dia pós-cesárea com febre de 38,7 °C, útero doloroso à palpação e lóquios fétidos. Mamas sem alterações, ferida limpa.",
+   "enunciado": "Qual o diagnóstico mais provável e o esquema antibiótico clássico?",
+   "resposta": "Endometrite puerperal; clindamicina + gentamicina IV, mantidas até cerca de 48 h sem febre.",
+   "comentario": "A endometrite é a causa mais comum de febre puerperal, mais frequente após cesárea, e é polimicrobiana; clindamicina + gentamicina é o esquema de referência (Zugaib; Manual de Gestação de Alto Risco MS 2022). Não é necessário completar antibiótico oral após resposta."
+  },
+  {
+   "id": "f-igest01",
+   "area": "go",
+   "tema": "Infecções na gestação (sífilis, HIV, toxo, EGB)",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Gestante de 22 anos, 14 semanas, na primeira consulta em USF de Camaçari, tem teste rápido para sífilis reagente. Nega tratamento prévio e lesões. O VDRL ficará pronto em 7 dias.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Aguardar o VDRL para confirmar antes de tratar",
+    "Benzilpenicilina benzatina 2.400.000 UI IM hoje, completando 3 doses semanais, e tratar a parceria",
+    "Dose única de benzilpenicilina benzatina",
+    "Azitromicina 1 g VO semanal por 3 semanas",
+    "Ceftriaxona 1 g IM por 10 dias"
+   ],
+   "correta": 1,
+   "comentario": "Na gestante, o teste rápido reagente autoriza tratar no mesmo dia. Sem tratamento documentado, trata-se como sífilis latente tardia: 3 doses de 2.400.000 UI com intervalo de 7 dias (até 9), conforme PCDT de Transmissão Vertical 2022 e NT 14/2023. A parceria é tratada presuntivamente."
+  },
+  {
+   "id": "f-igest02",
+   "area": "go",
+   "tema": "Infecções na gestação (sífilis, HIV, toxo, EGB)",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Gestante com HIV em uso de tenofovir, lamivudina e dolutegravir. Carga viral com 34 semanas: 4.200 cópias/mL, por má adesão.",
+   "enunciado": "Qual a via de parto e a conduta recomendadas?",
+   "alternativas": [
+    "Parto vaginal com AZT oral",
+    "Cesárea eletiva com 38 semanas, AZT IV iniciado 3 h antes; não amamentar",
+    "Cesárea imediata com 34 semanas",
+    "Parto vaginal; AZT IV dispensável se usa TARV",
+    "Cesárea com 40 semanas sem AZT"
+   ],
+   "correta": 1,
+   "comentario": "Carga viral ≥ 1.000 cópias/mL ou desconhecida a partir de 34 semanas indica cesárea eletiva com 38 semanas, fora de trabalho de parto, com zidovudina IV 2 mg/kg na 1ª hora e 1 mg/kg/h até o clampeamento (PCDT TV 2022; Febrasgo PS nº 10/2025). Amamentação contraindicada; inibir com cabergolina."
+  },
+  {
+   "id": "f-igest03",
+   "area": "go",
+   "tema": "Infecções na gestação (sífilis, HIV, toxo, EGB)",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Gestante de 12 semanas com IgG e IgM reagentes para toxoplasmose na primeira sorologia. Teste de avidez de IgG na mesma amostra: baixa.",
+   "enunciado": "Qual a interpretação e qual medicamento iniciar?",
+   "resposta": "Provável infecção aguda na gestação; iniciar espiramicina, encaminhar ao alto risco e programar amniocentese (PCR) após 18 semanas.",
+   "comentario": "Até 16 semanas, avidez baixa sugere infecção recente. Os fluxogramas do MS indicam espiramicina para reduzir a transmissão placentária e PCR no líquido amniótico após 18 semanas (≥ 4 semanas da infecção); se positivo ou USG alterado, troca-se para sulfadiazina + pirimetamina + ácido folínico."
+  },
+  {
+   "id": "f-prem01",
+   "area": "go",
+   "tema": "Prematuridade e rotura de membranas",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Gestante de 29 semanas, gestação única, com contrações regulares e dolorosas; colo com 4 cm de dilatação e 80% apagado. Bolsa íntegra, sem febre, CTG normal. Cultura para EGB desconhecida.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Inibição com terbutalina por 7 dias e alta",
+    "Corticoide, tocólise com nifedipina, sulfato de magnésio para neuroproteção e profilaxia para EGB",
+    "Cesárea imediata",
+    "Apenas repouso e hidratação",
+    "Corticoide sem tocólise e sem sulfato de magnésio"
+   ],
+   "correta": 1,
+   "comentario": "Entre 24 e 34 semanas: corticoide (betametasona 12 mg IM 24/24 h × 2), tocólise para ganhar 48 h, MgSO4 abaixo de 32 semanas com parto iminente (4 g + 1 g/h) e profilaxia EGB com cultura desconhecida (Febrasgo 2023; ACOG). Hidratação isolada não trata o trabalho de parto prematuro."
+  },
+  {
+   "id": "f-prem02",
+   "area": "go",
+   "tema": "Prematuridade e rotura de membranas",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Gestante de 30 semanas refere perda de líquido claro há 6 horas. Afebril, sem contrações, FCF 140 bpm.",
+   "enunciado": "Na avaliação inicial, qual atitude deve ser evitada?",
+   "alternativas": [
+    "Exame especular estéril",
+    "Pesquisa de pH vaginal",
+    "Ultrassonografia para líquido amniótico",
+    "Toque vaginal",
+    "Hemograma e PCR"
+   ],
+   "correta": 3,
+   "comentario": "Na suspeita de rotura prematura pré-termo fora do trabalho de parto, o toque vaginal aumenta o risco de infecção e encurta a latência; o diagnóstico é feito pelo especular e testes complementares (Protocolo RAM HC-UFMG/Ebserh 2024; ACOG PB 217)."
+  },
+  {
+   "id": "f-prem03",
+   "area": "go",
+   "tema": "Prematuridade e rotura de membranas",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Gestante de 31 semanas com rotura prematura de membranas confirmada há 4 horas, sem sinais de infecção e com boa vitalidade fetal.",
+   "enunciado": "Cite o esquema de antibiótico de latência e o antibiótico que deve ser evitado.",
+   "resposta": "Ampicilina 2 g EV 6/6 h por 48 h + azitromicina 1 g VO dose única, seguidas de amoxicilina 500 mg VO 8/8 h por 5 dias; evitar amoxicilina-clavulanato.",
+   "comentario": "O antibiótico de latência prolonga a gestação e reduz corioamnionite e morbidade neonatal (Protocolo HC-UFMG/Ebserh 2024; ACOG PB 217/2020). O clavulanato associou-se a enterocolite necrosante no ORACLE I."
+  },
+  {
+   "id": "f-vfet01",
+   "area": "go",
+   "tema": "Vitalidade fetal",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Parturiente de 39 semanas, 6 cm de dilatação. A CTG mostra FCF basal de 150 bpm, variabilidade de 3 bpm e desacelerações que começam após o pico das contrações e retornam após o fim delas, em todas as contrações nos últimos 30 minutos.",
+   "enunciado": "Como se classifica o traçado e qual a conduta?",
+   "alternativas": [
+    "Categoria I; acompanhamento de rotina",
+    "Categoria II; observar por 2 horas",
+    "Categoria III; reanimação intrauterina e preparar resolução imediata do parto",
+    "Categoria I; aumentar ocitocina",
+    "Categoria II; amniotomia e aguardar"
+   ],
+   "correta": 2,
+   "comentario": "Variabilidade mínima/ausente com desacelerações tardias recorrentes configura categoria III (NICHD 2008; ACOG PB 106). Faz-se reanimação intrauterina (decúbito lateral, suspender ocitocina, hidratar) e, sem melhora, parto pela via mais rápida."
+  },
+  {
+   "id": "f-vfet02",
+   "area": "go",
+   "tema": "Vitalidade fetal",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Gestante de 31 semanas com restrição de crescimento fetal. Doppler: diástole reversa na artéria umbilical; ducto venoso com onda a presente.",
+   "enunciado": "Qual o significado e a conduta mais adequada?",
+   "alternativas": [
+    "Achado benigno; repetir em 2 semanas",
+    "Insuficiência placentária gravíssima; corticoide, sulfato de magnésio e programar o parto",
+    "Indicar tocólise",
+    "Aguardar até 37 semanas",
+    "Indicar cordocentese para cariótipo antes de qualquer conduta"
+   ],
+   "correta": 1,
+   "comentario": "Diástole reversa na artéria umbilical indica insuficiência placentária grave com alto risco de óbito; recomenda-se parto em torno de 30–32 semanas, após corticoide e com neuroproteção abaixo de 32 semanas (ISUOG 2020; Manual de Alto Risco MS 2022)."
+  },
+  {
+   "id": "f-vfet03",
+   "area": "go",
+   "tema": "Vitalidade fetal",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Gestante de 41 semanas faz perfil biofísico fetal: CTG reativa, movimentos corporais e tônus presentes, sem movimentos respiratórios em 30 minutos e maior bolsão vertical de 1,5 cm.",
+   "enunciado": "Qual a nota do perfil biofísico e a conduta?",
+   "resposta": "6/10 (CTG 2, tônus 2, movimentos 2; respiração 0, líquido 0), com oligodrâmnio; gestação a termo → resolução da gestação.",
+   "comentario": "Cada parâmetro vale 2 ou 0 (Manning). Oligodrâmnio é marcador crônico de hipóxia e, no termo/pós-termo, indica resolução (ACOG PB 229/2021; Manual de Alto Risco MS 2022)."
+  },
+  {
+   "id": "f-rh01",
+   "area": "go",
+   "tema": "Isoimunização Rh",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Gestante G2P1, tipo O negativo, 28 semanas, Coombs indireto negativo. Parceiro A positivo. Primeiro filho A positivo; não sabe se recebeu imunoglobulina.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Nada a fazer até o parto",
+    "Imunoglobulina anti-D 300 µg IM agora (se disponível) e nova dose até 72 h pós-parto se RN RhD positivo",
+    "Doppler da ACM semanal",
+    "Cordocentese",
+    "Repetir Coombs só no parto e não fazer imunoglobulina"
+   ],
+   "correta": 1,
+   "comentario": "Gestante RhD negativo não sensibilizada (Coombs indireto negativo) recebe anti-D com 28 semanas, se disponível, e até 72 h após o parto de RN RhD positivo (Febrasgo 2023; ACOG PB 181)."
+  },
+  {
+   "id": "f-rh02",
+   "area": "go",
+   "tema": "Isoimunização Rh",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Gestante RhD negativo, 24 semanas, Coombs indireto positivo com título 1:64 (anti-D). Doppler da artéria cerebral média: pico de velocidade sistólica de 1,7 MoM.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Imunoglobulina anti-D",
+    "Repetir Doppler em 4 semanas",
+    "Cordocentese com preparo para transfusão intrauterina",
+    "Interromper a gestação",
+    "Corticoide e aguardar"
+   ],
+   "correta": 2,
+   "comentario": "PVS da ACM > 1,5 MoM antes de 34 semanas sugere anemia fetal moderada/grave: cordocentese para Hb fetal e transfusão intrauterina no mesmo ato (Febrasgo 2023; Mari, NEJM 2000). Gestante já sensibilizada não se beneficia de anti-D."
+  },
+  {
+   "id": "f-rh03",
+   "area": "go",
+   "tema": "Isoimunização Rh",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Puérpera RhD negativo, Coombs indireto negativo, teve parto há 5 dias; RN é RhD positivo com Coombs direto negativo. A imunoglobulina não foi aplicada por falta na maternidade.",
+   "enunciado": "Ainda está indicada a imunoglobulina anti-D? Justifique o prazo.",
+   "resposta": "Sim: o ideal é até 72 h, mas pode ser aplicada até 28 dias após o parto.",
+   "comentario": "Fluxograma Febrasgo 2023 (Isoimunização): profilaxia pós-parto idealmente até 72 h, no máximo 28 dias. Perder o prazo ideal não justifica deixar de aplicar."
+  },
+  {
+   "id": "f-amen01",
+   "area": "go",
+   "tema": "Ciclo menstrual e amenorreias",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Adolescente de 16 anos, sem menarca, mamas Tanner V, pelos pubianos e axilares escassos, vagina curta em fundo cego. USG: útero ausente. Testosterona em nível masculino.",
+   "enunciado": "Qual o diagnóstico mais provável?",
+   "alternativas": [
+    "Agenesia mülleriana (Mayer-Rokitansky-Küster-Hauser)",
+    "Síndrome de Turner",
+    "Insensibilidade completa aos androgênios",
+    "Hímen imperfurado",
+    "Síndrome de Kallmann"
+   ],
+   "correta": 2,
+   "comentario": "Mamas presentes, útero ausente, pelos escassos e testosterona masculina indicam insensibilidade androgênica (46,XY); na agenesia mülleriana os pelos e a testosterona são femininos normais (ASRM 2008; Febrasgo, Tratado de Ginecologia)."
+  },
+  {
+   "id": "f-amen02",
+   "area": "go",
+   "tema": "Ciclo menstrual e amenorreias",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 29 anos com amenorreia há 8 meses, iniciada após curetagem uterina por abortamento infectado. Beta-hCG negativo, TSH e prolactina normais. Não sangrou após progestagênio nem após estrogênio + progestagênio.",
+   "enunciado": "Qual o diagnóstico e o exame de escolha para confirmação?",
+   "alternativas": [
+    "Insuficiência ovariana prematura; FSH",
+    "Síndrome de Asherman; histeroscopia",
+    "Síndrome de Sheehan; RM de sela",
+    "SOP; USG transvaginal",
+    "Amenorreia hipotalâmica; GnRH"
+   ],
+   "correta": 1,
+   "comentario": "Ausência de sangramento ao teste com estrogênio + progestagênio aponta causa uterina; após curetagem e infecção, sinéquias (Asherman) — diagnóstico e tratamento histeroscópicos (ASRM 2008)."
+  },
+  {
+   "id": "f-amen03",
+   "area": "go",
+   "tema": "Ciclo menstrual e amenorreias",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 34 anos com amenorreia há 6 meses e fogachos. Beta-hCG negativo, prolactina e TSH normais; FSH 68 UI/L e estradiol baixo.",
+   "enunciado": "Qual o diagnóstico e o tratamento recomendado?",
+   "resposta": "Insuficiência ovariana prematura; terapia hormonal (estrogênio + progestagênio se tem útero) até a idade média da menopausa (~51 anos), salvo contraindicação.",
+   "comentario": "Diretriz ESHRE/ASRM/CRE/IMS 2024: IOP = < 40 anos, oligo/amenorreia ≥ 4 meses e FSH > 25 UI/L. Investigar cariótipo, pré-mutação FMR1 e autoimunidade; TH protege osso e coração."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-hpp01",
+   "a": "go",
+   "tema": "Hemorragia pós-parto e puerpério",
+   "f": "Definição de HPP pela OMS/FIGO/ICM 2025?",
+   "v": "Perda ≥ 500 mL, ou ≥ 300 mL com sinal hemodinâmico anormal, nas primeiras 24 h."
+  },
+  {
+   "id": "c-hpp02",
+   "a": "go",
+   "tema": "Hemorragia pós-parto e puerpério",
+   "f": "Causa mais comum de HPP?",
+   "v": "Atonia uterina (≈ 70%)."
+  },
+  {
+   "id": "c-hpp03",
+   "a": "go",
+   "tema": "Hemorragia pós-parto e puerpério",
+   "f": "Uterotônico profilático de escolha no 3º período?",
+   "v": "Ocitocina 10 UI IM (ou IV lenta) logo após o nascimento."
+  },
+  {
+   "id": "c-hpp04",
+   "a": "go",
+   "tema": "Hemorragia pós-parto e puerpério",
+   "f": "Dose e prazo do ácido tranexâmico na HPP?",
+   "v": "1 g IV em 10 min, até 3 h do parto; repetir após 30 min se persistir."
+  },
+  {
+   "id": "c-hpp05",
+   "a": "go",
+   "tema": "Hemorragia pós-parto e puerpério",
+   "f": "Contraindicação da metilergometrina?",
+   "v": "Hipertensão / pré-eclâmpsia."
+  },
+  {
+   "id": "c-hpp06",
+   "a": "go",
+   "tema": "Hemorragia pós-parto e puerpério",
+   "f": "Componentes do pacote MOTIVE?",
+   "v": "Massagem, Ocitócico, Tranexâmico, Infusão IV, Verificar trato genital, Escalonar."
+  },
+  {
+   "id": "c-igest01",
+   "a": "go",
+   "tema": "Infecções na gestação (sífilis, HIV, toxo, EGB)",
+   "f": "Sífilis na gestante sem tratamento documentado: esquema?",
+   "v": "Benzatina 2.400.000 UI IM semanal × 3 (7,2 milhões UI)."
+  },
+  {
+   "id": "c-igest02",
+   "a": "go",
+   "tema": "Infecções na gestação (sífilis, HIV, toxo, EGB)",
+   "f": "Intervalo máximo entre doses de benzatina na gestante?",
+   "v": "9 dias; acima disso, reiniciar (NT 14/2023)."
+  },
+  {
+   "id": "c-igest03",
+   "a": "go",
+   "tema": "Infecções na gestação (sífilis, HIV, toxo, EGB)",
+   "f": "TARV preferencial na gestante com HIV?",
+   "v": "Tenofovir + lamivudina + dolutegravir."
+  },
+  {
+   "id": "c-igest04",
+   "a": "go",
+   "tema": "Infecções na gestação (sífilis, HIV, toxo, EGB)",
+   "f": "HIV: carga viral que indica cesárea eletiva com 38 semanas?",
+   "v": "≥ 1.000 cópias/mL ou desconhecida a partir de 34 semanas."
+  },
+  {
+   "id": "c-igest05",
+   "a": "go",
+   "tema": "Infecções na gestação (sífilis, HIV, toxo, EGB)",
+   "f": "Toxoplasmose aguda materna sem infecção fetal comprovada: droga?",
+   "v": "Espiramicina."
+  },
+  {
+   "id": "c-igest06",
+   "a": "go",
+   "tema": "Infecções na gestação (sífilis, HIV, toxo, EGB)",
+   "f": "Esquema clássico da profilaxia intraparto para EGB?",
+   "v": "Penicilina G cristalina 5 milhões UI IV, depois 2,5–3 milhões UI 4/4 h até o parto."
+  },
+  {
+   "id": "c-prem01",
+   "a": "go",
+   "tema": "Prematuridade e rotura de membranas",
+   "f": "Esquema de betametasona antenatal?",
+   "v": "12 mg IM a cada 24 h, 2 doses."
+  },
+  {
+   "id": "c-prem02",
+   "a": "go",
+   "tema": "Prematuridade e rotura de membranas",
+   "f": "Limite de IG para sulfato de magnésio na neuroproteção?",
+   "v": "Abaixo de 32 semanas (ataque 4 g + 1 g/h)."
+  },
+  {
+   "id": "c-prem03",
+   "a": "go",
+   "tema": "Prematuridade e rotura de membranas",
+   "f": "Por que a indometacina não é usada após 32 semanas?",
+   "v": "Fecha o ducto arterioso e causa oligodrâmnio."
+  },
+  {
+   "id": "c-prem04",
+   "a": "go",
+   "tema": "Prematuridade e rotura de membranas",
+   "f": "Colo uterino que indica progesterona vaginal (18–24 sem)?",
+   "v": "≤ 25 mm (≤ 20 mm em algumas diretrizes)."
+  },
+  {
+   "id": "c-prem05",
+   "a": "go",
+   "tema": "Prematuridade e rotura de membranas",
+   "f": "Antibiótico de latência na RPMPT?",
+   "v": "Ampicilina EV 48 h + azitromicina 1 g, depois amoxicilina VO 5 dias."
+  },
+  {
+   "id": "c-prem06",
+   "a": "go",
+   "tema": "Prematuridade e rotura de membranas",
+   "f": "Conduta na corioamnionite?",
+   "v": "Antibiótico de amplo espectro e interrupção da gestação em qualquer IG."
+  },
+  {
+   "id": "c-vfet01",
+   "a": "go",
+   "tema": "Vitalidade fetal",
+   "f": "Critério de CTG reativa (≥ 32 sem)?",
+   "v": "≥ 2 acelerações de ≥ 15 bpm por ≥ 15 s em 20 min."
+  },
+  {
+   "id": "c-vfet02",
+   "a": "go",
+   "tema": "Vitalidade fetal",
+   "f": "Desaceleração tardia indica?",
+   "v": "Insuficiência uteroplacentária."
+  },
+  {
+   "id": "c-vfet03",
+   "a": "go",
+   "tema": "Vitalidade fetal",
+   "f": "Desaceleração variável indica?",
+   "v": "Compressão do cordão umbilical."
+  },
+  {
+   "id": "c-vfet04",
+   "a": "go",
+   "tema": "Vitalidade fetal",
+   "f": "Parâmetros do perfil biofísico fetal?",
+   "v": "CTG, movimentos respiratórios, movimentos corporais, tônus e líquido amniótico."
+  },
+  {
+   "id": "c-vfet05",
+   "a": "go",
+   "tema": "Vitalidade fetal",
+   "f": "Último parâmetro agudo a desaparecer no PBF?",
+   "v": "Tônus fetal."
+  },
+  {
+   "id": "c-vfet06",
+   "a": "go",
+   "tema": "Vitalidade fetal",
+   "f": "Diástole reversa na artéria umbilical significa?",
+   "v": "Insuficiência placentária gravíssima; alto risco de óbito."
+  },
+  {
+   "id": "c-rh01",
+   "a": "go",
+   "tema": "Isoimunização Rh",
+   "f": "Título crítico do Coombs indireto (anti-D)?",
+   "v": "1:16."
+  },
+  {
+   "id": "c-rh02",
+   "a": "go",
+   "tema": "Isoimunização Rh",
+   "f": "Exame de escolha para rastrear anemia fetal?",
+   "v": "Doppler da ACM: PVS > 1,5 MoM."
+  },
+  {
+   "id": "c-rh03",
+   "a": "go",
+   "tema": "Isoimunização Rh",
+   "f": "Dose habitual de imunoglobulina anti-D?",
+   "v": "300 µg IM."
+  },
+  {
+   "id": "c-rh04",
+   "a": "go",
+   "tema": "Isoimunização Rh",
+   "f": "Prazo da anti-D pós-parto?",
+   "v": "Idealmente até 72 h; no máximo 28 dias."
+  },
+  {
+   "id": "c-rh05",
+   "a": "go",
+   "tema": "Isoimunização Rh",
+   "f": "Gestante com Coombs indireto positivo por anti-D recebe imunoglobulina?",
+   "v": "Não: já está sensibilizada."
+  },
+  {
+   "id": "c-rh06",
+   "a": "go",
+   "tema": "Isoimunização Rh",
+   "f": "Anticorpo que causa anemia grave mesmo com título baixo?",
+   "v": "Anti-Kell."
+  },
+  {
+   "id": "c-amen01",
+   "a": "go",
+   "tema": "Ciclo menstrual e amenorreias",
+   "f": "Primeiro exame em toda amenorreia?",
+   "v": "Beta-hCG."
+  },
+  {
+   "id": "c-amen02",
+   "a": "go",
+   "tema": "Ciclo menstrual e amenorreias",
+   "f": "Duração da fase lútea?",
+   "v": "≈ 14 dias (constante)."
+  },
+  {
+   "id": "c-amen03",
+   "a": "go",
+   "tema": "Ciclo menstrual e amenorreias",
+   "f": "Definição de amenorreia primária?",
+   "v": "Sem menarca aos 15 anos com caracteres sexuais, ou aos 13 sem caracteres sexuais."
+  },
+  {
+   "id": "c-amen04",
+   "a": "go",
+   "tema": "Ciclo menstrual e amenorreias",
+   "f": "Causa mais comum de amenorreia primária com FSH alto?",
+   "v": "Síndrome de Turner (disgenesia gonadal)."
+  },
+  {
+   "id": "c-amen05",
+   "a": "go",
+   "tema": "Ciclo menstrual e amenorreias",
+   "f": "Amenorreia + agalactia após HPP grave?",
+   "v": "Síndrome de Sheehan."
+  },
+  {
+   "id": "c-amen06",
+   "a": "go",
+   "tema": "Ciclo menstrual e amenorreias",
+   "f": "Critérios de IOP (ESHRE 2024)?",
+   "v": "< 40 anos, oligo/amenorreia ≥ 4 meses e FSH > 25 UI/L."
+  }
+ ]
+}
