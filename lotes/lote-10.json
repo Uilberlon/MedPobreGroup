@@ -1,0 +1,1578 @@
+{
+ "resumos": [
+  {
+   "tema": "Avaliação de risco de suicídio",
+   "area": "Clínica Médica",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Por que o tema importa",
+     "texto": [
+      "O suicídio é um evento multifatorial, quase sempre associado a sofrimento psíquico tratável, e é considerado amplamente prevenível. A OMS estima mais de 720 mil mortes por suicídio por ano no mundo, e no Brasil os registros do Sistema de Informações sobre Mortalidade mostram tendência de alta na última década, com aumento proporcionalmente maior entre adolescentes e adultos jovens. Para cada óbito há muitas tentativas, e a tentativa prévia é o mais forte preditor isolado de morte futura por suicídio.",
+      "Todo médico generalista vai atender pessoas em risco: na UBS, no pronto-socorro após uma intoxicação, na enfermaria ou no puerpério. A prova cobra três competências: reconhecer fatores de risco e de proteção, perguntar de forma direta e acolhedora e decidir o cuidado (ambulatorial com plano de segurança, CAPS ou internação), além das obrigações legais de notificação."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Perguntar diretamente sobre ideação suicida NÃO induz nem aumenta o risco. Ao contrário, costuma aliviar e abre espaço para o cuidado."
+      }
+     ]
+    },
+    {
+     "t": "Fatores de risco e de proteção",
+     "texto": [
+      "Os fatores de risco se somam e interagem. Os mais importantes são a tentativa prévia, a presença de transtorno mental (depressão, transtorno bipolar, uso de álcool e outras drogas, esquizofrenia, transtornos de personalidade), a desesperança e o acesso a meios letais. Fatores sociodemográficos ajudam a contextualizar: homens morrem mais por suicídio (usam métodos mais letais), enquanto mulheres tentam mais; idosos, pessoas isoladas, desempregadas, com doença crônica dolorosa ou incapacitante e populações vulnerabilizadas (indígenas, população LGBTQIA+, pessoas em situação de rua) têm risco aumentado.",
+      "Os fatores de proteção incluem vínculo familiar e comunitário, filhos pequenos, religiosidade ou espiritualidade que dê sentido à vida, acesso a cuidado em saúde mental, habilidades de resolução de problemas e restrição de acesso a meios. Eles não anulam o risco, mas pesam na decisão do plano de cuidado."
+     ],
+     "tabela": {
+      "cab": [
+       "Domínio",
+       "Aumenta o risco",
+       "Protege"
+      ],
+      "linhas": [
+       [
+        "História",
+        "Tentativa prévia (principal), suicídio na família, violência ou abuso na infância",
+        "Tratamentos bem-sucedidos no passado"
+       ],
+       [
+        "Clínico",
+        "Depressão, bipolaridade, álcool/drogas, psicose, dor crônica, doença grave",
+        "Adesão ao tratamento, acompanhamento regular"
+       ],
+       [
+        "Psicológico",
+        "Desesperança, impulsividade, agitação, insônia grave",
+        "Planos para o futuro, razões para viver"
+       ],
+       [
+        "Social",
+        "Isolamento, perdas recentes, desemprego, discriminação, bullying",
+        "Rede de apoio, filhos, vínculo comunitário"
+       ],
+       [
+        "Ambiental",
+        "Acesso a arma de fogo, agrotóxicos, grande estoque de medicamentos",
+        "Meios letais restritos"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Como avaliar: a entrevista",
+     "texto": [
+      "A avaliação é clínica e se faz em ambiente reservado, com escuta sem julgamento. Recomenda-se uma sequência de perguntas que vai do geral ao específico: sentimento de desesperança, desejo de morrer ('pensa que seria melhor não acordar?'), ideação suicida ativa, plano (como, quando, onde), intenção, acesso ao meio, atos preparatórios (despedidas, carta, doação de bens) e tentativas anteriores. Também se pesquisam fatores precipitantes, uso de substâncias e a rede de apoio.",
+      "Escalas estruturadas como a Columbia (C-SSRS) ajudam a organizar a entrevista e a documentar a gravidade da ideação. Porém, a NICE (NG225, 2022) recomenda não usar escalas ou ferramentas de risco para predizer suicídio nem para decidir quem recebe tratamento ou alta: o valor preditivo delas é baixo. Mnemônicos como o SAD PERSONS servem para lembrar fatores de risco, não para classificar o paciente.",
+      "Após uma tentativa, avalie a letalidade do método, a intenção (planejou? tomou cuidado para não ser encontrado?), a reação ao sobreviver (arrependimento ou frustração) e se os fatores precipitantes persistem."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "A melhora súbita de um paciente gravemente deprimido pode indicar decisão tomada. E o início do antidepressivo pode devolver energia antes de melhorar o humor; reavalie nas primeiras semanas, sobretudo em jovens."
+      }
+     ]
+    },
+    {
+     "t": "Estratificação e conduta",
+     "texto": [
+      "Manuais brasileiros (ABP/CFM 'Suicídio: informando para prevenir', 2014, e materiais do Ministério da Saúde) organizam o cuidado em três níveis de risco, sempre com julgamento clínico. O risco é dinâmico e deve ser reavaliado a cada contato.",
+      "Em qualquer nível, constrói-se com o paciente um plano de segurança: sinais de alerta pessoais, estratégias de enfrentamento, pessoas e lugares que distraem, pessoas a quem pedir ajuda, contatos de serviços (CVV 188, SAMU 192, CAPS) e restrição de meios (retirar armas, guardar agrotóxicos, dispensar medicamentos em pequena quantidade e deixá-los sob guarda de familiar)."
+     ],
+     "tabela": {
+      "cab": [
+       "Risco",
+       "Quadro típico",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Baixo",
+        "Ideação passiva ou eventual, sem plano, sem tentativa prévia",
+        "Acolher, tratar o transtorno de base na APS, plano de segurança, retorno breve"
+       ],
+       [
+        "Médio",
+        "Ideação com plano, sem intenção imediata, ou fatores de risco importantes",
+        "Encaminhar à saúde mental (CAPS/ambulatório), envolver família, contato frequente, restringir meios"
+       ],
+       [
+        "Alto",
+        "Plano definido com intenção e acesso ao meio, tentativa recente grave, psicose ou agitação",
+        "Não deixar sozinho, remoção de meios, avaliação psiquiátrica de urgência, considerar internação"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Internação e situações especiais",
+     "texto": [
+      "A internação (em leito de saúde mental de hospital geral ou serviço de referência) é indicada quando há risco iminente que não pode ser manejado com segurança fora do hospital. Se o paciente recusa, a Lei 10.216/2001 permite a internação involuntária, a pedido de terceiro, com laudo médico circunstanciado e comunicação ao Ministério Público em até 72 horas.",
+      "O período após a alta hospitalar é de risco muito elevado; recomenda-se garantir o seguimento precoce, idealmente na primeira semana, com contato ativo da equipe. Na farmacoterapia, o lítio reduz suicídio no transtorno bipolar e a clozapina no esquizofrênico com comportamento suicida. Em crianças e adolescentes, o conselho tutelar deve ser comunicado."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "No PS, após intoxicação intencional, o tratamento clínico vem primeiro; a avaliação de risco ocorre quando o paciente estiver lúcido, antes da alta. Alta sem avaliação de saúde mental é erro."
+      }
+     ]
+    },
+    {
+     "t": "Notificação e marco legal",
+     "texto": [
+      "A Lei 13.819/2019 instituiu a Política Nacional de Prevenção da Automutilação e do Suicídio e tornou compulsória a notificação dos casos suspeitos ou confirmados de violência autoprovocada (suicídio, tentativa e automutilação, com ou sem ideação suicida) pelos estabelecimentos de saúde às autoridades sanitárias e pelos estabelecimentos de ensino ao conselho tutelar, com caráter sigiloso. Quando a vítima é criança ou adolescente, o conselho tutelar também é comunicado.",
+      "No Sinan usa-se a ficha de violência interpessoal/autoprovocada. A tentativa de suicídio está na lista nacional como notificação imediata (em até 24 horas) à secretaria municipal de saúde, conforme a Portaria de Consolidação nº 4/2017 — conferir a lista vigente. A Lei 15.199/2025 oficializou o Setembro Amarelo e instituiu o Dia Nacional de Prevenção do Suicídio (10/09) e o Dia Nacional de Prevenção da Automutilação (17/09)."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Notificar não é quebrar o sigilo de forma indevida: é dever legal, e a notificação é sigilosa. Também não depende de confirmação: basta a suspeita."
+      }
+     ]
+    },
+    {
+     "t": "Rede de cuidado e contexto baiano",
+     "texto": [
+      "O cuidado se organiza na Rede de Atenção Psicossocial (RAPS): a APS acompanha os casos de menor risco e coordena o cuidado; os CAPS (I, II, III, AD, infantojuvenil) acolhem casos graves; o SAMU e as UPAs atendem as crises; os leitos de saúde mental em hospital geral recebem casos de risco iminente. O CVV atende 24 horas pelo 188, gratuitamente.",
+      "Na Bahia, o acesso a agrotóxicos em áreas rurais e a 'chumbinho' nas cidades torna as intoxicações um meio frequente, o que reforça a restrição de meios e a notificação. A comunicação responsável na mídia (manual da OMS para profissionais da mídia) evita o efeito de contágio: não detalhar o método e sempre divulgar onde buscar ajuda."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Caso de tentativa por intoxicação na emergência: tratar, notificar (imediata, ficha de violência autoprovocada) e avaliar risco antes da alta.",
+      "Afirmação 'perguntar sobre suicídio aumenta o risco' — sempre falsa.",
+      "Maior fator de risco isolado: tentativa prévia.",
+      "Escalas não devem ser usadas isoladamente para decidir alta (NICE 2022).",
+      "Risco alto: não deixar o paciente sozinho, restringir meios, avaliação psiquiátrica e considerar internação (inclusive involuntária, com comunicação ao MP em 72 h).",
+      "Adolescente com automutilação: notificar e comunicar o conselho tutelar; escola também notifica.",
+      "Medicações com efeito antissuicida: lítio (bipolar) e clozapina (esquizofrenia)."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Sequência da entrevista — DIPIA: Desejo de morrer, Ideação, Plano, Intenção, Acesso ao meio."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Lei nº 13.819, de 26/04/2019 — Política Nacional de Prevenção da Automutilação e do Suicídio (com alterações das Leis 14.531/2023, 15.231/2025 e 15.232/2025)",
+    "Lei nº 15.199, de 08/09/2025 — Setembro Amarelo e dias nacionais de prevenção",
+    "Lei nº 10.216/2001 — Lei da Reforma Psiquiátrica",
+    "Portaria de Consolidação nº 4/2017 (Anexo V) — Lista Nacional de Notificação Compulsória",
+    "ABP/CFM. Suicídio: informando para prevenir, 2014",
+    "NICE NG225 — Self-harm: assessment, management and preventing recurrence, 2022",
+    "OMS. LIVE LIFE: an implementation guide for suicide prevention in countries, 2021",
+    "Kaplan & Sadock — Compêndio de Psiquiatria, 11ª ed."
+   ]
+  },
+  {
+   "tema": "Atendimento inicial e via aérea",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Princípios do atendimento inicial",
+     "texto": [
+      "O trauma é a principal causa de morte entre adultos jovens no Brasil, e boa parte das mortes evitáveis ocorre nas primeiras horas, por hipóxia ou hemorragia não controlada. O ATLS (Advanced Trauma Life Support, do American College of Surgeons) organiza o atendimento em uma sequência fixa: preparação, triagem, avaliação primária com reanimação simultânea, medidas auxiliares, avaliação secundária, reavaliação contínua e cuidado definitivo ou transferência.",
+      "A lógica central é 'tratar primeiro o que mata primeiro'. Cada problema que ameaça a vida é corrigido assim que identificado, antes de passar para a próxima letra. Diagnóstico definitivo e história detalhada podem esperar; via aérea obstruída e sangramento maciço não.",
+      "A 11ª edição do ATLS (lançada em 2025 e implantada nos cursos em 2026) consolidou a sequência xABCDE, em que o 'x' representa o controle da hemorragia exsanguinante externa antes da via aérea, e deu mais ênfase a trabalho em equipe, comunicação e adaptação aos recursos locais."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "xABCDE: x = hemorragia exsanguinante externa; A = via aérea com proteção da coluna cervical; B = respiração e ventilação; C = circulação e controle de hemorragia; D = disfunção neurológica; E = exposição e controle do ambiente (prevenir hipotermia)."
+      }
+     ]
+    },
+    {
+     "t": "Fase pré-hospitalar e preparação",
+     "texto": [
+      "No pré-hospitalar (no Brasil, SAMU 192 e corpo de bombeiros, com protocolos baseados no PHTLS), o foco é controlar hemorragias, manter a via aérea, restringir movimentos da coluna quando indicado e transportar rapidamente ao hospital adequado, evitando atrasos com procedimentos não essenciais. A comunicação com o hospital permite preparar a equipe, a sala, os hemocomponentes e a via aérea difícil.",
+      "Na Bahia, o Hospital Geral do Estado (HGE), em Salvador, é a principal referência estadual em trauma; no interior, os hospitais regionais estabilizam e transferem pela central de regulação. A decisão de transferir deve ser tomada cedo: não se atrasa a transferência para fazer exames que não mudam a conduta local."
+     ]
+    },
+    {
+     "t": "x e A: hemorragia exsanguinante e via aérea",
+     "texto": [
+      "Sangramento externo maciço (por exemplo, lesão de artéria de membro) é controlado com pressão direta, curativo compressivo, empacotamento da ferida, agentes hemostáticos e torniquete aplicado proximal à lesão. Fraturas de pelve instáveis com choque recebem cinta pélvica.",
+      "Na via aérea, avalie se o paciente fala normalmente: voz clara indica via aérea pérvia e perfusão cerebral adequada no momento. Sinais de obstrução incluem estridor, rouquidão, agitação (hipóxia), cianose, uso de musculatura acessória e respiração ruidosa. As manobras iniciais são elevação do mento e tração da mandíbula, sem hiperextensão cervical, e aspiração. A cânula orofaríngea só é tolerada pelo paciente sem reflexo de vômito; a nasofaríngea é evitada se houver suspeita de fratura de base de crânio ou fratura facial grave.",
+      "Durante a abordagem da via aérea, a coluna cervical é protegida com estabilização manual. A 11ª edição recomenda restrição de movimento da coluna de forma seletiva, por critérios clínicos, com menor ênfase em colar rígido, especialmente no trauma penetrante."
+     ]
+    },
+    {
+     "t": "Via aérea definitiva",
+     "texto": [
+      "Via aérea definitiva é um tubo na traqueia, com balonete insuflado, fixado e conectado a fonte de oxigênio. Pode ser orotraqueal, nasotraqueal ou cirúrgica (cricotireoidostomia ou traqueostomia). No trauma, a técnica de escolha é a intubação orotraqueal por sequência rápida, e a 11ª edição passou a recomendar o videolaringoscópio como ferramenta preferencial.",
+      "Antes da indução, o paciente em choque deve ser reanimado (volume, hemocomponentes e vasopressor se necessário), pois a hipotensão e a parada cardíaca peri-intubação são complicações temidas. Se a intubação falhar e não for possível ventilar (cenário 'não intubo, não oxigeno'), a via aérea cirúrgica é obrigatória: cricotireoidostomia cirúrgica no adulto; em crianças pequenas (classicamente menores de 12 anos), prefere-se a cricotireoidostomia por punção, pela fragilidade da cartilagem cricoide."
+     ],
+     "tabela": {
+      "cab": [
+       "Indicação de via aérea definitiva",
+       "Exemplo"
+      ],
+      "linhas": [
+       [
+        "Incapacidade de manter via aérea pérvia",
+        "Fratura de mandíbula bilateral, sangramento maciço em orofaringe"
+       ],
+       [
+        "Risco de aspiração / proteção",
+        "Glasgow ≤ 8, vômitos com rebaixamento"
+       ],
+       [
+        "Risco de obstrução iminente",
+        "Queimadura inalatória com rouquidão/estridor, hematoma cervical expansivo"
+       ],
+       [
+        "Falha de oxigenação ou ventilação",
+        "Hipoxemia refratária, apneia, fadiga"
+       ],
+       [
+        "Necessidade de controle ventilatório",
+        "TCE grave com sinais de herniação, combatividade que impede o tratamento"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Glasgow ≤ 8 indica via aérea definitiva. E a cricotireoidostomia cirúrgica não é recomendada em crianças pequenas; nelas, punção cricotireoidiana com ventilação a jato como ponte."
+      }
+     ]
+    },
+    {
+     "t": "B e C: ventilação e circulação",
+     "texto": [
+      "Em B, exponha o tórax, inspecione, palpe, ausculte e percuta. As lesões que exigem tratamento imediato nessa fase são pneumotórax hipertensivo, pneumotórax aberto, hemotórax maciço e tórax instável com contusão pulmonar. Todo politraumatizado recebe oxigênio suplementar e monitoração por oximetria.",
+      "Em C, a hipotensão no trauma é considerada hemorrágica até prova em contrário. As fontes de sangramento capazes de levar ao choque são cinco: externa, tórax, abdome, pelve (retroperitônio) e ossos longos. A reanimação atual é de controle de danos: hipotensão permissiva até o controle cirúrgico do sangramento, uso mínimo de cristaloide, ativação precoce do protocolo de transfusão maciça com hemocomponentes em proporção balanceada (1:1:1) ou sangue total quando disponível, e ácido tranexâmico nas primeiras 3 horas (1 g em 10 minutos seguido de 1 g em 8 horas, conforme o CRASH-2)."
+     ],
+     "tabela": {
+      "cab": [
+       "Classe de choque (ATLS)",
+       "I",
+       "II",
+       "III",
+       "IV"
+      ],
+      "linhas": [
+       [
+        "Perda sanguínea estimada",
+        "< 15%",
+        "15–30%",
+        "31–40%",
+        "> 40%"
+       ],
+       [
+        "Frequência cardíaca",
+        "Normal",
+        "Normal/↑",
+        "↑",
+        "↑↑ ou bradicardia"
+       ],
+       [
+        "Pressão arterial",
+        "Normal",
+        "Normal",
+        "Normal/↓",
+        "↓"
+       ],
+       [
+        "Pressão de pulso",
+        "Normal",
+        "↓",
+        "↓",
+        "↓"
+       ],
+       [
+        "Déficit de base",
+        "0 a −2",
+        "−2 a −6",
+        "−6 a −10",
+        "< −10"
+       ],
+       [
+        "Hemoderivados",
+        "Monitorar",
+        "Possível",
+        "Sim",
+        "Transfusão maciça"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "D, E e medidas auxiliares",
+     "texto": [
+      "Em D, avalie Glasgow, pupilas e sinais de lateralização. Rebaixamento pode resultar de hipóxia, hipotensão, intoxicação ou hipoglicemia, que devem ser excluídas e corrigidas. Em E, retire toda a roupa, examine o dorso com rolamento em bloco e previna a hipotermia (mantas, fluidos aquecidos, sala aquecida), que integra a tríade letal com acidose e coagulopatia.",
+      "As medidas auxiliares à avaliação primária incluem monitoração (ECG, oximetria, capnografia, PA), gasometria e lactato, sonda vesical e gástrica e exames de imagem à beira do leito: radiografia de tórax e pelve e FAST/eFAST. A sonda vesical é contraindicada quando há suspeita de lesão uretral (sangue no meato, hematoma perineal, próstata alta ao toque); a sonda nasogástrica é contraindicada se houver suspeita de fratura de base de crânio (use a via oral)."
+     ]
+    },
+    {
+     "t": "Avaliação secundária",
+     "texto": [
+      "Só começa após concluir a avaliação primária, iniciar a reanimação e normalizar as funções vitais. Consiste em história (mnemônico AMPLA) e exame físico da cabeça aos pés, com exames complementares direcionados, como tomografias. Qualquer piora reinicia a sequência pela letra x/A."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "AMPLA: Alergias, Medicamentos em uso, Passado médico/gestação, Líquidos e alimentos ingeridos (última refeição), Ambiente e eventos relacionados ao trauma."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Ordem do atendimento: hemorragia exsanguinante externa, depois via aérea (xABCDE, ATLS 11).",
+      "Paciente que fala normalmente tem via aérea pérvia naquele momento.",
+      "Glasgow ≤ 8 = via aérea definitiva; técnica preferencial: sequência rápida (videolaringoscópio).",
+      "Falha de intubação e ventilação: cricotireoidostomia cirúrgica no adulto; punção na criança pequena.",
+      "Hipotensão no trauma = hemorragia até prova em contrário; evitar grandes volumes de cristaloide.",
+      "Ácido tranexâmico: até 3 h do trauma.",
+      "Sangue no meato uretral: não sondar; fazer uretrocistografia retrógrada.",
+      "Estimar a classe de choque pela FC, PA, pressão de pulso, diurese, estado mental e déficit de base."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Quando a questão perguntar 'qual a próxima conduta', procure a letra que ainda não foi resolvida. Uma via aérea comprometida sempre vem antes de FAST, tomografia ou acesso venoso central."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "American College of Surgeons. ATLS — Advanced Trauma Life Support, 11ª ed., 2025 (atualizações resumidas em Injury 2026;57(4):113079 e Mayo Clinic, 2026)",
+    "American College of Surgeons. ATLS — Student Course Manual, 10ª ed., 2018",
+    "NAEMT. PHTLS — Atendimento Pré-Hospitalar ao Traumatizado, 10ª ed.",
+    "CRASH-2 Collaborators. Lancet 2010;376:23-32",
+    "Sabiston — Tratado de Cirurgia, 21ª ed."
+   ]
+  },
+  {
+   "tema": "Trauma torácico",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "O trauma torácico responde por parcela importante das mortes por trauma, mas a grande maioria dos pacientes (mais de 85%) é tratada apenas com medidas simples: oxigênio, analgesia, drenagem torácica e, às vezes, intubação. Só uma minoria precisa de toracotomia. Por isso a prova cobra sobretudo o reconhecimento clínico das lesões e a conduta imediata, sem esperar exame de imagem.",
+      "As lesões se dividem em dois grupos. As que ameaçam a vida imediatamente devem ser identificadas e tratadas na avaliação primária (letras A, B e C). As potencialmente letais são buscadas na avaliação secundária, com radiografia, eFAST e tomografia."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Pneumotórax hipertensivo é diagnóstico CLÍNICO. Pedir radiografia antes de descomprimir é erro clássico de prova."
+      }
+     ]
+    },
+    {
+     "t": "Lesões com ameaça imediata à vida",
+     "tabela": {
+      "cab": [
+       "Lesão",
+       "Achados",
+       "Conduta imediata"
+      ],
+      "linhas": [
+       [
+        "Pneumotórax hipertensivo",
+        "Dispneia, hipotensão, MV abolido, hipertimpanismo, turgência jugular, desvio de traqueia (tardio)",
+        "Descompressão com agulha ou toracostomia digital, depois dreno de tórax"
+       ],
+       [
+        "Pneumotórax aberto",
+        "Ferida torácica que 'aspira' ar (> 2/3 do diâmetro da traqueia)",
+        "Curativo de 3 pontas, depois dreno em local distante da ferida"
+       ],
+       [
+        "Hemotórax maciço",
+        "Choque, MV abolido, macicez; jugular pode estar colapsada",
+        "Reposição com hemocomponentes + dreno de tórax; toracotomia conforme débito"
+       ],
+       [
+        "Tamponamento cardíaco",
+        "Tríade de Beck (hipotensão, abafamento de bulhas, turgência jugular), pulso paradoxal; FAST com derrame",
+        "Toracotomia/janela pericárdica; pericardiocentese como ponte"
+       ],
+       [
+        "Tórax instável + contusão pulmonar",
+        "Movimento paradoxal (≥ 2 costelas fraturadas em ≥ 2 pontos), hipoxemia",
+        "Oxigênio, analgesia potente, ventilação se insuficiência respiratória; evitar hiper-hidratação"
+       ],
+       [
+        "Obstrução de via aérea",
+        "Estridor, alteração da voz; lesão de laringe ou traqueia",
+        "Via aérea definitiva"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Pneumotórax hipertensivo e aberto",
+     "texto": [
+      "No pneumotórax hipertensivo, o ar entra na cavidade pleural sem conseguir sair (mecanismo valvular), colapsa o pulmão e desvia o mediastino, reduzindo o retorno venoso e causando choque obstrutivo. É mais comum em pacientes sob ventilação com pressão positiva. O tratamento é a descompressão imediata.",
+      "Desde a 10ª edição, o ATLS recomenda a punção com agulha no 4º ou 5º espaço intercostal, entre as linhas axilares anterior e média, no adulto, porque a parede é mais fina ali e a taxa de falha no 2º espaço na linha hemiclavicular é alta em adultos com parede espessa. Em crianças, mantém-se o 2º espaço intercostal na linha hemiclavicular. A toracostomia digital (com o dedo, no mesmo local da drenagem) é alternativa eficaz. Após a descompressão, o tratamento definitivo é a drenagem torácica.",
+      "O pneumotórax aberto ocorre quando o defeito na parede é grande o suficiente para o ar entrar preferencialmente pela ferida. O curativo oclusivo fixado em três lados funciona como válvula: impede a entrada de ar na inspiração e permite a saída na expiração. O dreno é inserido em incisão separada, nunca pela ferida."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Na prova, a referência ao local da descompressão pode vir da 9ª edição (2º EIC, linha hemiclavicular). Para adultos, a resposta atual é 4º/5º EIC entre linhas axilares anterior e média; o 2º EIC continua válido em crianças."
+      }
+     ]
+    },
+    {
+     "t": "Hemotórax e drenagem torácica",
+     "texto": [
+      "O dreno de tórax é inserido no 5º espaço intercostal (nível do mamilo no homem), entre as linhas axilares anterior e média, na borda superior da costela inferior, para evitar o feixe vasculonervoso. A 10ª edição do ATLS indica drenos de 28 a 32 Fr para hemotórax; para pneumotórax simples, drenos menores podem ser usados.",
+      "No hemotórax maciço (acúmulo rápido de mais de 1.500 mL ou de um terço da volemia), a drenagem descomprime e mede o sangramento. A toracotomia é indicada se houver drenagem imediata de 1.500 mL ou mais, débito contínuo de cerca de 200 mL/h por 2 a 4 horas, necessidade persistente de transfusão ou instabilidade hemodinâmica. O hemotórax retido após drenagem é tratado com videotoracoscopia precoce, em até 3 a 5 dias, para evitar empiema e encarceramento pulmonar."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Toracotomia no hemotórax: '1.500 de cara ou 200 por hora' (por 2–4 h) — ou instabilidade apesar da reposição."
+      }
+     ]
+    },
+    {
+     "t": "Tamponamento e toracotomia de reanimação",
+     "texto": [
+      "O tamponamento cardíaco é típico de ferimentos penetrantes na 'área de Ziedler' (precordial). O FAST mostra líquido no saco pericárdico. A conduta definitiva é cirúrgica (toracotomia ou esternotomia); a pericardiocentese guiada por ultrassom é apenas medida temporária quando não há cirurgião disponível.",
+      "A toracotomia de reanimação (no pronto-socorro) é indicada em pacientes com trauma penetrante torácico que perderam sinais vitais há pouco tempo ou estão em parada iminente, com equipe capacitada. No trauma contuso sem sinais de vida, os resultados são muito ruins e a indicação é restrita. Permite liberar tamponamento, controlar sangramento, clampear a aorta descendente e fazer massagem cardíaca interna."
+     ]
+    },
+    {
+     "t": "Lesões potencialmente letais",
+     "texto": [
+      "São buscadas na avaliação secundária, com radiografia de tórax, eFAST e angiotomografia. A ruptura traumática de aorta ocorre em desaceleração brusca, geralmente no istmo (logo após a artéria subclávia esquerda, no ligamento arterioso). Quem chega vivo tem hematoma contido. A radiografia mostra alargamento do mediastino, apagamento do botão aórtico, desvio da traqueia e da sonda gástrica para a direita e rebaixamento do brônquio-fonte esquerdo; o diagnóstico é por angiotomografia. O tratamento envolve controle de FC e PA (betabloqueador, alvo de FC < 80 bpm e PAM entre 60 e 70 mmHg, segundo o ATLS 10ª ed.) e reparo, hoje preferencialmente endovascular (TEVAR).",
+      "A ruptura diafragmática é mais comum à esquerda (o fígado protege a direita) e pode aparecer como vísceras no tórax ou sonda gástrica acima do diafragma. A lesão traqueobrônquica suspeita-se com pneumotórax e escape aéreo persistente apesar do dreno; a broncoscopia confirma. A contusão miocárdica se manifesta por arritmias; um ECG normal com troponina normal praticamente afasta lesão significativa. A ruptura de esôfago, rara, cursa com pneumomediastino e saída de conteúdo pelo dreno."
+     ],
+     "tabela": {
+      "cab": [
+       "Lesão",
+       "Pista diagnóstica",
+       "Exame confirmatório"
+      ],
+      "linhas": [
+       [
+        "Ruptura de aorta",
+        "Desaceleração, mediastino alargado",
+        "Angiotomografia"
+       ],
+       [
+        "Ruptura de diafragma",
+        "Víscera ou sonda no tórax, lado esquerdo",
+        "TC; videolaparoscopia/toracoscopia"
+       ],
+       [
+        "Lesão traqueobrônquica",
+        "Escape aéreo maciço persistente pelo dreno",
+        "Broncoscopia"
+       ],
+       [
+        "Contusão miocárdica",
+        "Arritmia, ECG alterado",
+        "ECG + troponina; ecocardiograma se instável"
+       ],
+       [
+        "Contusão pulmonar",
+        "Hipoxemia progressiva nas primeiras 24–48 h",
+        "TC de tórax"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Fraturas de costela e analgesia",
+     "texto": [
+      "São as lesões torácicas mais comuns. Fraturas da 1ª e da 2ª costela indicam trauma de alta energia e associam-se a lesões vasculares e de plexo braquial; fraturas das últimas costelas (9ª a 12ª) devem levantar suspeita de lesão de fígado, baço e rim. Em idosos, cada costela fraturada aumenta morbimortalidade, sobretudo por pneumonia. A analgesia eficaz (multimodal, bloqueios regionais ou peridural torácica) é o pilar do tratamento e previne atelectasia e pneumonia."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Hipotensão + MV abolido + hipertimpanismo + turgência jugular = pneumotórax hipertensivo: descomprimir já.",
+      "Hipotensão + MV abolido + macicez + jugular colapsada = hemotórax maciço.",
+      "Tríade de Beck + FAST com derrame pericárdico = tamponamento.",
+      "Curativo de 3 pontas no pneumotórax aberto; dreno longe da ferida.",
+      "Toracotomia: ≥ 1.500 mL imediato ou ~200 mL/h por 2–4 h.",
+      "Mediastino alargado após desaceleração: angiotomografia de aorta.",
+      "Escape aéreo persistente apesar de dreno bem posicionado: lesão traqueobrônquica."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Diferencie pela percussão e pela jugular: hipertimpanismo + jugular túrgida = pneumotórax hipertensivo; macicez + jugular colapsada = hemotórax maciço."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "American College of Surgeons. ATLS — Student Course Manual, 10ª ed., 2018 (cap. Trauma torácico)",
+    "American College of Surgeons. ATLS, 11ª ed., 2025",
+    "EAST Practice Management Guideline — Management of retained hemothorax, 2019",
+    "Sabiston — Tratado de Cirurgia, 21ª ed.",
+    "Mattox, Moore, Feliciano — Trauma, 9ª ed."
+   ]
+  },
+  {
+   "tema": "Trauma abdominal e pélvico",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Mecanismos e órgãos lesados",
+     "texto": [
+      "O abdome é fonte frequente de hemorragia oculta no politraumatizado. O exame físico é pouco confiável em pacientes com rebaixamento, intoxicação, lesão medular ou lesões distrativas, e até um volume grande de sangue pode existir sem distensão evidente. Por isso a investigação se apoia em exames (FAST, tomografia) guiados pelo estado hemodinâmico.",
+      "No trauma contuso, os órgãos sólidos são os mais lesados: o baço é classicamente o mais acometido, seguido pelo fígado; o mecanismo é compressão ou desaceleração. Lesões de víscera oca (delgado, mesentério) associam-se ao cinto de segurança abdominal. No trauma penetrante, a arma branca lesa mais o fígado, o delgado, o diafragma e o cólon, e o projétil de arma de fogo lesa sobretudo o intestino delgado, o cólon e o fígado, com trajetória imprevisível e muito mais lesões associadas."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Sinal do cinto de segurança (equimose em faixa no abdome) = alto risco de lesão de víscera oca, de mesentério e de fratura de Chance (flexão-distração da coluna lombar)."
+      }
+     ]
+    },
+    {
+     "t": "FAST, tomografia e lavado peritoneal",
+     "texto": [
+      "O FAST (Focused Assessment with Sonography for Trauma) pesquisa líquido livre em quatro janelas: pericárdica (subxifoide), hepatorrenal (Morison), esplenorrenal e pelve (fundo de saco). Na versão estendida (eFAST), avaliam-se também os hemitórax (pneumotórax e hemotórax). É rápido, repetível e feito na sala de reanimação, mas não identifica bem lesões de víscera oca, retroperitônio e diafragma.",
+      "A tomografia com contraste é o exame de escolha no paciente hemodinamicamente estável: identifica e gradua as lesões de órgãos sólidos, o retroperitônio e a pelve, e mostra extravasamento de contraste ('blush'), que indica sangramento ativo. Nunca se leva paciente instável à tomografia.",
+      "O lavado peritoneal diagnóstico (LPD) foi largamente substituído pelo FAST, mas ainda pode ser usado no paciente instável com FAST duvidoso. É positivo se houver aspiração de sangue livre (≥ 10 mL), conteúdo entérico ou, no lavado, contagem elevada de hemácias ou leucócitos."
+     ]
+    },
+    {
+     "t": "Algoritmo pelo estado hemodinâmico",
+     "tabela": {
+      "cab": [
+       "Situação",
+       "Exame",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Instável + FAST positivo (contuso)",
+        "—",
+        "Laparotomia exploradora (controle de danos)"
+       ],
+       [
+        "Instável + FAST negativo",
+        "Procurar outra fonte: tórax, pelve, ossos longos, externa; repetir FAST ou LPD",
+        "Tratar a fonte (cinta pélvica, embolização, dreno)"
+       ],
+       [
+        "Estável (contuso)",
+        "TC com contraste",
+        "Tratamento não operatório de baço/fígado se possível; embolização se 'blush'"
+       ],
+       [
+        "Penetrante com instabilidade, peritonite ou evisceração",
+        "—",
+        "Laparotomia imediata"
+       ],
+       [
+        "Ferida por arma branca anterior, estável, sem peritonite",
+        "Exploração local da ferida, exame seriado ou TC",
+        "Laparotomia se surgir peritonite ou instabilidade"
+       ]
+      ]
+     },
+     "texto": [
+      "As indicações clássicas de laparotomia são: instabilidade com evidência de sangramento abdominal, peritonite, evisceração, ferimento por arma de fogo que penetra a cavidade (na maioria dos centros), sangramento por sonda gástrica ou toque retal após trauma penetrante, pneumoperitônio e ruptura diafragmática."
+     ]
+    },
+    {
+     "t": "Tratamento não operatório de órgãos sólidos",
+     "texto": [
+      "A maioria das lesões de baço e fígado no trauma contuso, em paciente hemodinamicamente estável, é tratada sem cirurgia, com observação em unidade com cirurgião disponível, exames seriados de hemoglobina e exame físico repetido. A angioembolização complementa o tratamento quando há extravasamento de contraste. O sucesso independe do grau anatômico isoladamente: o que manda é a estabilidade hemodinâmica e a ausência de outra indicação cirúrgica (como peritonite).",
+      "Após esplenectomia, vacinar contra pneumococo, meningococo e Haemophilus influenzae tipo b, pelo risco de infecção fulminante pós-esplenectomia; idealmente a partir de 14 dias após a cirurgia, ou antes da alta se houver risco de perda de seguimento."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Grau alto de lesão esplênica na TC NÃO indica cirurgia por si só. Instabilidade hemodinâmica sim."
+      }
+     ]
+    },
+    {
+     "t": "Cirurgia de controle de danos",
+     "texto": [
+      "Em pacientes com sangramento grave, a cirurgia prolongada para reparar tudo leva à tríade letal: hipotermia, acidose e coagulopatia. A estratégia de controle de danos divide o tratamento em etapas: laparotomia abreviada para controlar sangramento (compressas, ligaduras, esplenectomia) e contaminação (grampear alças), fechamento temporário do abdome; correção da fisiologia na UTI (aquecimento, hemocomponentes, correção da acidose); e, em 24 a 48 horas, reoperação para reparo definitivo.",
+      "A síndrome compartimental abdominal é complicação dessa fase: pressão intra-abdominal sustentada acima de 20 mmHg associada a nova disfunção orgânica (oligúria, aumento de pressão de via aérea, hipotensão). A pressão é medida pela bexiga, e o tratamento definitivo é a descompressão cirúrgica."
+     ]
+    },
+    {
+     "t": "Trauma pélvico",
+     "texto": [
+      "Fraturas de pelve por alta energia podem causar hemorragia exsanguinante, sobretudo pelo plexo venoso pré-sacral e por fragmentos ósseos; as lesões arteriais respondem por uma minoria. A fratura em 'livro aberto' (compressão anteroposterior) aumenta o volume pélvico e o sangramento.",
+      "Diante de choque com suspeita de fratura de pelve, aplica-se a cinta pélvica (ou um lençol) centrada nos trocânteres maiores, e não nas cristas ilíacas. Não se repete a compressão manual da pelve ao exame, para não desfazer coágulos. Com instabilidade persistente, as opções são tamponamento pré-peritoneal, fixação externa e angioembolização, muitas vezes combinadas; o REBOA é recurso de exceção em centros especializados."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Paciente instável com FAST negativo e fratura de pelve na radiografia: o sangramento está no retroperitônio — cinta pélvica e angiografia/tamponamento, não laparotomia."
+      }
+     ]
+    },
+    {
+     "t": "Lesões urológicas",
+     "texto": [
+      "A lesão de uretra posterior (membranosa) acompanha fraturas de pelve; a anterior (bulbar) ocorre em queda a cavaleiro. Suspeita-se com sangue no meato uretral, hematoma perineal ou escrotal e próstata elevada ao toque. A sonda vesical é contraindicada até a uretrocistografia retrógrada; se houver lesão, faz-se cistostomia suprapúbica.",
+      "A lesão de bexiga pode ser extraperitoneal (mais comum, associada à fratura de pelve, tratada com sonda vesical) ou intraperitoneal (bexiga cheia que se rompe na cúpula, exige reparo cirúrgico). O diagnóstico é por cistografia (convencional ou por TC). Lesões renais contusas são, na maioria, tratadas sem cirurgia.",
+      "No trauma renal, a hematúria (macro ou microscópica com choque) indica investigação por tomografia com contraste e fase excretora. A maioria das lesões contusas, mesmo de grau elevado, é tratada de forma conservadora no paciente estável, com embolização se houver sangramento ativo; a exploração cirúrgica fica para instabilidade persistente, hematoma retroperitoneal pulsátil ou em expansão e avulsão do pedículo. Na laparotomia por trauma penetrante, hematomas retroperitoneais centrais (zona 1) são sempre explorados, enquanto hematomas laterais (zona 2) e pélvicos (zona 3) por trauma contuso estáveis geralmente não são abertos."
+     ],
+     "tabela": {
+      "cab": [
+       "Lesão de bexiga",
+       "Mecanismo",
+       "Imagem",
+       "Tratamento"
+      ],
+      "linhas": [
+       [
+        "Extraperitoneal",
+        "Fratura de pelve",
+        "Contraste em 'chama de vela' ao redor da bexiga",
+        "Sonda vesical por 10–14 dias"
+       ],
+       [
+        "Intraperitoneal",
+        "Trauma com bexiga cheia (ruptura da cúpula)",
+        "Contraste entre alças",
+        "Reparo cirúrgico"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Instável + FAST positivo no trauma contuso: laparotomia.",
+      "Estável: TC com contraste; baço/fígado tratados sem cirurgia se estável.",
+      "FAF penetrante na cavidade: em geral laparotomia; FAB anterior estável: exploração local/observação seriada.",
+      "Cinta pélvica no nível dos trocânteres maiores.",
+      "Sangue no meato: uretrocistografia retrógrada antes de sondar.",
+      "Tríade letal: hipotermia, acidose, coagulopatia → controle de danos.",
+      "Síndrome compartimental abdominal: PIA > 20 mmHg + nova disfunção orgânica."
+     ]
+    }
+   ],
+   "refs": [
+    "American College of Surgeons. ATLS — Student Course Manual, 10ª ed., 2018; ATLS 11ª ed., 2025",
+    "WSES/AAST — Splenic trauma guidelines (Coccolini et al., World J Emerg Surg 2017) e Liver trauma guidelines (2020)",
+    "WSES — Pelvic trauma guidelines (Coccolini et al., World J Emerg Surg 2017)",
+    "WSACS — Consensus definitions and clinical practice guidelines for intra-abdominal hypertension, 2013",
+    "Sabiston — Tratado de Cirurgia, 21ª ed."
+   ]
+  },
+  {
+   "tema": "TCE e trauma raquimedular",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Fisiopatologia e lesão secundária",
+     "texto": [
+      "O traumatismo cranioencefálico (TCE) é a principal causa de morte e incapacidade no trauma. A lesão primária ocorre no impacto e não pode ser revertida; o objetivo do tratamento é evitar a lesão secundária, causada por hipotensão, hipóxia, hipercapnia, hipoglicemia, hipertermia, convulsões e hipertensão intracraniana. Um único episódio de hipotensão ou de hipóxia aumenta de forma importante a mortalidade.",
+      "A doutrina de Monro-Kellie explica a hipertensão intracraniana: o crânio é uma caixa rígida com cérebro, sangue e liquor; quando um hematoma cresce, os outros compartimentos compensam até certo limite, a partir do qual a pressão intracraniana sobe rapidamente. A pressão de perfusão cerebral (PPC) é a PAM menos a PIC, e por isso a hipotensão é tão danosa."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "No TCE, a prioridade é evitar hipotensão e hipóxia. A Brain Trauma Foundation (2016) recomenda PAS ≥ 100 mmHg entre 50 e 69 anos e ≥ 110 mmHg entre 15 e 49 anos ou acima de 70 anos; o ATLS 11 também fala em PAS > 100–110 mmHg conforme a idade."
+      }
+     ]
+    },
+    {
+     "t": "Glasgow e classificação",
+     "texto": [
+      "A Escala de Coma de Glasgow avalia abertura ocular (1–4), resposta verbal (1–5) e resposta motora (1–6), com total de 3 a 15. Registra-se a melhor resposta e, havendo assimetria motora, considera-se o melhor lado. Desde 2018 usa-se o Glasgow-P: subtrai-se do total o número de pupilas que não reagem à luz (0, 1 ou 2), com escore final de 1 a 15. O TCE é classificado em leve (13–15), moderado (9–12) e grave (3–8)."
+     ],
+     "tabela": {
+      "cab": [
+       "Item",
+       "Pontuação máxima",
+       "Detalhes"
+      ],
+      "linhas": [
+       [
+        "Abertura ocular",
+        "4",
+        "Espontânea 4, ao som 3, à pressão 2, ausente 1"
+       ],
+       [
+        "Resposta verbal",
+        "5",
+        "Orientado 5, confuso 4, palavras 3, sons 2, ausente 1"
+       ],
+       [
+        "Resposta motora",
+        "6",
+        "Obedece 6, localiza 5, flexão normal 4, flexão anormal 3, extensão 2, ausente 1"
+       ],
+       [
+        "Reatividade pupilar (Glasgow-P)",
+        "subtrai 0 a 2",
+        "Ambas reagem 0; uma não reage −1; nenhuma reage −2"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Hematomas e lesões intracranianas",
+     "tabela": {
+      "cab": [
+       "Lesão",
+       "Origem",
+       "Clínica",
+       "TC"
+      ],
+      "linhas": [
+       [
+        "Hematoma extradural (epidural)",
+        "Artéria meníngea média (fratura temporal)",
+        "Intervalo lúcido clássico, deterioração rápida",
+        "Lente biconvexa, não cruza suturas"
+       ],
+       [
+        "Hematoma subdural agudo",
+        "Veias-ponte",
+        "Idosos, alcoolistas, anticoagulados; pior prognóstico pela lesão parenquimatosa",
+        "Crescente (meia-lua), cruza suturas"
+       ],
+       [
+        "Contusão cerebral",
+        "Golpe e contragolpe",
+        "Frontal e temporal; pode aumentar nas primeiras 24 h",
+        "Áreas hiperdensas no parênquima"
+       ],
+       [
+        "Lesão axonal difusa",
+        "Aceleração-desaceleração rotacional",
+        "Coma prolongado desproporcional à TC",
+        "TC quase normal; RM mostra lesões"
+       ],
+       [
+        "Hemorragia subaracnóidea traumática",
+        "Vasos corticais",
+        "Cefaleia, meningismo",
+        "Sangue nos sulcos"
+       ]
+      ]
+     },
+     "texto": [
+      "Sinais de fratura de base de crânio são equimose periorbitária ('olhos de guaxinim'), equimose retroauricular (sinal de Battle), rinorreia ou otorreia de liquor e hemotímpano. Nesses casos, evitar sonda nasogástrica e intubação nasotraqueal."
+     ]
+    },
+    {
+     "t": "Tratamento do TCE grave",
+     "texto": [
+      "Via aérea definitiva (Glasgow ≤ 8), oxigenação adequada, normocapnia (PaCO2 35–45 mmHg) e PAS nos alvos da idade são a base. Cabeceira elevada a 30°, cabeça na linha média, sedação e analgesia, normotermia e normoglicemia. Tomografia de crânio assim que o paciente estiver estável e avaliação neurocirúrgica precoce; hematomas com efeito de massa são drenados.",
+      "Diante de sinais de herniação (anisocoria, postura de descerebração, tríade de Cushing — hipertensão, bradicardia e respiração irregular), usam-se terapia hiperosmolar (manitol 0,25–1 g/kg ou solução salina hipertônica, que é preferida no hipotenso) e hiperventilação breve como ponte para a cirurgia. A hiperventilação prolongada causa vasoconstrição e isquemia, e não deve ser usada rotineiramente.",
+      "Corticoides não são indicados no TCE (aumentaram mortalidade no estudo CRASH). A profilaxia anticonvulsivante com fenitoína (ou levetiracetam) por 7 dias reduz convulsões precoces no TCE grave, sem efeito nas tardias. O ácido tranexâmico até 3 horas reduziu morte relacionada ao TCE em pacientes com TCE leve a moderado no CRASH-3."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Hiperventilação profilática e corticoide no TCE são condutas erradas. Hiperventilação só como ponte em herniação iminente."
+      }
+     ]
+    },
+    {
+     "t": "TCE leve: quem precisa de tomografia",
+     "texto": [
+      "A maioria dos TCE é leve. A regra canadense (Canadian CT Head Rule) se aplica a pacientes com Glasgow 13–15 que tiveram perda de consciência, amnésia ou desorientação testemunhadas. Indica TC se houver alto risco (Glasgow < 15 duas horas após o trauma, suspeita de fratura aberta ou afundamento, sinais de fratura de base de crânio, dois ou mais episódios de vômito, idade ≥ 65 anos) ou médio risco (amnésia retrógrada ≥ 30 minutos, mecanismo perigoso, como atropelamento, ejeção do veículo ou queda de mais de 1 metro ou 5 degraus).",
+      "Pacientes em uso de anticoagulantes ou com coagulopatia não foram incluídos na regra e, em geral, fazem TC mesmo com TCE leve. A alta exige acompanhante e orientações sobre sinais de alarme."
+     ]
+    },
+    {
+     "t": "Trauma raquimedular",
+     "texto": [
+      "Todo politraumatizado é tratado como portador de lesão de coluna até que ela seja excluída. A 11ª edição do ATLS reforça a restrição de movimento seletiva, com base em critérios clínicos, e não o uso indiscriminado de colar e prancha. Para dispensar imagem da coluna cervical usam-se os critérios NEXUS (paciente alerta, sem intoxicação, sem dor na linha média posterior, sem déficit neurológico focal e sem lesão dolorosa que distraia) ou a regra canadense da coluna cervical. Quando a imagem é necessária, a tomografia é o exame de escolha no adulto.",
+      "Choque neurogênico e choque medular são conceitos diferentes. O choque neurogênico é hemodinâmico: perda do tônus simpático em lesões acima de T6, com hipotensão, bradicardia e pele quente; trata-se com volume criterioso, vasopressor e atropina se bradicardia. O choque medular é neurológico: flacidez e arreflexia transitórias abaixo da lesão, cujo fim é marcado pelo retorno do reflexo bulbocavernoso. Antes de atribuir hipotensão ao choque neurogênico, exclua hemorragia."
+     ],
+     "tabela": {
+      "cab": [
+       "Síndrome medular incompleta",
+       "Mecanismo típico",
+       "Achados"
+      ],
+      "linhas": [
+       [
+        "Centromedular",
+        "Hiperextensão em idoso com espondilose",
+        "Fraqueza maior nos membros superiores que nos inferiores"
+       ],
+       [
+        "Anterior",
+        "Isquemia da artéria espinal anterior, flexão",
+        "Paraplegia e perda de dor/temperatura; propriocepção preservada; pior prognóstico"
+       ],
+       [
+        "Brown-Séquard",
+        "Hemissecção (ferimento penetrante)",
+        "Perda motora e proprioceptiva ipsilateral; dor e temperatura contralateral"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tratamento da lesão medular",
+     "texto": [
+      "O cuidado inclui manter perfusão medular (evitar hipotensão; muitos centros usam PAM de 85–90 mmHg na primeira semana, com nível de evidência baixo), imobilização adequada, avaliação da instabilidade e descompressão cirúrgica precoce quando indicada. A metilprednisolona em altas doses não é recomendada de rotina pelos riscos (infecção, hemorragia digestiva). Atenção à disfunção respiratória em lesões cervicais altas (o diafragma é inervado por C3–C5), à bexiga neurogênica, ao íleo e à profilaxia de trombose."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Intervalo lúcido + lente biconvexa = hematoma extradural (artéria meníngea média): drenagem.",
+      "Idoso anticoagulado + crescente = subdural.",
+      "Glasgow-P: subtrai o número de pupilas não reativas.",
+      "Herniação: terapia hiperosmolar e hiperventilação breve como ponte; corticoide nunca.",
+      "Hipotensão + bradicardia + pele quente após trauma cervical = choque neurogênico (excluir hemorragia).",
+      "Retorno do bulbocavernoso = fim do choque medular.",
+      "NEXUS negativo: dispensa imagem da coluna cervical."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Tríade de Cushing — 'HBR': Hipertensão, Bradicardia, Respiração irregular = hipertensão intracraniana grave."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Brain Trauma Foundation. Guidelines for the Management of Severe Traumatic Brain Injury, 4ª ed., 2016",
+    "American College of Surgeons. ATLS — 10ª ed., 2018; ATLS 11ª ed., 2025 (resumo em Injury 2026;57(4):113079)",
+    "Teasdale G et al. Glasgow Coma Scale-Pupils (GCS-P), J Neurosurg 2018",
+    "Stiell IG et al. Canadian CT Head Rule, Lancet 2001; NEXUS (Hoffman JR et al., NEJM 2000)",
+    "CRASH Trial Collaborators, Lancet 2004/2005; CRASH-3, Lancet 2019",
+    "AO Spine/ Fehlings MG et al. Clinical practice guideline for acute spinal cord injury, Global Spine J 2017"
+   ]
+  },
+  {
+   "tema": "Queimaduras",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Epidemiologia e primeiro atendimento",
+     "texto": [
+      "As queimaduras são um problema de saúde pública no Brasil, com grande número de casos domésticos: escaldaduras por líquidos quentes em crianças pequenas, álcool líquido e chamas em adultos e queimaduras elétricas em trabalhadores. O atendimento inicial segue o ATLS: a queimadura é uma lesão traumática e pode coexistir com outras lesões (quedas, explosões, colisões).",
+      "A primeira medida é interromper o processo de queimadura: remover roupas e adornos (anéis, pulseiras, antes que o edema os torne garrotes), apagar chamas e, em queimaduras pequenas, resfriar a área com água corrente em temperatura ambiente por alguns minutos. Gelo e resfriamento de grandes áreas são contraindicados, pelo risco de hipotermia e de aprofundar a lesão. Em queimaduras químicas, retira-se o pó seco e irriga-se abundantemente com água; não se tenta neutralizar.",
+      "Depois vem a avaliação primária completa, cobrindo o paciente com mantas limpas e secas para prevenir hipotermia."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Queimadura não causa rebaixamento nem choque nas primeiras horas. Se o paciente queimado chega hipotenso ou rebaixado logo após o evento, procure trauma associado, intoxicação por CO ou cianeto."
+      }
+     ]
+    },
+    {
+     "t": "Via aérea e lesão inalatória",
+     "texto": [
+      "A lesão térmica da via aérea superior causa edema progressivo nas primeiras horas, que pode fechar a via aérea de forma súbita. Suspeita-se de lesão inalatória quando há queimadura em ambiente fechado, queimadura facial ou cervical, chamuscamento de cílios e vibrissas, fuligem na orofaringe ou no escarro, rouquidão, estridor e alteração da consciência. Diante desses sinais, sobretudo rouquidão, estridor ou queimadura circunferencial do pescoço, a intubação deve ser precoce, com tubo de bom calibre, antes que o edema a torne impossível.",
+      "A intoxicação por monóxido de carbono deve ser presumida em quem esteve em ambiente fechado. A oximetria de pulso convencional não distingue carboxiemoglobina e pode mostrar saturação normal; o diagnóstico é pela dosagem de carboxiemoglobina na gasometria (co-oximetria). O tratamento é oxigênio a 100%, que reduz a meia-vida da carboxiemoglobina de cerca de 4 horas para menos de 1 hora; a câmara hiperbárica é reservada a casos selecionados. A intoxicação por cianeto (fumaça de plásticos e espumas) se manifesta por acidose lática grave inexplicada e é tratada com hidroxocobalamina."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "SpO2 de 99% não afasta intoxicação por CO. A cor 'vermelho-cereja' é achado tardio e raro."
+      }
+     ]
+    },
+    {
+     "t": "Profundidade da queimadura",
+     "tabela": {
+      "cab": [
+       "Profundidade",
+       "Camadas",
+       "Aspecto",
+       "Dor",
+       "Evolução"
+      ],
+      "linhas": [
+       [
+        "1º grau (superficial)",
+        "Epiderme",
+        "Eritema, sem bolhas",
+        "Dolorosa",
+        "Cura em poucos dias, sem cicatriz; não entra no cálculo da SCQ"
+       ],
+       [
+        "2º grau superficial",
+        "Epiderme + derme superficial",
+        "Bolhas, leito rosado, úmido, enchimento capilar presente",
+        "Muito dolorosa",
+        "Cura em ~2–3 semanas"
+       ],
+       [
+        "2º grau profundo",
+        "Derme profunda",
+        "Leito pálido ou mosqueado, menos úmido",
+        "Dor reduzida",
+        "Cura lenta, cicatriz; frequentemente enxerto"
+       ],
+       [
+        "3º grau (espessura total)",
+        "Toda a derme",
+        "Branco nacarado ou acastanhado, seco, couro, vasos trombosados",
+        "Indolor",
+        "Exige desbridamento e enxerto"
+       ],
+       [
+        "4º grau",
+        "Músculo, tendão, osso",
+        "Carbonização",
+        "Indolor",
+        "Desbridamento extenso, amputação"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Cálculo da superfície corporal queimada",
+     "texto": [
+      "A superfície corporal queimada (SCQ) inclui apenas queimaduras de 2º e 3º graus. No adulto usa-se a regra dos nove de Wallace: cabeça e pescoço 9%, cada membro superior 9%, tronco anterior 18%, tronco posterior 18%, cada membro inferior 18% e períneo 1%. Em crianças, a cabeça é proporcionalmente maior e os membros inferiores menores, por isso a tabela de Lund-Browder é a mais precisa (por exemplo, no lactente a cabeça representa cerca de 18%). Para queimaduras irregulares, a palma da mão do paciente (incluindo os dedos) corresponde a aproximadamente 1% da SCQ.",
+      "A estimativa errada da SCQ (geralmente para mais) é a principal causa de hidratação excessiva."
+     ]
+    },
+    {
+     "t": "Reposição volêmica",
+     "texto": [
+      "A reposição formal é indicada em queimaduras extensas, classicamente acima de 20% da SCQ em adultos e acima de 10% em crianças. O ATLS (10ª edição) recomenda iniciar com Ringer lactato em 2 mL × peso (kg) × %SCQ em adultos, 3 mL em crianças e 4 mL nas queimaduras elétricas, metade nas primeiras 8 horas a contar do momento da queimadura (não da chegada) e a outra metade nas 16 horas seguintes. Crianças pequenas também recebem solução de manutenção com glicose. A fórmula de Parkland original usava 4 mL/kg/%SCQ; o resumo de 2025 das diretrizes da American Burn Association também recomenda iniciar com 2 mL/kg/%SCQ, para reduzir a hidratação excessiva ('fluid creep').",
+      "A fórmula é apenas ponto de partida: o volume é ajustado de hora em hora pela diurese, que é o principal parâmetro. A ABA desaconselha a monitoração invasiva de rotina para guiar a reposição e sugere considerar albumina nas primeiras 24 horas em queimaduras extensas ou quando a necessidade de cristaloide aumenta progressivamente."
+     ],
+     "tabela": {
+      "cab": [
+       "Paciente",
+       "Volume inicial (24 h)",
+       "Meta de diurese"
+      ],
+      "linhas": [
+       [
+        "Adulto",
+        "2 mL × kg × %SCQ",
+        "0,5 mL/kg/h (~30–50 mL/h)"
+       ],
+       [
+        "Criança (≤ 30 kg)",
+        "3 mL × kg × %SCQ + manutenção com glicose",
+        "1 mL/kg/h"
+       ],
+       [
+        "Queimadura elétrica",
+        "4 mL × kg × %SCQ",
+        "1–1,5 mL/kg/h até clarear a urina (mioglobinúria)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Exemplo: adulto de 70 kg com 40% de SCQ → 2 × 70 × 40 = 5.600 mL em 24 h: 2.800 mL nas primeiras 8 h (350 mL/h) e 2.800 mL nas 16 h seguintes (175 mL/h). Se a queimadura ocorreu 2 h antes, os 2.800 mL correm em 6 h."
+      }
+     ]
+    },
+    {
+     "t": "Cuidados locais, escarotomia e situações especiais",
+     "texto": [
+      "Queimaduras de espessura total circunferenciais formam uma escara rígida que pode comprimir o tórax (restringindo a ventilação) ou os membros (síndrome compartimental com isquemia distal). A escarotomia, incisão da escara até o subcutâneo, é feita quando há comprometimento ventilatório ou circulatório; na queimadura elétrica pode ser necessária fasciotomia.",
+      "No cuidado local, limpa-se a ferida e usam-se curativos ou agentes tópicos como a sulfadiazina de prata a 1%. Antibiótico sistêmico profilático não é indicado; trata-se a infecção quando comprovada. Faz-se profilaxia do tétano conforme a situação vacinal e analgesia potente com opioide IV, além de suporte nutricional precoce. A excisão precoce e o enxerto das áreas profundas reduzem infecção e tempo de internação.",
+      "Na queimadura elétrica, a lesão de pele subestima a lesão profunda: solicite ECG e monitoração (arritmias), CPK e pesquisa de mioglobinúria (rabdomiólise e lesão renal), e fique atento à síndrome compartimental. Em crianças, desconfie de maus-tratos quando a história não condiz com a lesão, há atraso na procura de atendimento ou o padrão sugere imersão ('em luva' ou 'em meia', com bordas nítidas e poupando pregas) ou queimaduras por cigarro."
+     ]
+    },
+    {
+     "t": "Transferência para centro de queimados",
+     "texto": [
+      "Após estabilização, encaminha-se a um centro de tratamento de queimados o paciente com queimaduras de 2º e 3º graus acima de 10% da SCQ, qualquer queimadura de 3º grau, lesões em face, mãos, pés, genitália, períneo ou grandes articulações, queimaduras elétricas (inclusive por raio) e químicas, lesão inalatória, comorbidades que dificultem o tratamento, trauma associado e crianças em hospitais sem estrutura pediátrica. Na Bahia, a referência estadual é o Centro de Tratamento de Queimados do Hospital Geral do Estado (HGE), em Salvador, acionado pela central de regulação."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Cálculo de volume: 2 mL (adulto), 3 mL (criança), 4 mL (elétrica) × kg × %SCQ; metade em 8 h a partir da queimadura.",
+      "1º grau não entra no cálculo da SCQ.",
+      "Meta de diurese: 0,5 mL/kg/h no adulto; 1 mL/kg/h na criança; 1–1,5 mL/kg/h na elétrica com mioglobinúria.",
+      "Rouquidão, estridor, fuligem: intubação precoce.",
+      "Oximetria normal não exclui CO; tratar com O2 a 100%.",
+      "Queimadura circunferencial com isquemia ou restrição respiratória: escarotomia.",
+      "Sem antibiótico sistêmico profilático; sim à profilaxia do tétano."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Na conta de hidratação, sempre verifique quanto tempo se passou desde a queimadura: o tempo das primeiras 8 horas começa no acidente, não na admissão."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "American College of Surgeons. ATLS — Student Course Manual, 10ª ed., 2018 (cap. Lesões térmicas); ATLS 11ª ed., 2025",
+    "American Burn Association — Practice guidelines on burn resuscitation, resumidas em Am Fam Physician 2025;112(2):219-220",
+    "Ministério da Saúde. Cartilha para tratamento de emergência das queimaduras, 2012",
+    "Sabiston — Tratado de Cirurgia, 21ª ed.",
+    "Tratado de Pediatria da SBP, 5ª ed. (queimaduras na infância e maus-tratos)"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-suic01",
+   "area": "cm",
+   "tema": "Avaliação de risco de suicídio",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 28 anos é atendida em UPA de Feira de Santana após ingerir 20 comprimidos de amitriptilina. Após estabilização clínica e 24 h de observação, está lúcida, com ECG normal, e pede alta dizendo que 'foi um momento de raiva'.",
+   "enunciado": "Qual a conduta adequada?",
+   "alternativas": [
+    "Dar alta, pois o quadro clínico se resolveu e a paciente nega ideação atual",
+    "Dar alta e notificar apenas se houver nova tentativa",
+    "Notificar como violência autoprovocada e realizar avaliação de risco de suicídio antes de decidir a alta e o seguimento",
+    "Aplicar a escala SAD PERSONS e dar alta se a pontuação for baixa",
+    "Internar compulsoriamente em hospital psiquiátrico, pois toda tentativa exige internação"
+   ],
+   "correta": 2,
+   "comentario": "Tentativa de suicídio é de notificação compulsória (Lei 13.819/2019) e imediata ao município (Portaria de Consolidação nº 4/2017). Antes da alta, toda pessoa após tentativa deve passar por avaliação psicossocial, com plano de segurança e seguimento precoce; escalas não substituem a avaliação clínica (NICE NG225, 2022). Nem toda tentativa exige internação: depende do risco."
+  },
+  {
+   "id": "f-suic02",
+   "area": "cm",
+   "tema": "Avaliação de risco de suicídio",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 67 anos, viúvo há 6 meses, mora sozinho, com DPOC e alcoolismo, refere à médica de família que 'não vê mais sentido em nada'. Ao ser perguntado, diz que pensou em usar o revólver que guarda em casa, mas ainda não decidiu.",
+   "enunciado": "Sobre este caso, assinale a correta.",
+   "alternativas": [
+    "Perguntar sobre o plano pode estimular o ato e deve ser evitado",
+    "Trata-se de risco baixo, pois não houve tentativa prévia",
+    "Há múltiplos fatores de risco e plano com acesso a meio letal; a conduta inclui não deixá-lo sozinho, retirar a arma com apoio da família e avaliação psiquiátrica urgente",
+    "A conduta é iniciar antidepressivo e reavaliar em 30 dias",
+    "A presença de doença crônica é fator de proteção por manter contato com o serviço"
+   ],
+   "correta": 2,
+   "comentario": "Homem idoso, viúvo recente, isolado, com doença crônica, uso de álcool, desesperança e plano com acesso a arma de fogo: risco alto. A conduta inclui supervisão, restrição de meios e avaliação de urgência, com possibilidade de internação (ABP/CFM 2014; OMS LIVE LIFE 2021). Perguntar diretamente não aumenta o risco."
+  },
+  {
+   "id": "f-suic03",
+   "area": "cm",
+   "tema": "Avaliação de risco de suicídio",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Adolescente de 15 anos é levada pela escola à UBS por cortes superficiais repetidos nos antebraços. Nega desejo de morrer.",
+   "enunciado": "Cite as duas comunicações obrigatórias neste caso, segundo a Lei 13.819/2019.",
+   "resposta": "Notificação compulsória da violência autoprovocada (automutilação) pela unidade de saúde à autoridade sanitária (ficha do Sinan de violência interpessoal/autoprovocada) e comunicação ao conselho tutelar, por se tratar de adolescente (a escola também deve notificar o conselho tutelar).",
+   "comentario": "A lei considera violência autoprovocada a automutilação com ou sem ideação suicida, e a notificação é sigilosa. Para menores de 18 anos, o conselho tutelar recebe a notificação (Lei 13.819/2019, art. 6º). Além disso, avaliar o risco, acolher a família e articular CAPSi/APS."
+  },
+  {
+   "id": "f-atls01",
+   "area": "cir",
+   "tema": "Atendimento inicial e via aérea",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Motociclista de 24 anos chega ao HGE após colisão com caminhão. Está agitado, gemente, com sangue em orofaringe e fratura evidente de mandíbula bilateral. Há sangramento pulsátil em coxa direita com poça de sangue na maca. FC 132 bpm, PA 88/50 mmHg, SpO2 89%.",
+   "enunciado": "Qual a primeira medida?",
+   "alternativas": [
+    "Intubação orotraqueal imediata",
+    "Torniquete proximal à lesão da coxa",
+    "Acesso venoso central e 2 L de cristaloide",
+    "FAST abdominal",
+    "Tomografia de crânio e face"
+   ],
+   "correta": 1,
+   "comentario": "Pelo ATLS 11ª edição (sequência xABCDE), a hemorragia externa exsanguinante é controlada antes da via aérea — o que se faz em segundos com torniquete ou pressão direta. Logo depois, a via aérea (aspiração e via aérea definitiva, pois há fratura mandibular bilateral com risco de obstrução). Grandes volumes de cristaloide são desaconselhados."
+  },
+  {
+   "id": "f-atls02",
+   "area": "cir",
+   "tema": "Atendimento inicial e via aérea",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 40 anos, vítima de queda de 6 metros, chega com Glasgow 7, respiração ruidosa e SpO2 92% com máscara. Após três tentativas, a equipe não consegue intubá-lo nem ventilá-lo adequadamente com bolsa-válvula-máscara; a saturação cai para 75%.",
+   "enunciado": "A conduta imediata é:",
+   "alternativas": [
+    "Nova tentativa de intubação com outro operador",
+    "Máscara laríngea e transferência",
+    "Cricotireoidostomia cirúrgica",
+    "Traqueostomia formal no centro cirúrgico",
+    "Intubação nasotraqueal às cegas"
+   ],
+   "correta": 2,
+   "comentario": "Cenário de 'não intubo, não oxigeno': indica via aérea cirúrgica imediata, e no adulto a cricotireoidostomia cirúrgica é a técnica de escolha por ser rápida (ATLS 10ª e 11ª ed.). Dispositivo supraglótico pode ser ponte se ventilar, mas não é via aérea definitiva; nasotraqueal às cegas exige respiração espontânea e é contraindicada se suspeita de fratura de base de crânio."
+  },
+  {
+   "id": "f-atls03",
+   "area": "cir",
+   "tema": "Atendimento inicial e via aérea",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Vítima de atropelamento, 30 anos, 70 kg, chega com FC 125 bpm, PA 85/60 mmHg, pressão de pulso reduzida, ansioso e confuso, diurese escassa. Déficit de base de −8.",
+   "enunciado": "Classifique o choque segundo o ATLS e cite duas medidas de reanimação indicadas.",
+   "resposta": "Choque classe III (perda estimada de 31–40% da volemia). Medidas: ativar protocolo de transfusão maciça com hemocomponentes balanceados (1:1:1) ou sangue total, ácido tranexâmico 1 g em 10 min + 1 g em 8 h (dentro de 3 h), hipotensão permissiva com mínimo de cristaloide e controle precoce da fonte de sangramento.",
+   "comentario": "Taquicardia, hipotensão, pressão de pulso reduzida, confusão e déficit de base entre −6 e −10 caracterizam classe III (ATLS 10ª ed.). A 11ª edição reforça a reanimação de controle de danos: menos cristaloide, hemocomponentes precoces e controle cirúrgico/angiográfico do sangramento."
+  },
+  {
+   "id": "f-ttor01",
+   "area": "cir",
+   "tema": "Trauma torácico",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 35 anos, vítima de colisão automobilística, é intubado na sala de emergência. Minutos depois apresenta PA 70/40 mmHg, FC 140 bpm, aumento da pressão de pico no ventilador, murmúrio abolido e hipertimpanismo à direita e turgência jugular.",
+   "enunciado": "A conduta imediata é:",
+   "alternativas": [
+    "Radiografia de tórax no leito para confirmar o diagnóstico",
+    "Pericardiocentese guiada por ultrassom",
+    "Descompressão por agulha no 4º/5º espaço intercostal entre as linhas axilares anterior e média ou toracostomia digital, seguida de drenagem",
+    "Toracotomia de reanimação",
+    "Aumentar a PEEP para melhorar a oxigenação"
+   ],
+   "correta": 2,
+   "comentario": "Pneumotórax hipertensivo, comum após início da ventilação com pressão positiva. O diagnóstico é clínico e a descompressão é imediata; no adulto o ATLS (10ª/11ª ed.) recomenda o 4º/5º EIC entre as linhas axilares anterior e média, ou toracostomia digital, seguida de dreno de tórax."
+  },
+  {
+   "id": "f-ttor02",
+   "area": "cir",
+   "tema": "Trauma torácico",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Jovem de 22 anos com ferimento por arma de fogo no hemitórax esquerdo. Após drenagem torácica, saem 1.700 mL de sangue imediatamente. PA 90/60 mmHg após transfusão de 2 concentrados de hemácias.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Observar o débito do dreno por 4 horas",
+    "Tomografia de tórax com contraste",
+    "Segundo dreno de tórax",
+    "Toracotomia",
+    "Videotoracoscopia eletiva em 3 a 5 dias"
+   ],
+   "correta": 3,
+   "comentario": "Drenagem imediata ≥ 1.500 mL caracteriza hemotórax maciço com indicação de toracotomia (ATLS 10ª ed.); também indicam débito de ~200 mL/h por 2–4 h e necessidade persistente de transfusão. Videotoracoscopia é para hemotórax retido em paciente estável."
+  },
+  {
+   "id": "f-ttor03",
+   "area": "cir",
+   "tema": "Trauma torácico",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Motorista de 45 anos, colisão frontal a alta velocidade, hemodinamicamente estável. A radiografia de tórax mostra mediastino alargado, apagamento do botão aórtico e desvio da sonda gástrica para a direita.",
+   "enunciado": "Qual a principal hipótese, o local mais frequente da lesão e o exame para confirmar?",
+   "resposta": "Ruptura traumática (contida) de aorta torácica, mais frequente no istmo aórtico (junto ao ligamento arterioso, distal à subclávia esquerda); confirmar com angiotomografia de tórax.",
+   "comentario": "Mecanismo de desaceleração e achados radiográficos clássicos. Enquanto aguarda o reparo (preferencialmente endovascular), controlam-se FC e PA com betabloqueador, desde que não haja outras lesões hemorrágicas (ATLS 10ª ed.; Sabiston)."
+  },
+  {
+   "id": "f-tabd01",
+   "area": "cir",
+   "tema": "Trauma abdominal e pélvico",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 32 anos, vítima de queda de moto em rodovia do sul da Bahia, chega com PA 80/50 mmHg e FC 130 bpm após 1 L de cristaloide e 2 concentrados de hemácias. Via aérea pérvia, tórax sem alterações ao exame e à radiografia, pelve estável. FAST com líquido livre no espaço hepatorrenal e esplenorrenal.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Tomografia de abdome com contraste",
+    "Laparotomia exploradora",
+    "Angioembolização esplênica",
+    "Lavado peritoneal diagnóstico",
+    "Observação com hemoglobina seriada"
+   ],
+   "correta": 1,
+   "comentario": "Trauma contuso com instabilidade hemodinâmica e FAST positivo: indicação de laparotomia (ATLS 10ª/11ª ed.). Paciente instável não vai à tomografia; tratamento não operatório e embolização são reservados a pacientes estáveis ou que respondem à reanimação (WSES 2017)."
+  },
+  {
+   "id": "f-tabd02",
+   "area": "cir",
+   "tema": "Trauma abdominal e pélvico",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 50 anos, atropelado, está hipotenso (PA 78/40 mmHg) apesar de hemocomponentes. FAST sem líquido livre. Radiografia de tórax normal. Radiografia de pelve mostra diástase da sínfise púbica e alargamento da articulação sacroilíaca. Há sangue no meato uretral.",
+   "enunciado": "Assinale a sequência mais adequada.",
+   "alternativas": [
+    "Sondagem vesical para monitorar diurese e laparotomia",
+    "Cinta pélvica nos trocânteres maiores, evitar sondagem uretral e proceder a controle do sangramento pélvico (angioembolização e/ou tamponamento pré-peritoneal/fixação externa)",
+    "Tomografia de abdome e pelve antes de qualquer medida",
+    "Laparotomia exploradora com ligadura das artérias ilíacas internas",
+    "Repetir a compressão lateral da pelve para confirmar instabilidade"
+   ],
+   "correta": 1,
+   "comentario": "Fratura em livro aberto com choque e FAST negativo: sangramento retroperitoneal pélvico. Cinta pélvica centrada nos trocânteres, controle por angioembolização, tamponamento pré-peritoneal e fixação externa (WSES 2017; ATLS). Sangue no meato contraindica sonda até uretrocistografia retrógrada."
+  },
+  {
+   "id": "f-tabd03",
+   "area": "cir",
+   "tema": "Trauma abdominal e pélvico",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Paciente submetido a laparotomia de controle de danos por trauma hepático evolui na UTI com abdome tenso, oligúria e aumento das pressões de via aérea. A pressão vesical medida é de 28 mmHg.",
+   "enunciado": "Qual o diagnóstico e o tratamento definitivo?",
+   "resposta": "Síndrome compartimental abdominal (PIA > 20 mmHg com nova disfunção orgânica); tratamento definitivo: descompressão cirúrgica (laparotomia descompressiva com fechamento temporário da parede).",
+   "comentario": "Definição do consenso da WSACS (2013): pressão intra-abdominal sustentada > 20 mmHg associada a disfunção orgânica nova. Medidas clínicas (sedação, drenagem de coleções, balanço hídrico) não substituem a descompressão quando há disfunção."
+  },
+  {
+   "id": "f-tce01",
+   "area": "cir",
+   "tema": "TCE e trauma raquimedular",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Jovem de 19 anos é atingido na região temporal por uma pedrada. Perde a consciência por 1 minuto, recupera-se e conversa normalmente. Duas horas depois, na UPA, apresenta cefaleia intensa, vômitos, Glasgow 9 e midríase à direita.",
+   "enunciado": "O diagnóstico mais provável e o achado esperado na tomografia são:",
+   "alternativas": [
+    "Hematoma subdural agudo; imagem em crescente",
+    "Hematoma extradural; imagem biconvexa",
+    "Lesão axonal difusa; tomografia normal",
+    "Hemorragia subaracnóidea; sangue nas cisternas",
+    "Contusão por contragolpe; lesão occipital"
+   ],
+   "correta": 1,
+   "comentario": "Intervalo lúcido após trauma temporal, com deterioração rápida e anisocoria: hematoma extradural por lesão da artéria meníngea média, com imagem biconvexa que não cruza suturas. Conduta: via aérea, neuroproteção e drenagem neurocirúrgica de urgência (ATLS 10ª ed.; BTF 2016)."
+  },
+  {
+   "id": "f-tce02",
+   "area": "cir",
+   "tema": "TCE e trauma raquimedular",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 42 anos, TCE grave após capotamento, intubado. Durante o transporte para a tomografia, apresenta nova anisocoria e PA 170/90 mmHg com FC 50 bpm.",
+   "enunciado": "Qual medida NÃO está indicada?",
+   "alternativas": [
+    "Manter cabeceira elevada a 30° e cabeça na linha média",
+    "Solução salina hipertônica ou manitol",
+    "Hiperventilação breve como ponte até a cirurgia",
+    "Metilprednisolona em alta dose",
+    "Avaliação neurocirúrgica imediata"
+   ],
+   "correta": 3,
+   "comentario": "Sinais de herniação (anisocoria, tríade de Cushing). Indicadas: medidas posturais, terapia hiperosmolar, hiperventilação transitória e cirurgia. Corticoide aumenta a mortalidade no TCE (estudo CRASH) e não é indicado (BTF 2016)."
+  },
+  {
+   "id": "f-tce03",
+   "area": "cir",
+   "tema": "TCE e trauma raquimedular",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 30 anos mergulhou em rio raso no recôncavo baiano. Chega com tetraplegia, PA 80/45 mmHg, FC 48 bpm e extremidades quentes e secas. FAST e radiografias de tórax e pelve normais.",
+   "enunciado": "Qual o tipo de choque e duas medidas para tratá-lo?",
+   "resposta": "Choque neurogênico (perda do tônus simpático por lesão medular cervical). Tratamento: reposição volêmica criteriosa, vasopressor (como noradrenalina) para manter a perfusão e atropina para a bradicardia sintomática, após excluir hemorragia.",
+   "comentario": "Hipotensão com bradicardia e pele quente após lesão medular acima de T6 caracteriza choque neurogênico; difere do choque medular, que é a arreflexia flácida transitória (ATLS 10ª ed.; Fehlings et al., 2017). A hemorragia deve sempre ser excluída antes."
+  },
+  {
+   "id": "f-queim01",
+   "area": "cir",
+   "tema": "Queimaduras",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 40 anos, 80 kg, sofre queimadura por chama de álcool há 2 horas. Apresenta queimaduras de 2º e 3º graus em todo o tronco anterior e em todo o membro superior direito, além de eritema sem bolhas na face. Chega a um hospital regional da Bahia sem ter recebido nenhum volume.",
+   "enunciado": "Pelo ATLS (10ª ed.), quanto Ringer lactato deve ser infundido até completar 8 horas da queimadura?",
+   "alternativas": [
+    "1.080 mL em 6 horas",
+    "2.160 mL em 6 horas",
+    "2.160 mL em 8 horas",
+    "4.320 mL em 6 horas",
+    "2.400 mL em 6 horas"
+   ],
+   "correta": 1,
+   "comentario": "SCQ = tronco anterior 18% + membro superior 9% = 27% (o eritema da face é de 1º grau e não entra no cálculo). Volume de 24 h = 2 × 80 × 27 = 4.320 mL; metade (2.160 mL) nas primeiras 8 h contadas a partir da queimadura. Como já se passaram 2 h, os 2.160 mL correm nas 6 h restantes (360 mL/h), com ajuste pela diurese de 0,5 mL/kg/h (ATLS 10ª ed.; ABA, AFP 2025). A alternativa de 2.400 mL inclui erroneamente a face no cálculo (30%)."
+  },
+  {
+   "id": "f-queim02",
+   "area": "cir",
+   "tema": "Queimaduras",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 35 anos é resgatada de incêndio em apartamento. Está confusa, com fuligem nas narinas, rouquidão progressiva e queimaduras de 2º grau na face. SpO2 98% em ar ambiente.",
+   "enunciado": "Assinale a conduta correta.",
+   "alternativas": [
+    "A saturação normal exclui intoxicação por monóxido de carbono",
+    "Oxigênio a 100% e intubação orotraqueal precoce",
+    "Observar e intubar apenas se surgir estridor",
+    "Hidratação com 4 mL/kg/%SCQ por se tratar de queimadura de face",
+    "Antibiótico sistêmico profilático pela lesão inalatória"
+   ],
+   "correta": 1,
+   "comentario": "Sinais de lesão inalatória (ambiente fechado, fuligem, rouquidão progressiva) indicam intubação precoce, antes que o edema impossibilite. A confusão e a exposição à fumaça sugerem intoxicação por CO, que a oximetria convencional não detecta: oxigênio a 100% e dosagem de carboxiemoglobina (ATLS 10ª ed.). Antibiótico profilático não é indicado."
+  },
+  {
+   "id": "f-queim03",
+   "area": "cir",
+   "tema": "Queimaduras",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Eletricista de 28 anos sofre descarga de alta voltagem com lesão de entrada na mão e saída no pé. Queimaduras cutâneas em 8% da SCQ. A urina está escura e o antebraço, tenso e doloroso à extensão passiva dos dedos.",
+   "enunciado": "Cite a meta de diurese e duas complicações que exigem conduta imediata.",
+   "resposta": "Meta de diurese de 1–1,5 mL/kg/h até a urina clarear (mioglobinúria/rabdomiólise). Complicações: rabdomiólise com risco de lesão renal aguda; síndrome compartimental do antebraço (indica fasciotomia); arritmias cardíacas (ECG e monitoração).",
+   "comentario": "Na queimadura elétrica a pele subestima a lesão profunda; a reposição inicial é maior (4 mL × kg × %SCQ) e guiada pela diurese mais alta enquanto houver mioglobinúria (ATLS 10ª ed.). Dor à extensão passiva sugere síndrome compartimental."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-suic01",
+   "a": "cm",
+   "tema": "Avaliação de risco de suicídio",
+   "f": "Principal fator de risco isolado para suicídio?",
+   "v": "Tentativa prévia de suicídio."
+  },
+  {
+   "id": "c-suic02",
+   "a": "cm",
+   "tema": "Avaliação de risco de suicídio",
+   "f": "Perguntar sobre ideação suicida aumenta o risco?",
+   "v": "Não. Perguntar diretamente é recomendado e costuma aliviar."
+  },
+  {
+   "id": "c-suic03",
+   "a": "cm",
+   "tema": "Avaliação de risco de suicídio",
+   "f": "Prazo de notificação da tentativa de suicídio?",
+   "v": "Imediata (até 24 h) à secretaria municipal, ficha de violência interpessoal/autoprovocada."
+  },
+  {
+   "id": "c-suic04",
+   "a": "cm",
+   "tema": "Avaliação de risco de suicídio",
+   "f": "Lei que instituiu a Política Nacional de Prevenção da Automutilação e do Suicídio?",
+   "v": "Lei 13.819/2019."
+  },
+  {
+   "id": "c-suic05",
+   "a": "cm",
+   "tema": "Avaliação de risco de suicídio",
+   "f": "Fármacos com efeito antissuicida comprovado?",
+   "v": "Lítio (transtorno bipolar) e clozapina (esquizofrenia)."
+  },
+  {
+   "id": "c-suic06",
+   "a": "cm",
+   "tema": "Avaliação de risco de suicídio",
+   "f": "Componentes do plano de segurança?",
+   "v": "Sinais de alerta, estratégias de enfrentamento, pessoas de apoio, contatos (CVV 188, SAMU 192, CAPS) e restrição de meios."
+  },
+  {
+   "id": "c-atls01",
+   "a": "cir",
+   "tema": "Atendimento inicial e via aérea",
+   "f": "O que significa o 'x' do xABCDE?",
+   "v": "Controle da hemorragia externa exsanguinante, antes da via aérea (ATLS 11)."
+  },
+  {
+   "id": "c-atls02",
+   "a": "cir",
+   "tema": "Atendimento inicial e via aérea",
+   "f": "Glasgow que indica via aérea definitiva no trauma?",
+   "v": "Glasgow ≤ 8."
+  },
+  {
+   "id": "c-atls03",
+   "a": "cir",
+   "tema": "Atendimento inicial e via aérea",
+   "f": "Via aérea cirúrgica de escolha na criança pequena?",
+   "v": "Cricotireoidostomia por punção (a cirúrgica não é recomendada, classicamente < 12 anos)."
+  },
+  {
+   "id": "c-atls04",
+   "a": "cir",
+   "tema": "Atendimento inicial e via aérea",
+   "f": "Contraindicação à sonda vesical no trauma?",
+   "v": "Suspeita de lesão uretral: sangue no meato, hematoma perineal, próstata alta."
+  },
+  {
+   "id": "c-atls05",
+   "a": "cir",
+   "tema": "Atendimento inicial e via aérea",
+   "f": "Dose e janela do ácido tranexâmico no trauma?",
+   "v": "1 g IV em 10 min + 1 g em 8 h, iniciado até 3 h do trauma."
+  },
+  {
+   "id": "c-atls06",
+   "a": "cir",
+   "tema": "Atendimento inicial e via aérea",
+   "f": "Perda volêmica no choque classe II e III?",
+   "v": "Classe II: 15–30%; classe III: 31–40%."
+  },
+  {
+   "id": "c-ttor01",
+   "a": "cir",
+   "tema": "Trauma torácico",
+   "f": "Local da descompressão por agulha no adulto (ATLS 10/11)?",
+   "v": "4º ou 5º EIC, entre as linhas axilares anterior e média (criança: 2º EIC, linha hemiclavicular)."
+  },
+  {
+   "id": "c-ttor02",
+   "a": "cir",
+   "tema": "Trauma torácico",
+   "f": "Tratamento inicial do pneumotórax aberto?",
+   "v": "Curativo oclusivo fixado em 3 lados, depois dreno em incisão distante da ferida."
+  },
+  {
+   "id": "c-ttor03",
+   "a": "cir",
+   "tema": "Trauma torácico",
+   "f": "Critérios de toracotomia no hemotórax?",
+   "v": "≥ 1.500 mL imediatos, ~200 mL/h por 2–4 h, transfusão persistente ou instabilidade."
+  },
+  {
+   "id": "c-ttor04",
+   "a": "cir",
+   "tema": "Trauma torácico",
+   "f": "Tríade de Beck?",
+   "v": "Hipotensão, abafamento de bulhas e turgência jugular (tamponamento cardíaco)."
+  },
+  {
+   "id": "c-ttor05",
+   "a": "cir",
+   "tema": "Trauma torácico",
+   "f": "Local mais comum da ruptura traumática de aorta?",
+   "v": "Istmo aórtico, junto ao ligamento arterioso (distal à subclávia esquerda)."
+  },
+  {
+   "id": "c-ttor06",
+   "a": "cir",
+   "tema": "Trauma torácico",
+   "f": "Escape aéreo maciço persistente com dreno bem posicionado sugere?",
+   "v": "Lesão traqueobrônquica — confirmar com broncoscopia."
+  },
+  {
+   "id": "c-tabd01",
+   "a": "cir",
+   "tema": "Trauma abdominal e pélvico",
+   "f": "Órgão mais lesado no trauma abdominal contuso?",
+   "v": "Baço (seguido do fígado)."
+  },
+  {
+   "id": "c-tabd02",
+   "a": "cir",
+   "tema": "Trauma abdominal e pélvico",
+   "f": "Janelas do FAST?",
+   "v": "Pericárdica (subxifoide), hepatorrenal, esplenorrenal e pélvica."
+  },
+  {
+   "id": "c-tabd03",
+   "a": "cir",
+   "tema": "Trauma abdominal e pélvico",
+   "f": "Onde posicionar a cinta pélvica?",
+   "v": "Centrada nos trocânteres maiores do fêmur."
+  },
+  {
+   "id": "c-tabd04",
+   "a": "cir",
+   "tema": "Trauma abdominal e pélvico",
+   "f": "Tríade letal do trauma?",
+   "v": "Hipotermia, acidose e coagulopatia."
+  },
+  {
+   "id": "c-tabd05",
+   "a": "cir",
+   "tema": "Trauma abdominal e pélvico",
+   "f": "Ruptura de bexiga que exige cirurgia?",
+   "v": "Intraperitoneal (a extraperitoneal costuma ser tratada com sonda vesical)."
+  },
+  {
+   "id": "c-tabd06",
+   "a": "cir",
+   "tema": "Trauma abdominal e pélvico",
+   "f": "Sinal do cinto de segurança sugere quais lesões?",
+   "v": "Víscera oca/mesentério e fratura de Chance da coluna lombar."
+  },
+  {
+   "id": "c-tce01",
+   "a": "cir",
+   "tema": "TCE e trauma raquimedular",
+   "f": "Classificação do TCE pelo Glasgow?",
+   "v": "Leve 13–15; moderado 9–12; grave 3–8."
+  },
+  {
+   "id": "c-tce02",
+   "a": "cir",
+   "tema": "TCE e trauma raquimedular",
+   "f": "Como calcular o Glasgow-P?",
+   "v": "Glasgow total menos o número de pupilas não reativas (0, 1 ou 2)."
+  },
+  {
+   "id": "c-tce03",
+   "a": "cir",
+   "tema": "TCE e trauma raquimedular",
+   "f": "Metas de PAS no TCE grave (BTF 2016)?",
+   "v": "≥ 100 mmHg (50–69 anos); ≥ 110 mmHg (15–49 ou > 70 anos)."
+  },
+  {
+   "id": "c-tce04",
+   "a": "cir",
+   "tema": "TCE e trauma raquimedular",
+   "f": "Critérios NEXUS para dispensar imagem cervical?",
+   "v": "Alerta, sem intoxicação, sem dor na linha média posterior, sem déficit focal, sem lesão distrativa."
+  },
+  {
+   "id": "c-tce05",
+   "a": "cir",
+   "tema": "TCE e trauma raquimedular",
+   "f": "Síndrome medular com fraqueza maior nos braços que nas pernas?",
+   "v": "Centromedular (hiperextensão em idoso com espondilose)."
+  },
+  {
+   "id": "c-tce06",
+   "a": "cir",
+   "tema": "TCE e trauma raquimedular",
+   "f": "Sinal que marca o fim do choque medular?",
+   "v": "Retorno do reflexo bulbocavernoso."
+  },
+  {
+   "id": "c-queim01",
+   "a": "cir",
+   "tema": "Queimaduras",
+   "f": "Fórmula inicial de reposição no adulto queimado (ATLS/ABA)?",
+   "v": "2 mL × kg × %SCQ de Ringer lactato em 24 h; metade nas primeiras 8 h após a queimadura."
+  },
+  {
+   "id": "c-queim02",
+   "a": "cir",
+   "tema": "Queimaduras",
+   "f": "Meta de diurese no adulto e na criança queimados?",
+   "v": "Adulto 0,5 mL/kg/h; criança ≤ 30 kg 1 mL/kg/h."
+  },
+  {
+   "id": "c-queim03",
+   "a": "cir",
+   "tema": "Queimaduras",
+   "f": "Regra dos nove no adulto: tronco anterior e membro inferior?",
+   "v": "18% cada (cabeça 9, cada membro superior 9, períneo 1)."
+  },
+  {
+   "id": "c-queim04",
+   "a": "cir",
+   "tema": "Queimaduras",
+   "f": "Tratamento da intoxicação por CO?",
+   "v": "Oxigênio a 100% (hiperbárica em casos selecionados); oximetria comum não detecta."
+  },
+  {
+   "id": "c-queim05",
+   "a": "cir",
+   "tema": "Queimaduras",
+   "f": "Antídoto na intoxicação por cianeto em incêndio?",
+   "v": "Hidroxocobalamina."
+  },
+  {
+   "id": "c-queim06",
+   "a": "cir",
+   "tema": "Queimaduras",
+   "f": "Indicação de escarotomia?",
+   "v": "Queimadura de espessura total circunferencial com restrição ventilatória ou isquemia distal."
+  }
+ ]
+}
