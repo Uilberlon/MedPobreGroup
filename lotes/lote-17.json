@@ -1,0 +1,1611 @@
+{
+ "resumos": [
+  {
+   "tema": "Síndrome dos ovários policísticos",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Conceito e fisiopatologia",
+     "texto": [
+      "A síndrome dos ovários policísticos (SOP) é a endocrinopatia mais comum da mulher em idade reprodutiva, com prevalência em torno de 10–13% pelos critérios de Rotterdam. É um diagnóstico de exclusão que reúne disfunção ovulatória, hiperandrogenismo e morfologia ovariana policística, e tem repercussões reprodutivas, metabólicas, cardiovasculares e psicológicas ao longo de toda a vida.",
+      "Na fisiopatologia, há aumento da frequência de pulsos de GnRH, com predomínio de LH sobre FSH. O LH estimula as células da teca a produzir androgênios, e o FSH relativamente baixo não basta para a aromatização e a seleção do folículo dominante: muitos folículos param de crescer e não há ovulação. A resistência insulínica, presente mesmo em magras e agravada pela obesidade, gera hiperinsulinemia, que potencializa a produção de androgênios pela teca e reduz a SHBG hepática, aumentando a testosterona livre. Sem ovulação não há progesterona, e o endométrio fica exposto a estrogênio sem oposição."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Tripé da SOP: anovulação crônica + hiperandrogenismo + resistência insulínica. A anovulação explica a infertilidade e o risco de hiperplasia/câncer de endométrio; a resistência insulínica explica o risco de DM2, dislipidemia e diabetes gestacional."
+      }
+     ]
+    },
+    {
+     "t": "Diagnóstico na mulher adulta",
+     "texto": [
+      "A diretriz internacional baseada em evidências de 2023 (Monash/ESHRE/ASRM) mantém os critérios de Rotterdam: dois de três achados, após exclusão de outras causas. Os ciclos são considerados irregulares quando, mais de 3 anos após a menarca, duram menos de 21 ou mais de 35 dias, ou há menos de 8 ciclos por ano; qualquer ciclo acima de 90 dias após o primeiro ano pós-menarca também é irregular. Ciclos regulares não excluem anovulação.",
+      "A diretriz de 2023 trouxe duas mudanças importantes. A morfologia ovariana policística passou a exigir 20 ou mais folículos em pelo menos um ovário na ultrassonografia transvaginal com transdutor de alta frequência (≥ 8 MHz); se a contagem não for possível, usa-se volume ovariano ≥ 10 mL. E o hormônio antimülleriano (AMH) pode substituir a ultrassonografia na adulta, mas não deve ser usado como teste isolado nem junto com o ultrassom. Se a mulher já tem ciclos irregulares e hiperandrogenismo, não precisa de ultrassom nem de AMH."
+     ],
+     "tabela": {
+      "cab": [
+       "Critério",
+       "Como avaliar",
+       "Observação"
+      ],
+      "linhas": [
+       [
+        "Disfunção ovulatória",
+        "História menstrual (oligo/amenorreia)",
+        "Ciclos < 21 ou > 35 dias, ou < 8 por ano"
+       ],
+       [
+        "Hiperandrogenismo clínico",
+        "Hirsutismo (escala de Ferriman-Gallwey modificada), acne, alopecia androgênica",
+        "Ponto de corte do Ferriman varia com a etnia"
+       ],
+       [
+        "Hiperandrogenismo bioquímico",
+        "Testosterona total e livre calculada (preferir espectrometria de massa); androstenediona e SDHEA se necessário",
+        "Dosar fora de anticoncepcional hormonal (suspender ≥ 3 meses)"
+       ],
+       [
+        "Morfologia ovariana",
+        "USG transvaginal ≥ 8 MHz: ≥ 20 folículos por ovário, ou volume ≥ 10 mL; ou AMH elevado",
+        "Não usar na adolescente"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: o PCDT do SUS (Portaria Conjunta nº 6/2019), ainda citado pela SESAB em 2026, usa o critério antigo de mais de 12 folículos de 2 a 9 mm. A diretriz internacional de 2023 elevou para ≥ 20. Leia o enunciado: se citar o PCDT, vale o 12; se citar a diretriz de 2023, vale o 20."
+      }
+     ]
+    },
+    {
+     "t": "Adolescentes e diagnóstico diferencial",
+     "texto": [
+      "Na adolescente, irregularidade menstrual e acne são fisiológicas nos primeiros anos após a menarca. Por isso, o diagnóstico exige os dois critérios, hiperandrogenismo e disfunção ovulatória, e não se usam ultrassom nem AMH antes de 8 anos após a menarca, pela baixa especificidade. A adolescente com achados sugestivos que não fecha critérios é classificada como \"em risco\", recebe tratamento sintomático e é reavaliada.",
+      "Antes de fechar SOP, exclua outras causas de anovulação e hiperandrogenismo: gravidez (beta-hCG), hipotireoidismo (TSH), hiperprolactinemia (prolactina) e hiperplasia adrenal congênita não clássica (17-hidroxiprogesterona). Virilização rápida (clitoromegalia, voz grave, aumento de massa muscular) ou testosterona muito elevada sugerem tumor ovariano ou adrenal; estrias violáceas, fraqueza proximal e hipertensão sugerem síndrome de Cushing; aumento de extremidades sugere acromegalia."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "SOP evolui de forma lenta e insidiosa desde a menarca. Hirsutismo de instalação rápida e progressiva em poucos meses não é SOP até prova em contrário: investigar tumor produtor de androgênio."
+      }
+     ]
+    },
+    {
+     "t": "Repercussões metabólicas e rastreamento",
+     "texto": [
+      "A diretriz de 2023 recomenda avaliar o estado glicêmico no diagnóstico e repetir a cada 1 a 3 anos, conforme o risco, independentemente do IMC. O teste de tolerância oral à glicose com 75 g é o mais acurado; glicemia de jejum e HbA1c são alternativas menos sensíveis. Dosagem de insulina não é recomendada de rotina. Avaliam-se também perfil lipídico no diagnóstico, pressão arterial anualmente, peso e circunferência abdominal, sintomas de apneia do sono e de depressão, ansiedade e transtornos alimentares.",
+      "Na gestação, a mulher com SOP tem mais risco de diabetes gestacional, hipertensão e prematuridade, e deve fazer o rastreamento de DMG precocemente. A anovulação crônica, com estrogênio sem oposição, aumenta o risco de hiperplasia e câncer de endométrio; por isso, toda paciente com SOP que não usa anticoncepcional precisa de algum esquema que garanta descamação endometrial periódica."
+     ],
+     "itens": [
+      "TOTG 75 g no diagnóstico e a cada 1–3 anos",
+      "Lipídios no diagnóstico; PA anual",
+      "Rastrear depressão e ansiedade",
+      "Proteção endometrial se ciclos muito espaçados (sangramento a cada 3 meses no mínimo)"
+     ]
+    },
+    {
+     "t": "Tratamento sem desejo de gestação",
+     "texto": [
+      "Mudança de estilo de vida é a base para todas, com atividade física e alimentação saudável; perda de 5 a 10% do peso já melhora ciclos e parâmetros metabólicos. Para ciclos irregulares e hirsutismo, o anticoncepcional oral combinado (COC) é a primeira linha em adultas e adolescentes; doses baixas de etinilestradiol (< 30 µg) têm o mesmo efeito sobre o hirsutismo que doses altas. A associação de etinilestradiol com acetato de ciproterona fica como segunda linha, pelo maior risco tromboembólico.",
+      "A metformina deve ser considerada em adultas com IMC ≥ 25 kg/m² para desfechos metabólicos, e pode ser usada para regular ciclos quando o COC é contraindicado ou recusado. Antiandrogênios (espironolactona, ciproterona) entram no hirsutismo quando o COC isolado falha após 6 meses, sempre com contracepção eficaz, pelo risco de feminização de feto masculino. Agonistas do GLP-1 podem ser usados para obesidade seguindo as diretrizes gerais; inositol tem benefício limitado e é considerado experimental para fertilidade.",
+      "No SUS, o PCDT de 2019 prevê a ciproterona 50 mg pelo Componente Especializado; na Bahia, a dispensação em Salvador é feita no CEDEBA, e no interior pelos Núcleos Regionais de Saúde, com monitoramento de enzimas hepáticas a cada 3 a 6 meses."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "O hirsutismo demora a responder: avaliar resposta só após 6 meses de tratamento. Métodos cosméticos (laser, depilação) são complementares."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento da infertilidade anovulatória",
+     "texto": [
+      "Na mulher anovulatória com SOP e sem outro fator de infertilidade, o letrozol (inibidor de aromatase) é o agente de primeira linha para indução da ovulação, com recomendação forte e evidência de alta qualidade na diretriz de 2023: produz mais ovulações, gestações e nascidos vivos que o clomifeno, com menos gestação múltipla. No Brasil, o uso é off-label, e o termo de consentimento deve registrar isso. O clomifeno, isolado ou associado à metformina, é a alternativa. Gonadotrofinas ou drilling ovariano laparoscópico são a segunda linha, e a fertilização in vitro é a terceira.",
+      "Antes de induzir, avalie as tubas e o sêmen do parceiro, corrija o peso quando possível e inicie ácido fólico. A indução exige monitoramento, pelo risco de síndrome de hiperestímulo ovariano e de gestação múltipla, maior com gonadotrofinas."
+     ],
+     "tabela": {
+      "cab": [
+       "Aspecto",
+       "Letrozol",
+       "Clomifeno"
+      ],
+      "linhas": [
+       [
+        "Mecanismo",
+        "Inibe a aromatase → queda do estradiol → aumento de FSH",
+        "Modulador seletivo do receptor de estrogênio (bloqueio hipotalâmico)"
+       ],
+       [
+        "Posição (diretriz 2023)",
+        "1ª linha",
+        "Alternativa"
+       ],
+       [
+        "Nascidos vivos",
+        "Maior",
+        "Menor"
+       ],
+       [
+        "Gestação múltipla",
+        "Menor",
+        "Maior"
+       ],
+       [
+        "Endométrio",
+        "Sem efeito antiestrogênico relevante",
+        "Pode afinar o endométrio e o muco"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As bancas cobram a aplicação dos critérios (principalmente na adolescente), os exames de exclusão, a escolha do COC como primeira linha e do letrozol na infertilidade, e a necessidade de proteção endometrial e rastreamento metabólico."
+     ],
+     "itens": [
+      "Adolescente com ciclos irregulares 1 ano após a menarca e acne: não diagnosticar SOP; ultrassom não ajuda.",
+      "Adulta com oligomenorreia + hirsutismo: SOP já fechada (após exclusões), sem necessidade de USG.",
+      "Exames de exclusão: beta-hCG, TSH, prolactina, 17-OH-progesterona.",
+      "Desejo de gestar: letrozol; sem desejo: COC; IMC ≥ 25: considerar metformina.",
+      "SOP + amenorreia prolongada + espessamento endometrial: biópsia de endométrio."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "\"2 de 3 de Rotterdam, mas na adolescente são 2 de 2\": hiperandrogenismo + disfunção ovulatória, sem ovário na conta."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Teede HJ et al. Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome. Hum Reprod 2023;38(9):1655-79.",
+    "Ministério da Saúde. PCDT da Síndrome de Ovários Policísticos — Portaria Conjunta SAES/SCTIE nº 6, de 02/07/2019.",
+    "SESAB. Fluxo de Acesso — Síndrome de Ovários Policísticos (CEAF), 2026.",
+    "Rotterdam ESHRE/ASRM-Sponsored PCOS Consensus Workshop Group, 2004.",
+    "Febrasgo. Tratado de Ginecologia, 2019."
+   ]
+  },
+  {
+   "tema": "Sangramento uterino anormal e miomas",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Definições e terminologia (FIGO)",
+     "texto": [
+      "Sangramento uterino anormal (SUA) é o sangramento originado do corpo uterino que foge do padrão normal em frequência, duração, regularidade ou volume, em mulher não grávida. A FIGO (sistema 1, revisado em 2018) define como normais ciclos de 24 a 38 dias, com duração de até 8 dias e variação entre o ciclo mais curto e o mais longo de até 7 a 9 dias. O sangramento intenso é definido de forma subjetiva: volume que interfere na qualidade de vida física, social ou emocional da mulher.",
+      "O SUA é agudo quando o episódio é intenso o bastante para exigir intervenção imediata, e crônico quando presente na maior parte dos últimos 6 meses. Termos como menorragia, metrorragia e \"sangramento disfuncional\" foram abandonados pela FIGO e devem ser substituídos pela descrição do padrão e pela causa segundo o PALM-COEIN."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Antes de qualquer raciocínio sobre SUA em mulher em idade reprodutiva: beta-hCG. Gravidez (abortamento, ectópica, mola) é a causa a excluir primeiro."
+      }
+     ]
+    },
+    {
+     "t": "Classificação PALM-COEIN",
+     "texto": [
+      "O sistema 2 da FIGO organiza as causas em estruturais (PALM), avaliáveis por imagem ou histologia, e não estruturais (COEIN). Uma mesma paciente pode ter mais de uma causa, e um mioma subseroso assintomático pode coexistir com uma causa ovulatória, que é a real responsável pelo sangramento."
+     ],
+     "tabela": {
+      "cab": [
+       "Letra",
+       "Causa",
+       "Pistas"
+      ],
+      "linhas": [
+       [
+        "P",
+        "Pólipo (endometrial ou endocervical)",
+        "Sangramento intermenstrual; USG/histeroscopia"
+       ],
+       [
+        "A",
+        "Adenomiose",
+        "Dismenorreia, útero globoso e amolecido, multípara > 40 anos; RM/USG"
+       ],
+       [
+        "L",
+        "Leiomioma (submucoso ou outro)",
+        "Sangramento intenso, útero aumentado e irregular"
+       ],
+       [
+        "M",
+        "Malignidade e hiperplasia",
+        "Fatores de risco para câncer de endométrio, idade ≥ 45, pós-menopausa"
+       ],
+       [
+        "C",
+        "Coagulopatia",
+        "Sangramento intenso desde a menarca; doença de von Willebrand"
+       ],
+       [
+        "O",
+        "Disfunção ovulatória",
+        "Ciclos irregulares: SOP, extremos da vida reprodutiva, tireoide, prolactina"
+       ],
+       [
+        "E",
+        "Endometrial (distúrbio primário)",
+        "Ciclos ovulatórios regulares com sangramento, sem outra causa"
+       ],
+       [
+        "I",
+        "Iatrogênica",
+        "Anticoagulantes, DIU, hormônios, antipsicóticos"
+       ],
+       [
+        "N",
+        "Não classificada",
+        "Malformação arteriovenosa, istmocele, endometrite crônica"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Investigação",
+     "texto": [
+      "A anamnese define o padrão do sangramento e procura sintomas de anemia, de coagulopatia e de doença tireoidiana. Pedem-se beta-hCG, hemograma e ferritina; TSH e prolactina quando há padrão ovulatório alterado. A triagem para coagulopatia está indicada se houver sangramento intenso desde a menarca, história de hemorragia pós-parto, sangramento cirúrgico ou odontológico, ou equimoses e epistaxes frequentes; a doença de von Willebrand é a mais comum.",
+      "A ultrassonografia transvaginal é o exame de imagem inicial. Histerossonografia ou histeroscopia esclarecem lesões intracavitárias, e a histeroscopia permite biópsia dirigida e tratamento. A amostragem endometrial é indicada em mulheres com 45 anos ou mais com SUA e, abaixo dessa idade, quando há exposição estrogênica sem oposição (obesidade, SOP), falha do tratamento clínico ou sangramento persistente. Na pós-menopausa, endométrio maior que 4 mm à USG exige investigação."
+     ]
+    },
+    {
+     "t": "Manejo do sangramento agudo",
+     "texto": [
+      "A prioridade é a estabilidade hemodinâmica: acesso venoso, reposição volêmica e transfusão se indicada. Em paciente estável sem contraindicação, o tratamento hormonal controla a maioria dos casos. Os esquemas clássicos do ACOG são: estrogênios conjugados 25 mg IV a cada 4 a 6 horas (até 24 h); COC monofásico com 35 µg de etinilestradiol 3 vezes ao dia por 7 dias; acetato de medroxiprogesterona 20 mg 3 vezes ao dia por 7 dias; e ácido tranexâmico (1,3 g VO 3 vezes ao dia por 5 dias ou 10 mg/kg IV). Falhando o clínico, considerar tamponamento com balão, curetagem ou histeroscopia, embolização das artérias uterinas ou histerectomia."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Estrogênio em dose alta é contraindicado em quem tem risco tromboembólico; nesses casos, preferir progestagênio ou ácido tranexâmico (este com cautela em trombofilia)."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento do SUA crônico sem causa estrutural",
+     "texto": [
+      "O DIU liberador de levonorgestrel 52 mg é o tratamento clínico mais eficaz para o sangramento menstrual intenso, seguido de antifibrinolíticos e progestagênios de ciclo longo, segundo revisão Cochrane citada no posicionamento Febrasgo nº 11/2025. O ácido tranexâmico reduz a perda menstrual em 26 a 60%, usado só nos dias de sangramento (3 a 4 g/dia por até 5 dias), e é razoável mesmo em usuárias de contraceptivo combinado sem outros fatores de risco trombótico. Quando o tratamento clínico falha e a prole está completa, ablação endometrial ou histerectomia são opções."
+     ],
+     "tabela": {
+      "cab": [
+       "Opção",
+       "Uso",
+       "Observação"
+      ],
+      "linhas": [
+       [
+        "DIU-LNG 52 mg",
+        "Contínuo, 5 anos",
+        "Mais eficaz; também contracepção"
+       ],
+       [
+        "Ácido tranexâmico",
+        "3–4 g/dia nos dias de fluxo, até 5 dias",
+        "Não hormonal; serve para quem deseja engravidar"
+       ],
+       [
+        "AINE (ácido mefenâmico, ibuprofeno)",
+        "Nos dias de fluxo",
+        "Reduz fluxo e dismenorreia; menos eficaz"
+       ],
+       [
+        "COC",
+        "Cíclico ou estendido",
+        "Regula ciclos; checar elegibilidade OMS"
+       ],
+       [
+        "Progestagênio oral",
+        "Ciclo longo (21 dias) ou contínuo",
+        "Útil na disfunção ovulatória"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Miomas: epidemiologia e classificação",
+     "texto": [
+      "O leiomioma é o tumor pélvico mais comum da mulher: tumor benigno do músculo liso, monoclonal, dependente de estrogênio e progesterona. É mais frequente, mais precoce, mais numeroso e mais sintomático em mulheres negras, dado muito relevante na Bahia, onde a maioria da população é negra. Outros fatores de risco são nuliparidade, menarca precoce, obesidade e história familiar; multiparidade é protetora. A maioria é assintomática; os sintomas são sangramento intenso (sobretudo submucosos), compressão (polaciúria, constipação), dor e infertilidade (submucosos).",
+      "A classificação FIGO vai de 0 a 8 e orienta a via cirúrgica. As degenerações incluem a hialina (mais comum), a cística, a calcificação (pós-menopausa) e a rubra ou vermelha, típica da gestação, com dor aguda tratada com analgésico. O leiomiossarcoma é raro; suspeitar se crescimento rápido na pós-menopausa."
+     ],
+     "tabela": {
+      "cab": [
+       "FIGO",
+       "Localização",
+       "Via de tratamento cirúrgico típica"
+      ],
+      "linhas": [
+       [
+        "0",
+        "Submucoso pediculado intracavitário",
+        "Histeroscopia"
+       ],
+       [
+        "1",
+        "Submucoso, < 50% intramural",
+        "Histeroscopia"
+       ],
+       [
+        "2",
+        "Submucoso, ≥ 50% intramural",
+        "Histeroscopia (selecionados) ou abdominal"
+       ],
+       [
+        "3",
+        "Intramural tocando o endométrio",
+        "Laparoscopia/laparotomia"
+       ],
+       [
+        "4",
+        "Intramural",
+        "Laparoscopia/laparotomia"
+       ],
+       [
+        "5–6",
+        "Subseroso (≥ 50% ou < 50% intramural)",
+        "Laparoscopia/laparotomia"
+       ],
+       [
+        "7",
+        "Subseroso pediculado",
+        "Laparoscopia"
+       ],
+       [
+        "8",
+        "Outros (cervical, parasita)",
+        "Individualizar"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tratamento dos miomas",
+     "texto": [
+      "Mioma assintomático não precisa de tratamento. No sintomático, a escolha depende de sintomas, tamanho e localização, idade e desejo reprodutivo. O tratamento clínico do sangramento usa AINE, ácido tranexâmico, COC ou progestagênios, e o DIU-LNG quando a cavidade não está distorcida. Os análogos do GnRH reduzem o volume uterino e corrigem a anemia antes da cirurgia (uso por 3 a 6 meses, com ferro), mas o mioma volta a crescer após a suspensão. Antagonistas orais do GnRH (relugolix e elagolix associados a add-back) existem em outros países, e o ulipristal teve o uso restrito pela agência europeia por hepatotoxicidade.",
+      "Cirurgicamente: miomectomia histeroscópica nos tipos 0 e 1; miomectomia laparoscópica ou abdominal para quem deseja preservar o útero; histerectomia como tratamento definitivo; embolização das artérias uterinas como alternativa minimamente invasiva para quem não deseja gestar."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Análogo de GnRH = ponte para cirurgia, não cura. Mioma na gestação com dor aguda localizada = degeneração rubra: conduta conservadora com analgesia."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Classificar o caso pelo PALM-COEIN (ex.: mulher com von Willebrand = C; usuária de varfarina = I).",
+      "Mulher ≥ 45 anos com SUA: biópsia de endométrio.",
+      "Adolescente com sangramento intenso desde a menarca: pesquisar coagulopatia.",
+      "Mioma submucoso tipo 0 com anemia e desejo de gestar: miomectomia histeroscópica.",
+      "Tratamento clínico mais eficaz do sangramento intenso sem lesão estrutural: DIU-LNG."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "PALM = estrutural (você vê na imagem); COEIN = não estrutural (você descobre na história e nos exames)."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Munro MG et al. The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes (revisão 2018). Int J Gynaecol Obstet 2018;143:393-408.",
+    "Febrasgo. Posicionamento nº 11/2025 — Usos do ácido tranexâmico e risco de trombose na mulher.",
+    "ACOG Committee Opinion nº 557 (2013, reafirmado) — Management of acute abnormal uterine bleeding in nonpregnant reproductive-aged women.",
+    "ACOG Practice Bulletin nº 128 (2012) — Diagnosis of AUB in reproductive-aged women; ACOG Practice Bulletin nº 228 (2021) — Management of symptomatic uterine leiomyomas.",
+    "Febrasgo. Protocolo — Sangramento uterino anormal; Tratado de Ginecologia, 2019."
+   ]
+  },
+  {
+   "tema": "Endometriose",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Conceito e epidemiologia",
+     "texto": [
+      "Endometriose é a presença de tecido semelhante ao endométrio (glândulas e/ou estroma) fora da cavidade uterina, provocando reação inflamatória crônica. É uma doença estrogênio-dependente, que acomete cerca de 10% das mulheres em idade reprodutiva e até metade das mulheres com infertilidade ou dor pélvica crônica. O atraso entre os primeiros sintomas e o diagnóstico costuma passar de 7 anos, em boa parte porque a dismenorreia é normalizada.",
+      "A teoria mais aceita é a da menstruação retrógrada (Sampson): o refluxo de células endometriais pelas tubas, associado a falhas imunológicas que permitem o implante. Outras teorias são a metaplasia celômica, a disseminação linfática e hematogênica (explica focos à distância, como no pulmão) e a origem em células-tronco."
+     ]
+    },
+    {
+     "t": "Formas e localizações",
+     "texto": [
+      "Clinicamente, distinguem-se três apresentações pélvicas, que podem coexistir. Os locais mais acometidos são ovários, ligamentos uterossacros, fundo de saco posterior e peritônio pélvico; o retossigmoide é o principal local intestinal."
+     ],
+     "tabela": {
+      "cab": [
+       "Forma",
+       "Características",
+       "Pistas clínicas e de imagem"
+      ],
+      "linhas": [
+       [
+        "Peritoneal superficial",
+        "Lesões em peritônio (vermelhas, pretas, brancas)",
+        "Dismenorreia; não aparece bem na imagem"
+       ],
+       [
+        "Ovariana (endometrioma)",
+        "Cisto de conteúdo achocolatado",
+        "USG: cisto com aspecto de vidro fosco"
+       ],
+       [
+        "Profunda",
+        "Infiltração > 5 mm (retrocervical, uterossacros, septo retovaginal, intestino, bexiga, ureter)",
+        "Dispareunia de profundidade, disquezia e disúria cíclicas, nódulo ao toque"
+       ],
+       [
+        "Extrapélvica",
+        "Cicatriz de cesárea, umbigo, diafragma, pleura",
+        "Dor cíclica em cicatriz; pneumotórax catamenial"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Quadro clínico e exame físico",
+     "texto": [
+      "Os sintomas cardinais são dismenorreia progressiva (que piora com os anos e não responde a analgésicos comuns), dispareunia de profundidade, dor pélvica crônica, sintomas intestinais e urinários cíclicos (disquezia, sangramento retal doloroso, disúria, hematúria) e infertilidade. A intensidade da dor não se correlaciona com a extensão da doença.",
+      "Ao exame, o toque vaginal pode revelar nódulos dolorosos retrocervicais ou em uterossacros, útero fixo e retrovertido e massas anexiais. O exame normal não afasta o diagnóstico."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Dismenorreia que acorda à noite, impede atividades e não melhora com AINE é sinal de alerta — não é \"cólica normal\"."
+      }
+     ]
+    },
+    {
+     "t": "Diagnóstico: o que mudou no PCDT de 2026",
+     "texto": [
+      "O novo PCDT da Endometriose (Portaria Conjunta SAES/SAPS/SCTIE nº 54, de 02/06/2026, que revogou o protocolo de 2016) adotou o diagnóstico presuntivo, baseado em história e exame físico, com ou sem imagem, em linha com a ESHRE 2022. A laparoscopia deixou de ser considerada padrão-ouro e passou a ser ferramenta terapêutica em casos selecionados. O tratamento empírico não deve ser adiado à espera de confirmação cirúrgica.",
+      "A ultrassonografia transvaginal com preparo intestinal e a ressonância magnética, feitas por examinador experiente, servem para mapear a doença profunda e o endometrioma e planejar cirurgia, mas um exame normal não exclui endometriose. O PCDT desaconselha biópsia e recomenda abandonar o CA-125 no diagnóstico."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: questões antigas dizem que o diagnóstico \"exige laparoscopia com biópsia\". Pelo PCDT 2026 e pela ESHRE 2022, o diagnóstico é clínico/presuntivo e se trata empiricamente. A laparoscopia e a histologia continuam exigidas no SUS apenas para liberar análogos do GnRH e danazol."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento clínico (PCDT 2026)",
+     "texto": [
+      "O objetivo é controlar a dor e a progressão, já que o tratamento hormonal suprime a doença mas não a cura. Analgésicos e AINE seguem o PCDT de Dor Crônica. A primeira linha hormonal é indicada para dismenorreia ou dispareunia progressivas por mais de 6 meses, sem resposta a AINE, ou dor pélvica crônica com exame compatível. O DIU-LNG entra quando há contraindicação ou má adesão ao COC. O dienogeste, muito usado na rede privada, não foi incorporado ao SUS (Relatório Conitec nº 1003/2025).",
+      "A segunda linha são os análogos do GnRH, por no máximo 6 meses, associados a terapia de adição hormonal (add-back) para reduzir sintomas de hipoestrogenismo e perda óssea. O danazol é reservado à falha dos demais, com monitorização de plaquetas, enzimas hepáticas e creatinina a cada 4 meses. Na Bahia, análogos e danazol são dispensados pelo Componente Especializado (em Salvador: CEDEBA, IPERBA, Maternidade Tsylla Balbino e Maternidade Albert Sabin), mediante laudo de laparoscopia ou anatomopatológico e falha de 6 meses de COC ou progestagênio."
+     ],
+     "tabela": {
+      "cab": [
+       "Linha",
+       "Medicamento",
+       "Esquema (PCDT 2026)"
+      ],
+      "linhas": [
+       [
+        "1ª",
+        "COC (etinilestradiol 0,03 mg + levonorgestrel 0,15 mg)",
+        "1 cp/dia, 21 dias com pausa de 7"
+       ],
+       [
+        "1ª",
+        "Desogestrel 0,075 mg",
+        "1 cp/dia contínuo, sem pausa"
+       ],
+       [
+        "1ª",
+        "Medroxiprogesterona",
+        "10 mg VO 3x/dia contínuo, ou 150 mg IM a cada 12–13 semanas"
+       ],
+       [
+        "1ª",
+        "DIU-LNG 52 mg",
+        "Se contraindicação ou não adesão ao COC"
+       ],
+       [
+        "2ª",
+        "Gosserrelina, leuprorrelina, triptorrelina",
+        "Mensal ou trimestral, máximo 6 meses, com add-back"
+       ],
+       [
+        "Última",
+        "Danazol",
+        "400 mg/dia (até 800 mg/dia); efeitos androgênicos"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tratamento cirúrgico e endometrioma",
+     "texto": [
+      "O PCDT indica cirurgia, quando os sintomas são graves e incapacitantes, nas situações de falha do tratamento empírico, endometrioma em crescimento ou maior que 4 cm, distorção da anatomia pélvica, suboclusão ou obstrução intestinal, lesão ureteral com dilatação e infertilidade associada. A cirurgia conservadora, preferencialmente laparoscópica, remove todos os focos e restaura a anatomia; a definitiva é a histerectomia com ou sem ooforectomia, em doença grave, sintomas persistentes e prole completa.",
+      "No endometrioma, a cistectomia (retirada da cápsula) reduz recidiva em comparação com drenagem e coagulação, mas diminui a reserva ovariana; a decisão em quem deseja gestar deve pesar o AMH e o plano reprodutivo. Após a cirurgia, o COC reduz recidiva; alternativa é análogo por 6 meses seguido de COC ou progestagênio até o desejo de gestação."
+     ]
+    },
+    {
+     "t": "Endometriose e infertilidade",
+     "texto": [
+      "A endometriose prejudica a fertilidade por distorção anatômica, inflamação peritoneal e menor reserva ovariana. A supressão hormonal da ovulação não melhora a fertilidade e não deve ser usada para esse fim. Nos estágios I e II da ASRM, a exérese laparoscópica dos focos aumenta a taxa de gestação espontânea; nos estágios III e IV, a cirurgia deve ser considerada, e a fertilização in vitro costuma ser a via mais eficiente, sobretudo com idade avançada, fator masculino ou falha de cirurgia prévia."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "A classificação ASRM revisada (estágios I a IV) mede extensão anatômica, não prediz dor. O Endometriosis Fertility Index (EFI) é o escore usado para estimar chance de gestação espontânea após cirurgia."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Mulher jovem com dismenorreia progressiva, dispareunia profunda e nódulo retrocervical: endometriose profunda; tratar empiricamente.",
+      "CA-125 não diagnostica nem exclui endometriose.",
+      "USG transvaginal com preparo intestinal ou RM: mapeamento, não exclusão.",
+      "Análogo de GnRH: máximo 6 meses, com add-back.",
+      "Endometrioma > 4 cm ou em crescimento: cirurgia (PCDT 2026).",
+      "Infertilidade: não suprimir a ovulação para \"tratar\" a infertilidade."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Os \"3 D\" da endometriose: Dismenorreia, Dispareunia de profundidade e Disquezia — mais a infertilidade."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. PCDT da Endometriose — Portaria Conjunta SAES/SAPS/SCTIE nº 54, de 02/06/2026 (DOU 29/07/2026); Relatório de Recomendação Conitec nº 1.050/2026.",
+    "Conitec. Relatórios de Recomendação nº 1.002/2025 (DIU-LNG) e nº 1.003/2025 (progestagênios orais) para endometriose.",
+    "SESAB. Fluxo de Acesso — Endometriose (CEAF), set/2026.",
+    "Becker CM et al. ESHRE guideline: endometriosis. Hum Reprod Open 2022;2022(2):hoac009.",
+    "Febrasgo. Tratado de Ginecologia, 2019."
+   ]
+  },
+  {
+   "tema": "Climatério",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Definições",
+     "texto": [
+      "Climatério é a fase de transição entre o período reprodutivo e o não reprodutivo, que o Ministério da Saúde situa em geral entre 40 e 65 anos. Menopausa é a última menstruação, diagnosticada retrospectivamente após 12 meses de amenorreia; ocorre em média por volta dos 48 a 51 anos. A transição menopausal (perimenopausa) começa com a irregularidade dos ciclos e vai até 12 meses após a última menstruação; o sistema STRAW+10 divide essas fases.",
+      "Menopausa entre 40 e 45 anos é chamada precoce; antes dos 40 anos, insuficiência ovariana prematura (IOP), que exige investigação e terapia hormonal até a idade média da menopausa. O diagnóstico de menopausa em mulher acima de 45 anos com amenorreia e sintomas típicos é clínico, e a Nota Técnica Conjunta nº 72/2026 do MS reforça que não se pedem exames hormonais de rotina após os 40 anos, salvo situações específicas (por exemplo, histerectomizada jovem com dúvida diagnóstica ou suspeita de IOP)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: dosar FSH para \"confirmar\" a menopausa em mulher de 52 anos com 1 ano de amenorreia é desnecessário. E na perimenopausa o FSH oscila muito, podendo vir normal."
+      }
+     ]
+    },
+    {
+     "t": "Fisiologia e quadro clínico",
+     "texto": [
+      "A depleção folicular reduz a inibina B e o AMH; sem o freio da inibina, o FSH sobe. Na transição, o estradiol oscila (com ciclos anovulatórios e sangramento irregular) e depois cai; na pós-menopausa predomina a estrona, produzida por aromatização periférica no tecido adiposo.",
+      "Os sintomas vasomotores (fogachos e sudorese noturna) são os mais característicos e podem durar mais de 7 anos. Somam-se insônia, alterações de humor, dificuldade de concentração, artralgias e a síndrome geniturinária da menopausa (ressecamento, dispareunia, urgência e infecções urinárias de repetição), que, ao contrário dos fogachos, é progressiva e não melhora sozinha. A longo prazo, a queda estrogênica acelera a perda óssea e eleva o risco cardiovascular."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Segundo a NT 72/2026, 20 a 30% das mulheres têm sintomas moderados a graves, e mulheres negras tendem a ter sintomas mais precoces e intensos, com menos acesso ao cuidado — ponto relevante para a APS na Bahia."
+      }
+     ]
+    },
+    {
+     "t": "Abordagem na Atenção Primária",
+     "texto": [
+      "A NT Conjunta nº 72/2026 orienta o cuidado na APS com escuta qualificada, avaliação biopsicossocial e decisão compartilhada. A base são as medidas não farmacológicas: alimentação adequada, atividade física, higiene do sono, manejo do estresse, cessação do tabagismo e redução de álcool, com apoio de equipes multiprofissionais e Práticas Integrativas e Complementares como abordagem complementar. É também o momento de atualizar rastreamentos (câncer de colo e de mama conforme as diretrizes vigentes), avaliar risco cardiovascular, risco de fratura e saúde mental, e registrar os atendimentos com CIAP-2 e CID-10 no e-SUS APS."
+     ]
+    },
+    {
+     "t": "Terapia hormonal: indicações e princípios",
+     "texto": [
+      "A terapia hormonal (TH) é o tratamento mais eficaz dos sintomas vasomotores moderados a intensos e da síndrome geniturinária, e também previne perda óssea. A NT 72/2026 a considera eficaz sobretudo em mulheres com menos de 60 anos, sem contraindicações, e reforça que não é indicada para prevenção primária de doenças crônicas. É a \"janela de oportunidade\": iniciada antes dos 60 anos ou em até 10 anos da menopausa, o balanço benefício-risco é favorável; iniciada tardiamente, o risco cardiovascular e de AVC supera o benefício.",
+      "Mulher com útero precisa de progestagênio associado ao estrogênio, para proteger o endométrio; histerectomizada usa estrogênio isolado. A via transdérmica não aumenta o risco de tromboembolismo como a oral e é preferida em obesas, hipertensas, com hipertrigliceridemia ou risco trombótico aumentado. A duração é individualizada, com reavaliação periódica, sem limite arbitrário de anos. Em fevereiro de 2026 a FDA aprovou a retirada, da tarja de advertência das bulas americanas, dos riscos de doença cardiovascular, câncer de mama e demência, reconhecendo os dados favoráveis quando a TH é iniciada até 10 anos após a menopausa; as bulas brasileiras devem ser conferidas na Anvisa."
+     ]
+    },
+    {
+     "t": "Contraindicações e efeitos da TH",
+     "tabela": {
+      "cab": [
+       "Contraindicações (sistêmica)",
+       "Riscos principais",
+       "Benefícios principais"
+      ],
+      "linhas": [
+       [
+        "Câncer de mama atual ou prévio",
+        "TEV (sobretudo via oral)",
+        "Alívio dos fogachos e do sono"
+       ],
+       [
+        "Câncer de endométrio atual / sangramento vaginal não esclarecido",
+        "AVC (início tardio)",
+        "Melhora da síndrome geniturinária"
+       ],
+       [
+        "Doença coronariana, AVC ou TEV prévios",
+        "Câncer de mama com estrogênio + progestagênio em uso prolongado",
+        "Prevenção de osteoporose e fraturas"
+       ],
+       [
+        "Doença hepática grave ativa",
+        "Hiperplasia endometrial se estrogênio sem progestagênio",
+        "Possível redução de mortalidade se iniciada cedo"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Estrogênio isolado em mulher com útero causa hiperplasia e câncer de endométrio: nunca esquecer o progestagênio. A exceção é o estrogênio vaginal em baixa dose, que dispensa progestagênio."
+      }
+     ]
+    },
+    {
+     "t": "Alternativas não hormonais e síndrome geniturinária",
+     "texto": [
+      "Para quem tem contraindicação ou não deseja TH, antidepressivos ISRS e IRSN (paroxetina em baixa dose, venlafaxina, desvenlafaxina, escitalopram) reduzem fogachos; também são opções a gabapentina e a oxibutinina. O fezolinetante, antagonista do receptor de neurocinina 3, foi recomendado pela Menopause Society (2023) — conferir registro e disponibilidade no Brasil. Terapia cognitivo-comportamental e hipnose clínica têm evidência; isoflavonas e fitoterápicos, evidência fraca.",
+      "Na síndrome geniturinária, a primeira etapa são hidratantes e lubrificantes vaginais; persistindo, estrogênio vaginal em baixa dose. No SUS, o estriol creme vaginal 1 mg/g está disponível, e a NT 72/2026 lembra que a lista da RENAME está em revisão e que a oferta de medicamentos é responsabilidade de estados e municípios."
+     ]
+    },
+    {
+     "t": "Saúde óssea e cardiovascular",
+     "texto": [
+      "A pós-menopausa é o principal momento de rastreamento de osteoporose: densitometria em mulheres a partir de 65 anos e antes disso na pós-menopausa com fatores de risco (baixo peso, fratura prévia por fragilidade, corticoide crônico, tabagismo, história familiar de fratura de quadril); a calculadora FRAX ajuda a estimar risco. Cálcio e vitamina D adequados, exercício resistido e prevenção de quedas são para todas. O risco cardiovascular aumenta após a menopausa: controlar pressão, lipídios, glicemia e peso, usando os escores e metas das diretrizes vigentes."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Diagnóstico de menopausa: clínico, 12 meses de amenorreia; sem FSH de rotina após os 45 anos.",
+      "Fogachos intensos em mulher de 52 anos, menopausa há 2 anos, sem contraindicação: TH (com progestagênio se tem útero).",
+      "Mulher de 68 anos querendo iniciar TH para \"proteger o coração\": não indicada.",
+      "História de câncer de mama + fogachos: alternativa não hormonal (ISRS/IRSN, gabapentina).",
+      "Hipertrigliceridemia ou obesidade: preferir estrogênio transdérmico.",
+      "Dispareunia por atrofia: lubrificante/hidratante → estrogênio vaginal (estriol no SUS)."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Janela \"60/10\": TH iniciada antes dos 60 anos ou até 10 anos da menopausa."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. Nota Técnica Conjunta nº 72/2026-DGCI/DESF/DEPROS — Cuidado às pessoas na transição menopausal, menopausa e pós-menopausa na APS.",
+    "Ministério da Saúde. Manual de Atenção à Mulher no Climatério/Menopausa, 2008 (atualização em publicação, 2026).",
+    "The Menopause Society. Hormone Therapy Position Statement, 2022; Nonhormone Therapy Position Statement, 2023.",
+    "FDA. FDA approves labeling changes for menopausal hormone therapy products, 12/02/2026.",
+    "Harlow SD et al. STRAW+10, 2012.",
+    "Ministério da Saúde. PCDT da Osteoporose — Portaria Conjunta SAES/SECTICS nº 22/2025."
+   ]
+  },
+  {
+   "tema": "Anticoncepção",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Eficácia dos métodos",
+     "texto": [
+      "A eficácia é medida pela taxa de gravidez no primeiro ano de uso, em uso perfeito e em uso típico (o da vida real, com esquecimentos e erros). A diferença entre os dois é pequena nos métodos que não dependem da usuária (implante, DIU, esterilização) e grande nos que dependem (pílula, preservativo, métodos comportamentais). Por isso, os métodos reversíveis de longa duração (LARC: implante e DIU) são os mais eficazes e devem ser oferecidos a todas, inclusive adolescentes e nulíparas.",
+      "O aconselhamento deve respeitar a escolha informada da pessoa, considerar a dupla proteção (preservativo contra IST) e checar a elegibilidade clínica pelos critérios da OMS."
+     ],
+     "tabela": {
+      "cab": [
+       "Método",
+       "Gravidez no 1º ano, uso típico (aprox.)",
+       "Duração"
+      ],
+      "linhas": [
+       [
+        "Implante de etonogestrel",
+        "0,1%",
+        "3 anos (bula)"
+       ],
+       [
+        "DIU-LNG 52 mg",
+        "0,1–0,4%",
+        "5 anos ou mais (conforme dispositivo)"
+       ],
+       [
+        "Vasectomia / laqueadura",
+        "0,15% / 0,5%",
+        "Definitivo"
+       ],
+       [
+        "DIU de cobre TCu 380A",
+        "0,8%",
+        "10 anos (bula)"
+       ],
+       [
+        "Injetável trimestral",
+        "4%",
+        "12–13 semanas"
+       ],
+       [
+        "Pílula, anel, adesivo",
+        "7%",
+        "Uso diário/semanal/mensal"
+       ],
+       [
+        "Preservativo masculino",
+        "13%",
+        "Cada relação"
+       ],
+       [
+        "Sem método",
+        "85%",
+        "—"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Critérios de elegibilidade da OMS",
+     "texto": [
+      "Os Critérios Médicos de Elegibilidade da OMS classificam cada condição em quatro categorias: 1, sem restrição; 2, benefícios superam riscos; 3, riscos geralmente superam benefícios (usar só sem alternativa e com acompanhamento); 4, risco inaceitável, não usar. A 6ª edição foi publicada em 2025, com atualizações sobre injetável de progestagênio na amamentação, interações com antirretrovirais e PrEP, uso repetido da contracepção de emergência e manejo da dor na inserção do DIU; os quadros específicos devem ser conferidos na versão vigente.",
+      "O estrogênio é o componente que mais restringe. São classicamente categoria 4 para métodos combinados: tabagismo de 15 ou mais cigarros por dia em mulher com 35 anos ou mais; hipertensão com PA ≥ 160/100 ou com doença vascular; enxaqueca com aura; TEV atual ou prévio ou mutação trombogênica conhecida; cirurgia de grande porte com imobilização prolongada; doença coronariana, AVC ou valvopatia complicada; lúpus com anticorpos antifosfolípides positivos; câncer de mama atual; cirrose descompensada ou tumor hepático (adenoma, carcinoma); amamentação nas primeiras 6 semanas pós-parto e pós-parto não lactante antes de 21 dias."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Enxaqueca SEM aura em mulher < 35 anos não contraindica (categoria 2 para iniciar); COM aura, em qualquer idade, é categoria 4 para combinados. Progestagênio isolado continua permitido."
+      }
+     ]
+    },
+    {
+     "t": "Métodos hormonais combinados",
+     "texto": [
+      "Pílula, injetável mensal, anel vaginal e adesivo inibem a ovulação (por supressão de FSH e LH), espessam o muco cervical e atrofiam o endométrio. Trazem benefícios não contraceptivos: regularização do ciclo, menos dismenorreia e sangramento, melhora da acne e do hirsutismo e redução do risco de câncer de ovário e de endométrio. O principal risco é o tromboembolismo venoso, maior no primeiro ano de uso, ainda assim menor que o risco da gestação e do puerpério.",
+      "Pela OMS, se a usuária esquecer uma pílula (ou atrasar menos de 48 h), toma a esquecida assim que lembrar e segue a cartela. Se esquecer duas ou mais, toma a última esquecida, segue a cartela e usa preservativo por 7 dias; se o esquecimento for na terceira semana, emenda a próxima cartela sem pausa; se for na primeira semana com relação desprotegida, considerar contracepção de emergência. Indutores enzimáticos (rifampicina, carbamazepina, fenitoína, fenobarbital, topiramato) reduzem a eficácia; antibióticos comuns, não."
+     ]
+    },
+    {
+     "t": "Progestagênios isolados e o implante no SUS",
+     "texto": [
+      "Os métodos só de progestagênio podem ser usados por quem tem contraindicação ao estrogênio e durante a amamentação. O desogestrel 75 µg inibe a ovulação; a minipílula de noretisterona 0,35 mg age sobretudo no muco e exige horário rigoroso. O acetato de medroxiprogesterona de depósito 150 mg IM a cada 3 meses causa amenorreia frequente, ganho de peso, perda de massa óssea reversível e demora no retorno da fertilidade (em média vários meses após a última dose).",
+      "O implante de etonogestrel 68 mg dura 3 anos (bula), é o método reversível mais eficaz e tem como principal motivo de remoção o sangramento irregular. Foi incorporado ao SUS pelas Portarias SECTICS/MS nº 47 (mulheres de 18 a 49 anos) e nº 48 (adolescentes de 14 a 17 anos), de 08/07/2025. A Nota Técnica Conjunta nº 198/2026 organiza a distribuição para a APS e para maternidades (pós-parto, 14 a 49 anos) e proíbe condicionar o acesso a critérios não clínicos. Pode ser inserido logo após o parto ou aborto, ainda na internação."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Inserção pós-parto: implante e progestagênio isolado podem ser iniciados imediatamente, mesmo amamentando. Combinados: esperar 6 semanas se amamenta (só após 6 meses é categoria 1) e 21 dias se não amamenta."
+      }
+     ]
+    },
+    {
+     "t": "Dispositivos intrauterinos",
+     "texto": [
+      "O DIU de cobre (TCu 380A) é o método não hormonal mais eficaz e está disponível no SUS; age por reação inflamatória espermicida. Pode aumentar o fluxo e a cólica menstrual. O DIU-LNG 52 mg atua no muco e no endométrio, reduz o sangramento e é tratamento do sangramento uterino intenso; no SUS foi incorporado para endometriose (Relatório Conitec nº 1.002/2025). Ambos podem ser usados por nulíparas e adolescentes (categoria 2 pela idade).",
+      "Não inserir DIU em gravidez, DIP atual ou cervicite purulenta, sepse puerperal ou pós-aborto séptico, sangramento vaginal não esclarecido, câncer de colo ou de endométrio aguardando tratamento e distorção da cavidade (mioma submucoso, malformação). Pode ser inserido no pós-parto imediato (até 48 h) ou a partir de 4 semanas. Na DIP em usuária de DIU, trata-se a infecção sem necessidade de retirar o dispositivo se houver melhora clínica."
+     ]
+    },
+    {
+     "t": "Contracepção de emergência",
+     "texto": [
+      "O levonorgestrel 1,5 mg em dose única deve ser tomado o mais cedo possível, até 72 horas após a relação (com eficácia menor até 120 horas); age atrasando a ovulação e não é abortivo. O DIU de cobre inserido até 5 dias após a relação é o método de emergência mais eficaz e já deixa contracepção contínua. A contracepção de emergência pode ser repetida se necessário e é parte obrigatória do atendimento à violência sexual, junto com profilaxias de IST e HIV. Não há contraindicação clínica absoluta ao levonorgestrel."
+     ]
+    },
+    {
+     "t": "Esterilização: Lei 14.443/2022",
+     "texto": [
+      "A Lei 14.443/2022 alterou a Lei do Planejamento Familiar (9.263/1996). A esterilização voluntária é permitida a pessoas com capacidade civil plena maiores de 21 anos ou com pelo menos 2 filhos vivos, respeitado prazo mínimo de 60 dias entre a manifestação da vontade e a cirurgia, período em que se oferece aconselhamento e acesso a métodos reversíveis. A laqueadura durante o parto é garantida se a manifestação tiver ocorrido pelo menos 60 dias antes e houver condições médicas. O consentimento do cônjuge deixou de ser exigido, e qualquer método contraceptivo deve ser disponibilizado em até 30 dias."
+     ],
+     "tabela": {
+      "cab": [
+       "Regra",
+       "Antes (Lei 9.263/96)",
+       "Agora (Lei 14.443/22)"
+      ],
+      "linhas": [
+       [
+        "Idade / filhos",
+        "> 25 anos ou 2 filhos vivos",
+        "> 21 anos ou 2 filhos vivos"
+       ],
+       [
+        "Consentimento do cônjuge",
+        "Exigido",
+        "Não exigido"
+       ],
+       [
+        "Laqueadura no parto",
+        "Vedada, salvo cesáreas sucessivas",
+        "Permitida se pedido ≥ 60 dias antes"
+       ],
+       [
+        "Prazo de reflexão",
+        "60 dias",
+        "60 dias (mantido)"
+       ],
+       [
+        "Oferta de métodos",
+        "Sem prazo",
+        "Até 30 dias"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Fumante de 36 anos (20 cigarros/dia) quer pílula: combinado é categoria 4; oferecer progestagênio isolado, implante ou DIU.",
+      "Puérpera amamentando: progestagênio isolado, implante ou DIU; combinado só após 6 semanas (preferir após 6 meses).",
+      "Enxaqueca com aura: nunca estrogênio.",
+      "Usuária de rifampicina ou carbamazepina: evitar pílula; preferir DIU ou AMP.",
+      "Contracepção de emergência mais eficaz: DIU de cobre até 5 dias.",
+      "Laqueadura: > 21 anos ou 2 filhos, 60 dias, sem aval do cônjuge."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Estrogênio é o vilão da elegibilidade: Aura, Trombose, Fumo ≥ 35, PA alta, Puerpério e Mama — \"ATFPPM\" contraindica combinado."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "OMS. Medical eligibility criteria for contraceptive use, 6ª ed., 2025 (5ª ed., 2015, para quadros clássicos); Selected practice recommendations for contraceptive use, 3ª ed., 2016.",
+    "Ministério da Saúde. Portarias SECTICS/MS nº 47 e nº 48, de 08/07/2025 (implante de etonogestrel); Nota Técnica Conjunta nº 198/2026-CGESMU/DGCI/SAPS/MS.",
+    "Lei nº 14.443, de 02/09/2022 (altera a Lei nº 9.263/1996).",
+    "Conitec. Relatório de Recomendação nº 1.002/2025 (DIU-LNG).",
+    "CDC. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024; Trussell J. Contraceptive failure (Contraceptive Technology).",
+    "Ministério da Saúde. Cadernos de Atenção Básica nº 26 — Saúde sexual e saúde reprodutiva, 2013."
+   ]
+  },
+  {
+   "tema": "Infertilidade",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Definição e epidemiologia",
+     "texto": [
+      "Infertilidade é a ausência de gravidez após 12 meses de relações sexuais regulares sem contracepção. A investigação começa após 6 meses se a mulher tem 35 anos ou mais, e imediatamente se tem mais de 40 anos, oligo ou amenorreia, doença tubária ou endometriose conhecida, ou se há fator masculino conhecido. A OMS estima que cerca de 1 em cada 6 pessoas é afetada ao longo da vida. A idade feminina é o principal determinante da fertilidade, que cai de forma acentuada após os 35 anos pela redução da quantidade e da qualidade dos oócitos.",
+      "O casal é a unidade de investigação: fatores femininos e masculinos são frequentes e muitas vezes coexistem. O fator masculino participa de cerca de metade dos casos, e em 15 a 30% nenhuma causa é encontrada (infertilidade sem causa aparente)."
+     ],
+     "tabela": {
+      "cab": [
+       "Fator",
+       "Principais causas",
+       "Exame-chave"
+      ],
+      "linhas": [
+       [
+        "Ovulatório",
+        "SOP, disfunção hipotalâmica, hiperprolactinemia, tireoide, IOP",
+        "História menstrual, progesterona na fase lútea média"
+       ],
+       [
+        "Tubo-peritoneal",
+        "Sequela de DIP (clamídia, gonococo), cirurgias, endometriose",
+        "Histerossalpingografia; laparoscopia com cromotubagem"
+       ],
+       [
+        "Uterino",
+        "Mioma submucoso, pólipo, septo, sinéquias (Asherman)",
+        "USG TV, histerossonografia, histeroscopia"
+       ],
+       [
+        "Masculino",
+        "Varicocele, obstrução, falência testicular, causas genéticas",
+        "Espermograma"
+       ],
+       [
+        "Sem causa aparente",
+        "Investigação básica normal",
+        "Diagnóstico de exclusão"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Investigação da mulher",
+     "texto": [
+      "Ciclos regulares de 24 a 38 dias sugerem ovulação; a confirmação clássica é a progesterona sérica na fase lútea média (cerca de 7 dias antes da menstruação prevista), com valor acima de 3 ng/mL indicando ovulação. Pedem-se TSH e prolactina na disfunção ovulatória. A reserva ovariana é avaliada pelo AMH e pela contagem de folículos antrais na USG; esses marcadores predizem a resposta à estimulação ovariana, mas não a chance de gravidez espontânea.",
+      "A permeabilidade tubária é avaliada pela histerossalpingografia, exame de triagem que também mostra a cavidade uterina; a laparoscopia com cromotubagem é o padrão-ouro e permite tratar endometriose e aderências. A USG transvaginal e, se necessário, a histeroscopia avaliam o útero."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "AMH baixo não significa que a mulher não pode engravidar naturalmente; significa que responderá pior à estimulação e que não deve adiar o tratamento."
+      }
+     ]
+    },
+    {
+     "t": "Investigação do homem: espermograma",
+     "texto": [
+      "O espermograma, após 2 a 7 dias de abstinência, é obrigatório na investigação inicial. Os limites inferiores de referência da OMS (manual de 2021, 6ª edição) são: volume 1,4 mL, concentração 16 milhões/mL, número total 39 milhões por ejaculado, motilidade progressiva 30%, motilidade total 42%, vitalidade 54% e morfologia normal 4%. Um resultado alterado deve ser repetido e o homem encaminhado a avaliação urológica. Na azoospermia, distingue-se a obstrutiva (FSH e volume testicular normais) da não obstrutiva (FSH elevado, testículos pequenos); na não obstrutiva ou na oligozoospermia grave, pedem-se cariótipo (síndrome de Klinefelter, 47,XXY) e pesquisa de microdeleções do cromossomo Y."
+     ],
+     "itens": [
+      "Varicocele clínica com alteração seminal: correção cirúrgica pode melhorar o sêmen",
+      "Uso de testosterona exógena causa azoospermia: suspender",
+      "Ausência bilateral de ducto deferente: pesquisar mutação do gene CFTR"
+     ]
+    },
+    {
+     "t": "Fator ovulatório: classificação da OMS",
+     "texto": [
+      "A classificação da OMS divide a anovulação em três grupos, e cada um tem tratamento próprio. Não adianta induzir ovulação com clomifeno ou letrozol na mulher hipogonadotrófica, porque o eixo central não responde; e na insuficiência ovariana não há folículos para estimular."
+     ],
+     "tabela": {
+      "cab": [
+       "Grupo OMS",
+       "Perfil",
+       "Exemplos",
+       "Tratamento"
+      ],
+      "linhas": [
+       [
+        "I — hipogonadotrófico hipogonadal",
+        "FSH/LH baixos, estradiol baixo",
+        "Amenorreia hipotalâmica, Kallmann, Sheehan",
+        "Corrigir causa (peso, exercício); gonadotrofinas com LH ou GnRH pulsátil"
+       ],
+       [
+        "II — normogonadotrófico normoestrogênico",
+        "FSH/LH normais",
+        "SOP (maioria dos casos)",
+        "Letrozol (1ª linha), clomifeno; gonadotrofinas; FIV"
+       ],
+       [
+        "III — hipergonadotrófico hipoestrogênico",
+        "FSH alto, estradiol baixo",
+        "Insuficiência ovariana prematura",
+        "Ovodoação"
+       ],
+       [
+        "Hiperprolactinemia",
+        "Prolactina alta",
+        "Prolactinoma, fármacos",
+        "Agonista dopaminérgico (cabergolina)"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Fatores tubário e uterino",
+     "texto": [
+      "A doença tubária, quase sempre sequela de DIP (principalmente por Chlamydia trachomatis, muitas vezes assintomática), é causa importante e evitável: rastrear e tratar IST é prevenção de infertilidade. Com obstrução tubária bilateral, a fertilização in vitro é o tratamento. A hidrossalpinge reduz pela metade a taxa de sucesso da FIV, pelo refluxo de líquido tóxico para a cavidade; recomenda-se salpingectomia ou oclusão proximal antes da transferência. Mioma submucoso, pólipo, septo uterino e sinéquias são tratados por histeroscopia."
+     ]
+    },
+    {
+     "t": "Técnicas de reprodução assistida",
+     "texto": [
+      "As técnicas de baixa complexidade são o coito programado e a inseminação intrauterina (IIU), que exige pelo menos uma tuba pérvia e sêmen com número razoável de espermatozoides móveis; são indicadas no fator masculino leve, no fator cervical e na infertilidade sem causa aparente. A fertilização in vitro (FIV) é de alta complexidade, indicada no fator tubário, no masculino grave (com injeção intracitoplasmática de espermatozoide, ICSI), na endometriose avançada, na idade avançada e após falha das demais. A principal complicação da estimulação é a síndrome de hiperestímulo ovariano, mais comum na SOP; o disparo com agonista do GnRH e o congelamento de todos os embriões reduzem esse risco."
+     ],
+     "tabela": {
+      "cab": [
+       "Técnica",
+       "Requisito",
+       "Indicações típicas"
+      ],
+      "linhas": [
+       [
+        "Coito programado",
+        "Tubas pérvias, sêmen normal",
+        "Anovulação"
+       ],
+       [
+        "Inseminação intrauterina",
+        "≥ 1 tuba pérvia, sêmen razoável",
+        "Fator masculino leve, cervical, sem causa aparente"
+       ],
+       [
+        "FIV convencional",
+        "—",
+        "Fator tubário, endometriose, idade, falhas"
+       ],
+       [
+        "FIV com ICSI",
+        "—",
+        "Fator masculino grave, azoospermia com espermatozoide obtido por punção"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Aspectos éticos, legais e o SUS",
+     "texto": [
+      "No Brasil não há lei específica de reprodução assistida; as regras vêm do Conselho Federal de Medicina. A Resolução CFM nº 2.320/2022 permite as técnicas para candidatas até 50 anos (exceções fundamentadas pelo médico); limita a transferência a até 2 embriões em mulheres até 37 anos, até 3 acima de 37 anos e até 2 se os embriões forem euploides; proíbe a redução embrionária; mantém o anonimato da doação (exceto doação por parente até 4º grau sem consanguinidade), com doadoras até 37 anos e doadores até 45 anos; e permite a cessão temporária do útero por parente consanguínea até 4º grau com pelo menos um filho, sem caráter lucrativo. A escolha do sexo é vedada, salvo para evitar doença ligada ao sexo. No SUS, a Política Nacional de Atenção Integral em Reprodução Humana Assistida (Portaria GM/MS nº 426/2005) prevê o cuidado, mas a oferta de FIV pública é concentrada em poucos centros."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Antes de quimioterapia ou radioterapia, discutir preservação da fertilidade (congelamento de oócitos, embriões ou sêmen) — é pergunta frequente em casos de oncologia em jovens."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Mulher de 36 anos tentando há 7 meses: já investigar (≥ 35 anos, 6 meses).",
+      "Investigação básica: ovulação, tubas (HSG), útero e espermograma — simultâneos.",
+      "Obstrução tubária bilateral: FIV; hidrossalpinge: salpingectomia antes da FIV.",
+      "Azoospermia com FSH alto e testículos pequenos: cariótipo (Klinefelter).",
+      "Amenorreia hipotalâmica: clomifeno não funciona; gonadotrofinas.",
+      "CFM 2.320/2022: até 2 embriões até 37 anos, até 3 acima de 37."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Investigação básica do casal = \"OTUE\": Ovulação, Tubas, Útero e Espermograma."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "ASRM Practice Committee. Definition of infertility (2023) e Fertility evaluation of infertile women (2021).",
+    "OMS. Infertility prevalence estimates 1990–2021, 2023; WHO laboratory manual for the examination and processing of human semen, 6ª ed., 2021.",
+    "Conselho Federal de Medicina. Resolução nº 2.320/2022 — normas éticas para a utilização das técnicas de reprodução assistida.",
+    "Ministério da Saúde. Portaria GM/MS nº 426/2005 — Política Nacional de Atenção Integral em Reprodução Humana Assistida.",
+    "Teede HJ et al. 2023 International PCOS Guideline (indução da ovulação).",
+    "AUA/ASRM. Diagnosis and treatment of infertility in men, 2020 (atualização 2024).",
+    "Febrasgo. Tratado de Ginecologia, 2019."
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-sop01",
+   "area": "go",
+   "tema": "Síndrome dos ovários policísticos",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Adolescente de 15 anos, menarca aos 13, com ciclos de 40 a 60 dias e acne moderada. Sem hirsutismo. IMC 23 kg/m². Mãe pede ultrassonografia \"para ver se tem ovário policístico\".",
+   "enunciado": "Segundo a diretriz internacional de SOP de 2023, a conduta mais adequada é:",
+   "alternativas": [
+    "Solicitar ultrassonografia transvaginal e fechar diagnóstico se houver ≥ 20 folículos",
+    "Dosar AMH, que substitui a ultrassonografia nessa idade",
+    "Não usar ultrassonografia nem AMH; investigar hiperandrogenismo bioquímico e, se não fechar critérios, classificar como \"em risco\" e reavaliar",
+    "Iniciar metformina para regular os ciclos",
+    "Diagnosticar SOP pelos ciclos irregulares isolados"
+   ],
+   "correta": 2,
+   "comentario": "Na adolescente, o diagnóstico exige hiperandrogenismo e disfunção ovulatória; ultrassom e AMH não são recomendados antes de 8 anos após a menarca (Diretriz Internacional de SOP 2023). Ciclos irregulares são comuns nos primeiros anos e, isolados, não bastam."
+  },
+  {
+   "id": "f-sop02",
+   "area": "go",
+   "tema": "Síndrome dos ovários policísticos",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 29 anos com SOP, IMC 31 kg/m², tenta engravidar há 14 meses. Histerossalpingografia normal; espermograma do parceiro normal. Ciclos de 60 a 90 dias.",
+   "enunciado": "Qual a primeira escolha farmacológica para induzir a ovulação?",
+   "alternativas": [
+    "Clomifeno",
+    "Letrozol",
+    "Gonadotrofinas injetáveis",
+    "Metformina isolada",
+    "Fertilização in vitro"
+   ],
+   "correta": 1,
+   "comentario": "A diretriz internacional de 2023 recomenda o letrozol como primeira linha na anovulação da SOP sem outros fatores de infertilidade (mais nascidos vivos que o clomifeno). Gonadotrofinas e drilling são segunda linha; FIV é terceira. No Brasil o uso é off-label."
+  },
+  {
+   "id": "f-sop03",
+   "area": "go",
+   "tema": "Síndrome dos ovários policísticos",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 26 anos com diagnóstico de SOP (oligomenorreia e hirsutismo), sem desejo de gestar, IMC 27 kg/m², PA 118/76 mmHg.",
+   "enunciado": "Cite o tratamento de primeira linha para os ciclos e o hirsutismo e o exame recomendado para rastrear alteração glicêmica, com a periodicidade.",
+   "resposta": "Anticoncepcional oral combinado (mais mudança de estilo de vida); TOTG 75 g no diagnóstico, repetido a cada 1 a 3 anos conforme o risco.",
+   "comentario": "Diretriz Internacional de SOP 2023: COC é primeira linha para ciclos irregulares e hirsutismo; o TOTG 75 g é o teste mais acurado do estado glicêmico, independentemente do IMC. Com IMC ≥ 25, considerar metformina para desfechos metabólicos."
+  },
+  {
+   "id": "f-sua01",
+   "area": "go",
+   "tema": "Sangramento uterino anormal e miomas",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 47 anos, IMC 34 kg/m², hipertensa, com sangramento menstrual intenso e irregular há 8 meses. Beta-hCG negativo. Hb 10,2 g/dL. USG transvaginal: útero de volume normal, endométrio heterogêneo de 14 mm.",
+   "enunciado": "Qual o próximo passo mais importante?",
+   "alternativas": [
+    "Iniciar COC e reavaliar em 3 meses",
+    "Amostragem endometrial (biópsia ou histeroscopia com biópsia)",
+    "Ablação endometrial",
+    "Dosar FSH para confirmar perimenopausa",
+    "Inserir DIU-LNG sem outra investigação"
+   ],
+   "correta": 1,
+   "comentario": "SUA em mulher ≥ 45 anos (e com obesidade, fator de estrogênio sem oposição) exige amostragem endometrial para excluir hiperplasia e câncer — categoria M do PALM-COEIN (FIGO 2018; ACOG PB 128). Ablação sem histologia é erro."
+  },
+  {
+   "id": "f-sua02",
+   "area": "go",
+   "tema": "Sangramento uterino anormal e miomas",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 32 anos, negra, com sangramento menstrual intenso, anemia ferropriva e desejo de engravidar. USG e histeroscopia: mioma de 2,5 cm totalmente intracavitário, pediculado.",
+   "enunciado": "Pela classificação FIGO, qual o tipo e a melhor conduta?",
+   "alternativas": [
+    "Tipo 4; miomectomia laparoscópica",
+    "Tipo 0; miomectomia histeroscópica",
+    "Tipo 7; observação",
+    "Tipo 2; histerectomia",
+    "Tipo 0; análogo do GnRH por tempo indeterminado"
+   ],
+   "correta": 1,
+   "comentario": "Mioma pediculado intracavitário é FIGO 0; submucosos 0 e 1 têm indicação de miomectomia histeroscópica, que preserva o útero e melhora sangramento e fertilidade (FIGO 2018; ACOG PB 228/2021). Análogo do GnRH é só ponte pré-operatória."
+  },
+  {
+   "id": "f-sua03",
+   "area": "go",
+   "tema": "Sangramento uterino anormal e miomas",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Adolescente de 14 anos com menarca há 6 meses, ciclos com sangramento intenso que dura 10 dias e troca de absorvente a cada hora. Teve epistaxes frequentes na infância e sangramento prolongado após extração dentária.",
+   "enunciado": "Qual a categoria provável do PALM-COEIN e qual a principal doença a investigar?",
+   "resposta": "C (coagulopatia); doença de von Willebrand.",
+   "comentario": "Sangramento intenso desde a menarca com história pessoal de sangramentos é indicação de triagem para coagulopatia, sendo a doença de von Willebrand a mais comum (FIGO 2018; ACOG CO 557)."
+  },
+  {
+   "id": "f-endom01",
+   "area": "go",
+   "tema": "Endometriose",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 27 anos, nuligesta, com dismenorreia progressiva há 2 anos sem melhora com ibuprofeno, dispareunia de profundidade e disquezia no período menstrual. Toque: nódulo doloroso retrocervical. USG transvaginal sem preparo intestinal: normal. Não deseja gestar agora.",
+   "enunciado": "Segundo o PCDT da Endometriose de 2026, a conduta é:",
+   "alternativas": [
+    "Videolaparoscopia diagnóstica antes de qualquer tratamento hormonal",
+    "Dosar CA-125 e só tratar se elevado",
+    "Iniciar tratamento empírico com COC ou progestagênio",
+    "Prescrever análogo do GnRH como primeira linha",
+    "Tranquilizar, pois o ultrassom normal exclui endometriose"
+   ],
+   "correta": 2,
+   "comentario": "O PCDT 2026 (Portaria Conjunta nº 54/2026) adota diagnóstico presuntivo e tratamento empírico com COC, progestagênio ou DIU-LNG, sem esperar laparoscopia; USG normal não exclui e o CA-125 deve ser abandonado. Análogo do GnRH é segunda linha."
+  },
+  {
+   "id": "f-endom02",
+   "area": "go",
+   "tema": "Endometriose",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 33 anos com endometriose em uso de desogestrel há 1 ano, com boa resposta da dor. Nova USG mostra endometrioma de 5,5 cm à direita, maior que o de 3 cm visto há 1 ano.",
+   "enunciado": "Pelo PCDT 2026, qual a indicação?",
+   "alternativas": [
+    "Manter desogestrel e repetir USG em 1 ano",
+    "Trocar para danazol",
+    "Tratamento cirúrgico (preferencialmente laparoscópico)",
+    "Punção guiada e escleroterapia como primeira opção",
+    "Iniciar análogo do GnRH por tempo indeterminado"
+   ],
+   "correta": 2,
+   "comentario": "O PCDT da Endometriose (2026) inclui endometrioma em crescimento ou maior que 4 cm entre as indicações cirúrgicas. Em quem deseja gestar, pesar a reserva ovariana (ESHRE 2022)."
+  },
+  {
+   "id": "f-endom03",
+   "area": "go",
+   "tema": "Endometriose",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Paciente com endometriose profunda que falhou a 6 meses de COC e vai iniciar gosserrelina pelo Componente Especializado da SESAB.",
+   "enunciado": "Qual o tempo máximo de uso do análogo pelo PCDT e o que deve ser associado para reduzir efeitos adversos?",
+   "resposta": "Até 6 meses, associado a terapia de adição hormonal (add-back).",
+   "comentario": "PCDT da Endometriose 2026: análogos do GnRH são segunda linha, limitados a 6 meses, com add-back para reduzir sintomas hipoestrogênicos e perda óssea; no SUS exigem confirmação por laparoscopia/histologia."
+  },
+  {
+   "id": "f-clim01",
+   "area": "go",
+   "tema": "Climatério",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 51 anos, amenorreia há 14 meses, fogachos intensos que prejudicam o sono e o trabalho. Hipertensa controlada, IMC 33 kg/m², triglicerídeos 380 mg/dL. Útero presente. Sem história de câncer, TEV ou doença coronariana.",
+   "enunciado": "Qual a melhor opção terapêutica?",
+   "alternativas": [
+    "Estrogênio oral isolado",
+    "Estrogênio transdérmico associado a progestagênio",
+    "Estrogênio oral associado a progestagênio",
+    "Contraindicar qualquer terapia hormonal pela hipertensão",
+    "Dosar FSH antes de decidir"
+   ],
+   "correta": 1,
+   "comentario": "Paciente na janela (< 60 anos, < 10 anos de menopausa) com sintomas moderados a intensos: TH indicada (NT MS 72/2026; Menopause Society 2022). Com útero, associar progestagênio; obesidade, HAS e hipertrigliceridemia favorecem a via transdérmica. Diagnóstico é clínico."
+  },
+  {
+   "id": "f-clim02",
+   "area": "go",
+   "tema": "Climatério",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 56 anos, tratada de câncer de mama receptor hormonal positivo há 3 anos, em uso de tamoxifeno, com fogachos intensos.",
+   "enunciado": "Qual a conduta mais adequada para os sintomas vasomotores?",
+   "alternativas": [
+    "Estradiol transdérmico",
+    "Tibolona",
+    "Venlafaxina",
+    "Paroxetina em dose plena",
+    "Estrogênio conjugado oral em baixa dose"
+   ],
+   "correta": 2,
+   "comentario": "Câncer de mama contraindica TH sistêmica (incluindo tibolona). A venlafaxina (IRSN) é opção não hormonal eficaz e não inibe significativamente o CYP2D6; paroxetina e fluoxetina inibem o CYP2D6 e reduzem a ativação do tamoxifeno (Menopause Society 2023)."
+  },
+  {
+   "id": "f-clim03",
+   "area": "go",
+   "tema": "Climatério",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Na UBS, mulher de 47 anos com ciclos irregulares há 1 ano e fogachos pede \"exame de hormônio para saber se entrou na menopausa\".",
+   "enunciado": "Pela Nota Técnica do MS de 2026, como se faz o diagnóstico e o que se recomenda como base do cuidado?",
+   "resposta": "Diagnóstico clínico (transição menopausal), sem dosagens hormonais de rotina após os 40 anos; base do cuidado: medidas não farmacológicas (alimentação, atividade física, sono, manejo do estresse, cessar tabagismo), escuta qualificada e decisão compartilhada.",
+   "comentario": "NT Conjunta nº 72/2026-MS: a menopausa é processo fisiológico, diagnosticado clinicamente; TH para sintomas vasomotores moderados a intensos, sobretudo < 60 anos, não para prevenção primária de doenças crônicas."
+  },
+  {
+   "id": "f-acon01",
+   "area": "go",
+   "tema": "Anticoncepção",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 37 anos, tabagista de 20 cigarros por dia, com enxaqueca sem aura, deseja método contraceptivo eficaz e reversível. Teve 2 filhos e ainda não decidiu sobre laqueadura.",
+   "enunciado": "Qual método é contraindicado (categoria 4 da OMS)?",
+   "alternativas": [
+    "Implante de etonogestrel",
+    "DIU de cobre",
+    "Anticoncepcional oral combinado",
+    "Desogestrel 75 µg",
+    "DIU-LNG 52 mg"
+   ],
+   "correta": 2,
+   "comentario": "Tabagismo de ≥ 15 cigarros/dia com idade ≥ 35 anos é categoria 4 para métodos combinados (OMS, Critérios de Elegibilidade). Progestagênio isolado, implante e DIUs são opções seguras."
+  },
+  {
+   "id": "f-acon02",
+   "area": "go",
+   "tema": "Anticoncepção",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Puérpera de 22 anos, 2º dia após parto vaginal em maternidade pública de Salvador, em aleitamento exclusivo, deseja método de longa duração antes da alta.",
+   "enunciado": "Qual a opção mais adequada, conforme a incorporação recente no SUS?",
+   "alternativas": [
+    "Injetável mensal combinado",
+    "Implante de etonogestrel inserido antes da alta",
+    "Anel vaginal",
+    "Aguardar 6 semanas para qualquer método",
+    "Pílula combinada após 21 dias"
+   ],
+   "correta": 1,
+   "comentario": "O implante de etonogestrel foi incorporado ao SUS (Portarias SECTICS nº 47 e 48/2025) e a NT 198/2026 prevê a oferta em maternidades para 14 a 49 anos; pode ser inserido no pós-parto imediato, mesmo amamentando. Combinados são categoria 4 nas primeiras 6 semanas de amamentação."
+  },
+  {
+   "id": "f-acon03",
+   "area": "go",
+   "tema": "Anticoncepção",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 23 anos, sem filhos, casada, procura a UBS pedindo laqueadura. O marido não concorda.",
+   "enunciado": "Ela tem direito à esterilização? Cite os requisitos da lei vigente.",
+   "resposta": "Sim. Pela Lei 14.443/2022: maior de 21 anos (ou com 2 filhos vivos), capacidade civil plena, prazo mínimo de 60 dias entre a manifestação e a cirurgia com aconselhamento e oferta de métodos reversíveis; não é necessário consentimento do cônjuge.",
+   "comentario": "A Lei 14.443/2022 reduziu a idade de 25 para 21 anos, revogou a exigência de aval do cônjuge, permitiu laqueadura no parto (pedido ≥ 60 dias antes) e fixou prazo de 30 dias para oferta de qualquer método."
+  },
+  {
+   "id": "f-infer01",
+   "area": "go",
+   "tema": "Infertilidade",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Casal tenta engravidar há 2 anos. Mulher de 30 anos, ciclos regulares, com história de DIP tratada aos 22 anos. Histerossalpingografia: obstrução tubária bilateral com hidrossalpinge à direita. Espermograma normal.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Indução da ovulação com letrozol",
+    "Inseminação intrauterina",
+    "Salpingectomia (ou oclusão proximal) à direita seguida de FIV",
+    "Coito programado por 6 ciclos",
+    "Ovodoação"
+   ],
+   "correta": 2,
+   "comentario": "Obstrução tubária bilateral indica FIV; IIU exige ao menos uma tuba pérvia. A hidrossalpinge reduz a taxa de sucesso da FIV e deve ser tratada (salpingectomia ou oclusão proximal) antes da transferência (ASRM; Febrasgo)."
+  },
+  {
+   "id": "f-infer02",
+   "area": "go",
+   "tema": "Infertilidade",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 31 anos, alto, com ginecomastia discreta e testículos pequenos e firmes. Dois espermogramas com azoospermia. FSH e LH elevados, testosterona baixa.",
+   "enunciado": "Qual exame é mais importante para o diagnóstico etiológico?",
+   "alternativas": [
+    "Ultrassonografia de próstata",
+    "Cariótipo",
+    "Dosagem de prolactina",
+    "Pesquisa de mutação CFTR",
+    "Biópsia testicular diagnóstica"
+   ],
+   "correta": 1,
+   "comentario": "Azoospermia não obstrutiva com hipogonadismo hipergonadotrófico, testículos pequenos e ginecomastia sugere síndrome de Klinefelter (47,XXY); cariótipo e pesquisa de microdeleções do Y estão indicados (AUA/ASRM 2020). CFTR é para ausência bilateral de deferentes (obstrutiva)."
+  },
+  {
+   "id": "f-infer03",
+   "area": "go",
+   "tema": "Infertilidade",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 38 anos em FIV pergunta quantos embriões podem ser transferidos e se pode pedir redução embrionária caso engravide de trigêmeos.",
+   "enunciado": "Responda conforme a resolução vigente do CFM.",
+   "resposta": "Acima de 37 anos: até 3 embriões (até 2 se euploides); a redução embrionária é proibida (Resolução CFM nº 2.320/2022).",
+   "comentario": "Resolução CFM nº 2.320/2022: até 2 embriões até 37 anos, até 3 acima de 37, até 2 euploides em qualquer idade; redução embrionária vedada; idade máxima da candidata 50 anos, com exceções fundamentadas."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-sop01",
+   "a": "go",
+   "tema": "Síndrome dos ovários policísticos",
+   "f": "Critérios de Rotterdam?",
+   "v": "2 de 3: disfunção ovulatória, hiperandrogenismo, morfologia policística — após excluir outras causas."
+  },
+  {
+   "id": "c-sop02",
+   "a": "go",
+   "tema": "Síndrome dos ovários policísticos",
+   "f": "Morfologia policística na diretriz 2023?",
+   "v": "≥ 20 folículos por ovário (USG TV ≥ 8 MHz) ou volume ≥ 10 mL; AMH pode substituir na adulta."
+  },
+  {
+   "id": "c-sop03",
+   "a": "go",
+   "tema": "Síndrome dos ovários policísticos",
+   "f": "SOP na adolescente exige?",
+   "v": "Hiperandrogenismo + disfunção ovulatória; sem USG/AMH até 8 anos pós-menarca."
+  },
+  {
+   "id": "c-sop04",
+   "a": "go",
+   "tema": "Síndrome dos ovários policísticos",
+   "f": "Exames para excluir antes de fechar SOP?",
+   "v": "Beta-hCG, TSH, prolactina, 17-OH-progesterona (e suspeitar tumor/Cushing pela clínica)."
+  },
+  {
+   "id": "c-sop05",
+   "a": "go",
+   "tema": "Síndrome dos ovários policísticos",
+   "f": "1ª linha para induzir ovulação na SOP?",
+   "v": "Letrozol (off-label no Brasil); clomifeno é alternativa."
+  },
+  {
+   "id": "c-sop06",
+   "a": "go",
+   "tema": "Síndrome dos ovários policísticos",
+   "f": "Rastreio glicêmico na SOP?",
+   "v": "TOTG 75 g no diagnóstico e a cada 1–3 anos, qualquer IMC."
+  },
+  {
+   "id": "c-sua01",
+   "a": "go",
+   "tema": "Sangramento uterino anormal e miomas",
+   "f": "PALM-COEIN: o que é estrutural?",
+   "v": "Pólipo, Adenomiose, Leiomioma, Malignidade/hiperplasia."
+  },
+  {
+   "id": "c-sua02",
+   "a": "go",
+   "tema": "Sangramento uterino anormal e miomas",
+   "f": "Ciclo normal pela FIGO?",
+   "v": "24–38 dias, duração ≤ 8 dias, variação ≤ 7–9 dias."
+  },
+  {
+   "id": "c-sua03",
+   "a": "go",
+   "tema": "Sangramento uterino anormal e miomas",
+   "f": "Quando biopsiar o endométrio no SUA?",
+   "v": "≥ 45 anos; < 45 com estrogênio sem oposição, falha clínica ou sangramento persistente."
+  },
+  {
+   "id": "c-sua04",
+   "a": "go",
+   "tema": "Sangramento uterino anormal e miomas",
+   "f": "Tratamento clínico mais eficaz do sangramento menstrual intenso?",
+   "v": "DIU-LNG 52 mg."
+  },
+  {
+   "id": "c-sua05",
+   "a": "go",
+   "tema": "Sangramento uterino anormal e miomas",
+   "f": "Mioma FIGO 0 e 1: via de tratamento?",
+   "v": "Miomectomia histeroscópica."
+  },
+  {
+   "id": "c-sua06",
+   "a": "go",
+   "tema": "Sangramento uterino anormal e miomas",
+   "f": "Degeneração de mioma típica da gestação?",
+   "v": "Rubra (vermelha): dor aguda, conduta conservadora com analgesia."
+  },
+  {
+   "id": "c-endom01",
+   "a": "go",
+   "tema": "Endometriose",
+   "f": "Diagnóstico de endometriose pelo PCDT 2026?",
+   "v": "Presuntivo (clínico ± imagem); laparoscopia não é mais padrão-ouro."
+  },
+  {
+   "id": "c-endom02",
+   "a": "go",
+   "tema": "Endometriose",
+   "f": "Papel do CA-125 na endometriose?",
+   "v": "Nenhum no diagnóstico — PCDT 2026 manda abandonar."
+  },
+  {
+   "id": "c-endom03",
+   "a": "go",
+   "tema": "Endometriose",
+   "f": "1ª linha hormonal no SUS?",
+   "v": "COC, desogestrel, medroxiprogesterona; DIU-LNG se contraindicação/não adesão ao COC."
+  },
+  {
+   "id": "c-endom04",
+   "a": "go",
+   "tema": "Endometriose",
+   "f": "Análogo de GnRH na endometriose: duração?",
+   "v": "Máximo 6 meses, com add-back."
+  },
+  {
+   "id": "c-endom05",
+   "a": "go",
+   "tema": "Endometriose",
+   "f": "Endometrioma com indicação cirúrgica (PCDT)?",
+   "v": "> 4 cm ou em crescimento."
+  },
+  {
+   "id": "c-endom06",
+   "a": "go",
+   "tema": "Endometriose",
+   "f": "Supressão hormonal melhora fertilidade na endometriose?",
+   "v": "Não — não usar para esse fim."
+  },
+  {
+   "id": "c-clim01",
+   "a": "go",
+   "tema": "Climatério",
+   "f": "Definição de menopausa?",
+   "v": "Última menstruação; diagnóstico retrospectivo após 12 meses de amenorreia."
+  },
+  {
+   "id": "c-clim02",
+   "a": "go",
+   "tema": "Climatério",
+   "f": "Menopausa precoce x IOP?",
+   "v": "Precoce: 40–45 anos; IOP: < 40 anos."
+  },
+  {
+   "id": "c-clim03",
+   "a": "go",
+   "tema": "Climatério",
+   "f": "Janela de oportunidade da TH?",
+   "v": "Início < 60 anos ou < 10 anos da menopausa."
+  },
+  {
+   "id": "c-clim04",
+   "a": "go",
+   "tema": "Climatério",
+   "f": "Mulher com útero na TH precisa de?",
+   "v": "Progestagênio associado (proteção endometrial)."
+  },
+  {
+   "id": "c-clim05",
+   "a": "go",
+   "tema": "Climatério",
+   "f": "Quando preferir estrogênio transdérmico?",
+   "v": "Obesidade, HAS, hipertrigliceridemia, risco de TEV, tabagismo."
+  },
+  {
+   "id": "c-clim06",
+   "a": "go",
+   "tema": "Climatério",
+   "f": "Medicamento do SUS para síndrome geniturinária?",
+   "v": "Estriol creme vaginal 1 mg/g."
+  },
+  {
+   "id": "c-acon01",
+   "a": "go",
+   "tema": "Anticoncepção",
+   "f": "Método reversível mais eficaz?",
+   "v": "Implante de etonogestrel (≈ 0,1% no 1º ano)."
+  },
+  {
+   "id": "c-acon02",
+   "a": "go",
+   "tema": "Anticoncepção",
+   "f": "Categoria 4 OMS para combinado por fumo?",
+   "v": "≥ 35 anos e ≥ 15 cigarros/dia."
+  },
+  {
+   "id": "c-acon03",
+   "a": "go",
+   "tema": "Anticoncepção",
+   "f": "Esqueceu 2 pílulas na 3ª semana?",
+   "v": "Tomar a última esquecida, preservativo 7 dias e emendar a cartela sem pausa."
+  },
+  {
+   "id": "c-acon04",
+   "a": "go",
+   "tema": "Anticoncepção",
+   "f": "Implante no SUS (portarias 2025)?",
+   "v": "SECTICS 47 (18–49 anos) e 48 (14–17 anos), de 08/07/2025."
+  },
+  {
+   "id": "c-acon05",
+   "a": "go",
+   "tema": "Anticoncepção",
+   "f": "Contracepção de emergência mais eficaz?",
+   "v": "DIU de cobre até 5 dias após a relação."
+  },
+  {
+   "id": "c-acon06",
+   "a": "go",
+   "tema": "Anticoncepção",
+   "f": "Laqueadura pela Lei 14.443/2022?",
+   "v": "> 21 anos ou 2 filhos vivos; 60 dias; sem aval do cônjuge; permitida no parto."
+  },
+  {
+   "id": "c-infer01",
+   "a": "go",
+   "tema": "Infertilidade",
+   "f": "Definição de infertilidade?",
+   "v": "Sem gravidez após 12 meses de relações regulares; 6 meses se mulher ≥ 35 anos."
+  },
+  {
+   "id": "c-infer02",
+   "a": "go",
+   "tema": "Infertilidade",
+   "f": "Exame de triagem para tubas?",
+   "v": "Histerossalpingografia (padrão-ouro: laparoscopia com cromotubagem)."
+  },
+  {
+   "id": "c-infer03",
+   "a": "go",
+   "tema": "Infertilidade",
+   "f": "Concentração mínima no espermograma (OMS 2021)?",
+   "v": "16 milhões/mL (total 39 milhões; progressiva 30%; morfologia 4%)."
+  },
+  {
+   "id": "c-infer04",
+   "a": "go",
+   "tema": "Infertilidade",
+   "f": "Anovulação OMS grupo III: tratamento?",
+   "v": "Ovodoação (insuficiência ovariana)."
+  },
+  {
+   "id": "c-infer05",
+   "a": "go",
+   "tema": "Infertilidade",
+   "f": "Hidrossalpinge antes da FIV?",
+   "v": "Salpingectomia ou oclusão proximal (melhora taxa de sucesso)."
+  },
+  {
+   "id": "c-infer06",
+   "a": "go",
+   "tema": "Infertilidade",
+   "f": "Nº de embriões pela CFM 2.320/2022?",
+   "v": "Até 2 (≤ 37 anos), até 3 (> 37), até 2 se euploides; sem redução embrionária."
+  }
+ ]
+}
