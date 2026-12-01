@@ -1,0 +1,1912 @@
+{
+ "resumos": [
+  {
+   "tema": "Hérnias da parede abdominal",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral e anatomia da região inguinal",
+     "texto": [
+      "Hérnia é a protrusão de conteúdo abdominal (ou de gordura pré-peritoneal) através de um defeito da parede. As hérnias da virilha (inguinais e femorais) respondem pela grande maioria das hérnias de parede e são muito mais frequentes em homens. Mesmo na mulher, a hérnia mais comum da virilha é a inguinal indireta; a femoral, porém, é proporcionalmente mais frequente no sexo feminino e é a que mais estrangula.",
+      "A chave anatômica é o triângulo de Hesselbach, delimitado pelos vasos epigástricos inferiores (lateral), pela borda lateral do músculo reto do abdome (medial) e pelo ligamento inguinal (inferior). A hérnia indireta sai lateralmente aos vasos epigástricos, pelo anel inguinal interno, seguindo o cordão espermático; resulta da persistência do conduto peritônio-vaginal. A direta sai por dentro do triângulo, por fraqueza da fáscia transversal (parede posterior). A femoral passa abaixo do ligamento inguinal, pelo canal femoral, medial à veia femoral."
+     ],
+     "tabela": {
+      "cab": [
+       "Tipo",
+       "Por onde sai",
+       "Mecanismo",
+       "Quem tem"
+      ],
+      "linhas": [
+       [
+        "Inguinal indireta",
+        "Lateral aos vasos epigástricos inferiores, anel interno",
+        "Conduto peritônio-vaginal patente (congênita)",
+        "Mais comum em todas as idades e sexos; crianças"
+       ],
+       [
+        "Inguinal direta",
+        "Medial aos vasos epigástricos (triângulo de Hesselbach)",
+        "Fraqueza adquirida da fáscia transversal",
+        "Homens idosos, esforço crônico, tabagismo"
+       ],
+       [
+        "Femoral",
+        "Abaixo do ligamento inguinal, medial à veia femoral",
+        "Canal femoral estreito e rígido",
+        "Mulheres; maior risco de estrangulamento"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Na região femoral, de lateral para medial: NAVEL — Nervo, Artéria, Veia, Espaço vazio (canal femoral), Linfático (linfonodo de Cloquet)."
+      }
+     ]
+    },
+    {
+     "t": "Classificação de Nyhus",
+     "texto": [
+      "A classificação de Nyhus organiza as hérnias da virilha conforme o estado do anel interno e da parede posterior. Continua a ser cobrada em provas brasileiras porque relaciona o tipo de defeito à técnica de reparo."
+     ],
+     "tabela": {
+      "cab": [
+       "Tipo",
+       "Descrição"
+      ],
+      "linhas": [
+       [
+        "I",
+        "Indireta com anel interno normal (típica da criança)"
+       ],
+       [
+        "II",
+        "Indireta com anel interno dilatado e parede posterior íntegra"
+       ],
+       [
+        "IIIA",
+        "Direta"
+       ],
+       [
+        "IIIB",
+        "Indireta grande que destrói a parede posterior (inclui inguinoescrotal e mista)"
+       ],
+       [
+        "IIIC",
+        "Femoral"
+       ],
+       [
+        "IV",
+        "Recidivada (A direta, B indireta, C femoral, D combinada)"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Diagnóstico",
+     "texto": [
+      "O diagnóstico é clínico: abaulamento na virilha que aumenta com a tosse ou a manobra de Valsalva, com o paciente de pé. No exame com o dedo introduzido pelo escroto até o anel externo, a indireta tende a tocar a ponta do dedo e a direta, a polpa — mas a distinção clínica entre direta e indireta é pouco confiável e não muda a indicação cirúrgica.",
+      "Imagem é reservada para dúvida diagnóstica (dor inguinal sem abaulamento, obesos, suspeita de hérnia oculta): ultrassonografia dinâmica primeiro; RM ou TC se persistir a dúvida."
+     ],
+     "itens": [
+      "Diagnóstico diferencial: hidrocele (transiluminação, não redutível), varicocele, lipoma de cordão, linfonodomegalia, aneurisma femoral, testículo ectópico.",
+      "Hérnia de deslizamento: uma víscera (sigmoide à esquerda, ceco à direita, bexiga) forma parte da parede do saco — risco de lesão ao abrir o saco.",
+      "Hérnia femoral pequena em idosa magra pode se apresentar só como obstrução intestinal: sempre examinar a virilha no abdome agudo obstrutivo."
+     ]
+    },
+    {
+     "t": "Tratamento eletivo da hérnia inguinal",
+     "texto": [
+      "As diretrizes internacionais HerniaSurge (2018, atualizadas em 2023) recomendam reparo com tela para a maioria dos pacientes adultos. Quando se opta por técnica sem tela, a recomendada é a de Shouldice. A atualização de 2023 passou a recomendar a via laparoendoscópica (TEP ou TAPP) para hérnia inguinal primária unilateral, em qualquer sexo, por causar menos dor pós-operatória e menos dor crônica — desde que haja cirurgião com experiência e recursos; o Lichtenstein continua adequado e pode ser a primeira escolha conforme o paciente e a hérnia.",
+      "Em homens com hérnia assintomática ou pouco sintomática, a conduta expectante (watchful waiting) é segura quanto a eventos agudos, mas cerca de um terço acaba operado em 1,5 a 3 anos e quase 70% em cerca de 7 anos. Em mulheres, operar e excluir hérnia femoral; a via laparoendoscópica permite ver os orifícios femorais."
+     ],
+     "itens": [
+      "Recidiva após reparo anterior → via posterior (laparoendoscópica); recidiva após via posterior → via anterior.",
+      "Anestesia local é recomendada para reparo aberto de hérnias redutíveis por equipes experientes; boa alternativa em frágeis.",
+      "Antibioticoprofilaxia: não recomendada no reparo aberto eletivo com tela em paciente de risco habitual em ambiente de baixo risco de infecção; sugerida em alto risco; não sugerida na via laparoendoscópica. Quando indicada: cefalosporina de 1ª geração."
+     ],
+     "tabela": {
+      "cab": [
+       "Técnica",
+       "Princípio",
+       "Observação"
+      ],
+      "linhas": [
+       [
+        "Lichtenstein",
+        "Tela anterior, livre de tensão",
+        "Padrão aberto; tela de baixo peso reduz dor crônica"
+       ],
+       [
+        "TEP / TAPP",
+        "Tela pré-peritoneal por videolaparoscopia",
+        "Preferida em bilateral, recidiva após anterior e, com expertise, primária unilateral"
+       ],
+       [
+        "Shouldice",
+        "Imbricação da fáscia transversal em camadas",
+        "Melhor técnica sem tela"
+       ],
+       [
+        "Bassini",
+        "Tendão conjunto ao ligamento inguinal",
+        "Histórica, com tensão"
+       ],
+       [
+        "McVay",
+        "Tendão conjunto ao ligamento de Cooper",
+        "Corrige também a femoral (com incisão relaxadora)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Hérnia femoral não entra em conduta expectante: pelo alto risco de estrangulamento, deve ser operada mesmo assintomática."
+      }
+     ]
+    },
+    {
+     "t": "Hérnia complicada e formas especiais",
+     "texto": [
+      "Hérnia irredutível (encarcerada) é a que não volta à cavidade; estrangulada é a que tem sofrimento vascular do conteúdo — dor intensa, hiperemia, febre, leucocitose, sinais de obstrução ou peritonite. A atualização HerniaSurge de 2023 prefere o termo hérnia agudamente irredutível: sugere tentar redução manual quando não há suspeita de isquemia e recomenda cirurgia imediata quando há suspeita de estrangulamento. Após redução de hérnia com alça possivelmente sofrida, observar sinais de peritonite (redução em bloco é armadilha)."
+     ],
+     "tabela": {
+      "cab": [
+       "Epônimo",
+       "Conteúdo ou local"
+      ],
+      "linhas": [
+       [
+        "Richter",
+        "Só a borda antimesentérica da alça — pode necrosar sem obstruir"
+       ],
+       [
+        "Littré",
+        "Divertículo de Meckel no saco"
+       ],
+       [
+        "Amyand",
+        "Apêndice no saco inguinal"
+       ],
+       [
+        "De Garengeot",
+        "Apêndice no saco femoral"
+       ],
+       [
+        "Spiegel",
+        "Linha semilunar, abaixo da linha arqueada"
+       ],
+       [
+        "Obturadora",
+        "Idosa magra; dor na face medial da coxa (sinal de Howship-Romberg)"
+       ],
+       [
+        "Petit / Grynfeltt",
+        "Triângulos lombares inferior / superior"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Dor crônica após herniorrafia (inguinodinia) envolve os nervos ilioinguinal, ílio-hipogástrico e ramo genital do genitofemoral; a HerniaSurge recomenda avaliação em centro especializado e abordagem individualizada (neurectomia, retirada de tela)."
+      }
+     ]
+    },
+    {
+     "t": "Hérnias ventrais: umbilical, epigástrica e incisional",
+     "texto": [
+      "A diretriz conjunta das sociedades europeia e americana de hérnia (EHS/AHS, 2020) sugere tela para hérnias umbilicais e epigástricas a partir de 1 cm de defeito, por reduzir recidiva; defeitos menores podem ser suturados. A hérnia incisional surge após laparotomia, com fatores de risco como infecção de sítio cirúrgico, obesidade, tabagismo, diabetes e incisão mediana.",
+      "A prevenção começa no fechamento da laparotomia: a diretriz da EHS (2015) recomenda sutura contínua com fio de absorção lenta e técnica de pequenos pontos (small bites, cerca de 5 mm da borda e 5 mm entre pontos), com relação comprimento do fio:ferida de pelo menos 4:1; tela profilática pode ser considerada em alto risco (aneurisma de aorta, obesidade)."
+     ],
+     "itens": [
+      "Diástase dos retos não é hérnia: alargamento da linha alba sem defeito aponeurótico; não estrangula.",
+      "Cirrótico com ascite e hérnia umbilical: controlar a ascite antes; ruptura com saída de ascite (síndrome de Flood) é emergência.",
+      "Hérnias incisionais grandes podem exigir separação de componentes e pneumoperitônio progressivo ou toxina botulínica pré-operatória."
+     ]
+    },
+    {
+     "t": "Hérnias na criança",
+     "texto": [
+      "Na criança, a hérnia inguinal é quase sempre indireta, por conduto peritônio-vaginal patente, mais comum em meninos, à direita e em prematuros. Não regride: a cirurgia (ligadura alta do saco, sem tela) deve ser feita eletivamente logo após o diagnóstico, pelo risco de encarceramento, que é maior no primeiro ano de vida. A hérnia umbilical, ao contrário, costuma fechar espontaneamente nos primeiros anos; opera-se se persistir após os 4–5 anos ou se for grande, e o encarceramento é raro."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Hidrocele comunicante (varia de volume ao longo do dia) é tratada como hérnia; hidrocele não comunicante do lactente costuma regredir até 1–2 anos."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As bancas baianas gostam de casos com idosa magra e obstrução intestinal (femoral ou obturadora), de diferenciar direta e indireta pelos vasos epigástricos e de perguntar a técnica de escolha. Em pediatria, o ponto é operar a inguinal sem esperar e observar a umbilical."
+     ],
+     "itens": [
+      "Indireta = lateral aos epigástricos; direta = medial (Hesselbach); femoral = abaixo do ligamento inguinal.",
+      "Tela para a maioria; Lichtenstein aberto, TEP/TAPP laparoscópico; Shouldice sem tela.",
+      "McVay é a técnica tecidual que corrige femoral.",
+      "Estrangulamento: cirurgia imediata; Richter pode necrosar sem obstruir.",
+      "Criança: inguinal opera logo; umbilical espera até 4–5 anos."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Femoral = Feminina e Fatal (estrangula). Richter = Rasteira: belisca a parede e não obstrui."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "HerniaSurge Group. International guidelines for groin hernia management. Hernia, 2018;22(1):1-165",
+    "Stabilini C et al. Update of the international HerniaSurge guidelines for groin hernia management. BJS Open, 2023;7(5):zrad080",
+    "Henriksen NA et al. Guidelines for treatment of umbilical and epigastric hernias from the European Hernia Society and Americas Hernia Society. Br J Surg, 2020;107(3):171-190",
+    "Muysoms FE et al. European Hernia Society guidelines on the closure of abdominal wall incisions. Hernia, 2015;19(1):1-24",
+    "Sabiston Textbook of Surgery, 21ª ed.",
+    "Sociedade Brasileira de Pediatria. Tratado de Pediatria, 5ª ed., 2022"
+   ]
+  },
+  {
+   "tema": "Esôfago (DRGE, acalasia, câncer)",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "O esôfago é um tubo muscular sem serosa, o que facilita a disseminação local dos tumores e torna as anastomoses mais frágeis. O terço superior tem musculatura estriada e os dois terços inferiores, lisa; o esfíncter esofágico inferior (EEI) e o pinçamento diafragmático formam a barreira antirrefluxo. Para a prova cirúrgica, três temas dominam: doença do refluxo gastroesofágico (DRGE) e suas complicações, acalasia (com destaque, na Bahia, para o megaesôfago chagásico) e câncer de esôfago."
+     ]
+    },
+    {
+     "t": "DRGE: diagnóstico",
+     "texto": [
+      "Pirose e regurgitação são os sintomas típicos; tosse crônica, rouquidão, asma e dor torácica não cardíaca são manifestações atípicas. Sem sinais de alarme, o diagnóstico pode ser clínico com prova terapêutica com inibidor de bomba de prótons (IBP) por 8 semanas. A endoscopia é indicada diante de sinais de alarme (disfagia, odinofagia, perda de peso, sangramento, anemia, vômitos persistentes), falha do IBP ou antes de cirurgia.",
+      "O Consenso de Lyon 2.0 (2023) define DRGE conclusiva por esofagite Los Angeles B, C ou D, esôfago de Barrett longo ou estenose péptica, ou por tempo de exposição ácida na pHmetria acima de 6%; abaixo de 4% é normal e entre 4% e 6% é inconclusivo. Esofagite LA A passou a ser achado limítrofe."
+     ],
+     "tabela": {
+      "cab": [
+       "Los Angeles",
+       "Achado endoscópico"
+      ],
+      "linhas": [
+       [
+        "A",
+        "Erosões ≤ 5 mm, não contínuas entre pregas"
+       ],
+       [
+        "B",
+        "Erosões > 5 mm, não contínuas entre pregas"
+       ],
+       [
+        "C",
+        "Erosões contínuas entre pregas, < 75% da circunferência"
+       ],
+       [
+        "D",
+        "Erosões em ≥ 75% da circunferência"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "DRGE: tratamento clínico e cirúrgico",
+     "texto": [
+      "Medidas comportamentais ajudam: perda de peso, elevar a cabeceira se há sintomas noturnos, evitar deitar 2–3 horas após refeições e evitar alimentos que o paciente identifique como gatilho. O IBP em dose plena, 30 minutos antes do café da manhã, por 8 semanas, é o tratamento inicial; esofagite grave (C/D) e Barrett exigem manutenção.",
+      "A cirurgia antirrefluxo — fundoplicatura de Nissen (360°) por videolaparoscopia — é indicada em DRGE comprovada com resposta parcial ao IBP (sobretudo regurgitação volumosa), intolerância ou desejo de não usar medicação por longo prazo e grandes hérnias hiatais sintomáticas. Antes de operar: endoscopia, pHmetria (se não há esofagite conclusiva) e manometria para excluir acalasia e hipomotilidade grave (que pede fundoplicatura parcial)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pirose que não responde ao IBP não é indicação automática de cirurgia: confirmar DRGE objetivamente. Sem refluxo patológico, o diagnóstico pode ser pirose funcional ou esofagite eosinofílica."
+      }
+     ]
+    },
+    {
+     "t": "Esôfago de Barrett",
+     "texto": [
+      "Barrett é a substituição do epitélio escamoso do esôfago distal por epitélio colunar com metaplasia intestinal (células caliciformes) em extensão de pelo menos 1 cm acima da junção esofagogástrica (ACG 2022). É a lesão precursora do adenocarcinoma."
+     ],
+     "tabela": {
+      "cab": [
+       "Situação",
+       "Conduta (ACG 2022)"
+      ],
+      "linhas": [
+       [
+        "Sem displasia, segmento < 3 cm",
+        "Endoscopia de vigilância a cada 5 anos"
+       ],
+       [
+        "Sem displasia, segmento ≥ 3 cm",
+        "Vigilância a cada 3 anos"
+       ],
+       [
+        "Displasia de baixo grau (confirmada por 2º patologista)",
+        "Terapia endoscópica (ablação) preferida; alternativa vigilância anual"
+       ],
+       [
+        "Displasia de alto grau ou carcinoma intramucoso",
+        "Ressecção endoscópica de lesões visíveis + ablação"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Vigilância usa o protocolo de Seattle: biópsias nos quatro quadrantes a cada 1–2 cm, além de lesões visíveis."
+      }
+     ]
+    },
+    {
+     "t": "Acalasia e megaesôfago chagásico",
+     "texto": [
+      "A acalasia é a perda dos neurônios inibitórios do plexo mioentérico, com falha de relaxamento do EEI e aperistalse. Causa disfagia para sólidos e líquidos desde o início, regurgitação de alimento não digerido, perda de peso e broncoaspiração. No Brasil, e particularmente na Bahia, a doença de Chagas é causa importante (megaesôfago chagásico), frequentemente associado a megacólon.",
+      "A manometria de alta resolução é o padrão-ouro: pressão de relaxamento integrada (IRP) elevada com 100% de falha da peristalse. A Classificação de Chicago 4.0 divide em tipo I (clássica), tipo II (pressurização panesofágica, melhor resposta a qualquer tratamento) e tipo III (espástica). O esofagograma mostra afilamento em bico de pássaro e dilatação; a endoscopia é obrigatória para excluir pseudoacalasia (câncer da cárdia, sobretudo em idoso com perda de peso rápida)."
+     ],
+     "itens": [
+      "Opções: cardiomiotomia de Heller laparoscópica com fundoplicatura parcial (Dor ou Toupet), dilatação pneumática, POEM (miotomia endoscópica; preferida no tipo III, mais refluxo) e toxina botulínica para quem não tolera procedimento (ACG 2020).",
+      "Acalasia aumenta o risco de carcinoma epidermoide do esôfago."
+     ],
+     "tabela": {
+      "cab": [
+       "Grau (Mascarenhas)",
+       "Diâmetro no esofagograma",
+       "Tratamento habitual"
+      ],
+      "linhas": [
+       [
+        "I",
+        "Até 4 cm",
+        "Dilatação pneumática ou cardiomiotomia"
+       ],
+       [
+        "II",
+        "4–7 cm",
+        "Cardiomiotomia de Heller + fundoplicatura parcial"
+       ],
+       [
+        "III",
+        "7–10 cm",
+        "Cardiomiotomia (ou ressecção conforme caso)"
+       ],
+       [
+        "IV (dolicomegaesôfago)",
+        "> 10 cm, tortuoso",
+        "Esofagectomia ou cirurgias de ressecção da cárdia (p. ex., Serra-Dória)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Chicago: tipo II é o 'bom aluno' (melhor resposta); tipo III é o 'espástico' que vai bem com POEM."
+      }
+     ]
+    },
+    {
+     "t": "Outros distúrbios",
+     "texto": [
+      "O divertículo de Zenker é um divertículo de pulsão no triângulo de Killian (entre o constritor inferior da faringe e o cricofaríngeo), mais comum em idosos: disfagia alta, halitose, regurgitação de alimento não digerido e aspiração. Diagnóstico por esofagograma (a endoscopia tem risco de perfuração); tratamento por miotomia do cricofaríngeo com diverticulectomia ou diverticulopexia, ou septotomia endoscópica. Espasmo esofagiano distal causa dor torácica e disfagia intermitente (esôfago em saca-rolhas)."
+     ]
+    },
+    {
+     "t": "Câncer de esôfago",
+     "texto": [
+      "Existem dois tipos com epidemiologia distinta. No Brasil predomina o carcinoma epidermoide (CEC), ligado a tabaco, álcool e bebidas muito quentes; no mundo ocidental desenvolvido cresce o adenocarcinoma, ligado a DRGE, Barrett e obesidade. Pela Estimativa INCA 2026–2028, o esôfago está entre os dez cânceres mais incidentes em homens do Nordeste.",
+      "Clínica típica: disfagia progressiva (sólidos e depois líquidos) com emagrecimento; rouquidão indica invasão do laríngeo recorrente e tosse ao deglutir sugere fístula traqueoesofágica. Diagnóstico por endoscopia com biópsia; estadiamento com TC de tórax e abdome, ecoendoscopia (T e N), PET-TC e broncoscopia nos tumores acima da carina."
+     ],
+     "itens": [
+      "Lesão precoce restrita à mucosa (T1a) → ressecção endoscópica.",
+      "Localmente avançado → neoadjuvância seguida de esofagectomia: quimiorradioterapia (esquema CROSS: carboplatina + paclitaxel com 41,4 Gy) para CEC e adenocarcinoma; no adenocarcinoma, o estudo ESOPEC (2025) favoreceu a quimioterapia perioperatória FLOT.",
+      "Doença residual após neoadjuvância e cirurgia → nivolumabe adjuvante (CheckMate 577).",
+      "CEC do esôfago cervical → quimiorradioterapia definitiva.",
+      "Esofagectomias: Ivor Lewis (abdome + toracotomia direita), McKeown (três campos, anastomose cervical), trans-hiatal de Orringer. Complicações: fístula anastomótica, quilotórax, lesão do recorrente.",
+      "Paliação da disfagia: prótese metálica autoexpansível, radioterapia."
+     ],
+     "tabela": {
+      "cab": [
+       "",
+       "Carcinoma epidermoide",
+       "Adenocarcinoma"
+      ],
+      "linhas": [
+       [
+        "Localização",
+        "Terços superior e médio",
+        "Terço distal e junção esofagogástrica"
+       ],
+       [
+        "Fatores",
+        "Tabaco, álcool, bebidas quentes, acalasia, estenose cáustica, tilose",
+        "DRGE, Barrett, obesidade, tabaco"
+       ],
+       [
+        "Perfil",
+        "Mais comum no Brasil",
+        "Em ascensão nos países ricos"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "Os temas mais frequentes são: indicação de endoscopia na DRGE, classificação de Los Angeles, intervalo de vigilância do Barrett, achados manométricos da acalasia, graus do megaesôfago chagásico e diferenças entre CEC e adenocarcinoma."
+     ],
+     "itens": [
+      "Disfagia para sólidos e líquidos desde o início = distúrbio motor; só para sólidos e progressiva = obstrução mecânica (câncer, estenose).",
+      "Acalasia em idoso com emagrecimento rápido: pensar em pseudoacalasia e fazer endoscopia.",
+      "Nissen exige manometria prévia.",
+      "Megaesôfago grau IV → esofagectomia."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Na Bahia, disfagia com regurgitação em adulto do interior com sorologia positiva para Chagas = megaesôfago chagásico até prova em contrário; investigar também megacólon e cardiopatia."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Gyawali CP et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. Gut, 2024;73(2):361-371",
+    "Katz PO et al. ACG Clinical Guideline for the Diagnosis and Management of GERD. Am J Gastroenterol, 2022;117(1):27-56",
+    "Shaheen NJ et al. Diagnosis and Management of Barrett's Esophagus: ACG Clinical Guideline. Am J Gastroenterol, 2022;117(4):559-587",
+    "Yadlapati R et al. Esophageal motility disorders on HRM: Chicago Classification v4.0. Neurogastroenterol Motil, 2021",
+    "Vaezi MF et al. ACG Clinical Guidelines: Diagnosis and Management of Achalasia. Am J Gastroenterol, 2020;115(9):1393-1411",
+    "van Hagen P et al. (CROSS). N Engl J Med, 2012; Hoeppner J et al. (ESOPEC). N Engl J Med, 2025; Kelly RJ et al. (CheckMate 577). N Engl J Med, 2021",
+    "INCA. Estimativa 2026: incidência de câncer no Brasil (triênio 2026–2028), 2026",
+    "Sabiston Textbook of Surgery, 21ª ed."
+   ]
+  },
+  {
+   "tema": "Estômago (úlcera, câncer gástrico)",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "A doença ulcerosa péptica deixou de ser uma doença de tratamento cirúrgico eletivo depois da descoberta do Helicobacter pylori e dos IBP. Hoje o cirurgião atua nas complicações (sangramento refratário, perfuração e obstrução) e no câncer gástrico, que continua frequente no Brasil e especialmente no Norte e Nordeste.",
+      "As duas causas principais de úlcera são o H. pylori e os anti-inflamatórios não esteroides (AINE). O V Consenso Brasileiro sobre H. pylori (2026) recomenda erradicar todos os infectados e confirmar a erradicação, com teste respiratório ou antígeno fecal, após suspender o IBP por 14 dias e o antibiótico por 4 semanas."
+     ]
+    },
+    {
+     "t": "Classificação de Johnson das úlceras gástricas",
+     "texto": [
+      "A classificação de Johnson relaciona a localização da úlcera à secreção ácida e orienta a cirurgia quando ela é necessária. Toda úlcera gástrica deve ser biopsiada e ter a cicatrização confirmada por nova endoscopia após o tratamento, porque o câncer gástrico pode se apresentar como úlcera."
+     ],
+     "tabela": {
+      "cab": [
+       "Tipo",
+       "Local",
+       "Ácido",
+       "Cirurgia clássica"
+      ],
+      "linhas": [
+       [
+        "I",
+        "Pequena curvatura, incisura angular",
+        "Normal/baixo",
+        "Gastrectomia distal (antrectomia) incluindo a úlcera, Billroth I"
+       ],
+       [
+        "II",
+        "Corpo gástrico + úlcera duodenal",
+        "Alto",
+        "Antrectomia + vagotomia troncular"
+       ],
+       [
+        "III",
+        "Pré-pilórica",
+        "Alto",
+        "Antrectomia + vagotomia troncular"
+       ],
+       [
+        "IV",
+        "Alta na pequena curvatura, perto da junção esofagogástrica",
+        "Normal/baixo",
+        "Gastrectomia com extensão proximal (Csendes, Pauchet)"
+       ],
+       [
+        "V",
+        "Qualquer local, por AINE",
+        "Variável",
+        "Suspender AINE; cirurgia só nas complicações"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Tipos II e III são os 'hiper' (dois Is do lado ácido): precisam de vagotomia."
+      }
+     ]
+    },
+    {
+     "t": "Complicações da úlcera",
+     "texto": [
+      "Hemorragia é a complicação mais comum. O tratamento é endoscópico (classificação de Forrest para risco de ressangramento) com IBP intravenoso; a cirurgia ou a embolização angiográfica entram na falha de duas tentativas endoscópicas ou na instabilidade refratária. A úlcera da parede posterior do bulbo duodenal sangra da artéria gastroduodenal: na cirurgia, duodenotomia com ligadura do vaso em três pontos (superior, inferior e medial, para o ramo pancreático transverso).",
+      "Perfuração causa abdome agudo com pneumoperitônio; o tratamento padrão é rafia com omentoplastia (Graham), aberta ou laparoscópica, seguida de erradicação do H. pylori. Obstrução pilórica crônica cursa com vômitos sem bile, sucussão gástrica e alcalose metabólica hipoclorêmica e hipocalêmica, com acidúria paradoxal; corrigir volume e cloreto, fazer endoscopia para excluir neoplasia e tratar com dilatação endoscópica ou cirurgia."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Na estenose pilórica do adulto, sempre afastar câncer gástrico antral antes de atribuir à úlcera."
+      }
+     ]
+    },
+    {
+     "t": "Síndromes pós-gastrectomia",
+     "texto": [
+      "As reconstruções após gastrectomia distal são Billroth I (gastroduodenal), Billroth II (gastrojejunal em alça) e Y de Roux (preferida por reduzir refluxo biliar). Cada uma tem complicações típicas que caem em prova."
+     ],
+     "tabela": {
+      "cab": [
+       "Síndrome",
+       "Quando e como",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Dumping precoce",
+        "15–30 min após comer; sintomas vasomotores e diarreia por carga osmótica no jejuno",
+        "Fracionar, evitar açúcar simples, separar líquidos; octreotida"
+       ],
+       [
+        "Dumping tardio",
+        "2–3 h após comer; hipoglicemia por pico de insulina",
+        "Dieta; acarbose; octreotida"
+       ],
+       [
+        "Alça aferente",
+        "Billroth II; dor pós-prandial aliviada por vômito bilioso em jato, sem alimento",
+        "Cirurgia (conversão em Y de Roux)"
+       ],
+       [
+        "Gastrite alcalina de refluxo",
+        "Dor contínua, vômito bilioso misturado com alimento",
+        "Conversão em Y de Roux"
+       ],
+       [
+        "Deficiências",
+        "Anemia ferropriva, deficiência de B12, osteoporose",
+        "Reposição e acompanhamento"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Câncer gástrico: epidemiologia e patologia",
+     "texto": [
+      "Pela Estimativa INCA 2026–2028, o câncer de estômago é o quarto mais incidente em homens no Brasil e tem maior incidência entre homens do Norte e Nordeste; no Nordeste, ocupa o terceiro lugar entre homens. O adenocarcinoma responde pela grande maioria dos casos.",
+      "Fatores de risco: H. pylori (carcinógeno do grupo 1), dieta rica em sal, defumados e embutidos, tabagismo, gastrite atrófica, anemia perniciosa, coto gástrico após mais de 15 anos de gastrectomia, pólipos adenomatosos, tipo sanguíneo A e mutação do CDH1 (câncer gástrico difuso hereditário, com indicação de gastrectomia profilática)."
+     ],
+     "itens": [
+      "Borrmann (avançado): I polipoide; II ulcerado com bordas nítidas; III ulcerado infiltrativo (mais comum); IV infiltrativo difuso (linite plástica).",
+      "Câncer gástrico precoce: limitado à mucosa ou submucosa, independentemente de linfonodos."
+     ],
+     "tabela": {
+      "cab": [
+       "Lauren",
+       "Intestinal",
+       "Difuso"
+      ],
+      "linhas": [
+       [
+        "Perfil",
+        "Idosos, homens, áreas de alta incidência",
+        "Jovens, mulheres"
+       ],
+       [
+        "Precursor",
+        "Gastrite atrófica → metaplasia → displasia (cascata de Correa)",
+        "Sem lesão precursora clara; CDH1"
+       ],
+       [
+        "Histologia",
+        "Forma glândulas",
+        "Células em anel de sinete, infiltração difusa (linite plástica)"
+       ],
+       [
+        "Disseminação",
+        "Hematogênica (fígado)",
+        "Transmural, linfática e peritoneal"
+       ],
+       [
+        "Prognóstico",
+        "Melhor",
+        "Pior"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Câncer gástrico: clínica, diagnóstico e estadiamento",
+     "texto": [
+      "A doença inicial é silenciosa ou se confunde com dispepsia. Perda de peso, saciedade precoce, anemia, disfagia (tumores da cárdia) ou vômitos (tumores antrais) sugerem doença avançada. Sinais de disseminação são clássicos de prova."
+     ],
+     "itens": [
+      "Linfonodo de Virchow (supraclavicular esquerdo) e de Irish (axilar esquerdo).",
+      "Nódulo da Irmã Maria José (umbilical).",
+      "Prateleira de Blumer (implante no fundo de saco ao toque retal).",
+      "Tumor de Krukenberg (metástase ovariana).",
+      "Paraneoplásicas: sinal de Leser-Trélat, acantose nigricans.",
+      "Diagnóstico: endoscopia com múltiplas biópsias. Estadiamento: TC de tórax, abdome e pelve; ecoendoscopia para T e N nos precoces; laparoscopia diagnóstica com lavado peritoneal nos localmente avançados candidatos a cirurgia (detecta carcinomatose oculta)."
+     ]
+    },
+    {
+     "t": "Câncer gástrico: tratamento",
+     "texto": [
+      "Lesões precoces que preenchem os critérios japoneses (em geral adenocarcinoma diferenciado, intramucoso, sem úlcera e de pequeno tamanho) são tratadas por ressecção endoscópica, preferencialmente por dissecção submucosa. Nos demais casos, a cirurgia é gastrectomia com margens amplas e linfadenectomia D2 (padrão no Brasil e na Ásia), com exame de pelo menos 16 linfonodos para estadiar.",
+      "A extensão depende da localização: tumores distais → gastrectomia subtotal (distal); tumores proximais ou difusos extensos → gastrectomia total com reconstrução em Y de Roux. Para tumores a partir de T2 ou com linfonodos positivos, a quimioterapia perioperatória com FLOT (5-fluorouracil, leucovorina, oxaliplatina e docetaxel) é o padrão desde o estudo FLOT4; o estudo MATTERHORN (2025) acrescentou durvalumabe ao FLOT — conferir a incorporação vigente."
+     ],
+     "itens": [
+      "Linfoma MALT gástrico inicial: erradicar o H. pylori; a maioria regride.",
+      "GIST: CD117 (c-KIT) e DOG1 positivos; ressecção com margem livre sem linfadenectomia; imatinibe adjuvante nos de alto risco.",
+      "Doença metastática: quimioterapia paliativa (pesquisar HER2, PD-L1 e instabilidade de microssatélites)."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Linfadenectomia D2 = perigástricos (D1) + linfonodos ao longo da gástrica esquerda, hepática comum, tronco celíaco e esplênica."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As questões combinam Johnson com a cirurgia indicada, distúrbios eletrolíticos da estenose pilórica, síndromes pós-gastrectomia e sinais de câncer gástrico avançado. Em casos do interior baiano, H. pylori e dieta salgada aparecem como fatores de risco."
+     ],
+     "itens": [
+      "Úlcera gástrica sempre biópsia e endoscopia de controle.",
+      "Alcalose hipoclorêmica hipocalêmica com acidúria paradoxal = estenose pilórica.",
+      "Vômito bilioso em jato sem alimento aliviando a dor = alça aferente.",
+      "Lauren difuso = anel de sinete, jovem, pior prognóstico.",
+      "D2 com ≥ 16 linfonodos; FLOT perioperatório no localmente avançado."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Câncer gástrico precoce é definido pela profundidade (mucosa/submucosa), não pelo tamanho nem pela ausência de linfonodos."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "FBG/Núcleo Brasileiro para Estudo do H. pylori. V Consenso Brasileiro sobre Infecção por H. pylori. Arq Gastroenterol, 2026;63:e26043",
+    "Japanese Gastric Cancer Association. Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition). Gastric Cancer, 2023;26(1):1-25",
+    "Al-Batran SE et al. Perioperative FLOT versus ECF/ECX (FLOT4). Lancet, 2019;393:1948-1957",
+    "Laine L et al. ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding. Am J Gastroenterol, 2021",
+    "INCA. Estimativa 2026: incidência de câncer no Brasil (triênio 2026–2028), 2026",
+    "Sabiston Textbook of Surgery, 21ª ed."
+   ]
+  },
+  {
+   "tema": "Vias biliares e pâncreas",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Este tema reúne a cirurgia biliopancreática eletiva e oncológica: colelitíase e pólipos da vesícula, lesão iatrogênica da via biliar, cisto de colédoco, câncer de vesícula, colangiocarcinoma, câncer de pâncreas e neoplasias císticas. Colecistite, coledocolitíase e pancreatite aguda estão em temas próprios.",
+      "O ponto de partida clínico é a icterícia obstrutiva: icterícia com colúria e acolia, prurido e padrão colestático. A ultrassonografia mostra se há dilatação e em que nível; a TC com protocolo pancreático, a colangiorressonância e a ecoendoscopia definem a causa."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Lei de Courvoisier-Terrier: icterícia com vesícula palpável e indolor sugere obstrução neoplásica abaixo da inserção do cístico (cabeça do pâncreas, papila, colédoco distal, duodeno). Na litíase, a vesícula costuma ser fibrosada e não distende."
+      }
+     ]
+    },
+    {
+     "t": "Colelitíase e pólipos da vesícula",
+     "texto": [
+      "Colelitíase sintomática (cólica biliar) indica colecistectomia videolaparoscópica. A assintomática em geral é observada, com exceções clássicas: vesícula em porcelana, cálculo maior que 2,5–3 cm, pólipo associado, anemia hemolítica (esferocitose, doença falciforme — relevante na Bahia) e anomalia da junção biliopancreática.",
+      "Para pólipos, a diretriz europeia conjunta (ESGAR/EAES/EFISDS/ESGE, 2022) indica colecistectomia para pólipos ≥ 10 mm; entre 6 e 9 mm, cirurgia se houver fator de risco (idade acima de 60 anos, colangite esclerosante primária, etnia asiática, pólipo séssil) e, sem fator de risco, vigilância ultrassonográfica; crescimento de 2 mm ou mais em 2 anos indica cirurgia."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Visão crítica de segurança (Strasberg): triângulo hepatocístico dissecado, terço inferior da placa cística exposto e apenas duas estruturas (ducto e artéria císticos) entrando na vesícula. Sem ela, considerar colecistectomia subtotal."
+      }
+     ]
+    },
+    {
+     "t": "Lesão iatrogênica da via biliar",
+     "texto": [
+      "A lesão da via biliar é a complicação mais temida da colecistectomia. A classificação de Strasberg vai de A (fístula do ducto cístico ou de ductos de Luschka) a E (lesão circunferencial do ducto hepático comum, subdividida pela classificação de Bismuth conforme a distância até a confluência)."
+     ],
+     "tabela": {
+      "cab": [
+       "Strasberg",
+       "Lesão",
+       "Tratamento típico"
+      ],
+      "linhas": [
+       [
+        "A",
+        "Fístula do coto cístico ou ducto de Luschka",
+        "CPRE com papilotomia/prótese"
+       ],
+       [
+        "B",
+        "Oclusão de ducto hepático direito aberrante",
+        "Observação ou derivação se sintomática"
+       ],
+       [
+        "C",
+        "Secção de ducto aberrante sem ligadura (fístula)",
+        "Drenagem e derivação"
+       ],
+       [
+        "D",
+        "Lesão lateral do ducto principal",
+        "Sutura sobre dreno / prótese endoscópica"
+       ],
+       [
+        "E1–E5",
+        "Lesão completa do ducto hepático comum (Bismuth)",
+        "Hepaticojejunostomia em Y de Roux em centro especializado"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Cisto de colédoco",
+     "texto": [
+      "Dilatação congênita da via biliar, mais comum em mulheres e asiáticos, associada à junção biliopancreática anômala (refluxo de suco pancreático para o colédoco). A tríade dor, icterícia e massa palpável aparece em minoria. Há risco aumentado de colangiocarcinoma, por isso o tratamento é a ressecção completa do cisto, e não a simples derivação."
+     ],
+     "tabela": {
+      "cab": [
+       "Todani",
+       "Descrição",
+       "Tratamento"
+      ],
+      "linhas": [
+       [
+        "I (mais comum)",
+        "Dilatação cística ou fusiforme do colédoco extra-hepático",
+        "Ressecção + hepaticojejunostomia em Y de Roux"
+       ],
+       [
+        "II",
+        "Divertículo do colédoco",
+        "Diverticulectomia"
+       ],
+       [
+        "III",
+        "Coledococele (intraduodenal)",
+        "Esfincterotomia endoscópica"
+       ],
+       [
+        "IV (A intra + extra; B extra múltiplos)",
+        "Múltiplos cistos",
+        "Ressecção extra-hepática ± hepatectomia"
+       ],
+       [
+        "V (doença de Caroli)",
+        "Cistos intra-hepáticos",
+        "Hepatectomia ou transplante"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Câncer de vesícula e colangiocarcinoma",
+     "texto": [
+      "O câncer de vesícula se associa a cálculos grandes, vesícula em porcelana, pólipos e junção biliopancreática anômala. Costuma ser diagnosticado tarde. Quando achado incidentalmente na peça de colecistectomia, o T define a conduta: T1a → a colecistectomia basta; T1b ou mais → reoperação com ressecção hepática dos segmentos IVb e V e linfadenectomia do pedículo hepático.",
+      "O colangiocarcinoma pode ser intra-hepático, peri-hilar (tumor de Klatskin, o mais comum) ou distal. Fatores de risco: colangite esclerosante primária, cisto de colédoco, hepatolitíase e infestação por trematódeos hepáticos. Causa icterícia indolor progressiva; no peri-hilar a vesícula fica murcha, no distal pode ser palpável."
+     ],
+     "tabela": {
+      "cab": [
+       "Bismuth-Corlette",
+       "Extensão do tumor hilar"
+      ],
+      "linhas": [
+       [
+        "I",
+        "Abaixo da confluência dos hepáticos"
+       ],
+       [
+        "II",
+        "Atinge a confluência"
+       ],
+       [
+        "IIIa / IIIb",
+        "Confluência + ducto hepático direito / esquerdo"
+       ],
+       [
+        "IV",
+        "Ambos os ductos secundários ou multicêntrico"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Adenocarcinoma de pâncreas",
+     "texto": [
+      "O adenocarcinoma ductal é o tumor pancreático mais comum, com 60–70% na cabeça. Fatores de risco: tabagismo (principal modificável), obesidade, diabetes, pancreatite crônica e síndromes hereditárias (BRCA2, Lynch, Peutz-Jeghers). A apresentação típica é icterícia indolor com perda de peso nos tumores de cabeça; dor epigástrica irradiada para o dorso indica invasão retroperitoneal. Diabetes de início recente em idoso magro e tromboflebite migratória (Trousseau) são pistas.",
+      "Diagnóstico e estadiamento com TC multifásica com protocolo pancreático; ecoendoscopia com punção quando precisa de histologia (obrigatória antes de neoadjuvância). O CA 19-9 serve para prognóstico e seguimento, não para rastreamento; eleva-se falsamente na colestase e é indetectável em indivíduos Lewis-negativos."
+     ],
+     "itens": [
+      "Cabeça → duodenopancreatectomia (Whipple); corpo e cauda → pancreatectomia distal com esplenectomia.",
+      "Adjuvância por 6 meses (mFOLFIRINOX no paciente com bom desempenho — PRODIGE 24); borderline → neoadjuvância.",
+      "Drenagem biliar pré-operatória não é rotina: reservar para colangite, cirurgia adiada ou neoadjuvância.",
+      "Complicações do Whipple: fístula pancreática, retardo do esvaziamento gástrico, hemorragia."
+     ],
+     "tabela": {
+      "cab": [
+       "Categoria (NCCN)",
+       "Artérias (tronco celíaco, AMS, hepática comum)",
+       "Veias (porta, VMS)"
+      ],
+      "linhas": [
+       [
+        "Ressecável",
+        "Sem contato",
+        "Sem contato ou ≤ 180° sem irregularidade"
+       ],
+       [
+        "Borderline",
+        "Contato ≤ 180° com AMS/tronco ou hepática comum reconstruível",
+        "Contato > 180° ou trombose reconstruível"
+       ],
+       [
+        "Localmente avançado",
+        "Contato > 180° com AMS ou tronco celíaco",
+        "Oclusão não reconstruível"
+       ],
+       [
+        "Metastático",
+        "Fígado, peritônio, linfonodos à distância",
+        "—"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Neoplasias císticas do pâncreas",
+     "texto": [
+      "Cisto pancreático em paciente sem história de pancreatite não deve ser rotulado como pseudocisto. A diretriz de Kyoto (2024) para neoplasia mucinosa papilar intraductal (IPMN) define estigmas de alto risco — icterícia obstrutiva com cisto na cabeça, nódulo mural captante ≥ 5 mm, ducto pancreático principal ≥ 10 mm e citologia suspeita ou positiva — que indicam ressecção; achados preocupantes (cisto ≥ 3 cm, ducto principal de 5–9 mm, crescimento rápido, CA 19-9 elevado, pancreatite) pedem ecoendoscopia."
+     ],
+     "tabela": {
+      "cab": [
+       "Lesão",
+       "Perfil",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Cistadenoma seroso",
+        "Mulher idosa; microcístico em favo de mel, cicatriz central",
+        "Benigno; observar se assintomático"
+       ],
+       [
+        "Neoplasia cística mucinosa",
+        "Mulher de meia-idade; corpo e cauda; estroma ovariano",
+        "Ressecção (potencial maligno)"
+       ],
+       [
+        "IPMN",
+        "Idoso; comunica com o ducto",
+        "Ducto principal → ressecção; ramo secundário → critérios de Kyoto"
+       ],
+       [
+        "Neoplasia sólida pseudopapilar",
+        "Mulher jovem",
+        "Ressecção"
+       ],
+       [
+        "Pseudocisto",
+        "História de pancreatite; sem epitélio",
+        "Drenagem só se sintomático ou complicado"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "As provas cobram Courvoisier, critérios de ressecabilidade do câncer de pâncreas, classificação de Todani e conduta no câncer de vesícula achado na peça. Em casos baianos, vale lembrar a colelitíase pigmentar por doença falciforme em jovens."
+     ],
+     "itens": [
+      "Icterícia + vesícula palpável indolor = neoplasia periampular.",
+      "Klatskin = peri-hilar; Bismuth-Corlette classifica.",
+      "Cisto de colédoco: ressecar (risco de câncer).",
+      "Pólipo ≥ 10 mm → colecistectomia.",
+      "Contato arterial > 180° com AMS/tronco = irressecável localmente avançado."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Ampuloma pode dar icterícia flutuante (necrose do tumor desobstrui a papila) e sangramento digestivo — as clássicas 'fezes cor de prata' (acolia + melena)."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Foley KG et al. Management and follow-up of gallbladder polyps: updated joint guidelines between ESGAR, EAES, EFISDS and ESGE. Eur Radiol, 2022",
+    "Strasberg SM et al. An analysis of the problem of biliary injury during laparoscopic cholecystectomy. J Am Coll Surg, 1995; SAGES Safe Cholecystectomy Program",
+    "Todani T et al. Congenital bile duct cysts: classification. Am J Surg, 1977",
+    "Ohtsuka T et al. International evidence-based Kyoto guidelines for the management of IPMN of the pancreas. Pancreatology, 2024;24(2):255-270",
+    "NCCN Clinical Practice Guidelines: Pancreatic Adenocarcinoma (critérios de ressecabilidade, versão vigente)",
+    "Conroy T et al. FOLFIRINOX or gemcitabine as adjuvant therapy for pancreatic cancer (PRODIGE 24). N Engl J Med, 2018;379:2395-2406",
+    "van der Gaag NA et al. Preoperative biliary drainage for cancer of the head of the pancreas. N Engl J Med, 2010;362:129-137",
+    "Sabiston Textbook of Surgery, 21ª ed."
+   ]
+  },
+  {
+   "tema": "Fígado (tumores e hipertensão portal)",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "O fígado é dividido em oito segmentos funcionais (Couinaud), cada um com pedículo portal, arterial e biliar próprio e drenagem pelas veias hepáticas — base das ressecções anatômicas. Diante de um nódulo hepático, a primeira pergunta é se o fígado é cirrótico: no cirrótico, o nódulo é carcinoma hepatocelular (CHC) até prova em contrário; no fígado normal, predominam lesões benignas e metástases.",
+      "A hipertensão portal interessa ao cirurgião pelas varizes, pelo TIPS e pelas derivações e, na Bahia, pela esquistossomose mansônica, causa clássica de hipertensão portal com função hepática preservada."
+     ]
+    },
+    {
+     "t": "Lesões benignas",
+     "texto": [
+      "Hemangioma, hiperplasia nodular focal (HNF) e adenoma são os tumores sólidos benignos clássicos. Hemangioma e HNF não exigem tratamento quando assintomáticos e não devem ser biopsiados de rotina; o adenoma tem risco de sangramento e de transformação maligna."
+     ],
+     "itens": [
+      "Abscesso amebiano: homem jovem, lobo direito, sorologia positiva, aspecto de 'pasta de anchova'; metronidazol, drenagem raramente.",
+      "Abscesso piogênico: origem biliar mais comum; antibiótico + drenagem percutânea.",
+      "Cisto hidático (Echinococcus, mais no Sul): não puncionar às cegas (risco de anafilaxia); albendazol + cirurgia ou PAIR."
+     ],
+     "tabela": {
+      "cab": [
+       "Lesão",
+       "Perfil",
+       "Imagem",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Hemangioma",
+        "Mais comum; mulheres",
+        "Realce periférico nodular descontínuo com preenchimento centrípeto",
+        "Expectante; não biopsiar"
+       ],
+       [
+        "HNF",
+        "Mulher jovem; não é causada por anticoncepcional",
+        "Cicatriz central; hiperrealce arterial; iso/hiper na fase hepatobiliar da RM",
+        "Expectante"
+       ],
+       [
+        "Adenoma",
+        "Mulher em uso de anticoncepcional, anabolizantes, glicogenose",
+        "Hipointenso na fase hepatobiliar; risco de hemorragia",
+        "Suspender hormônio; ressecar se ≥ 5 cm, em homem, subtipo beta-catenina ou crescimento"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Síndrome de Kasabach-Merritt: hemangioma gigante com consumo de plaquetas e coagulopatia."
+      }
+     ]
+    },
+    {
+     "t": "Carcinoma hepatocelular: rastreamento e diagnóstico",
+     "texto": [
+      "O CHC surge em mais de 80% dos casos sobre cirrose de qualquer causa (hepatites B e C, álcool, doença hepática esteatótica associada a disfunção metabólica); o vírus B pode causar CHC sem cirrose. O rastreamento é feito com ultrassonografia a cada 6 meses, com ou sem alfafetoproteína, em cirróticos candidatos a tratamento e em portadores de hepatite B de alto risco (EASL 2018; AASLD 2023).",
+      "No cirrótico, um nódulo ≥ 1 cm com hiperrealce arterial e lavagem (washout) na fase portal ou tardia em TC ou RM multifásica (LI-RADS 5) fecha o diagnóstico sem biópsia. Nódulo < 1 cm: repetir ultrassonografia em 3 meses. Fígado não cirrótico ou imagem atípica: biópsia."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "CHC é um dos poucos cânceres diagnosticados só pela imagem — mas apenas no paciente cirrótico."
+      }
+     ]
+    },
+    {
+     "t": "Carcinoma hepatocelular: estadiamento BCLC e tratamento",
+     "texto": [
+      "O sistema de Barcelona (BCLC) combina carga tumoral, função hepática e estado funcional (ECOG) e associa cada estágio a um tratamento. A atualização de 2025 manteve a estrutura e ampliou opções: mais técnicas ablativas no estágio muito precoce, novas imunoterapias na doença avançada e ordenação das opções pelo nível de evidência."
+     ],
+     "itens": [
+      "Critérios de Milão para transplante: nódulo único ≤ 5 cm ou até 3 nódulos ≤ 3 cm, sem invasão vascular nem doença extra-hepática.",
+      "Ressecção exige fígado remanescente suficiente: em geral ≥ 20–25% em fígado normal, ≥ 30% após quimioterapia e ≥ 40% em fígado cirrótico; embolização portal induz hipertrofia do remanescente.",
+      "Metástases de câncer colorretal são as metástases hepáticas mais ressecadas com intenção curativa: o critério moderno não é o número de lesões, e sim conseguir ressecção completa (R0) preservando remanescente adequado, muitas vezes após quimioterapia."
+     ],
+     "tabela": {
+      "cab": [
+       "BCLC",
+       "Definição",
+       "Tratamento de 1ª linha"
+      ],
+      "linhas": [
+       [
+        "0 (muito precoce)",
+        "Nódulo único ≤ 2 cm, ECOG 0, função preservada",
+        "Ablação ou ressecção"
+       ],
+       [
+        "A (precoce)",
+        "Único ou até 3 nódulos ≤ 3 cm, ECOG 0",
+        "Ressecção (sem hipertensão portal significativa), transplante, ablação"
+       ],
+       [
+        "B (intermediário)",
+        "Multinodular, ECOG 0, função preservada",
+        "Quimioembolização (TACE); transplante se critérios estendidos; sistêmico se difuso"
+       ],
+       [
+        "C (avançado)",
+        "Invasão portal, doença extra-hepática ou ECOG 1–2",
+        "Sistêmico: atezolizumabe + bevacizumabe ou durvalumabe + tremelimumabe; alternativas sorafenibe, lenvatinibe"
+       ],
+       [
+        "D (terminal)",
+        "Função hepática ruim não transplantável ou ECOG 3–4",
+        "Cuidados paliativos"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Arsenal sistêmico disponível no SUS varia: conferir a diretriz diagnóstica e terapêutica vigente do câncer de fígado antes de citar droga específica."
+      }
+     ]
+    },
+    {
+     "t": "Hipertensão portal: classificação",
+     "texto": [
+      "Hipertensão portal é o aumento do gradiente de pressão venosa hepática (GPVH), normal entre 1 e 5 mmHg. É clinicamente significativa a partir de 10 mmHg (surgem varizes e descompensações) e as varizes sangram, em geral, acima de 12 mmHg. Como o GPVH mede a pressão sinusoidal, ele fica normal nas causas pré-sinusoidais."
+     ],
+     "tabela": {
+      "cab": [
+       "Nível",
+       "Exemplos",
+       "GPVH"
+      ],
+      "linhas": [
+       [
+        "Pré-hepática",
+        "Trombose de veia porta ou esplênica (esta causa hipertensão segmentar, com varizes gástricas isoladas)",
+        "Normal"
+       ],
+       [
+        "Intra-hepática pré-sinusoidal",
+        "Esquistossomose (fibrose periportal de Symmers)",
+        "Normal ou pouco elevado"
+       ],
+       [
+        "Sinusoidal",
+        "Cirrose",
+        "Elevado"
+       ],
+       [
+        "Pós-sinusoidal / pós-hepática",
+        "Síndrome de obstrução sinusoidal, Budd-Chiari, IC direita, pericardite constritiva",
+        "Elevado (Budd-Chiari/cardíaca com pressão de cunha alta)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Esquistossomose: 'fígado bom, baço enorme' — hipertensão portal com função hepática preservada e esplenomegalia volumosa."
+      }
+     ]
+    },
+    {
+     "t": "Hipertensão portal: condutas",
+     "texto": [
+      "Baveno VII (2022) permite inferir hipertensão portal clinicamente significativa sem cateterismo: elastografia ≥ 25 kPa a confirma; elastografia < 15 kPa com plaquetas > 150.000 a exclui. Nesses pacientes, betabloqueador não seletivo (carvedilol preferido) reduz o risco de descompensação.",
+      "No sangramento varicoso, o tratamento é clínico-endoscópico (vasoconstritor, antibiótico, ligadura elástica em até 12 horas). O TIPS (derivação portossistêmica intra-hepática transjugular) é indicado no sangramento refratário, de forma preemptiva (até 72 horas) em pacientes de alto risco (Child C 10–13 ou Child B > 7 com sangramento ativo na endoscopia) e na ascite refratária. Complicação principal: encefalopatia hepática."
+     ],
+     "itens": [
+      "Derivações cirúrgicas: totais (portocava, alto risco de encefalopatia), seletivas (esplenorrenal distal de Warren) e parciais — hoje raras, substituídas por TIPS e transplante.",
+      "Esquistossomose com sangramento varicoso recorrente apesar de endoscopia: desconexão ázigo-portal com esplenectomia (DAPE), cirurgia clássica dos serviços nordestinos; derivações totais são evitadas.",
+      "Transplante hepático é o tratamento definitivo da cirrose descompensada; a alocação usa o MELD."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "Bancas baianas exploram a esquistossomose (hipertensão pré-sinusoidal, função preservada, cirurgia de desconexão), o diagnóstico não invasivo de CHC, os critérios de Milão e a diferença entre HNF e adenoma."
+     ],
+     "itens": [
+      "Nódulo ≥ 1 cm em cirrótico com hiperrealce arterial + washout = CHC sem biópsia.",
+      "Rastreamento de CHC: US semestral ± AFP.",
+      "Milão: 1 ≤ 5 cm ou até 3 ≤ 3 cm.",
+      "Adenoma ≥ 5 cm ou em homem → ressecar; hemangioma e HNF → observar.",
+      "GPVH ≥ 10 mmHg = hipertensão portal clinicamente significativa."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Não biopsiar hemangioma (sangramento) nem puncionar cisto hidático (anafilaxia e disseminação)."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Reig M et al. BCLC strategy for prognosis prediction and treatment recommendation: the 2025 update. J Hepatol, 2025;83(5):1234-1248",
+    "Reig M et al. BCLC strategy: the 2022 update. J Hepatol, 2022;76(3):681-693",
+    "EASL Clinical Practice Guidelines: Management of hepatocellular carcinoma. J Hepatol, 2018;69(1):182-236",
+    "Singal AG et al. AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma. Hepatology, 2023",
+    "EASL Clinical Practice Guidelines on the management of benign liver tumours. J Hepatol, 2016;65:386-398",
+    "de Franchis R et al. Baveno VII – Renewing consensus in portal hypertension. J Hepatol, 2022;76(4):959-974",
+    "Ministério da Saúde. Vigilância da Esquistossomose Mansoni: diretrizes técnicas, 4ª ed., 2014",
+    "Mazzaferro V et al. Liver transplantation for small hepatocellular carcinomas in cirrhosis. N Engl J Med, 1996",
+    "Sabiston Textbook of Surgery, 21ª ed."
+   ]
+  },
+  {
+   "tema": "Câncer colorretal",
+   "area": "Cirurgia",
+   "atualizado": "01/12/2026",
+   "blocos": [
+    {
+     "t": "Epidemiologia e carcinogênese",
+     "texto": [
+      "Pela Estimativa INCA 2026–2028, o câncer de cólon e reto é o segundo mais incidente em homens e em mulheres no Brasil (excluído o câncer de pele não melanoma), com cerca de 53,8 mil casos novos por ano; no Nordeste, são estimados cerca de 7.800 casos anuais.",
+      "A maioria surge pela sequência adenoma-carcinoma (instabilidade cromossômica: APC → KRAS → TP53), que leva cerca de 10 anos — janela que o rastreamento aproveita. Outras vias são a instabilidade de microssatélites (deficiência de reparo de pareamento, dMMR, como na síndrome de Lynch) e a via serrilhada (BRAF, metilação). Fatores de risco: idade, história familiar, doença inflamatória intestinal de longa duração, obesidade, sedentarismo, carne processada, tabagismo e álcool."
+     ]
+    },
+    {
+     "t": "Síndromes hereditárias",
+     "texto": [
+      "Cerca de 5% dos casos decorrem de síndromes hereditárias, que mudam a idade e o método do rastreamento."
+     ],
+     "tabela": {
+      "cab": [
+       "Síndrome",
+       "Gene / herança",
+       "Características",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Polipose adenomatosa familiar (PAF)",
+        "APC, autossômica dominante",
+        "Centenas a milhares de adenomas; câncer quase certo até 40 anos; Gardner (osteomas, desmoides), Turcot (tumor de SNC)",
+        "Colectomia profilática (em geral no fim da adolescência / início da vida adulta)"
+       ],
+       [
+        "Lynch",
+        "MLH1, MSH2, MSH6, PMS2, EPCAM; dominante",
+        "Câncer precoce, cólon direito; endométrio, ovário, urotélio, estômago",
+        "Colonoscopia a cada 1–2 anos a partir de 20–25 anos"
+       ],
+       [
+        "Polipose associada ao MUTYH",
+        "MUTYH, recessiva",
+        "Polipose atenuada",
+        "Colonoscopia; colectomia conforme carga"
+       ],
+       [
+        "Peutz-Jeghers",
+        "STK11, dominante",
+        "Hamartomas + manchas melanocíticas labiais",
+        "Vigilância endoscópica"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Amsterdam II (3-2-1-1): 3 parentes com câncer do espectro Lynch, 2 gerações seguidas, 1 diagnosticado antes dos 50 anos, 1 parente de 1º grau dos outros dois; PAF excluída."
+      }
+     ]
+    },
+    {
+     "t": "Rastreamento: a nova diretriz brasileira",
+     "texto": [
+      "Em 2026 o Brasil passou a ter diretriz nacional de rastreamento: as Diretrizes Brasileiras do Rastreamento do Câncer de Cólon e Reto, aprovadas pela Portaria Conjunta SAES/SCTIE nº 104, de 20/10/2026 (Relatório Conitec nº 1.106), recomendam o teste imunoquímico fecal (FIT) bienal para pessoas assintomáticas de risco habitual de 50 a 75 anos, com ponto de corte de 50 ng/mL. FIT positivo leva à colonoscopia diagnóstica — a Conitec cita o prazo de 30 dias da Lei 13.896/2019 — e, se a colonoscopia for normal, a pessoa volta ao FIT bienal. Pedidos de começar aos 45 anos e de FIT anual foram recusados.",
+      "Diretrizes estrangeiras (USPSTF 2021) começam aos 45 anos e aceitam colonoscopia a cada 10 anos. Na prova de SUS, responder pela diretriz brasileira."
+     ],
+     "tabela": {
+      "cab": [
+       "Grupo",
+       "Rastreamento"
+      ],
+      "linhas": [
+       [
+        "Risco habitual, 50–75 anos (Brasil 2026)",
+        "FIT a cada 2 anos; positivo → colonoscopia"
+       ],
+       [
+        "Parente de 1º grau com CCR < 60 anos ou ≥ 2 parentes de 1º grau",
+        "Colonoscopia a partir de 40 anos ou 10 anos antes do caso mais jovem, a cada 5 anos"
+       ],
+       [
+        "Lynch",
+        "Colonoscopia a cada 1–2 anos a partir de 20–25 anos"
+       ],
+       [
+        "PAF",
+        "Retossigmoidoscopia/colonoscopia anual desde 10–12 anos"
+       ],
+       [
+        "Retocolite/Crohn colônico extenso",
+        "Colonoscopia de vigilância a partir de 8 anos de doença"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "FIT é exame de rastreamento em assintomático. Sangramento retal, anemia ferropriva ou alteração do hábito intestinal pedem colonoscopia diagnóstica, não FIT."
+      }
+     ]
+    },
+    {
+     "t": "Pólipos e vigilância pós-polipectomia",
+     "texto": [
+      "O risco de malignidade do adenoma aumenta com tamanho ≥ 10 mm, componente viloso e displasia de alto grau. Lesões serrilhadas sésseis, mais frequentes no cólon direito, também são precursoras. Após polipectomia, o intervalo da próxima colonoscopia segue a US Multi-Society Task Force (2020)."
+     ],
+     "itens": [
+      "1–2 adenomas tubulares < 10 mm: 7–10 anos.",
+      "3–4 adenomas < 10 mm: 3–5 anos.",
+      "5–10 adenomas, ou adenoma ≥ 10 mm, viloso ou com displasia de alto grau: 3 anos.",
+      "Mais de 10 adenomas: 1 ano (e considerar síndrome hereditária).",
+      "Ressecção fragmentada de lesão ≥ 20 mm: 6 meses."
+     ]
+    },
+    {
+     "t": "Quadro clínico e diagnóstico",
+     "texto": [
+      "A apresentação varia com o lado. O diagnóstico é feito por colonoscopia completa com biópsia (tumores sincrônicos em cerca de 3–5%). O estadiamento usa TC de tórax, abdome e pelve e CEA pré-operatório (prognóstico e seguimento); no câncer de reto, a RM de pelve define T, N, fáscia mesorretal (margem circunferencial) e invasão venosa extramural."
+     ],
+     "itens": [
+      "Bacteremia por Streptococcus gallolyticus (bovis) ou infecção por Clostridium septicum: investigar CCR.",
+      "Estadiamento TNM: I = T1–T2 N0; II = T3–T4 N0; III = qualquer T com N+; IV = metástase. Exigir ≥ 12 linfonodos na peça."
+     ],
+     "tabela": {
+      "cab": [
+       "",
+       "Cólon direito",
+       "Cólon esquerdo",
+       "Reto"
+      ],
+      "linhas": [
+       [
+        "Sintoma típico",
+        "Anemia ferropriva, astenia, massa",
+        "Alteração do hábito, fezes em fita, obstrução",
+        "Hematoquezia, tenesmo, puxo"
+       ],
+       [
+        "Morfologia",
+        "Vegetante, exofítico",
+        "Anular, estenosante ('maçã mordida')",
+        "Variável"
+       ],
+       [
+        "Obstrução",
+        "Rara",
+        "Frequente",
+        "Possível"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Tratamento do câncer de cólon",
+     "texto": [
+      "A cirurgia é colectomia oncológica com ligadura dos vasos na origem e ressecção do mesocólon com linfonodos: hemicolectomia direita (ceco, ascendente, flexura hepática), transversectomia ou colectomia estendida, hemicolectomia esquerda e sigmoidectomia. A quimioterapia adjuvante com fluoropirimidina e oxaliplatina é indicada no estádio III (CAPOX por 3 meses no baixo risco T1–3 N1 e 6 meses no alto risco, conforme o IDEA); no estádio II é considerada quando há fatores de alto risco (T4, obstrução ou perfuração, menos de 12 linfonodos, invasão angiolinfática ou perineural, histologia pouco diferenciada)."
+     ],
+     "itens": [
+      "Tumor dMMR/MSI-H no estádio II tem bom prognóstico e não se beneficia de 5-FU isolado.",
+      "Obstrução do cólon esquerdo: ressecção com anastomose (± estoma de proteção) ou cirurgia de Hartmann no paciente instável; prótese endoscópica como ponte é opção.",
+      "Metástases hepáticas ou pulmonares ressecáveis: ressecção com intenção curativa.",
+      "Doença metastática dMMR: imunoterapia (pembrolizumabe) em 1ª linha (KEYNOTE-177); pesquisar RAS e BRAF antes de anti-EGFR."
+     ]
+    },
+    {
+     "t": "Tratamento do câncer de reto",
+     "texto": [
+      "A base é a excisão total do mesorreto (TME, técnica de Heald), seja por ressecção anterior baixa (preserva esfíncter, frequentemente com ileostomia de proteção), seja por amputação abdominoperineal (Miles), quando o tumor invade o complexo esfincteriano. Tumores localmente avançados (T3–T4 ou N+, ou margem circunferencial ameaçada na RM) recebem neoadjuvância: quimiorradioterapia com fluoropirimidina ou terapia neoadjuvante total (TNT, que antecipa toda a quimioterapia — RAPIDO, PRODIGE 23).",
+      "Pacientes com resposta clínica completa podem seguir em estratégia watch and wait, sem cirurgia, com vigilância intensiva — conduta desenvolvida pela brasileira Angelita Habr-Gama e validada no estudo OPRA. Tumores T1 selecionados podem ser tratados por excisão local transanal."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Seguimento após cirurgia curativa (NCCN): CEA a cada 3–6 meses por 2 anos e depois a cada 6 meses até 5 anos; TC a cada 6–12 meses; colonoscopia em 1 ano."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "Após a portaria de 2026, espere questões sobre a faixa etária e o método do rastreamento no SUS. Também são clássicos: diferença entre cólon direito e esquerdo, critérios de Amsterdam, indicação de adjuvância e conduta no reto baixo."
+     ],
+     "itens": [
+      "SUS 2026: FIT bienal 50–75 anos; positivo → colonoscopia.",
+      "Anemia ferropriva em homem ou mulher pós-menopausa = colonoscopia.",
+      "Estádio III do cólon = quimioterapia adjuvante.",
+      "Reto localmente avançado = neoadjuvância + TME; resposta completa → watch and wait.",
+      "PAF = colectomia profilática; Lynch = colonoscopia a cada 1–2 anos."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "CEA não é exame de rastreamento nem de diagnóstico: serve para prognóstico e seguimento."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. Diretrizes Brasileiras do Rastreamento do Câncer de Cólon e Reto — Portaria Conjunta SAES/SCTIE nº 104, de 20/10/2026; Relatório de Recomendação Conitec nº 1.106, 2026",
+    "INCA. Estimativa 2026: incidência de câncer no Brasil (triênio 2026–2028), 2026; notícia 'SUS adota novo exame para detectar câncer de intestino', 21/05/2026",
+    "Ministério da Saúde. Diretrizes Diagnósticas e Terapêuticas do Câncer de Cólon e Reto — Portaria SAS/MS nº 958/2014",
+    "Gupta S et al. Recommendations for follow-up after colonoscopy and polypectomy: US Multi-Society Task Force. Gastroenterology, 2020;158:1131-1153",
+    "Rex DK et al. Colorectal cancer screening: recommendations from the US Multi-Society Task Force. Gastroenterology, 2017; USPSTF, 2021",
+    "Grothey A et al. Duration of adjuvant chemotherapy for stage III colon cancer (IDEA). N Engl J Med, 2018;378:1177-1188",
+    "Bahadoer RR et al. (RAPIDO). Lancet Oncol, 2021; Garcia-Aguilar J et al. (OPRA). J Clin Oncol, 2022; André T et al. (KEYNOTE-177). N Engl J Med, 2020",
+    "NCCN Clinical Practice Guidelines: Colon Cancer e Rectal Cancer (versões vigentes)",
+    "Sabiston Textbook of Surgery, 21ª ed."
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-hern01",
+   "area": "cir",
+   "tema": "Hérnias da parede abdominal",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 78 anos, magra, chega à emergência de Feira de Santana com vômitos e distensão abdominal há 2 dias, sem cirurgias prévias. Ao exame, nodulação dolorosa e endurecida abaixo do ligamento inguinal direito, medial ao pulso femoral.",
+   "enunciado": "Qual o diagnóstico mais provável e a conduta?",
+   "alternativas": [
+    "Hérnia inguinal direta encarcerada; redução manual e cirurgia eletiva",
+    "Hérnia femoral estrangulada; cirurgia de urgência",
+    "Linfonodomegalia inguinal; biópsia",
+    "Hérnia obturadora; tomografia e observação",
+    "Hérnia de Spiegel; tela laparoscópica eletiva"
+   ],
+   "correta": 1,
+   "comentario": "Abaulamento abaixo do ligamento inguinal, medial aos vasos femorais, em idosa com obstrução intestinal sugere hérnia femoral estrangulada — a hérnia da virilha com maior risco de estrangulamento. Com suspeita de estrangulamento, a HerniaSurge (atualização 2023) recomenda cirurgia imediata, sem tentar redução."
+  },
+  {
+   "id": "f-hern02",
+   "area": "cir",
+   "tema": "Hérnias da parede abdominal",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 62 anos com hérnia inguinal primária unilateral à direita, sintomática, deseja cirurgia. O serviço tem cirurgião com experiência em técnica laparoendoscópica e estrutura adequada.",
+   "enunciado": "Segundo a atualização 2023 das diretrizes HerniaSurge, qual a técnica recomendada?",
+   "alternativas": [
+    "Bassini",
+    "Shouldice como primeira escolha",
+    "Reparo laparoendoscópico (TEP ou TAPP) com tela",
+    "Ligadura alta do saco sem tela",
+    "McVay"
+   ],
+   "correta": 2,
+   "comentario": "A atualização HerniaSurge 2023 recomenda (forte) técnica laparoendoscópica para hérnia inguinal primária unilateral em qualquer sexo, havendo expertise e recursos, por menor dor aguda e crônica. Lichtenstein continua aceitável; Shouldice é a melhor opção sem tela; ligadura alta é técnica pediátrica."
+  },
+  {
+   "id": "f-hern03",
+   "area": "cir",
+   "tema": "Hérnias da parede abdominal",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Lactente de 5 meses, nascido prematuro, com abaulamento inguinal direito que aparece ao chorar e desaparece em repouso. Também tem hérnia umbilical de 1 cm.",
+   "enunciado": "Qual a conduta para cada uma das hérnias?",
+   "resposta": "Hérnia inguinal: cirurgia eletiva precoce (ligadura alta do saco, sem tela), sem aguardar regressão. Hérnia umbilical: observação, pois tende a fechar espontaneamente; operar se persistir após 4–5 anos.",
+   "comentario": "Na criança, a hérnia inguinal indireta não regride e tem risco de encarceramento maior no primeiro ano, sobretudo em prematuros (Tratado de Pediatria SBP; Sabiston). A umbilical fecha na maioria e raramente encarcera."
+  },
+  {
+   "id": "f-esof01",
+   "area": "cir",
+   "tema": "Esôfago (DRGE, acalasia, câncer)",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 45 anos, natural de zona rural do sudoeste baiano, com disfagia para sólidos e líquidos há 3 anos, regurgitação noturna e perda de 6 kg. Sorologia para Chagas positiva. Esofagograma com esôfago de 6 cm de diâmetro e afilamento distal.",
+   "enunciado": "Qual o grau do megaesôfago e o tratamento mais indicado?",
+   "alternativas": [
+    "Grau I; toxina botulínica",
+    "Grau II; cardiomiotomia de Heller laparoscópica com fundoplicatura parcial",
+    "Grau III; esofagectomia trans-hiatal",
+    "Grau IV; dilatação pneumática",
+    "Grau II; fundoplicatura de Nissen isolada"
+   ],
+   "correta": 1,
+   "comentario": "Diâmetro entre 4 e 7 cm corresponde ao grau II. A cardiomiotomia de Heller com fundoplicatura parcial (Dor/Toupet) é tratamento de escolha nos graus iniciais e intermediários (ACG 2020; Sabiston). Nissen isolado piora a obstrução; esofagectomia fica para o grau IV."
+  },
+  {
+   "id": "f-esof02",
+   "area": "cir",
+   "tema": "Esôfago (DRGE, acalasia, câncer)",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 56 anos, obeso, com pirose há 15 anos. Endoscopia mostra epitélio colunar de 4 cm acima da junção esofagogástrica; biópsias com metaplasia intestinal sem displasia.",
+   "enunciado": "Qual o intervalo de vigilância endoscópica recomendado?",
+   "alternativas": [
+    "Não há necessidade de vigilância",
+    "Anual",
+    "A cada 3 anos",
+    "A cada 5 anos",
+    "A cada 10 anos"
+   ],
+   "correta": 2,
+   "comentario": "Barrett sem displasia com segmento ≥ 3 cm: endoscopia a cada 3 anos; segmento < 3 cm, a cada 5 anos (ACG 2022). Displasia muda a conduta para terapia endoscópica."
+  },
+  {
+   "id": "f-esof03",
+   "area": "cir",
+   "tema": "Esôfago (DRGE, acalasia, câncer)",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 50 anos com pirose e regurgitação que respondem parcialmente ao IBP. Deseja cirurgia antirrefluxo. Endoscopia sem esofagite.",
+   "enunciado": "Cite os dois exames que devem ser feitos antes de indicar a fundoplicatura e o motivo de cada um.",
+   "resposta": "pHmetria (ou pH-impedanciometria), para comprovar refluxo patológico já que não há esofagite; e manometria esofágica, para excluir acalasia e distúrbio grave de motilidade que contraindicam ou mudam a técnica.",
+   "comentario": "Pelo Consenso de Lyon 2.0, sem esofagite LA B/C/D ou Barrett, a DRGE precisa ser comprovada por tempo de exposição ácida > 6%. A ACG 2022 recomenda manometria antes da cirurgia antirrefluxo."
+  },
+  {
+   "id": "f-estom01",
+   "area": "cir",
+   "tema": "Estômago (úlcera, câncer gástrico)",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 60 anos, com antecedente de úlcera duodenal não tratada, há 3 semanas com vômitos pós-prandiais de alimento ingerido na véspera, sem bile. Sucussão gástrica presente. Gasometria: pH 7,52, HCO3 38 mEq/L; K 2,9 mEq/L; Cl 82 mEq/L; urina ácida.",
+   "enunciado": "Qual a melhor explicação para a urina ácida?",
+   "alternativas": [
+    "Acidose tubular renal tipo 1",
+    "Reabsorção renal de sódio em troca de H+ e K+ na hipovolemia e hipocalemia (acidúria paradoxal)",
+    "Cetoacidose de jejum",
+    "Uso de diuréticos",
+    "Insuficiência renal aguda"
+   ],
+   "correta": 1,
+   "comentario": "Na obstrução pilórica, a perda de HCl gera alcalose hipoclorêmica; com a hipovolemia, o túbulo reabsorve sódio trocando por H+ e K+, produzindo acidúria paradoxal e hipocalemia. Conduta: soro fisiológico com KCl, sonda gástrica e endoscopia para excluir neoplasia (Sabiston)."
+  },
+  {
+   "id": "f-estom02",
+   "area": "cir",
+   "tema": "Estômago (úlcera, câncer gástrico)",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 34 anos com epigastralgia e emagrecimento. Endoscopia: estômago pouco distensível, com espessamento difuso das paredes. Biópsia: células em anel de sinete.",
+   "enunciado": "Qual a classificação mais provável do tumor?",
+   "alternativas": [
+    "Lauren intestinal, Borrmann I",
+    "Lauren difuso, Borrmann IV",
+    "Linfoma MALT",
+    "GIST",
+    "Lauren intestinal, Borrmann II"
+   ],
+   "correta": 1,
+   "comentario": "Linite plástica (infiltração difusa, estômago rígido) corresponde a Borrmann IV, e células em anel de sinete em mulher jovem caracterizam o tipo difuso de Lauren, de pior prognóstico. Vale investigar história familiar (CDH1) — JGCA 2021; Sabiston."
+  },
+  {
+   "id": "f-estom03",
+   "area": "cir",
+   "tema": "Estômago (úlcera, câncer gástrico)",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 67 anos submetido a gastrectomia distal com reconstrução a Billroth II há 2 anos. Refere dor epigástrica 30 minutos após as refeições, aliviada por vômitos súbitos de grande volume, bilioso e sem restos alimentares.",
+   "enunciado": "Qual o diagnóstico e o tratamento definitivo?",
+   "resposta": "Síndrome da alça aferente; tratamento cirúrgico com conversão da reconstrução para Y de Roux (ou enteroanastomose que descomprima a alça).",
+   "comentario": "A obstrução parcial da alça aferente acumula secreção biliopancreática, que é esvaziada em jato, aliviando a dor. Diferencia-se da gastrite alcalina, cujo vômito bilioso vem com alimento e não alivia a dor (Sabiston)."
+  },
+  {
+   "id": "f-vbp01",
+   "area": "cir",
+   "tema": "Vias biliares e pâncreas",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 68 anos, tabagista, com icterícia progressiva há 4 semanas, prurido, colúria, acolia e perda de 8 kg. Exame: vesícula palpável e indolor no hipocôndrio direito.",
+   "enunciado": "Qual a hipótese mais provável?",
+   "alternativas": [
+    "Coledocolitíase",
+    "Colangiocarcinoma peri-hilar",
+    "Neoplasia periampular, como adenocarcinoma de cabeça de pâncreas",
+    "Hepatite viral aguda",
+    "Síndrome de Mirizzi"
+   ],
+   "correta": 2,
+   "comentario": "Icterícia obstrutiva com vesícula palpável e indolor (Courvoisier-Terrier) indica obstrução distal à inserção do cístico, típica de neoplasia periampular. No Klatskin a obstrução é proximal e a vesícula fica murcha; na litíase a vesícula é fibrosada (Sabiston; NCCN)."
+  },
+  {
+   "id": "f-vbp02",
+   "area": "cir",
+   "tema": "Vias biliares e pâncreas",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 58 anos submetida a colecistectomia por colelitíase. O anatomopatológico mostra adenocarcinoma invadindo a camada muscular (T1b), margens livres.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Nenhuma; a colecistectomia é curativa",
+    "Quimioterapia exclusiva",
+    "Reoperação com ressecção hepática dos segmentos IVb e V e linfadenectomia do pedículo hepático",
+    "Radioterapia do leito",
+    "Seguimento com CA 19-9"
+   ],
+   "correta": 2,
+   "comentario": "No câncer de vesícula incidental, apenas o T1a (lâmina própria) é tratado pela colecistectomia simples; T1b ou mais exige colecistectomia estendida (segmentos IVb/V) com linfadenectomia (NCCN Hepatobiliary; Sabiston)."
+  },
+  {
+   "id": "f-vbp03",
+   "area": "cir",
+   "tema": "Vias biliares e pâncreas",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 25 anos com dor abdominal recorrente e icterícia leve. Colangiorressonância mostra dilatação fusiforme do colédoco extra-hepático, sem dilatação intra-hepática.",
+   "enunciado": "Qual o tipo de Todani e o tratamento indicado?",
+   "resposta": "Tipo I. Ressecção completa do cisto com colecistectomia e reconstrução por hepaticojejunostomia em Y de Roux.",
+   "comentario": "O tipo I é o mais comum. Pelo risco de colangiocarcinoma, a derivação sem ressecção (cistoenterostomia) é abandonada; o cisto deve ser removido (Todani 1977; Sabiston)."
+  },
+  {
+   "id": "f-figt01",
+   "area": "cir",
+   "tema": "Fígado (tumores e hipertensão portal)",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 32 anos, natural de Jacobina (BA), com hematêmese volumosa. Exame: baço palpável a 10 cm do rebordo costal, sem ascite, icterícia ou estigmas de hepatopatia crônica. Albumina e INR normais. Endoscopia: varizes esofágicas de grosso calibre.",
+   "enunciado": "Qual a causa mais provável da hipertensão portal e como se comporta o gradiente de pressão venosa hepática?",
+   "alternativas": [
+    "Cirrose alcoólica; GPVH elevado",
+    "Esquistossomose mansônica; GPVH normal ou pouco elevado (pré-sinusoidal)",
+    "Síndrome de Budd-Chiari; GPVH normal",
+    "Trombose de veia esplênica; GPVH muito elevado",
+    "Hepatite B crônica; GPVH normal"
+   ],
+   "correta": 1,
+   "comentario": "Jovem de área endêmica, com esplenomegalia volumosa, varizes e função hepática preservada sugere esquistossomose hepatoesplênica, causa de hipertensão portal intra-hepática pré-sinusoidal — o GPVH (que estima a pressão sinusoidal) fica normal ou pouco alterado (MS, Vigilância da Esquistossomose 2014; Baveno VII)."
+  },
+  {
+   "id": "f-figt02",
+   "area": "cir",
+   "tema": "Fígado (tumores e hipertensão portal)",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 61 anos com cirrose por hepatite C, Child-Pugh A, ECOG 0, sem hipertensão portal clinicamente significativa. US de rastreamento mostrou nódulo; RM com contraste: nódulo único de 2,8 cm com hiperrealce arterial e washout na fase portal.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Biópsia percutânea antes de qualquer decisão",
+    "Repetir US em 3 meses",
+    "Ressecção hepática ou ablação, com avaliação para transplante",
+    "Sorafenibe",
+    "Quimioembolização como tratamento único"
+   ],
+   "correta": 2,
+   "comentario": "Em cirrótico, nódulo ≥ 1 cm com hiperrealce arterial e washout confirma CHC sem biópsia (EASL 2018; AASLD 2023). Nódulo único ≤ 3 cm com ECOG 0 e função preservada é BCLC A: ressecção (sem hipertensão portal significativa), ablação ou transplante (BCLC 2025)."
+  },
+  {
+   "id": "f-figt03",
+   "area": "cir",
+   "tema": "Fígado (tumores e hipertensão portal)",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 29 anos em uso de anticoncepcional oral há 10 anos, com dor em hipocôndrio direito. RM: lesão de 6 cm, hipointensa na fase hepatobiliar com gadoxetato, sem cicatriz central.",
+   "enunciado": "Qual o diagnóstico mais provável e a conduta?",
+   "resposta": "Adenoma hepatocelular. Suspender o anticoncepcional e indicar ressecção, por ter ≥ 5 cm (risco de sangramento e malignização).",
+   "comentario": "A EASL 2016 recomenda suspender hormônios e ressecar adenomas ≥ 5 cm após reavaliação (ou qualquer tamanho em homens/subtipo beta-catenina). HNF teria cicatriz central e seria iso/hiperintensa na fase hepatobiliar."
+  },
+  {
+   "id": "f-ccr01",
+   "area": "cir",
+   "tema": "Câncer colorretal",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 56 anos, assintomática, sem história familiar de câncer, procura a unidade de saúde da família em Salvador perguntando como deve fazer o rastreamento de câncer de intestino pelo SUS.",
+   "enunciado": "De acordo com as Diretrizes Brasileiras do Rastreamento do Câncer de Cólon e Reto (2026), qual a orientação?",
+   "alternativas": [
+    "Colonoscopia a cada 10 anos a partir de 45 anos",
+    "Pesquisa de sangue oculto pelo método do guaiaco anual",
+    "Teste imunoquímico fecal (FIT) a cada 2 anos, dos 50 aos 75 anos; se positivo, colonoscopia",
+    "Dosagem anual de CEA",
+    "Não há recomendação de rastreamento no SUS"
+   ],
+   "correta": 2,
+   "comentario": "A Portaria Conjunta SAES/SCTIE nº 104/2026 aprovou as diretrizes de rastreamento com FIT bienal para assintomáticos de risco habitual de 50 a 75 anos, com colonoscopia após FIT positivo (Relatório Conitec nº 1.106/2026). CEA não rastreia; início aos 45 anos e FIT anual foram recusados pela Conitec."
+  },
+  {
+   "id": "f-ccr02",
+   "area": "cir",
+   "tema": "Câncer colorretal",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 63 anos submetido a hemicolectomia direita por adenocarcinoma de ceco. Patologia: pT3 pN1b (3/18 linfonodos positivos), margens livres; sem metástases à distância.",
+   "enunciado": "Qual a conduta complementar?",
+   "alternativas": [
+    "Apenas seguimento",
+    "Radioterapia adjuvante",
+    "Quimioterapia adjuvante com fluoropirimidina e oxaliplatina",
+    "Imunoterapia adjuvante de rotina",
+    "Nova cirurgia para ampliar margens"
+   ],
+   "correta": 2,
+   "comentario": "Linfonodo positivo = estádio III, com indicação de quimioterapia adjuvante com fluoropirimidina + oxaliplatina; T3N1 é baixo risco, podendo receber CAPOX por 3 meses (IDEA; NCCN). Radioterapia não é rotina no câncer de cólon."
+  },
+  {
+   "id": "f-ccr03",
+   "area": "cir",
+   "tema": "Câncer colorretal",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 38 anos com adenocarcinoma de cólon direito. O pai teve câncer de cólon aos 47 anos e uma tia paterna, câncer de endométrio aos 55 anos; o avô paterno, câncer de cólon.",
+   "enunciado": "Qual síndrome deve ser suspeitada, que critério clínico ela preenche e qual o rastreamento recomendado para os familiares portadores?",
+   "resposta": "Síndrome de Lynch (câncer colorretal hereditário sem polipose), preenchendo os critérios de Amsterdam II; portadores devem fazer colonoscopia a cada 1–2 anos a partir dos 20–25 anos (além de vigilância ginecológica nas mulheres).",
+   "comentario": "Três parentes com cânceres do espectro Lynch, em duas gerações, um antes dos 50 anos e um parente de 1º grau dos outros dois: Amsterdam II. Confirmar com imuno-histoquímica das proteínas MMR/MSI e teste genético (NCCN; Sabiston)."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-hern01",
+   "a": "cir",
+   "tema": "Hérnias da parede abdominal",
+   "f": "Limites do triângulo de Hesselbach?",
+   "v": "Vasos epigástricos inferiores (lateral), borda do reto (medial), ligamento inguinal (inferior)."
+  },
+  {
+   "id": "c-hern02",
+   "a": "cir",
+   "tema": "Hérnias da parede abdominal",
+   "f": "Hérnia mais comum na mulher?",
+   "v": "Inguinal indireta (a femoral é proporcionalmente mais comum na mulher e estrangula mais)."
+  },
+  {
+   "id": "c-hern03",
+   "a": "cir",
+   "tema": "Hérnias da parede abdominal",
+   "f": "Técnica tecidual que corrige hérnia femoral?",
+   "v": "McVay (tendão conjunto ao ligamento de Cooper)."
+  },
+  {
+   "id": "c-hern04",
+   "a": "cir",
+   "tema": "Hérnias da parede abdominal",
+   "f": "O que é hérnia de Richter?",
+   "v": "Pinçamento só da borda antimesentérica da alça; pode necrosar sem obstruir."
+  },
+  {
+   "id": "c-hern05",
+   "a": "cir",
+   "tema": "Hérnias da parede abdominal",
+   "f": "Hérnia umbilical/epigástrica: a partir de quanto usar tela (EHS/AHS 2020)?",
+   "v": "Defeito ≥ 1 cm."
+  },
+  {
+   "id": "c-hern06",
+   "a": "cir",
+   "tema": "Hérnias da parede abdominal",
+   "f": "Antibioticoprofilaxia na hernioplastia aberta eletiva de risco habitual?",
+   "v": "Não recomendada (HerniaSurge 2023); sugerida em alto risco."
+  },
+  {
+   "id": "c-esof01",
+   "a": "cir",
+   "tema": "Esôfago (DRGE, acalasia, câncer)",
+   "f": "Lyon 2.0: tempo de exposição ácida conclusivo para DRGE?",
+   "v": "> 6% (normal < 4%; 4–6% inconclusivo)."
+  },
+  {
+   "id": "c-esof02",
+   "a": "cir",
+   "tema": "Esôfago (DRGE, acalasia, câncer)",
+   "f": "Definição de esôfago de Barrett (ACG 2022)?",
+   "v": "Epitélio colunar com metaplasia intestinal ≥ 1 cm acima da junção esofagogástrica."
+  },
+  {
+   "id": "c-esof03",
+   "a": "cir",
+   "tema": "Esôfago (DRGE, acalasia, câncer)",
+   "f": "Achado manométrico da acalasia?",
+   "v": "IRP elevada com 100% de falha da peristalse."
+  },
+  {
+   "id": "c-esof04",
+   "a": "cir",
+   "tema": "Esôfago (DRGE, acalasia, câncer)",
+   "f": "Tipo de acalasia com melhor resposta ao tratamento?",
+   "v": "Tipo II de Chicago (pressurização panesofágica)."
+  },
+  {
+   "id": "c-esof05",
+   "a": "cir",
+   "tema": "Esôfago (DRGE, acalasia, câncer)",
+   "f": "Megaesôfago grau IV (Mascarenhas)?",
+   "v": "Diâmetro > 10 cm, dolicomegaesôfago; tratamento por ressecção (esofagectomia)."
+  },
+  {
+   "id": "c-esof06",
+   "a": "cir",
+   "tema": "Esôfago (DRGE, acalasia, câncer)",
+   "f": "Tipo histológico de câncer de esôfago mais comum no Brasil?",
+   "v": "Carcinoma epidermoide (tabaco, álcool, bebidas quentes)."
+  },
+  {
+   "id": "c-estom01",
+   "a": "cir",
+   "tema": "Estômago (úlcera, câncer gástrico)",
+   "f": "Úlcera gástrica tipo IV de Johnson?",
+   "v": "Alta na pequena curvatura, perto da junção esofagogástrica; hipocloridria."
+  },
+  {
+   "id": "c-estom02",
+   "a": "cir",
+   "tema": "Estômago (úlcera, câncer gástrico)",
+   "f": "Artéria da úlcera de parede posterior do bulbo?",
+   "v": "Gastroduodenal."
+  },
+  {
+   "id": "c-estom03",
+   "a": "cir",
+   "tema": "Estômago (úlcera, câncer gástrico)",
+   "f": "Dumping tardio: mecanismo?",
+   "v": "Hipoglicemia reativa por pico de insulina 2–3 h após a refeição."
+  },
+  {
+   "id": "c-estom04",
+   "a": "cir",
+   "tema": "Estômago (úlcera, câncer gástrico)",
+   "f": "Linfadenectomia padrão no câncer gástrico e número mínimo de linfonodos?",
+   "v": "D2, com pelo menos 16 linfonodos examinados."
+  },
+  {
+   "id": "c-estom05",
+   "a": "cir",
+   "tema": "Estômago (úlcera, câncer gástrico)",
+   "f": "Quimioterapia perioperatória padrão no câncer gástrico localmente avançado?",
+   "v": "FLOT (5-FU, leucovorina, oxaliplatina, docetaxel)."
+  },
+  {
+   "id": "c-estom06",
+   "a": "cir",
+   "tema": "Estômago (úlcera, câncer gástrico)",
+   "f": "Definição de câncer gástrico precoce?",
+   "v": "Restrito à mucosa ou submucosa, com ou sem linfonodos."
+  },
+  {
+   "id": "c-vbp01",
+   "a": "cir",
+   "tema": "Vias biliares e pâncreas",
+   "f": "Lei de Courvoisier-Terrier?",
+   "v": "Icterícia com vesícula palpável e indolor sugere neoplasia periampular."
+  },
+  {
+   "id": "c-vbp02",
+   "a": "cir",
+   "tema": "Vias biliares e pâncreas",
+   "f": "Tamanho de pólipo de vesícula que indica colecistectomia?",
+   "v": "≥ 10 mm (6–9 mm se fator de risco)."
+  },
+  {
+   "id": "c-vbp03",
+   "a": "cir",
+   "tema": "Vias biliares e pâncreas",
+   "f": "Componentes da visão crítica de segurança?",
+   "v": "Triângulo hepatocístico limpo, terço inferior da placa cística exposto, só 2 estruturas entrando na vesícula."
+  },
+  {
+   "id": "c-vbp04",
+   "a": "cir",
+   "tema": "Vias biliares e pâncreas",
+   "f": "Tumor de Klatskin?",
+   "v": "Colangiocarcinoma peri-hilar (confluência dos hepáticos)."
+  },
+  {
+   "id": "c-vbp05",
+   "a": "cir",
+   "tema": "Vias biliares e pâncreas",
+   "f": "Estigmas de alto risco de IPMN (Kyoto 2024)?",
+   "v": "Icterícia com cisto na cabeça, nódulo mural captante ≥ 5 mm, ducto principal ≥ 10 mm, citologia suspeita."
+  },
+  {
+   "id": "c-vbp06",
+   "a": "cir",
+   "tema": "Vias biliares e pâncreas",
+   "f": "Cirurgia para adenocarcinoma de cabeça de pâncreas?",
+   "v": "Duodenopancreatectomia (Whipple)."
+  },
+  {
+   "id": "c-figt01",
+   "a": "cir",
+   "tema": "Fígado (tumores e hipertensão portal)",
+   "f": "Rastreamento de CHC em cirróticos?",
+   "v": "Ultrassonografia a cada 6 meses, com ou sem alfafetoproteína."
+  },
+  {
+   "id": "c-figt02",
+   "a": "cir",
+   "tema": "Fígado (tumores e hipertensão portal)",
+   "f": "Critérios de Milão?",
+   "v": "Nódulo único ≤ 5 cm ou até 3 nódulos ≤ 3 cm, sem invasão vascular ou extra-hepática."
+  },
+  {
+   "id": "c-figt03",
+   "a": "cir",
+   "tema": "Fígado (tumores e hipertensão portal)",
+   "f": "Tratamento do BCLC B?",
+   "v": "Quimioembolização transarterial (TACE)."
+  },
+  {
+   "id": "c-figt04",
+   "a": "cir",
+   "tema": "Fígado (tumores e hipertensão portal)",
+   "f": "GPVH de hipertensão portal clinicamente significativa?",
+   "v": "≥ 10 mmHg."
+  },
+  {
+   "id": "c-figt05",
+   "a": "cir",
+   "tema": "Fígado (tumores e hipertensão portal)",
+   "f": "Cirurgia clássica na esquistossomose com sangramento varicoso recorrente?",
+   "v": "Desconexão ázigo-portal com esplenectomia (DAPE)."
+  },
+  {
+   "id": "c-figt06",
+   "a": "cir",
+   "tema": "Fígado (tumores e hipertensão portal)",
+   "f": "Indicação de TIPS preemptivo (Baveno VII)?",
+   "v": "Child C 10–13 ou Child B > 7 com sangramento ativo, em até 72 h."
+  },
+  {
+   "id": "c-ccr01",
+   "a": "cir",
+   "tema": "Câncer colorretal",
+   "f": "Rastreamento de CCR no SUS (Portaria 104/2026)?",
+   "v": "FIT a cada 2 anos, 50 a 75 anos, assintomáticos de risco habitual."
+  },
+  {
+   "id": "c-ccr02",
+   "a": "cir",
+   "tema": "Câncer colorretal",
+   "f": "Conduta após FIT positivo?",
+   "v": "Colonoscopia diagnóstica (prazo de 30 dias citado pela Conitec)."
+  },
+  {
+   "id": "c-ccr03",
+   "a": "cir",
+   "tema": "Câncer colorretal",
+   "f": "Clínica típica do câncer de cólon direito?",
+   "v": "Anemia ferropriva e massa; raramente obstrui."
+  },
+  {
+   "id": "c-ccr04",
+   "a": "cir",
+   "tema": "Câncer colorretal",
+   "f": "Número mínimo de linfonodos na peça de colectomia?",
+   "v": "12."
+  },
+  {
+   "id": "c-ccr05",
+   "a": "cir",
+   "tema": "Câncer colorretal",
+   "f": "Indicação de adjuvância no câncer de cólon?",
+   "v": "Estádio III (N+); estádio II com fatores de alto risco."
+  },
+  {
+   "id": "c-ccr06",
+   "a": "cir",
+   "tema": "Câncer colorretal",
+   "f": "O que é watch and wait no câncer de reto?",
+   "v": "Vigilância sem cirurgia após resposta clínica completa à neoadjuvância (Habr-Gama; OPRA)."
+  }
+ ]
+}
