@@ -1,0 +1,1406 @@
+{
+ "resumos": [
+  {
+   "tema": "Calendário vacinal (PNI)",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "O Programa Nacional de Imunizações (PNI) é uma das políticas mais cobradas nas provas de residência porque une Pediatria e Preventiva: a questão costuma trazer uma caderneta incompleta e perguntar o que aplicar hoje, ou um caso de contato com doença imunoprevenível e perguntar a profilaxia. O calendário muda quase todo ano, e o examinador gosta exatamente das mudanças recentes.",
+      "Para 2026, a referência é a Instrução Normativa que instrui o Calendário Nacional de Vacinação 2026 (Ministério da Saúde, 4ª versão, out/2026), complementada por notas técnicas do DPNI. As novidades mais relevantes do biênio 2025–2026 foram a meningocócica ACWY aos 12 meses (no lugar do reforço com MenC), a transição da pneumocócica 10-valente para a 20-valente, a dose única de HPV dos 9 aos 14 anos com resgate até 19 anos, a dengue aos 10–14 anos e o anticorpo monoclonal nirsevimabe contra o vírus sincicial respiratório (VSR) para prematuros e crianças com comorbidades."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Calendário muda todo ano: na prova, raciocine com a regra geral e confira a versão vigente da Instrução Normativa do PNI antes de aplicar na prática."
+      }
+     ]
+    },
+    {
+     "t": "Calendário de rotina do primeiro ano",
+     "texto": [
+      "Ao nascer, a criança recebe BCG (dose única, intradérmica, inserção inferior do deltoide direito; adiar se < 2.000 g) e hepatite B, idealmente nas primeiras 12 horas. Se a hepatite B não foi dada até 1 mês de vida, não se aplica mais a dose isolada: o esquema segue com a pentavalente.",
+      "Aos 2, 4 e 6 meses entram a pentavalente (DTP + hepatite B + Hib) e a VIP (poliomielite inativada, que substituiu a VOP em todas as doses no calendário atual). O rotavírus é dado aos 2 e 4 meses, com limites rígidos de idade. A pneumocócica conjugada é feita aos 2 e 4 meses com reforço aos 12 meses (em 2026, VPC20 e VPC10 em transição), e a meningocócica C aos 3 e 5 meses. Febre amarela aos 9 meses."
+     ],
+     "tabela": {
+      "cab": [
+       "Idade",
+       "Vacinas"
+      ],
+      "linhas": [
+       [
+        "Ao nascer",
+        "BCG; hepatite B"
+       ],
+       [
+        "2 meses",
+        "Penta; VIP; pneumocócica; rotavírus"
+       ],
+       [
+        "3 meses",
+        "Meningocócica C"
+       ],
+       [
+        "4 meses",
+        "Penta; VIP; pneumocócica; rotavírus"
+       ],
+       [
+        "5 meses",
+        "Meningocócica C"
+       ],
+       [
+        "6 meses",
+        "Penta; VIP; influenza (6 m–< 6 anos); COVID-19 (6 m–< 5 anos)"
+       ],
+       [
+        "9 meses",
+        "Febre amarela"
+       ],
+       [
+        "12 meses",
+        "Tríplice viral; pneumocócica (reforço); meningocócica ACWY"
+       ],
+       [
+        "15 meses",
+        "DTP; VIP; tríplice viral (2ª dose) + varicela; hepatite A"
+       ],
+       [
+        "4 anos",
+        "DTP; VIP; varicela; febre amarela (reforço)"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Limites de idade e intervalos que caem",
+     "texto": [
+      "Rotavírus: a 1ª dose pode ser feita de 1 mês e 15 dias até 11 meses e 29 dias, e a 2ª dose até 23 meses e 29 dias, com intervalo de 60 dias (mínimo de 30). Se a criança regurgitar, não se repete a dose. Pela IN 2026, perder o prazo da 1ª dose significa perder o esquema.",
+      "Pentavalente vai até 6 anos, 11 meses e 29 dias; a partir de 7 anos usa-se dT e hepatite B monovalente (0, 1 e 6 meses). VIP vai até 4 anos, 11 meses e 29 dias. BCG pode ser feita até 4 anos, 11 meses e 29 dias em crianças avaliadas e assintomáticas; não se revacina quem não formou cicatriz.",
+      "A tríplice viral tem 1ª dose aos 12 meses e 2ª aos 15 meses; dos 12 aos 29 anos sem comprovação, completam-se 2 doses (adultos de 30 a 59 anos, 1 dose). A varicela monovalente é feita aos 15 meses e aos 4 anos, com resgate até 6 anos, 11 meses e 29 dias; a tetraviral pode substituir a varicela quando disponível. Hepatite A é dose única aos 15 meses, com resgate até 4 anos, 11 meses e 29 dias."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha clássica: lactente de 4 meses que nunca tomou rotavírus — ainda pode iniciar (1ª dose até 11 m 29 d pela IN 2026). Confira sempre o limite da versão vigente, pois provas antigas usavam 3 m 15 d."
+      }
+     ]
+    },
+    {
+     "t": "Adolescente: HPV, meningo, dT e dengue",
+     "texto": [
+      "O HPV quadrivalente passou a ser dose única para meninas e meninos de 9 a 14 anos, 11 meses e 29 dias. Há resgate em dose única para adolescentes de 15 a 19 anos não vacinados, organizado pelos estados. Grupos especiais mantêm 3 doses (0, 2 e 6 meses): imunossuprimidos de 9 a 45 anos, usuários de PrEP de 15 a 45 anos e mulheres tratadas por lesão intraepitelial de alto grau. Vítimas de violência sexual têm esquema próprio (Nota Técnica nº 96/2026). É contraindicado na gestação.",
+      "A meningocócica ACWY é aplicada dos 11 aos 14 anos (dose única ou reforço). A dT é reforçada a cada 10 anos (5 anos em ferimento de risco). A vacina da dengue (Takeda) é feita dos 10 aos 14 anos, em 2 doses com intervalo mínimo de 3 meses; não se aplica abaixo de 4 nem acima de 59 anos e não se intercambia com outro fabricante."
+     ]
+    },
+    {
+     "t": "VSR: nirsevimabe e vacina materna",
+     "texto": [
+      "O nirsevimabe é um anticorpo monoclonal de ação prolongada (dose única por temporada), incorporado pela Portaria SECTICS/MS nº 15/2025 e regulamentado pelo Protocolo de Uso (Conitec, mar/2026). Indicações: prematuros nascidos com até 36 semanas e 6 dias, com menos de 6 meses na aplicação, durante todo o ano e de preferência ainda na maternidade; e crianças < 24 meses com comorbidades (doença pulmonar crônica da prematuridade, cardiopatia com repercussão hemodinâmica, imunocomprometidos e demais critérios do protocolo), na sazonalidade de fevereiro a agosto.",
+      "Dose na 1ª temporada: 50 mg se < 5 kg e 100 mg se ≥ 5 kg; nas temporadas seguintes, 200 mg. O nirsevimabe substituiu progressivamente o palivizumabe (que exigia doses mensais). Para a gestante, a vacina VSR (Abrysvo) é dose única a partir de 28 semanas, em cada gestação, protegendo o bebê pelos anticorpos transplacentários."
+     ]
+    },
+    {
+     "t": "Contraindicações, precauções e situações especiais",
+     "texto": [
+      "Vacinas de vírus vivo (BCG, tríplice viral, varicela, febre amarela, rotavírus) são contraindicadas em imunodeprimidos graves e na gestação. A BCG não é aplicada em RN de mãe que usou imunobiológicos na gestação sem avaliação, nem em crianças expostas ao HIV sintomáticas. Febre amarela: em criança < 6 meses é contraindicada; dos 6 aos 8 meses, só em situação de surto com avaliação de risco. Nutrizes de bebês < 6 meses devem suspender o aleitamento por 10 dias após a vacina de febre amarela.",
+      "Doenças leves, uso de antibiótico, desnutrição, prematuridade (exceto BCG < 2.000 g) e alergia a ovo não grave não contraindicam vacinação. Alergia à proteína do leite de vaca: a IN cita a Nota Técnica nº 49/2025 — preferir tríplice viral ou tetraviral sem lactoalbumina. Vacinas vivas injetáveis não aplicadas no mesmo dia devem respeitar 30 dias de intervalo (exceção: febre amarela e tríplice viral em < 2 anos não devem ser simultâneas)."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Atraso vacinal nunca reinicia esquema: dose dada vale. Completa-se o que falta, respeitando intervalos mínimos e limites de idade."
+      }
+     ]
+    },
+    {
+     "t": "Contexto baiano e sarampo",
+     "texto": [
+      "A Bahia não confirma caso de sarampo desde 2020 (Alerta Epidemiológico SESAB, ago/2026), mas o Brasil teve casos importados de genótipo D8 em 2026, e Bolívia, México e Estados Unidos perderam o status de eliminação. Por isso o caso suspeito (febre + exantema maculopapular + tosse, coriza ou conjuntivite) é de notificação imediata, e o bloqueio vacinal com tríplice viral deve ser feito em até 72 horas para contatos a partir de 6 meses. A dose zero (6 a 11 meses) é usada só em bloqueios e áreas delimitadas e não conta para o calendário."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Caderneta atrasada: aplicar tudo o que for possível no mesmo dia, sem reiniciar esquema.",
+      "Limites: rotavírus, penta (< 7 anos), VIP (< 5 anos), BCG (< 5 anos).",
+      "Novidades: ACWY aos 12 meses, HPV dose única 9–14 anos, dengue 10–14 anos, nirsevimabe para prematuros ≤ 36 6/7 sem.",
+      "Bloqueio de sarampo em até 72 h; imunoglobulina para suscetíveis com contraindicação em até 6 dias.",
+      "Pegadinhas: VOP não está mais na rotina; doença leve não contraindica; febre amarela e tríplice viral não simultâneas em < 2 anos."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "\"BH ao nascer, PVPR aos 2\": BCG + Hepatite B; Penta, VIP, Pneumo e Rotavírus aos 2 meses."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Ministério da Saúde. Instrução Normativa que instrui o Calendário Nacional de Vacinação 2026, 4ª versão, out/2026.",
+    "Brasil. Ministério da Saúde. Calendário Técnico Nacional de Vacinação da Criança e da Gestante, 2026.",
+    "Conitec. Protocolo de Uso do Nirsevimabe, 2026; Portaria SECTICS/MS nº 15/2025.",
+    "SMS-São Paulo. Documento técnico nirsevimabe, 7ª versão, 27/10/2026.",
+    "SESAB. Alerta epidemiológico sarampo, ago/2026.",
+    "Brasil. Ministério da Saúde. Manual de Normas e Procedimentos para Vacinação, 2014."
+   ]
+  },
+  {
+   "tema": "Alimentação, desnutrição e obesidade",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "Nutrição infantil aparece nas provas em três formatos: orientação de introdução alimentar (puericultura), classificação antropométrica pelas curvas da OMS e manejo da desnutrição grave ou da obesidade. O Brasil vive a dupla carga de má nutrição: a desnutrição persiste em bolsões (semiárido, populações indígenas, periferias urbanas), enquanto sobrepeso e obesidade crescem em todas as regiões, inclusive no Nordeste.",
+      "As referências são o Guia Alimentar para Crianças Brasileiras Menores de 2 Anos (MS, 2019), as curvas OMS 2006/2007 adotadas pela Caderneta da Criança, o documento da SBP sobre desnutrição grave (Nutrologia, 2023), baseado nos 10 passos da OMS, e o Manual de Obesidade na Infância e Adolescência da SBP (3ª ed., 2019)."
+     ]
+    },
+    {
+     "t": "Alimentação nos primeiros anos",
+     "texto": [
+      "Aleitamento materno exclusivo até 6 meses e complementado até 2 anos ou mais. A introdução alimentar começa aos 6 meses com comida de verdade: alimentos in natura ou minimamente processados, amassados (não liquidificados) e oferecidos com colher, avançando a consistência até a comida da família por volta de 12 meses. Água é oferecida a partir do início da alimentação complementar.",
+      "O Guia Alimentar recomenda não oferecer açúcar nem preparações com açúcar antes dos 2 anos e evitar ultraprocessados (sucos de caixinha, biscoitos recheados, embutidos, refrigerantes). Mel é proibido antes de 1 ano pelo risco de botulismo. Leite de vaca integral não deve substituir o leite materno no primeiro ano; quando não há leite materno, usa-se fórmula infantil. Suco, mesmo natural, não é recomendado antes de 1 ano."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Erro clássico de alternativa: \"iniciar com sucos e papas de frutas liquidificadas aos 4 meses\". O correto é comida amassada aos 6 meses, sem açúcar e sem suco."
+      }
+     ]
+    },
+    {
+     "t": "Avaliação antropométrica (OMS)",
+     "texto": [
+      "Os índices usados são peso/idade, estatura/idade, peso/estatura (até 5 anos) e IMC/idade, expressos em escore-z. A estatura baixa reflete desnutrição crônica (stunting); o peso/estatura e o IMC/idade baixos, desnutrição aguda (wasting). A circunferência do braço (perímetro braquial) < 11,5 cm entre 6 e 59 meses é critério isolado de desnutrição aguda grave."
+     ],
+     "tabela": {
+      "cab": [
+       "Escore-z do IMC/idade",
+       "0 a < 5 anos",
+       "5 a < 20 anos"
+      ],
+      "linhas": [
+       [
+        "< −3",
+        "Magreza acentuada",
+        "Magreza acentuada"
+       ],
+       [
+        "≥ −3 e < −2",
+        "Magreza",
+        "Magreza"
+       ],
+       [
+        "≥ −2 e ≤ +1",
+        "Eutrofia",
+        "Eutrofia"
+       ],
+       [
+        "> +1 e ≤ +2",
+        "Risco de sobrepeso",
+        "Sobrepeso"
+       ],
+       [
+        "> +2 e ≤ +3",
+        "Sobrepeso",
+        "Obesidade"
+       ],
+       [
+        "> +3",
+        "Obesidade",
+        "Obesidade grave"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Desnutrição aguda grave: 10 passos",
+     "texto": [
+      "Desnutrição grave é definida por escore-z de peso/estatura ou IMC < −3, perímetro braquial < 11,5 cm ou edema bilateral. O marasmo é a forma emagrecida (perda de gordura e músculo, fácies senil); o kwashiorkor tem edema, alterações de cabelo e pele (dermatose em \"pintura descascada\"), hepatomegalia por esteatose e hipoalbuminemia. Pode haver forma mista.",
+      "O tratamento segue os 10 passos da OMS. Na estabilização (passos 1 a 7) tratam-se hipoglicemia (< 54 mg/dL; na dúvida, tratar), hipotermia (axilar < 35 °C), desidratação, distúrbios eletrolíticos, infecção (antibiótico empírico mesmo sem sinais claros), deficiência de micronutrientes e inicia-se a dieta com cautela (fórmula F-75). Na reabilitação (passos 8 e 9), progride-se para dieta hipercalórica (F-100) e estimulação emocional e sensorial; o passo 10 é o preparo da alta e o seguimento."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Na desnutrição grave: reidratar preferencialmente por via oral com ReSoMal ou SRO diluído; soro IV só no choque, com solução de menor teor de sódio e volume cauteloso (risco de insuficiência cardíaca)."
+      },
+      {
+       "tipo": "atencao",
+       "texto": "Ferro não é dado na fase de estabilização (piora infecção e estresse oxidativo); entra na reabilitação, quando a criança começa a ganhar peso."
+      }
+     ]
+    },
+    {
+     "t": "Síndrome de realimentação e alta",
+     "texto": [
+      "A realimentação rápida causa entrada de fósforo, potássio e magnésio nas células, com hipofosfatemia, arritmias e insuficiência cardíaca. Por isso a dieta inicial é pobre em proteína e sódio e oferecida em pequenos volumes frequentes, com maior oferta de potássio, magnésio e fósforo. Critérios de alta da SBP (≥ 6 meses): escore-z ≥ −2, perímetro braquial ≥ 12,5 cm e ausência de edema por pelo menos 2 semanas."
+     ]
+    },
+    {
+     "t": "Obesidade infantil: diagnóstico e avaliação",
+     "texto": [
+      "A partir dos 5 anos, obesidade é IMC/idade > +2 escores-z; abaixo de 5 anos, > +3. A avaliação busca causas secundárias (baixa estatura e velocidade de crescimento reduzida sugerem endocrinopatia: hipotireoidismo, Cushing, deficiência de GH; atraso de desenvolvimento e dismorfias sugerem síndromes genéticas como Prader-Willi) e comorbidades.",
+      "O Manual da SBP recomenda rastreamento universal das crianças e adolescentes com excesso de peso: glicemia de jejum (e TOTG quando indicado), perfil lipídico e ALT (doença hepática esteatótica). Medir pressão arterial e procurar acantose nigricans (marcador de resistência insulínica), apneia do sono, problemas ortopédicos (epifisiólise, genu valgo) e sofrimento psicológico."
+     ]
+    },
+    {
+     "t": "Obesidade: tratamento",
+     "texto": [
+      "A base é a mudança de hábitos de toda a família: alimentação baseada no Guia Alimentar, redução de ultraprocessados e bebidas açucaradas, sono adequado, atividade física diária (OMS: pelo menos 60 minutos por dia de atividade moderada a vigorosa dos 5 aos 17 anos) e tempo de tela limitado (SBP: até 2 h/dia de lazer sedentário em adolescentes, nenhuma tela antes de 2 anos). Nas crianças em crescimento, a meta costuma ser manter o peso enquanto a estatura aumenta.",
+      "A farmacoterapia é reservada a adolescentes com obesidade e falha do tratamento comportamental, sempre associada a ele. No Brasil, a Anvisa aprovou semaglutida e liraglutida a partir de 12 anos; esses medicamentos não estão incorporados ao SUS para obesidade (Conitec 2025). A cirurgia bariátrica, pela Resolução CFM nº 2.429/2025, pode ser considerada a partir de 14 anos com IMC > 40 e complicações, em centro especializado."
+     ],
+     "tabela": {
+      "cab": [
+       "",
+       "Desnutrição grave",
+       "Obesidade"
+      ],
+      "linhas": [
+       [
+        "Critério",
+        "IMC ou P/E < −3, PB < 11,5 cm ou edema",
+        "IMC > +2 (≥ 5 anos) ou > +3 (< 5 anos)"
+       ],
+       [
+        "Exames",
+        "Glicemia, eletrólitos, culturas se infecção",
+        "Glicemia, lipídios, ALT; PA"
+       ],
+       [
+        "Tratamento",
+        "10 passos OMS: estabilizar → reabilitar",
+        "Mudança de hábitos da família; fármaco ≥ 12 anos selecionados"
+       ],
+       [
+        "Risco do tratamento",
+        "Síndrome de realimentação",
+        "Abandono, estigma, transtorno alimentar"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Classificar pelo escore-z: atenção à diferença de rótulos entre < 5 anos e ≥ 5 anos.",
+      "Introdução alimentar aos 6 meses, sem açúcar até 2 anos, sem mel até 1 ano, sem suco antes de 1 ano.",
+      "Desnutrição grave: tratar hipoglicemia, hipotermia e infecção primeiro; ferro só na reabilitação.",
+      "Obesidade com baixa estatura: pensar em causa endócrina.",
+      "Pegadinhas: hidratar desnutrido grave com expansão de 20 mL/kg de SF como em eutróficos (errado); restringir dieta de criança pequena para perda de peso rápida (errado)."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Desnutrido grave morre de \"3 H + I\": Hipoglicemia, Hipotermia, Hidratação mal feita e Infecção."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Ministério da Saúde. Guia Alimentar para Crianças Brasileiras Menores de 2 Anos, 2019.",
+    "Sociedade Brasileira de Pediatria. Princípios da abordagem e tratamento da desnutrição grave em crianças. Departamento de Nutrologia, nº 41, 2023.",
+    "OMS. Guidelines for the inpatient treatment of severely malnourished children (10 passos), 2003; WHO Child Growth Standards 2006/2007.",
+    "Sociedade Brasileira de Pediatria. Manual de Orientação: Obesidade na infância e adolescência, 3ª ed., 2019.",
+    "Conselho Federal de Medicina. Resolução nº 2.429/2025 (cirurgia bariátrica).",
+    "OMS. Guidelines on physical activity and sedentary behaviour, 2020."
+   ]
+  },
+  {
+   "tema": "Adolescência",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "A OMS define adolescência como o período de 10 a 19 anos; o Estatuto da Criança e do Adolescente (ECA, Lei 8.069/1990) considera adolescente a pessoa de 12 a 18 anos incompletos. Nas provas, o tema mistura puberdade normal e alterada, ética da consulta (sigilo, consulta desacompanhada, contracepção), riscos (violência, uso de substâncias, saúde mental) e vacinação.",
+      "As referências são as orientações do Ministério da Saúde (Proteger e cuidar da saúde de adolescentes na Atenção Básica, 2ª ed., 2018; Caderneta de Saúde do Adolescente), o Código de Ética Médica (Resolução CFM nº 2.217/2018) e os documentos de Adolescência e Endocrinologia da SBP."
+     ]
+    },
+    {
+     "t": "Puberdade normal",
+     "texto": [
+      "Nas meninas, o primeiro sinal é o broto mamário (telarca, M2), em média aos 9–10 anos; o estirão de crescimento ocorre cedo, junto com M2–M3, e a menarca vem cerca de 2 a 2,5 anos após a telarca, em M4 na maioria, quando a velocidade de crescimento já desacelera. Nos meninos, o primeiro sinal é o aumento do volume testicular (≥ 4 mL, G2), em média aos 11 anos; o estirão é mais tardio (G4) e mais intenso.",
+      "O estadiamento de Tanner avalia mamas (M) e genitais (G) e pelos pubianos (P) de 1 a 5. A ginecomastia puberal é comum (até metade dos meninos), em geral bilateral, menor que 4 cm e regride em até 2 anos: tranquilizar."
+     ],
+     "tabela": {
+      "cab": [
+       "",
+       "Meninas",
+       "Meninos"
+      ],
+      "linhas": [
+       [
+        "1º sinal",
+        "Telarca (M2)",
+        "Aumento testicular ≥ 4 mL (G2)"
+       ],
+       [
+        "Estirão",
+        "Precoce (M2–M3)",
+        "Tardio (G3–G4)"
+       ],
+       [
+        "Marco final",
+        "Menarca ~2–2,5 anos após telarca",
+        "Pico de crescimento em G4"
+       ],
+       [
+        "Precoce se início",
+        "< 8 anos",
+        "< 9 anos"
+       ],
+       [
+        "Atrasada se ausente aos",
+        "13 anos (ou sem menarca aos 15)",
+        "14 anos"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Puberdade precoce e atrasada",
+     "texto": [
+      "Puberdade precoce é o aparecimento de caracteres sexuais secundários antes dos 8 anos nas meninas e dos 9 nos meninos. Nas meninas, a forma central idiopática predomina; nos meninos, a causa orgânica (tumor de SNC, hamartoma hipotalâmico) é mais frequente e exige ressonância. Distingue-se a central (dependente de gonadotrofinas: LH elevado basal ou após estímulo com GnRH) da periférica (tumores adrenais e gonadais, hiperplasia adrenal congênita, McCune-Albright). Idade óssea avançada é a regra. A central é tratada com análogo de GnRH para preservar a estatura final e por razões psicossociais.",
+      "Puberdade atrasada é a ausência de M2 aos 13 anos ou de G2 aos 14. A causa mais comum é o atraso constitucional do crescimento e da puberdade (história familiar, idade óssea atrasada, baixa estatura proporcional). Hipogonadismo hipergonadotrófico (Turner, Klinefelter) tem FSH/LH altos; o hipogonadotrófico (Kallmann, com anosmia; doenças crônicas, desnutrição, exercício intenso) tem FSH/LH baixos."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Menino com puberdade precoce: sempre investigar SNC com ressonância. Menina com telarca isolada antes de 2 anos e sem avanço de idade óssea costuma ser telarca precoce benigna."
+      }
+     ]
+    },
+    {
+     "t": "A consulta: sigilo e autonomia",
+     "texto": [
+      "A consulta do adolescente tem dois momentos: um com a família e outro a sós com o adolescente, que deve ser oferecido rotineiramente a partir dos 10–12 anos. O adolescente tem direito de ser atendido desacompanhado, inclusive na unidade básica, e não se deve condicionar o atendimento à presença dos pais (MS, 2018).",
+      "O Código de Ética Médica (art. 74) veda revelar segredo de paciente menor de idade, inclusive aos pais, desde que ele tenha capacidade de discernimento, salvo quando a não revelação possa acarretar dano ao paciente. Situações que quebram o sigilo: risco de vida (ideação suicida, por exemplo), violência ou abuso, gravidez de alto risco, uso abusivo de drogas com risco, e quando há obrigação legal de notificar. O adolescente deve ser informado antes da quebra."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Contracepção pode ser prescrita ao adolescente sem consentimento dos pais. Mas relação sexual com menor de 14 anos configura estupro de vulnerável (CP, art. 217-A): notificação compulsória de violência e comunicação ao Conselho Tutelar."
+      }
+     ]
+    },
+    {
+     "t": "Entrevista HEEADSSS e riscos",
+     "texto": [
+      "A entrevista psicossocial HEEADSSS (Home, Education/Employment, Eating, Activities, Drugs, Sexuality, Suicide/depression, Safety) estrutura a investigação dos riscos que mais matam e adoecem adolescentes: causas externas (acidentes de trânsito, homicídios — muito relevantes na Bahia, sobretudo entre meninos negros de periferia), suicídio e autolesão, uso de álcool e drogas, IST e gravidez não planejada.",
+      "A violência autoprovocada é de notificação compulsória (Lei 13.819/2019). Diante de risco, acionar a rede (CAPS, CAPSi, Conselho Tutelar, escola). A gravidez na adolescência é tema de Preventiva: maior risco de prematuridade, baixo peso e evasão escolar; o acesso a LARC (DIU e implante, este incorporado ao SUS a partir de 14 anos em 2025) é estratégia prioritária."
+     ]
+    },
+    {
+     "t": "Vacinas e prevenção",
+     "texto": [
+      "Calendário do adolescente no PNI 2026: HPV dose única (9 a 14 anos; resgate de 15 a 19), meningocócica ACWY (11 a 14 anos), dT a cada 10 anos (reforço por volta dos 14 anos), dengue (10 a 14 anos, 2 doses), além de atualizar hepatite B (3 doses), tríplice viral (2 doses) e febre amarela. Rastreamentos úteis: pressão arterial anual, IMC, acuidade visual, saúde bucal, triagem de depressão. O rastreamento do câncer de colo por DNA-HPV começa aos 25 anos (antes disso, só em imunossuprimidas).",
+      "A consulta é também momento de prevenção combinada de IST/HIV: oferecer testagem rápida para HIV, sífilis e hepatites B e C conforme o risco, preservativo, e informar sobre PEP e PrEP — a PrEP está disponível no SUS para adolescentes a partir de 15 anos, com peso ≥ 35 kg e risco aumentado. Orientar sobre sono, uso de telas e redes sociais, bullying e cyberbullying, que aparecem cada vez mais nas questões de Preventiva."
+     ]
+    },
+    {
+     "t": "Problemas comuns",
+     "texto": [
+      "Acne: retinoide tópico e peróxido de benzoíla nas formas leves; antibiótico oral (doxiciclina) nas moderadas; isotretinoína nas graves, com contracepção obrigatória. Dismenorreia primária: AINE e, se necessário, anticoncepcional hormonal; dor refratária sugere endometriose. Transtornos alimentares: suspeitar diante de perda de peso, amenorreia, bradicardia e preocupação excessiva com o corpo; bradicardia, hipotensão e distúrbios eletrolíticos indicam internação. Escoliose idiopática do adolescente: teste de Adams no exame físico."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Adolescente pede consulta sozinho ou contracepção: atender e manter sigilo, salvo risco.",
+      "Menina < 8 / menino < 9 anos com caracteres sexuais: puberdade precoce; menino → RM de crânio.",
+      "Atraso constitucional: história familiar, idade óssea atrasada, crescimento proporcional.",
+      "Vacinas: HPV dose única, ACWY 11–14, dengue 10–14.",
+      "Pegadinhas: exigir presença dos pais para atender (errado); quebrar sigilo por uso eventual de álcool sem risco (errado); não notificar relação sexual com menor de 14 anos (errado)."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "\"Mama antes de menstruar\": telarca → pubarca → estirão → menarca nas meninas; nos meninos, \"testículo primeiro, estirão por último\"."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente).",
+    "Brasil. Ministério da Saúde. Proteger e cuidar da saúde de adolescentes na Atenção Básica, 2ª ed., 2018.",
+    "Conselho Federal de Medicina. Código de Ética Médica — Resolução nº 2.217/2018 (art. 74).",
+    "Brasil. Ministério da Saúde. Instrução Normativa do Calendário Nacional de Vacinação 2026.",
+    "Brasil. Lei nº 13.819/2019 (Política Nacional de Prevenção da Automutilação e do Suicídio).",
+    "Sociedade Brasileira de Pediatria. Tratado de Pediatria, 5ª ed., 2022 (Adolescência e Endocrinologia)."
+   ]
+  },
+  {
+   "tema": "Doenças exantemáticas",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "As doenças exantemáticas são campeãs de questão em Pediatria porque se diferenciam por detalhes clínicos: o pródromo, a progressão do exantema, o momento em que a febre cede e os sinais patognomônicos. Além disso, várias são de notificação compulsória e têm vacina no PNI, o que liga o tema a Preventiva.",
+      "Em 2026, o sarampo voltou ao centro: o Brasil manteve o status de eliminação, recuperado em 2024, mas teve casos importados (genótipo D8), e vizinhos das Américas perderam o status. Na Bahia, não há caso confirmado desde 2020, e todo caso suspeito precisa ser notificado e investigado (SESAB, ago/2026)."
+     ]
+    },
+    {
+     "t": "Sarampo e rubéola",
+     "texto": [
+      "Sarampo (paramixovírus): pródromo de 3 a 5 dias com febre alta, tosse, coriza e conjuntivite; as manchas de Koplik (pontos esbranquiçados na mucosa jugal) precedem o exantema. O exantema é maculopapular morbiliforme, começa atrás das orelhas e na face e desce em sentido craniocaudal, com a febre ainda alta; descama em \"farelo\". Complicações: pneumonia (principal causa de morte), otite, diarreia, encefalite e, anos depois, panencefalite esclerosante subaguda. A vitamina A reduz mortalidade e é recomendada pela OMS e pelo MS para todos os casos (2 doses em dias consecutivos, conforme a idade).",
+      "Rubéola: quadro mais leve, com linfadenomegalia retroauricular, cervical posterior e occipital, exantema róseo craniocaudal que some em 3 dias e artralgia em adolescentes e adultas. A importância é a síndrome da rubéola congênita (catarata, surdez, cardiopatia — PCA e estenose de pulmonar)."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Caso suspeito de sarampo: febre + exantema maculopapular + tosse, coriza e/ou conjuntivite, independentemente da idade e da vacinação. Notificação imediata (até 24 h), sorologia e RT-PCR (swab e urina até 7 dias do exantema) e bloqueio vacinal em até 72 h."
+      }
+     ]
+    },
+    {
+     "t": "Exantema súbito, eritema infeccioso e varicela",
+     "texto": [
+      "Exantema súbito (roséola, HHV-6 e HHV-7): lactente de 6 meses a 2 anos com febre alta por 3 a 5 dias, em bom estado geral; a febre cai em crise e só então surge exantema maculopapular róseo no tronco. Pode causar crise febril.",
+      "Eritema infeccioso (parvovírus B19): \"face esbofeteada\", depois exantema rendilhado em membros que vai e volta com calor e exercício. Quando aparece o exantema, a criança já não transmite. Riscos: crise aplásica em doença falciforme (relevante na Bahia) e hidropisia fetal na gestante.",
+      "Varicela (VZV): lesões polimórficas em diferentes estágios (mácula, pápula, vesícula, crosta), pruriginosas, de distribuição centrípeta, inclusive no couro cabeludo e mucosas. Transmite de 1 a 2 dias antes até todas as lesões virarem crosta. Aciclovir oral é indicado para maiores de 12 anos, pessoas com doença cutânea ou pulmonar crônica, uso de corticoide ou salicilato e casos secundários domiciliares; IV para imunodeprimidos e formas graves. Não usar AAS (síndrome de Reye). Complicação mais comum: infecção bacteriana de pele por estreptococo ou estafilococo."
+     ]
+    },
+    {
+     "t": "Escarlatina e Kawasaki",
+     "texto": [
+      "Escarlatina (Streptococcus pyogenes produtor de toxina eritrogênica): faringite com febre seguida de exantema micropapular áspero (\"lixa\"), mais intenso nas dobras (sinal de Pastia), palidez perioral (sinal de Filatov), língua em framboesa e descamação lamelar de mãos e pés na convalescença. Trata-se como faringite estreptocócica (penicilina benzatina ou amoxicilina por 10 dias) para prevenir febre reumática.",
+      "Doença de Kawasaki: vasculite de médios vasos em menores de 5 anos; febre ≥ 5 dias mais 4 de 5 critérios — conjuntivite bilateral não exsudativa, alterações de lábios e cavidade oral, exantema polimorfo, alterações de extremidades (edema, eritema, depois descamação periungueal) e linfonodo cervical > 1,5 cm, geralmente unilateral. A complicação temida é o aneurisma coronariano. Tratamento (AHA 2017): imunoglobulina IV 2 g/kg em dose única, idealmente nos primeiros 10 dias, e AAS; ecocardiograma no diagnóstico e no seguimento."
+     ]
+    },
+    {
+     "t": "Tabela comparativa",
+     "tabela": {
+      "cab": [
+       "Doença",
+       "Agente",
+       "Pista",
+       "Febre x exantema"
+      ],
+      "linhas": [
+       [
+        "Sarampo",
+        "Paramixovírus",
+        "Koplik, 3 Cs (tosse, coriza, conjuntivite)",
+        "Exantema no auge da febre"
+       ],
+       [
+        "Rubéola",
+        "Togavírus",
+        "Linfonodo retroauricular/occipital",
+        "Febre baixa ou ausente"
+       ],
+       [
+        "Exantema súbito",
+        "HHV-6/7",
+        "Lactente em bom estado",
+        "Exantema após a febre ceder"
+       ],
+       [
+        "Eritema infeccioso",
+        "Parvovírus B19",
+        "Face esbofeteada, rendilhado",
+        "Pouca febre; já não transmite"
+       ],
+       [
+        "Varicela",
+        "VZV",
+        "Lesões polimórficas, prurido",
+        "Febre junto com as vesículas"
+       ],
+       [
+        "Escarlatina",
+        "S. pyogenes",
+        "Lixa, Pastia, Filatov, framboesa",
+        "Febre com faringite"
+       ],
+       [
+        "Kawasaki",
+        "Desconhecido",
+        "Febre ≥ 5 d + 4/5 critérios",
+        "Febre persistente"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Outros diagnósticos diferenciais",
+     "texto": [
+      "Dengue, zika e chikungunya entram no diferencial de exantema febril em qualquer idade na Bahia: dengue com exantema que poupa áreas (\"ilhas de pele branca\") e sinais de alarme; zika com exantema pruriginoso precoce, febre baixa e conjuntivite não purulenta; chikungunya com artralgia intensa. Mononucleose (EBV) causa exantema após amoxicilina. Doença mão-pé-boca (enterovírus, Coxsackie A16) tem vesículas em palmas, plantas e orofaringe. Meningococcemia causa petéquias e púrpura com rápida piora: emergência, antibiótico imediato.",
+      "A mpox, que circula no Brasil desde 2022, causa lesões que evoluem de mácula a pústula umbilicada em um mesmo estágio, com linfadenopatia importante, e é de notificação compulsória. Farmacodermias (síndrome de Stevens-Johnson, DRESS) devem ser lembradas quando o exantema surge dias após o início de anticonvulsivante, sulfa ou betalactâmico, sobretudo com acometimento de mucosas, febre e eosinofilia. A escarlatina estafilocócica e a síndrome da pele escaldada estafilocócica (lactente com eritema doloroso e descolamento com sinal de Nikolsky positivo, mucosas poupadas) completam o diferencial."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Exantema petequial com febre e mau estado geral = meningococcemia até prova em contrário: não esperar exames para iniciar ceftriaxona."
+      }
+     ]
+    },
+    {
+     "t": "Prevenção e vigilância",
+     "texto": [
+      "Tríplice viral aos 12 e 15 meses; varicela aos 15 meses e 4 anos (PNI 2026). Pós-exposição ao sarampo: vacina em até 72 horas para suscetíveis a partir de 6 meses, ou imunoglobulina humana em até 6 dias para quem não pode receber vacina (lactentes < 6 meses, gestantes, imunodeprimidos). Pós-exposição à varicela: vacina em até 5 dias (a partir de 9 meses) ou imunoglobulina antivaricela-zóster em até 10 dias (96 h idealmente) para imunodeprimidos, gestantes suscetíveis e RN de mãe com varicela de 5 dias antes a 2 dias após o parto. Sarampo e rubéola são de notificação imediata; varicela notifica-se em surtos e casos graves."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Febre que some e depois aparece exantema em lactente = exantema súbito.",
+      "Koplik + 3 Cs + exantema craniocaudal = sarampo; vitamina A e notificação imediata.",
+      "Face esbofeteada = parvovírus; cuidado com falciforme e gestante.",
+      "Febre ≥ 5 dias + critérios = Kawasaki; imunoglobulina e AAS, ecocardiograma.",
+      "Pegadinhas: AAS na varicela (errado), afastar da escola a criança com eritema infeccioso já com exantema (desnecessário), escarlatina sem antibiótico (errado)."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Kawasaki \"CRASH + Burn\": Conjuntivite, Rash, Adenopatia, Strawberry tongue (boca), Hands/feet + Burn (febre ≥ 5 dias)."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Ministério da Saúde. Guia de Vigilância em Saúde, 6ª ed. revisada, 2024 (sarampo, rubéola, varicela).",
+    "SESAB. Alerta epidemiológico sarampo nº 02/2026, ago/2026.",
+    "Agência Gov. Brasil mantém eliminação do sarampo, 17/11/2026.",
+    "McCrindle BW et al. Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease. AHA Scientific Statement, Circulation, 2017.",
+    "Brasil. Ministério da Saúde. Instrução Normativa do Calendário Nacional de Vacinação 2026.",
+    "Sociedade Brasileira de Pediatria. Tratado de Pediatria, 5ª ed., 2022 (Infectologia)."
+   ]
+  },
+  {
+   "tema": "IVAS, otite e faringite",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "Infecções de vias aéreas superiores são o motivo mais comum de consulta pediátrica e a principal causa de uso desnecessário de antibiótico em crianças. A prova quer que você saiba quando não tratar (resfriado, maioria das faringites e rinossinusites), quando tratar e com que droga, dose e duração. A criança pequena tem de 6 a 8 resfriados por ano, e isso é normal.",
+      "As referências centrais são a diretriz da AAP para otite média aguda (2013, reafirmada), o Guia de Antimicrobianos na Prática Clínica para a APS (Anvisa, 2023), documentos da SBP e as diretrizes de faringite da IDSA (2012) e AHA (2009).",
+      "O uso racional de antimicrobianos é prioridade do Plano Nacional de Combate à Resistência Antimicrobiana, e as provas recentes valorizam a conduta expectante bem orientada: explicar a evolução natural da doença, os sinais de alerta (febre persistente além de 3 dias, desconforto respiratório, prostração, recusa alimentar) e garantir reavaliação. A prescrição \"por precaução\" é tratada como erro."
+     ]
+    },
+    {
+     "t": "Resfriado comum e rinossinusite",
+     "texto": [
+      "O resfriado (rinovírus e outros) cursa com coriza, obstrução nasal, tosse e febre baixa nos primeiros dias; dura até 10 dias. Coriza purulenta faz parte da evolução natural e não indica bactéria. Tratamento: lavagem nasal com soro fisiológico, hidratação, antitérmico. Descongestionantes, anti-histamínicos e antitussígenos não são recomendados em crianças pequenas (risco de toxicidade, sobretudo < 2 anos); mel (> 1 ano) pode aliviar a tosse.",
+      "Rinossinusite bacteriana aguda é suspeitada em três padrões: sintomas persistentes por mais de 10 dias sem melhora; início grave (febre ≥ 39 °C com secreção purulenta por 3 dias); ou piora após melhora inicial (\"dupla piora\"). O diagnóstico é clínico — radiografia e TC não são rotina (TC só em complicação orbitária ou intracraniana). Tratamento: amoxicilina (ou amoxicilina-clavulanato em fatores de risco)."
+     ]
+    },
+    {
+     "t": "Otite média aguda",
+     "texto": [
+      "O diagnóstico exige efusão na orelha média com inflamação: abaulamento moderado a grave da membrana timpânica, otorreia recente não explicada por otite externa, ou abaulamento leve com otalgia recente ou hiperemia intensa. Hiperemia isolada não é OMA (choro também avermelha a membrana). Agentes: pneumococo, Haemophilus influenzae não tipável e Moraxella.",
+      "Analgesia sempre. Antibiótico imediato em menores de 6 meses, em menores de 2 anos com OMA bilateral, em qualquer idade com otorreia ou sinais de gravidade (otalgia moderada a grave por > 48 h ou febre ≥ 39 °C). Nos demais (6–23 meses unilateral sem gravidade; ≥ 2 anos sem gravidade) pode-se observar por 48–72 h com reavaliação garantida, em decisão compartilhada. Primeira escolha: amoxicilina 80–90 mg/kg/dia em 2 tomadas (máx. 4 g/dia), 10 dias em < 2 anos ou com gravidade e 7 dias nos maiores (5–7 dias acima de 6 anos). Amoxicilina-clavulanato se usou betalactâmico nos últimos 30 dias, conjuntivite purulenta associada (sugere Haemophilus) ou falha. Falha após 48–72 h: amoxicilina-clavulanato ou ceftriaxona 50 mg/kg IM/IV por 3 dias."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Otite média com efusão (secreção sem inflamação aguda) não se trata com antibiótico: observar por 3 meses; persistência com perda auditiva → tubo de ventilação."
+      }
+     ]
+    },
+    {
+     "t": "Faringoamigdalite",
+     "texto": [
+      "A maioria das faringites é viral, sobretudo abaixo de 3 anos: coriza, tosse, rouquidão, conjuntivite e úlceras orais falam a favor de vírus. A estreptocócica (S. pyogenes) predomina dos 5 aos 15 anos, com febre, odinofagia, exsudato, petéquias em palato, adenomegalia cervical anterior dolorosa e ausência de sintomas de vias aéreas. Os escores clínicos (Centor/McIsaac) ajudam, mas em crianças não substituem o teste: o ideal é confirmar com teste rápido ou cultura de orofaringe antes de tratar.",
+      "O tratamento tem como objetivo principal prevenir febre reumática, e funciona se iniciado em até 9 dias do início do quadro. Opções: penicilina benzatina IM dose única (600.000 UI se < 27 kg; 1.200.000 UI se ≥ 27 kg) ou amoxicilina 50 mg/kg/dia (máx. 1 g/dia) por 10 dias. Alergia não anafilática: cefalexina 10 dias; anafilaxia: azitromicina 5 dias ou clindamicina. Abscesso periamigdaliano (trismo, voz abafada, desvio da úvula) exige drenagem."
+     ],
+     "tabela": {
+      "cab": [
+       "Quadro",
+       "Agente principal",
+       "Tratamento",
+       "Duração"
+      ],
+      "linhas": [
+       [
+        "Resfriado",
+        "Rinovírus",
+        "Sintomático, lavagem nasal",
+        "—"
+       ],
+       [
+        "Rinossinusite bacteriana",
+        "Pneumococo, Haemophilus",
+        "Amoxicilina (± clavulanato)",
+        "10 dias (ou 7 dias após melhora)"
+       ],
+       [
+        "OMA",
+        "Pneumococo, Haemophilus, Moraxella",
+        "Amoxicilina 80–90 mg/kg/dia",
+        "10 d (< 2 anos) / 7 d"
+       ],
+       [
+        "Faringite estreptocócica",
+        "S. pyogenes",
+        "Benzatina DU ou amoxicilina 50 mg/kg/dia",
+        "10 dias (amoxicilina)"
+       ],
+       [
+        "Mononucleose",
+        "EBV",
+        "Sintomático; evitar contato esportivo",
+        "—"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Mononucleose e outras faringites",
+     "texto": [
+      "Mononucleose infecciosa (EBV): adolescente com febre, faringite exsudativa, linfadenomegalia cervical posterior, esplenomegalia e linfocitose atípica; exantema após amoxicilina é clássico. Diagnóstico por anticorpos heterófilos (menos sensíveis em < 4 anos) ou sorologia anti-VCA IgM. Evitar esportes de contato por pelo menos 3 semanas (risco de ruptura esplênica). Herpangina (Coxsackie A): vesículas e úlceras no palato mole e pilares, febre alta, em lactentes. Difteria deve ser lembrada em não vacinados (pseudomembrana acinzentada aderente que sangra ao ser removida)."
+     ]
+    },
+    {
+     "t": "Laringite e epiglotite",
+     "texto": [
+      "Laringotraqueíte viral (crupe; parainfluenza): criança de 6 meses a 3 anos com tosse ladrante, rouquidão e estridor inspiratório, pior à noite. Dexametasona 0,15–0,6 mg/kg em dose única para todos; nebulização com adrenalina se estridor em repouso ou desconforto moderado a grave, observando 2–4 horas pelo efeito rebote. Epiglotite (Haemophilus influenzae b, rara após vacina): febre alta, toxemia, salivação, posição em tripé — não examinar a orofaringe, garantir via aérea em ambiente controlado e ceftriaxona."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Crupe: corticoide para todos (até nos leves); adrenalina só se estridor em repouso. Epiglotite: não deitar, não abaixar a língua — via aérea primeiro."
+      }
+     ]
+    },
+    {
+     "t": "Complicações e recorrência",
+     "texto": [
+      "Mastoidite aguda é a complicação supurativa mais comum da OMA: dor, edema e eritema retroauriculares com deslocamento do pavilhão auricular para frente e para baixo; exige internação, antibiótico IV e TC, com drenagem se abscesso. Celulite periorbitária e orbitária complicam a sinusite etmoidal em crianças pequenas: proptose, dor à movimentação ocular, oftalmoplegia ou queda da acuidade indicam celulite orbitária, com TC e antibiótico IV.",
+      "OMA recorrente é definida como 3 episódios em 6 meses ou 4 em 12 meses (com pelo menos 1 nos últimos 6 meses); a conduta é encaminhar ao otorrinolaringologista para avaliar tubos de ventilação, não usar antibiótico profilático de rotina. Amigdalectomia é considerada em faringoamigdalites recorrentes documentadas (critérios de Paradise: 7 episódios em 1 ano, 5 por ano em 2 anos ou 3 por ano em 3 anos) e na hipertrofia com apneia obstrutiva do sono."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Vacinas pneumocócica e influenza reduzem episódios de OMA; aleitamento materno e evitar tabagismo passivo e chupeta também ajudam."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Hiperemia de membrana timpânica isolada não é OMA.",
+      "OMA em < 6 meses, bilateral em < 2 anos ou com otorreia/gravidade: antibiótico imediato.",
+      "Faringite com coriza e tosse em < 3 anos: viral, sem antibiótico.",
+      "Faringite estreptocócica: benzatina ou amoxicilina 10 dias; objetivo é prevenir febre reumática.",
+      "Pegadinhas: antibiótico por secreção nasal amarela (errado); amoxicilina na mononucleose (exantema); radiografia de seios da face para diagnosticar sinusite (errado)."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "OMA = \"Abaulou, tratou\": sem abaulamento ou otorreia não há OMA."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Lieberthal AS et al. The Diagnosis and Management of Acute Otitis Media. AAP Clinical Practice Guideline, Pediatrics, 2013.",
+    "Hospital Israelita Albert Einstein. Otite média aguda em crianças e adolescentes, v.4, 2025 (baseado em AAP, SBP 2023, Anvisa 2023).",
+    "Anvisa. Antimicrobianos na prática clínica: guia para a Atenção Primária à Saúde, 2023.",
+    "Shulman ST et al. Clinical Practice Guideline for Group A Streptococcal Pharyngitis. IDSA, 2012.",
+    "Gerber MA et al. Prevention of Rheumatic Fever and Diagnosis and Treatment of Acute Streptococcal Pharyngitis. AHA Scientific Statement, Circulation, 2009.",
+    "Wald ER et al. Clinical Practice Guideline for Acute Bacterial Sinusitis in Children. AAP, Pediatrics, 2013."
+   ]
+  },
+  {
+   "tema": "Bronquiolite e pneumonia",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "Infecções respiratórias agudas baixas são a principal causa de internação de crianças pequenas no Brasil, com pico no outono e inverno (o MS adota a sazonalidade de fevereiro a agosto para a profilaxia do VSR em crianças com comorbidades). A prova cobra a diferença entre bronquiolite (viral, suporte, sem antibiótico) e pneumonia (taquipneia, antibiótico), critérios de internação e escolhas terapêuticas.",
+      "Há documentos novos: o Ministério da Saúde publicou em 2026 o Guia de Manejo Clínico da Bronquiolite Viral Aguda (1ª ed.), e a prevenção do VSR ganhou o nirsevimabe no SUS e a vacina materna. Para pneumonia, seguem os documentos científicos da SBP (PAC não complicada, 2022; complicada, atualização 2024)."
+     ]
+    },
+    {
+     "t": "Bronquiolite viral aguda",
+     "texto": [
+      "É uma síndrome clínica de dificuldade respiratória em menores de 2 anos, causada principalmente pelo VSR (também rinovírus, metapneumovírus, influenza). Começa com coriza e tosse; em 2 a 4 dias surgem taquipneia, tiragem, sibilos e estertores difusos, com pico de gravidade entre o 3º e o 5º dia. Em lactentes jovens e prematuros, a apneia pode ser a primeira manifestação.",
+      "O diagnóstico é clínico. O guia do MS (2026) não recomenda radiografia nem exames laboratoriais de rotina; a pesquisa viral por RT-PCR é indicada nos casos graves e na admissão hospitalar. Fatores de risco para gravidade: idade < 3 meses, prematuridade, cardiopatia congênita, doença pulmonar crônica, imunodeficiência e doença neuromuscular.",
+      "O diagnóstico diferencial inclui primeira crise de asma ou sibilância transitória, coqueluche (tosse paroxística com guincho, apneia e cianose em lactente jovem, com leucocitose e linfocitose), cardiopatia congênita com congestão pulmonar, aspiração de corpo estranho e fibrose cística. Sibilância recorrente após bronquiolite por VSR é comum nos anos seguintes e não significa, por si só, asma."
+     ]
+    },
+    {
+     "t": "Bronquiolite: gravidade, internação e tratamento",
+     "texto": [
+      "O guia classifica em leve (SpO2 > 92%, sem desconforto significativo, alimentação normal), moderada (SpO2 90–92%, desconforto moderado, alguma dificuldade alimentar) e grave (SpO2 < 90%, desconforto grave, letargia, recusa alimentar, apneia). Critérios absolutos de internação: apneia, idade < 2 meses, SpO2 < 92% persistente, recusa alimentar e desidratação; critérios relativos incluem fatores de risco e vulnerabilidade social.",
+      "O tratamento é de suporte: lavagem e aspiração nasal superficial, hidratação (sonda ou venosa se não aceita via oral), oxigênio se SpO2 ≤ 92% persistente ou esforço importante. A cânula nasal de alto fluxo é indicada nas formas moderadas e graves que precisam de oxigênio. Não usar de rotina: broncodilatador (salbutamol, ipratrópio, adrenalina), corticoide, salina hipertônica, antibiótico ou fisioterapia respiratória. Alta: estabilidade por ≥ 12 h, SpO2 > 92% em ar ambiente, boa aceitação oral e retorno em até 48 h."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Bronquiolite = suporte. Broncodilatador, corticoide e antibiótico de rotina são os erros favoritos das alternativas."
+      }
+     ]
+    },
+    {
+     "t": "Prevenção do VSR",
+     "texto": [
+      "Nirsevimabe (Portaria SECTICS/MS nº 15/2025; Protocolo de Uso Conitec 2026): prematuros até 36 semanas e 6 dias com menos de 6 meses, ao longo do ano; crianças < 24 meses com comorbidades na sazonalidade. Dose de 50 mg (< 5 kg) ou 100 mg (≥ 5 kg) na 1ª temporada e 200 mg nas seguintes. Vacina VSR materna (Abrysvo) a partir de 28 semanas de gestação. Medidas gerais: aleitamento materno, lavagem das mãos, evitar tabagismo passivo e aglomerações nos primeiros meses."
+     ]
+    },
+    {
+     "t": "Pneumonia adquirida na comunidade",
+     "texto": [
+      "A etiologia varia com a idade: vírus causam a maioria dos casos em menores de 2 anos; entre bactérias, o pneumococo é o principal em todas as idades após o período neonatal; Mycoplasma pneumoniae e Chlamydia pneumoniae são mais frequentes acima de 5 anos; S. aureus causa quadros graves com pneumatoceles e empiema; em menores de 2 meses, lembrar Chlamydia trachomatis (afebril, tosse em staccato, conjuntivite) e germes do período neonatal.",
+      "O diagnóstico é clínico: tosse e/ou dificuldade respiratória com taquipneia (OMS: FR ≥ 60 em < 2 meses; ≥ 50 de 2 a 11 meses; ≥ 40 de 1 a 4 anos), sem sibilância predominante. A radiografia não é rotina no tratamento ambulatorial; é indicada em hipoxemia, esforço importante, dúvida diagnóstica, falha terapêutica e internação (SBP, 2022)."
+     ],
+     "tabela": {
+      "cab": [
+       "",
+       "Bronquiolite",
+       "Pneumonia bacteriana"
+      ],
+      "linhas": [
+       [
+        "Idade",
+        "< 2 anos (pico < 6 meses)",
+        "Qualquer idade"
+       ],
+       [
+        "Agente",
+        "VSR e outros vírus",
+        "Pneumococo (Mycoplasma > 5 anos)"
+       ],
+       [
+        "Ausculta",
+        "Sibilos e estertores difusos",
+        "Estertores localizados, sem sibilância"
+       ],
+       [
+        "Febre",
+        "Baixa ou ausente",
+        "Frequentemente alta"
+       ],
+       [
+        "Exames",
+        "Não rotineiros",
+        "RX se grave, dúvida ou falha"
+       ],
+       [
+        "Tratamento",
+        "Suporte, O2, CNAF",
+        "Amoxicilina 50 mg/kg/dia"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Pneumonia: internação e antibiótico",
+     "texto": [
+      "Internar se: menor de 2 meses com FR ≥ 60 ou qualquer sinal de gravidade; tiragem subcostal; SpO2 < 92% em ar ambiente; incapacidade de beber ou mamar, vômitos incoercíveis, convulsão, letargia; gemência, batimento de asa nasal, apneia; aparência toxêmica, desnutrição grave, comorbidades ou complicações (derrame, necrose, abscesso).",
+      "Ambulatorial: amoxicilina oral 50 mg/kg/dia de 8/8 ou 12/12 h (máx. 4 g/dia); as diretrizes nacionais sugerem 7 dias, com esquemas mais curtos possíveis nos casos não graves. Reavaliação obrigatória em 48–72 h. Hospitalar: penicilina cristalina 150.000 UI/kg/dia de 6/6 h ou ampicilina 50 mg/kg/dose de 6/6 h; ceftriaxona nos graves. Menores de 2 meses: ampicilina ou penicilina + gentamicina (cefotaxima em vez de ceftriaxona). Macrolídeo (azitromicina 10 mg/kg/dia por 5 dias) só com suspeita de atípico."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Mycoplasma pneumoniae: escolar ou adolescente com tosse persistente, cefaleia, mal-estar e estertores esparsos, radiografia mais \"feia\" que o exame físico. É o cenário do macrolídeo."
+      }
+     ]
+    },
+    {
+     "t": "Pneumonia complicada",
+     "texto": [
+      "Suspeitar de derrame pleural ou empiema quando a febre persiste após 48–72 h de antibiótico adequado, com dor torácica e macicez. A ultrassonografia é o melhor exame para caracterizar o derrame e guiar a punção. Derrames volumosos ou com septações, pus, pH < 7,2, glicose baixa ou Gram/cultura positivos pedem drenagem torácica, com fibrinolítico ou videotoracoscopia nos septados (SBP, 2024). Pneumatoceles sugerem S. aureus: ampliar cobertura (oxacilina; vancomicina se grave ou suspeita de MRSA)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Febre que persiste após 48–72 h de amoxicilina não significa trocar antibiótico de imediato: primeiro reavaliar e procurar complicação (derrame, empiema, abscesso)."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Lactente com coriza que evolui para sibilos e tiragem no inverno = bronquiolite; suporte.",
+      "Criança com tosse, febre e taquipneia sem sibilos = pneumonia; amoxicilina e reavaliação em 48–72 h.",
+      "Critérios de internação: < 2 meses, tiragem, SpO2 < 92%, sinais de perigo.",
+      "Prevenção do VSR: nirsevimabe para prematuros e comorbidades; vacina materna ≥ 28 sem.",
+      "Pegadinhas: salbutamol de rotina na bronquiolite, radiografia de controle após cura, macrolídeo empírico em pré-escolar (todos errados)."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Taquipneia OMS \"60-50-40\": < 2 meses, 2–11 meses, 1–4 anos."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Ministério da Saúde. Guia de Manejo Clínico da Bronquiolite Viral Aguda, 1ª ed., 2026.",
+    "Sociedade Brasileira de Pediatria. Pneumonias adquiridas na comunidade não complicadas. Documento Científico nº 08, Departamento de Pneumologia, 2022.",
+    "Sociedade Brasileira de Pediatria. Pneumonias adquiridas na comunidade complicadas: atualização 2024. Documento Científico, 2024.",
+    "Conitec. Protocolo de Uso do Nirsevimabe, 2026; Portaria SECTICS/MS nº 15/2025.",
+    "OMS. Pocket book of hospital care for children, 2ª ed., 2013.",
+    "American Academy of Pediatrics. Clinical Practice Guideline: Bronchiolitis, Pediatrics, 2014."
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-vac01",
+   "area": "ped",
+   "tema": "Calendário vacinal (PNI)",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Lactente de 5 meses chega à USF de Feira de Santana para a primeira consulta de puericultura. A caderneta mostra apenas BCG e hepatite B ao nascer. Está bem, sem febre.",
+   "enunciado": "Segundo o Calendário Nacional de Vacinação 2026, qual a conduta?",
+   "alternativas": [
+    "Reiniciar o esquema com BCG e hepatite B",
+    "Aplicar hoje penta, VIP, pneumocócica, rotavírus e meningocócica C, e agendar as próximas doses respeitando os intervalos",
+    "Aplicar só a penta e aguardar 30 dias para as demais",
+    "Aplicar todas as vacinas, exceto rotavírus, porque o prazo da 1ª dose acabou",
+    "Encaminhar ao CRIE para esquema especial"
+   ],
+   "correta": 1,
+   "comentario": "Atraso não reinicia esquema e as vacinas podem ser aplicadas simultaneamente. Pela Instrução Normativa do Calendário 2026, a 1ª dose de rotavírus pode ser feita até 11 meses e 29 dias, então ainda cabe aos 5 meses."
+  },
+  {
+   "id": "f-vac02",
+   "area": "ped",
+   "tema": "Calendário vacinal (PNI)",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "RN nascido com 33 semanas, 1.900 g, recebe alta da maternidade em março. Não tem outras comorbidades.",
+   "enunciado": "Sobre a prevenção do vírus sincicial respiratório e a BCG, é correto:",
+   "alternativas": [
+    "Indicar palivizumabe mensal só se houver displasia broncopulmonar",
+    "Aplicar nirsevimabe dose única, de preferência ainda na maternidade, e adiar a BCG até 2.000 g",
+    "Aplicar nirsevimabe apenas a partir de 6 meses de idade",
+    "Aplicar BCG imediatamente e nirsevimabe só em fevereiro do ano seguinte",
+    "Não há indicação de profilaxia em prematuros acima de 32 semanas"
+   ],
+   "correta": 1,
+   "comentario": "O Protocolo de Uso do Nirsevimabe (Conitec 2026) inclui prematuros até 36 semanas e 6 dias com menos de 6 meses, em qualquer época do ano, preferencialmente na maternidade (50 mg se < 5 kg). A BCG é adiada em RN com menos de 2.000 g (IN do Calendário 2026)."
+  },
+  {
+   "id": "f-vac03",
+   "area": "ped",
+   "tema": "Calendário vacinal (PNI)",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Menino de 11 anos comparece à unidade com a caderneta completa até os 4 anos. Nunca recebeu vacinas do adolescente.",
+   "enunciado": "Cite três vacinas que ele deve receber pelo Calendário 2026 e o esquema do HPV.",
+   "resposta": "HPV quadrivalente em dose única (9 a 14 anos); meningocócica ACWY (11 a 14 anos); dengue (10 a 14 anos, 2 doses com intervalo mínimo de 3 meses). Também conferir dT e hepatite B.",
+   "comentario": "Instrução Normativa do Calendário Nacional de Vacinação 2026: HPV dose única para meninas e meninos de 9 a 14 anos, ACWY aos 11–14 anos e dengue aos 10–14 anos."
+  },
+  {
+   "id": "f-nutr01",
+   "area": "ped",
+   "tema": "Alimentação, desnutrição e obesidade",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Criança de 18 meses, de município do semiárido baiano, chega com perímetro braquial de 11 cm, apatia, temperatura axilar de 34,8 °C e glicemia capilar de 48 mg/dL. Sem edema.",
+   "enunciado": "Qual a prioridade no manejo inicial?",
+   "alternativas": [
+    "Iniciar sulfato ferroso e dieta hipercalórica",
+    "Expansão com SF 0,9% 20 mL/kg em 15 minutos",
+    "Corrigir hipoglicemia e hipotermia, iniciar antibiótico empírico e dieta cautelosa (F-75)",
+    "Solicitar dosagem de vitaminas antes de qualquer intervenção",
+    "Tratar ambulatorialmente com orientação alimentar"
+   ],
+   "correta": 2,
+   "comentario": "Desnutrição aguda grave (PB < 11,5 cm). Os 10 passos da OMS, retomados pela SBP (Nutrologia, 2023), começam pela estabilização: hipoglicemia, hipotermia, desidratação, eletrólitos, infecção e realimentação cautelosa. Ferro só na reabilitação; expansão rápida de SF é perigosa."
+  },
+  {
+   "id": "f-nutr02",
+   "area": "ped",
+   "tema": "Alimentação, desnutrição e obesidade",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Menina de 7 anos tem IMC/idade com escore-z de +2,5. Estatura no escore-z +0,8, velocidade de crescimento normal, desenvolvimento normal.",
+   "enunciado": "Classificação e conduta mais adequadas:",
+   "alternativas": [
+    "Sobrepeso; apenas orientar",
+    "Obesidade; investigar comorbidades (glicemia, lipídios, ALT, PA) e iniciar mudança de hábitos com a família",
+    "Obesidade grave; iniciar semaglutida",
+    "Eutrofia; nenhuma conduta",
+    "Obesidade; solicitar TSH, cortisol e cariótipo de rotina"
+   ],
+   "correta": 1,
+   "comentario": "Entre 5 e 19 anos, escore-z > +2 e ≤ +3 é obesidade (OMS 2007). Estatura normal afasta causa endócrina. O Manual de Obesidade da SBP recomenda rastrear glicemia, perfil lipídico e ALT nas crianças com excesso de peso. Farmacoterapia só em adolescentes ≥ 12 anos selecionados."
+  },
+  {
+   "id": "f-nutr03",
+   "area": "ped",
+   "tema": "Alimentação, desnutrição e obesidade",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mãe de lactente de 6 meses em aleitamento exclusivo pergunta como começar a alimentação. A avó sugere suco de laranja, mingau com açúcar e mel para a tosse.",
+   "enunciado": "Cite três orientações corretas segundo o Guia Alimentar para Crianças Menores de 2 Anos.",
+   "resposta": "Manter o aleitamento materno até 2 anos ou mais; oferecer comida in natura amassada com colher (não liquidificada); não oferecer açúcar nem preparações com açúcar antes de 2 anos; não oferecer mel antes de 1 ano; evitar suco e ultraprocessados; oferecer água.",
+   "comentario": "Guia Alimentar para Crianças Brasileiras Menores de 2 Anos (MS, 2019). Mel antes de 1 ano traz risco de botulismo."
+  },
+  {
+   "id": "f-adol01",
+   "area": "ped",
+   "tema": "Adolescência",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Adolescente de 15 anos vai sozinha à UBS e pede um método contraceptivo. Tem namorado de 16 anos, relação consensual. Pede que a mãe não saiba.",
+   "enunciado": "Qual a conduta adequada?",
+   "alternativas": [
+    "Recusar o atendimento sem a presença de um responsável",
+    "Atender, orientar dupla proteção, oferecer métodos incluindo LARC e manter sigilo",
+    "Atender e comunicar a mãe, por ser menor de idade",
+    "Notificar o Conselho Tutelar por relação sexual na adolescência",
+    "Prescrever apenas preservativo, pois hormônio exige autorização dos pais"
+   ],
+   "correta": 1,
+   "comentario": "O adolescente tem direito a atendimento desacompanhado e ao sigilo (Código de Ética Médica, art. 74; MS, 2018), salvo risco. A relação é consensual e ela tem 15 anos, então não se trata de estupro de vulnerável (CP, art. 217-A, menor de 14). O implante está no SUS a partir de 14 anos (Portaria SECTICS 48/2025)."
+  },
+  {
+   "id": "f-adol02",
+   "area": "ped",
+   "tema": "Adolescência",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Menino de 7 anos e 6 meses com pelos pubianos, aumento do volume testicular (8 mL bilateral) e aceleração do crescimento. Idade óssea de 10 anos. LH basal elevado.",
+   "enunciado": "Qual a principal hipótese e o exame indispensável?",
+   "alternativas": [
+    "Puberdade normal; nenhum exame",
+    "Puberdade precoce periférica; ultrassom de testículos",
+    "Puberdade precoce central; ressonância magnética de crânio",
+    "Pubarca precoce isolada; DHEA-S",
+    "Hiperplasia adrenal congênita; 17-OH-progesterona"
+   ],
+   "correta": 2,
+   "comentario": "Caracteres sexuais antes dos 9 anos no menino, testículos aumentados e LH elevado indicam puberdade precoce central. Em meninos a causa orgânica de SNC é frequente, por isso a RM é obrigatória (SBP, Tratado de Pediatria, Endocrinologia)."
+  },
+  {
+   "id": "f-adol03",
+   "area": "ped",
+   "tema": "Adolescência",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Adolescente de 16 anos, em consulta a sós, revela ideação suicida com plano e pede sigilo absoluto.",
+   "enunciado": "O médico deve manter o sigilo? Justifique e cite a conduta.",
+   "resposta": "Não. O sigilo pode ser quebrado quando a não revelação acarreta risco ao paciente (Código de Ética Médica, art. 74). Informar o adolescente, comunicar os responsáveis, garantir proteção imediata e acionar a rede de saúde mental (CAPS/CAPSi, emergência), com notificação se houver violência autoprovocada.",
+   "comentario": "Resolução CFM nº 2.217/2018, art. 74; Lei 13.819/2019 (notificação da violência autoprovocada)."
+  },
+  {
+   "id": "f-exan01",
+   "area": "ped",
+   "tema": "Doenças exantemáticas",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Lactente de 10 meses teve febre de 39,5 °C por 3 dias, em bom estado geral. No 4º dia a febre cedeu e surgiu exantema maculopapular róseo no tronco.",
+   "enunciado": "Qual o diagnóstico mais provável?",
+   "alternativas": [
+    "Sarampo",
+    "Rubéola",
+    "Exantema súbito (HHV-6)",
+    "Escarlatina",
+    "Eritema infeccioso"
+   ],
+   "correta": 2,
+   "comentario": "Exantema que aparece quando a febre desaparece, em lactente de 6 meses a 2 anos em bom estado, é típico do exantema súbito (HHV-6/7). No sarampo o exantema surge no auge da febre (Tratado de Pediatria SBP, 2022)."
+  },
+  {
+   "id": "f-exan02",
+   "area": "ped",
+   "tema": "Doenças exantemáticas",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Criança de 3 anos com febre há 6 dias, conjuntivite bilateral sem secreção, lábios fissurados, língua em framboesa, exantema polimorfo e edema de mãos e pés.",
+   "enunciado": "Qual o tratamento indicado?",
+   "alternativas": [
+    "Penicilina benzatina",
+    "Imunoglobulina IV 2 g/kg em dose única e AAS, com ecocardiograma",
+    "Corticoide oral isolado",
+    "Aciclovir IV",
+    "Observação até a descamação"
+   ],
+   "correta": 1,
+   "comentario": "Febre ≥ 5 dias com 4 critérios = doença de Kawasaki. AHA 2017: imunoglobulina IV 2 g/kg idealmente nos primeiros 10 dias, AAS e ecocardiograma para avaliar coronárias."
+  },
+  {
+   "id": "f-exan03",
+   "area": "ped",
+   "tema": "Doenças exantemáticas",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Em Salvador, criança de 4 anos não vacinada, recém-chegada de viagem internacional, apresenta febre alta, tosse, coriza, conjuntivite e exantema maculopapular que começou atrás das orelhas.",
+   "enunciado": "Qual a hipótese e quais as três medidas de vigilância imediatas?",
+   "resposta": "Sarampo. Notificação imediata (até 24 h); coleta de sorologia e de swab naso/orofaríngeo e urina para RT-PCR (até 7 dias do exantema); bloqueio vacinal com tríplice viral dos contatos suscetíveis em até 72 h (≥ 6 meses). Também vitamina A e isolamento respiratório.",
+   "comentario": "Alerta epidemiológico de sarampo SESAB (ago/2026) e Guia de Vigilância em Saúde (2024)."
+  },
+  {
+   "id": "f-ivas01",
+   "area": "ped",
+   "tema": "IVAS, otite e faringite",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Criança de 14 meses com febre de 38,5 °C e irritabilidade há 1 dia. Otoscopia: membrana timpânica direita abaulada e opaca; esquerda normal. Sem otorreia.",
+   "enunciado": "Qual conduta é aceitável?",
+   "alternativas": [
+    "Amoxicilina-clavulanato por 5 dias obrigatoriamente",
+    "Analgesia e observação por 48–72 h com reavaliação garantida, ou amoxicilina 80–90 mg/kg/dia por 10 dias",
+    "Ceftriaxona IM dose única como primeira escolha",
+    "Gotas otológicas de antibiótico",
+    "Encaminhar para timpanocentese"
+   ],
+   "correta": 1,
+   "comentario": "AAP 2013: entre 6 e 23 meses com OMA unilateral sem sinais de gravidade, pode-se observar 48–72 h ou tratar. A 1ª escolha é amoxicilina em dose alta, 10 dias em menores de 2 anos."
+  },
+  {
+   "id": "f-ivas02",
+   "area": "ped",
+   "tema": "IVAS, otite e faringite",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Escolar de 8 anos, 30 kg, com febre, odinofagia, exsudato amigdaliano, petéquias em palato e linfonodos cervicais anteriores dolorosos. Sem tosse ou coriza. Teste rápido para estreptococo positivo.",
+   "enunciado": "Qual o tratamento?",
+   "alternativas": [
+    "Penicilina benzatina 600.000 UI IM dose única",
+    "Penicilina benzatina 1.200.000 UI IM dose única",
+    "Amoxicilina por 5 dias",
+    "Azitromicina por 3 dias como 1ª escolha",
+    "Sintomáticos apenas"
+   ],
+   "correta": 1,
+   "comentario": "Faringite estreptocócica: benzatina 1.200.000 UI para ≥ 27 kg (600.000 se < 27 kg) ou amoxicilina 10 dias (AHA 2009; IDSA 2012). O objetivo é prevenir febre reumática."
+  },
+  {
+   "id": "f-ivas03",
+   "area": "ped",
+   "tema": "IVAS, otite e faringite",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Lactente de 2 anos acorda à noite com tosse ladrante, rouquidão e estridor inspiratório em repouso, com tiragem moderada. Afebril, sem salivação.",
+   "enunciado": "Qual o diagnóstico e o tratamento inicial?",
+   "resposta": "Laringotraqueíte viral (crupe) moderada. Dexametasona 0,15–0,6 mg/kg dose única + nebulização com adrenalina, observando por 2–4 horas pelo efeito rebote.",
+   "comentario": "Corticoide para todos os casos de crupe; adrenalina inalatória quando há estridor em repouso ou desconforto moderado a grave (Tratado de Pediatria SBP, 2022)."
+  },
+  {
+   "id": "f-bronq01",
+   "area": "ped",
+   "tema": "Bronquiolite e pneumonia",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Lactente de 4 meses, termo, com coriza há 3 dias, evoluindo com taquipneia, tiragem subcostal, sibilos e estertores difusos. SpO2 de 91% em ar ambiente, mamando com dificuldade.",
+   "enunciado": "Segundo o Guia de Manejo Clínico da Bronquiolite (MS, 2026), qual a conduta?",
+   "alternativas": [
+    "Salbutamol inalatório e alta",
+    "Prednisolona oral por 5 dias",
+    "Internar, oferecer oxigênio, hidratação e aspiração nasal; considerar cânula de alto fluxo",
+    "Amoxicilina e reavaliar em 48 h",
+    "Radiografia e hemograma para decidir"
+   ],
+   "correta": 2,
+   "comentario": "SpO2 < 92% persistente e dificuldade alimentar indicam internação. O tratamento é de suporte; broncodilatador, corticoide e antibiótico não são recomendados de rotina; CNAF nas formas moderadas a graves que precisam de oxigênio (MS, 2026)."
+  },
+  {
+   "id": "f-bronq02",
+   "area": "ped",
+   "tema": "Bronquiolite e pneumonia",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Pré-escolar de 3 anos com febre de 39 °C, tosse e FR de 46 irpm, sem tiragem, sem sibilos, SpO2 de 96%, aceitando bem a dieta.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Internar e iniciar ceftriaxona",
+    "Amoxicilina 50 mg/kg/dia por 7 dias e reavaliar em 48–72 h",
+    "Azitromicina por 5 dias",
+    "Radiografia de tórax obrigatória antes de tratar",
+    "Sintomáticos, pois é provavelmente viral"
+   ],
+   "correta": 1,
+   "comentario": "Taquipneia (≥ 40 irpm de 1 a 4 anos) sem sinais de gravidade = PAC ambulatorial. SBP (DC 2022): amoxicilina 50 mg/kg/dia, reavaliação em 48–72 h; radiografia não é rotina no ambulatório."
+  },
+  {
+   "id": "f-bronq03",
+   "area": "ped",
+   "tema": "Bronquiolite e pneumonia",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Criança de 2 anos com pneumonia lobar em uso de amoxicilina mantém febre alta após 72 h, com dor torácica e macicez à percussão em base direita.",
+   "enunciado": "Qual a complicação suspeita e o exame de escolha para avaliá-la?",
+   "resposta": "Derrame pleural parapneumônico/empiema. Ultrassonografia de tórax (caracteriza septações e guia a toracocentese); drenar se pus, pH < 7,2, glicose baixa, Gram/cultura positivos ou derrame volumoso/septado.",
+   "comentario": "SBP, Pneumonias adquiridas na comunidade complicadas, atualização 2024: falha após 48–72 h exige reavaliação e busca de complicação antes de trocar antibiótico."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-vac01",
+   "a": "ped",
+   "tema": "Calendário vacinal (PNI)",
+   "f": "Vacinas aos 12 meses (PNI 2026)?",
+   "v": "Tríplice viral, pneumocócica (reforço) e meningocócica ACWY."
+  },
+  {
+   "id": "c-vac02",
+   "a": "ped",
+   "tema": "Calendário vacinal (PNI)",
+   "f": "HPV no PNI 2026: faixa e doses?",
+   "v": "Dose única de 9 a 14 anos (meninas e meninos); resgate até 19 anos; 3 doses em imunossuprimidos e PrEP."
+  },
+  {
+   "id": "c-vac03",
+   "a": "ped",
+   "tema": "Calendário vacinal (PNI)",
+   "f": "Quem recebe nirsevimabe no SUS?",
+   "v": "Prematuros ≤ 36 sem e 6 dias com < 6 meses (todo o ano) e < 24 meses com comorbidades (fev–ago)."
+  },
+  {
+   "id": "c-vac04",
+   "a": "ped",
+   "tema": "Calendário vacinal (PNI)",
+   "f": "Limite de idade da pentavalente e da VIP?",
+   "v": "Penta até 6 anos 11 m 29 d; VIP até 4 anos 11 m 29 d."
+  },
+  {
+   "id": "c-vac05",
+   "a": "ped",
+   "tema": "Calendário vacinal (PNI)",
+   "f": "Peso mínimo para BCG?",
+   "v": "2.000 g — abaixo disso, adiar."
+  },
+  {
+   "id": "c-vac06",
+   "a": "ped",
+   "tema": "Calendário vacinal (PNI)",
+   "f": "Vacina da dengue no PNI?",
+   "v": "10 a 14 anos, 2 doses com intervalo mínimo de 3 meses."
+  },
+  {
+   "id": "c-nutr01",
+   "a": "ped",
+   "tema": "Alimentação, desnutrição e obesidade",
+   "f": "Critérios de desnutrição aguda grave?",
+   "v": "P/E ou IMC < −3 escore-z, perímetro braquial < 11,5 cm ou edema bilateral."
+  },
+  {
+   "id": "c-nutr02",
+   "a": "ped",
+   "tema": "Alimentação, desnutrição e obesidade",
+   "f": "Quando dar ferro na desnutrição grave?",
+   "v": "Só na fase de reabilitação (não na estabilização)."
+  },
+  {
+   "id": "c-nutr03",
+   "a": "ped",
+   "tema": "Alimentação, desnutrição e obesidade",
+   "f": "Obesidade pelo IMC/idade em ≥ 5 anos?",
+   "v": "Escore-z > +2 (> +3 = obesidade grave)."
+  },
+  {
+   "id": "c-nutr04",
+   "a": "ped",
+   "tema": "Alimentação, desnutrição e obesidade",
+   "f": "Açúcar e mel na alimentação infantil?",
+   "v": "Sem açúcar até 2 anos; sem mel até 1 ano (botulismo)."
+  },
+  {
+   "id": "c-nutr05",
+   "a": "ped",
+   "tema": "Alimentação, desnutrição e obesidade",
+   "f": "Obesidade com baixa estatura sugere?",
+   "v": "Causa endócrina (hipotireoidismo, Cushing, deficiência de GH) ou sindrômica."
+  },
+  {
+   "id": "c-nutr06",
+   "a": "ped",
+   "tema": "Alimentação, desnutrição e obesidade",
+   "f": "Síndrome de realimentação: principal distúrbio?",
+   "v": "Hipofosfatemia (com hipocalemia e hipomagnesemia)."
+  },
+  {
+   "id": "c-adol01",
+   "a": "ped",
+   "tema": "Adolescência",
+   "f": "Puberdade precoce: idades de corte?",
+   "v": "Meninas < 8 anos; meninos < 9 anos."
+  },
+  {
+   "id": "c-adol02",
+   "a": "ped",
+   "tema": "Adolescência",
+   "f": "Primeiro sinal puberal na menina e no menino?",
+   "v": "Menina: telarca (M2). Menino: volume testicular ≥ 4 mL (G2)."
+  },
+  {
+   "id": "c-adol03",
+   "a": "ped",
+   "tema": "Adolescência",
+   "f": "Quando quebrar o sigilo do adolescente?",
+   "v": "Quando a não revelação pode causar dano (risco de vida, abuso, violência) — CEM art. 74."
+  },
+  {
+   "id": "c-adol04",
+   "a": "ped",
+   "tema": "Adolescência",
+   "f": "Causa mais comum de puberdade atrasada?",
+   "v": "Atraso constitucional do crescimento e da puberdade."
+  },
+  {
+   "id": "c-adol05",
+   "a": "ped",
+   "tema": "Adolescência",
+   "f": "Relação sexual com menor de 14 anos?",
+   "v": "Estupro de vulnerável (CP 217-A): notificar violência e comunicar Conselho Tutelar."
+  },
+  {
+   "id": "c-adol06",
+   "a": "ped",
+   "tema": "Adolescência",
+   "f": "Ginecomastia puberal: conduta?",
+   "v": "Tranquilizar; costuma regredir em até 2 anos."
+  },
+  {
+   "id": "c-exan01",
+   "a": "ped",
+   "tema": "Doenças exantemáticas",
+   "f": "Manchas de Koplik?",
+   "v": "Sarampo — surgem antes do exantema."
+  },
+  {
+   "id": "c-exan02",
+   "a": "ped",
+   "tema": "Doenças exantemáticas",
+   "f": "Exantema após a febre ceder em lactente?",
+   "v": "Exantema súbito (HHV-6/7)."
+  },
+  {
+   "id": "c-exan03",
+   "a": "ped",
+   "tema": "Doenças exantemáticas",
+   "f": "Parvovírus B19 em falciforme causa?",
+   "v": "Crise aplásica."
+  },
+  {
+   "id": "c-exan04",
+   "a": "ped",
+   "tema": "Doenças exantemáticas",
+   "f": "Sinais de Pastia e Filatov?",
+   "v": "Escarlatina: exantema em dobras e palidez perioral."
+  },
+  {
+   "id": "c-exan05",
+   "a": "ped",
+   "tema": "Doenças exantemáticas",
+   "f": "Prazo do bloqueio vacinal no sarampo?",
+   "v": "Até 72 h após a exposição (imunoglobulina até 6 dias se não puder vacinar)."
+  },
+  {
+   "id": "c-exan06",
+   "a": "ped",
+   "tema": "Doenças exantemáticas",
+   "f": "Tratamento da doença de Kawasaki?",
+   "v": "Imunoglobulina IV 2 g/kg + AAS; ecocardiograma."
+  },
+  {
+   "id": "c-ivas01",
+   "a": "ped",
+   "tema": "IVAS, otite e faringite",
+   "f": "Dose de amoxicilina na OMA?",
+   "v": "80–90 mg/kg/dia em 2 tomadas (máx. 4 g/dia)."
+  },
+  {
+   "id": "c-ivas02",
+   "a": "ped",
+   "tema": "IVAS, otite e faringite",
+   "f": "OMA com antibiótico imediato?",
+   "v": "< 6 meses; bilateral em < 2 anos; otorreia; sinais de gravidade."
+  },
+  {
+   "id": "c-ivas03",
+   "a": "ped",
+   "tema": "IVAS, otite e faringite",
+   "f": "Penicilina benzatina na faringite: dose?",
+   "v": "600.000 UI se < 27 kg; 1.200.000 UI se ≥ 27 kg, IM dose única."
+  },
+  {
+   "id": "c-ivas04",
+   "a": "ped",
+   "tema": "IVAS, otite e faringite",
+   "f": "Três padrões de sinusite bacteriana?",
+   "v": "Persistente > 10 dias; início grave; dupla piora."
+  },
+  {
+   "id": "c-ivas05",
+   "a": "ped",
+   "tema": "IVAS, otite e faringite",
+   "f": "Crupe: quem recebe corticoide?",
+   "v": "Todos — dexametasona dose única; adrenalina se estridor em repouso."
+  },
+  {
+   "id": "c-ivas06",
+   "a": "ped",
+   "tema": "IVAS, otite e faringite",
+   "f": "Exantema após amoxicilina em adolescente com faringite?",
+   "v": "Mononucleose (EBV)."
+  },
+  {
+   "id": "c-bronq01",
+   "a": "ped",
+   "tema": "Bronquiolite e pneumonia",
+   "f": "Bronquiolite: o que NÃO usar de rotina?",
+   "v": "Broncodilatador, corticoide, salina hipertônica, antibiótico e fisioterapia."
+  },
+  {
+   "id": "c-bronq02",
+   "a": "ped",
+   "tema": "Bronquiolite e pneumonia",
+   "f": "Critérios absolutos de internação na bronquiolite (MS 2026)?",
+   "v": "Apneia, < 2 meses, SpO2 < 92% persistente, recusa alimentar, desidratação."
+  },
+  {
+   "id": "c-bronq03",
+   "a": "ped",
+   "tema": "Bronquiolite e pneumonia",
+   "f": "Antibiótico na PAC ambulatorial pediátrica?",
+   "v": "Amoxicilina 50 mg/kg/dia (8/8 ou 12/12 h), reavaliar em 48–72 h."
+  },
+  {
+   "id": "c-bronq04",
+   "a": "ped",
+   "tema": "Bronquiolite e pneumonia",
+   "f": "PAC em < 2 meses: esquema?",
+   "v": "Internar; ampicilina ou penicilina cristalina + gentamicina."
+  },
+  {
+   "id": "c-bronq05",
+   "a": "ped",
+   "tema": "Bronquiolite e pneumonia",
+   "f": "Pneumatoceles sugerem?",
+   "v": "Staphylococcus aureus."
+  },
+  {
+   "id": "c-bronq06",
+   "a": "ped",
+   "tema": "Bronquiolite e pneumonia",
+   "f": "Alta da bronquiolite?",
+   "v": "Estável ≥ 12 h, SpO2 > 92% em ar ambiente, boa aceitação oral; retorno em até 48 h."
+  }
+ ]
+}
