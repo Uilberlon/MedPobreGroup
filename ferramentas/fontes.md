@@ -183,3 +183,9 @@ Conclusão: sem bibliografia oficial, usar a hierarquia abaixo e conferir a vers
 - **Piso federal da saúde**: LC 200/2023 revogou art. 110 do ADCT → 15% da RCL desde set/2023 (Câmara, NT 20/2023).
 - **PNSIPN**: página "Saúde sem Racismo" do MS lista Portaria 992/2009, 344/2017, Portaria GM/MS 2.198/2023 (Estratégia Antirracista), 5.794/2024 (GT Saúde Quilombola). **PNASQ — Portaria GM/MS nº 12.167, de 15/09/2026** (DOU 17/09/2026). Censo 2022 Bahia: 79,7% pretos e pardos. Incidência de doença falciforme na Bahia (1:650) é dado clássico do MS — não reconferido nesta execução.
 - **Saúde indígena**: 34 DSEIs; minuta de nova PNASPI apresentada em 06/08/2025 (ainda não publicada); portaria de abril/2026 reconhece especialistas das medicinas indígenas (não lida). Censo 2022: Bahia 229.103 indígenas (2ª do país), Salvador 27.740.
+
+### Confirmadas em 02/12/2026 (lote 23 — epidemiologia)
+- Temas metodológicos estáveis: Fletcher 6ª ed. (2021), Medronho 2ª ed. (2009), Rouquayrol & Silva 8ª ed. (2018), Gordis 6th ed. (2019), Rothman 4th ed. (2021); fichas RIPSA (2008) para indicadores.
+- **CONSORT 2025** (Hopewell S et al., publicado simultaneamente em BMJ/Lancet/JAMA etc., abr/2025; PubMed 40228477) — substitui o CONSORT 2010; checklist de 30 itens com seção de ciência aberta (texto integral não lido nesta execução).
+- **GRADE**: Diretrizes Metodológicas: Sistema GRADE (MS/Conitec, 2014) e Elaboração de Diretrizes Clínicas (2020) seguem como os documentos do MS. https://www.gov.br/conitec/pt-br/assuntos/avaliacao-de-tecnologias-em-saude/diretrizes-metodologicas
+- **RMM Brasil**: 56,4/100 mil NV em 2024 (1.347 óbitos; SIM/Datasus via Observatório da Saúde Pública, reportagem Folha de Pernambuco/Band, maio/2026); meta nacional de 30/100 mil até 2030. Dado da Bahia não confirmado.

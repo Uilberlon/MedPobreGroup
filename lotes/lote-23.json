@@ -1,0 +1,1608 @@
+{
+ "resumos": [
+  {
+   "tema": "Medidas de frequência e indicadores",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Medir a frequência de uma doença é o ponto de partida da epidemiologia: sem saber quantos adoecem, quantos estão doentes e quantos morrem, não há como comparar populações, planejar serviços ou avaliar intervenções. As provas cobram a diferença entre as medidas (prevalência × incidência), a construção correta dos indicadores (numerador, denominador e constante) e a interpretação dos indicadores clássicos de mortalidade.",
+      "Uma regra ajuda em todas as questões: um coeficiente (taxa) relaciona eventos à população exposta ao risco, enquanto uma proporção relaciona uma parte ao todo do mesmo grupo (a mortalidade proporcional, por exemplo, não mede risco). A RIPSA (Rede Interagencial de Informações para a Saúde) padroniza as fichas de qualificação dos indicadores usados no Brasil."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Taxa/coeficiente = risco (denominador é a população exposta). Proporção = distribuição (denominador é o total de eventos). Razão = numerador fora do denominador (ex.: razão de mortalidade materna, por nascidos vivos)."
+      }
+     ]
+    },
+    {
+     "t": "Prevalência e incidência",
+     "texto": [
+      "Prevalência é a proporção de pessoas com a doença em um momento (pontual) ou período, e inclui casos novos e antigos. É a medida útil para planejar serviços e estimar carga de doença; vem de estudos transversais. Incidência mede casos novos em uma população inicialmente livre da doença durante um tempo de observação; é a medida do risco e vem de estudos de coorte.",
+      "A incidência pode ser cumulativa (proporção de expostos que adoecem no período — é o risco propriamente dito) ou densidade de incidência (casos novos divididos pela soma de pessoas-tempo em observação), usada quando há entradas, saídas e perdas de seguimento em momentos diferentes. Em surtos, a incidência cumulativa recebe o nome de taxa de ataque."
+     ],
+     "tabela": {
+      "cab": [
+       "Aspecto",
+       "Prevalência",
+       "Incidência"
+      ],
+      "linhas": [
+       [
+        "O que conta",
+        "Casos existentes (novos + antigos)",
+        "Somente casos novos"
+       ],
+       [
+        "Denominador",
+        "População total no momento",
+        "População em risco (ou pessoas-tempo)"
+       ],
+       [
+        "Uso principal",
+        "Planejamento, carga de doença",
+        "Risco, causalidade, eficácia de prevenção"
+       ],
+       [
+        "Estudo típico",
+        "Transversal (seccional)",
+        "Coorte"
+       ],
+       [
+        "Melhor para",
+        "Doenças crônicas",
+        "Doenças agudas e surtos"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Prevalência = Incidência × Duração (P ≈ I × D, em situação estável e doença pouco prevalente). Banheira: a torneira é a incidência, o ralo é cura + óbito, a água acumulada é a prevalência."
+      }
+     ]
+    },
+    {
+     "t": "O que faz a prevalência subir ou cair",
+     "texto": [
+      "Pela relação P ≈ I × D, tudo que aumenta casos novos ou prolonga a doença eleva a prevalência; tudo que encurta a doença (cura rápida ou morte rápida) a reduz. É a pegadinha mais cobrada do tema: um tratamento que prolonga a sobrevida sem curar aumenta a prevalência — foi o que ocorreu com a terapia antirretroviral no HIV e com a insulina no diabetes tipo 1."
+     ],
+     "itens": [
+      "Aumentam a prevalência: maior incidência, maior duração (tratamento que prolonga a vida sem curar), imigração de doentes, emigração de sadios, melhora do diagnóstico (mais casos detectados).",
+      "Reduzem a prevalência: menor incidência, cura mais rápida, maior letalidade, emigração de doentes, imigração de sadios.",
+      "Vacina eficaz reduz a incidência e, com o tempo, a prevalência; tratamento curativo reduz a prevalência sem mexer na incidência."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Uma doença muito letal (ex.: raiva) tem prevalência baixa mesmo com incidência relevante: a duração é curtíssima."
+      }
+     ]
+    },
+    {
+     "t": "Mortalidade, letalidade e indicadores clássicos",
+     "texto": [
+      "Mortalidade relaciona óbitos à população total (risco de morrer na população); letalidade relaciona óbitos aos doentes (gravidade da doença). Uma doença pode ter mortalidade baixa e letalidade altíssima, como a raiva humana. Coeficientes gerais são distorcidos pela estrutura etária, por isso a comparação entre populações exige padronização (direta, com uma população-padrão; indireta, gerando a razão de mortalidade padronizada observada/esperada)."
+     ],
+     "tabela": {
+      "cab": [
+       "Indicador",
+       "Numerador",
+       "Denominador (constante)"
+      ],
+      "linhas": [
+       [
+        "Mortalidade infantil",
+        "Óbitos < 1 ano",
+        "Nascidos vivos (× 1.000)"
+       ],
+       [
+        "Mortalidade neonatal precoce",
+        "Óbitos 0–6 dias",
+        "Nascidos vivos (× 1.000)"
+       ],
+       [
+        "Mortalidade neonatal tardia",
+        "Óbitos 7–27 dias",
+        "Nascidos vivos (× 1.000)"
+       ],
+       [
+        "Mortalidade pós-neonatal",
+        "Óbitos 28 dias a < 1 ano",
+        "Nascidos vivos (× 1.000)"
+       ],
+       [
+        "Mortalidade perinatal",
+        "Óbitos fetais (≥ 22 semanas ou ≥ 500 g) + neonatais precoces",
+        "Nascimentos totais: vivos + óbitos fetais (× 1.000)"
+       ],
+       [
+        "Razão de mortalidade materna",
+        "Óbitos maternos (gestação até 42 dias pós-parto)",
+        "Nascidos vivos (× 100.000)"
+       ],
+       [
+        "Letalidade",
+        "Óbitos pela doença",
+        "Casos da doença (× 100)"
+       ]
+      ]
+     },
+     "itens": [
+      "Mortalidade infantil é considerada um dos melhores indicadores de condições de vida. Hoje o componente neonatal (sobretudo o precoce) predomina no Brasil, ligado à qualidade do pré-natal e da assistência ao parto; o pós-neonatal reflete condições socioambientais (diarreia, desnutrição, pneumonia).",
+      "Morte materna tardia (43 dias a 1 ano) não entra na razão de mortalidade materna; causas acidentais ou incidentais também não.",
+      "A RMM chama-se razão porque o denominador (nascidos vivos) não é a população em risco (gestantes)."
+     ]
+    },
+    {
+     "t": "Indicadores de mortalidade proporcional",
+     "texto": [
+      "Os indicadores proporcionais são úteis onde o registro de óbitos é bom mas não se conhece bem a população. O indicador de Swaroop-Uemura (razão de mortalidade proporcional) é o percentual de óbitos de pessoas com 50 anos ou mais sobre o total de óbitos: quanto maior, melhores as condições de saúde. A curva de Nelson de Moraes distribui os óbitos por faixa etária (< 1, 1–4, 5–19, 20–49, ≥ 50 anos) e tem quatro formas clássicas, do nível de saúde muito baixo (N invertido, com muitos óbitos infantis) ao elevado (J, com óbitos concentrados nos idosos)."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Mortalidade proporcional por causa (ex.: 30% dos óbitos por doenças cardiovasculares) não diz o risco de morrer da causa: só a distribuição dos óbitos."
+      }
+     ]
+    },
+    {
+     "t": "Medidas de associação (introdução)",
+     "texto": [
+      "Quando se comparam expostos e não expostos, as medidas de frequência viram medidas de associação. Risco relativo (RR) é a incidência nos expostos dividida pela incidência nos não expostos (coortes e ensaios). Odds ratio (OR) é a razão de chances, medida dos estudos de caso-controle; aproxima o RR quando a doença é rara. Razão de prevalências é a medida dos estudos transversais.",
+      "As medidas de impacto completam o quadro: risco atribuível (diferença de riscos = Ie − Ine), fração atribuível nos expostos ((RR − 1)/RR) e risco atribuível populacional, que depende também da prevalência da exposição."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "RR = 1: sem associação; RR > 1: fator de risco; RR < 1: fator de proteção. O intervalo de confiança de 95% que contém o 1 indica ausência de significância estatística."
+      }
+     ]
+    },
+    {
+     "t": "Contexto brasileiro e baiano",
+     "texto": [
+      "Os indicadores são alimentados pelos sistemas de informação do SUS: SIM (óbitos, a partir da Declaração de Óbito), SINASC (nascidos vivos, a partir da Declaração de Nascido Vivo), SINAN (agravos de notificação) e SIH (internações). Mortalidade infantil e materna dependem do cruzamento SIM/SINASC, e a investigação de óbitos infantis, fetais e maternos é obrigatória para corrigir subregistro e causas mal definidas.",
+      "A razão de mortalidade materna no Brasil foi de cerca de 56 por 100 mil nascidos vivos em 2024 (SIM), ainda distante da meta nacional de 30 por 100 mil até 2030. As desigualdades são marcantes: a RMM de mulheres negras é cerca do dobro da de brancas, o que pesa na Bahia, estado com a maior proporção de população preta e parda."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Cálculo direto de prevalência, incidência, taxa de ataque ou letalidade a partir de um surto descrito no enunciado (atenção ao denominador: população em risco, não a total).",
+      "Efeito de tratamento que prolonga a vida sem curar: aumenta a prevalência.",
+      "Montagem dos coeficientes de mortalidade infantil e seus componentes; RMM por 100 mil nascidos vivos e exclusão de morte materna tardia.",
+      "Interpretação da curva de Nelson de Moraes e do índice de Swaroop-Uemura.",
+      "Diferenciar mortalidade (população) de letalidade (doentes)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha comum: calcular mortalidade perinatal usando só nascidos vivos no denominador. O denominador inclui os óbitos fetais."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "RIPSA. Indicadores básicos para a saúde no Brasil: conceitos e aplicações. 2ª ed. Brasília: OPAS, 2008 (fichas de qualificação).",
+    "Rouquayrol MZ, Silva MGC. Epidemiologia & Saúde. 8ª ed. Rio de Janeiro: MedBook, 2018.",
+    "Medronho RA et al. Epidemiologia. 2ª ed. São Paulo: Atheneu, 2009.",
+    "Gordis L, Celentano DD, Szklo M. Gordis Epidemiology. 6th ed. Elsevier, 2019.",
+    "Ministério da Saúde. Guia de vigilância epidemiológica do óbito materno (2009) e Manual de vigilância do óbito infantil e fetal (2ª ed., 2009).",
+    "SIM/Datasus — RMM 2024 (56,4/100 mil NV), divulgada em reportagem de maio/2026; meta nacional de 30/100 mil até 2030 (ODS 3.1 adaptado)."
+   ]
+  },
+  {
+   "tema": "Desenhos de estudo",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Reconhecer o desenho de um estudo a partir de um resumo é uma das habilidades mais cobradas em Preventiva. O caminho é sempre o mesmo: (1) o pesquisador interveio (alocou a exposição) ou só observou? (2) a unidade de análise é o indivíduo ou um agregado (cidade, país)? (3) qual é a direção temporal — parte da exposição para o desfecho, do desfecho para a exposição, ou mede tudo ao mesmo tempo?",
+      "Cada desenho tem uma medida de associação típica, vantagens e vieses próprios. Saber isso permite responder tanto à questão de identificação quanto às de interpretação."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Intervenção alocada pelo pesquisador = experimental (ensaio clínico). Sem intervenção = observacional (ecológico, transversal, caso-controle, coorte)."
+      }
+     ]
+    },
+    {
+     "t": "Estudos descritivos e ecológicos",
+     "texto": [
+      "Relatos e séries de casos descrevem pacientes sem grupo de comparação; geram hipóteses (foi assim que se identificaram a aids e a microcefalia por Zika, em Pernambuco e na Bahia, em 2015). Estudos ecológicos usam dados agregados — por exemplo, correlação entre cobertura da Estratégia Saúde da Família e mortalidade infantil por município. São baratos e usam dados secundários (SIM, SINASC, IBGE), mas não permitem inferir para o indivíduo.",
+      "O erro de atribuir ao indivíduo uma associação observada em grupos chama-se falácia ecológica: municípios com mais consumo de sal terem mais AVC não prova que as pessoas que comem mais sal são as que têm AVC."
+     ]
+    },
+    {
+     "t": "Estudo transversal (seccional, de prevalência)",
+     "texto": [
+      "Exposição e desfecho são medidos no mesmo momento, em uma amostra da população — como os inquéritos PNS, Vigitel e PNAD. É rápido, barato e mede prevalência, sendo ideal para planejamento. A limitação central é a ausência de temporalidade: não se sabe se a exposição veio antes do desfecho (causalidade reversa). Também favorece doenças de longa duração (viés de prevalência), porque casos de curta duração estão menos presentes no corte.",
+      "Medida de associação: razão de prevalências (ou odds ratio de prevalência)."
+     ]
+    },
+    {
+     "t": "Caso-controle",
+     "texto": [
+      "Parte do desfecho: seleciona doentes (casos) e não doentes (controles) e investiga, retrospectivamente, a exposição passada em cada grupo. É o desenho de escolha para doenças raras e de longa latência, e permite estudar várias exposições ao mesmo tempo. Por ser rápido e barato, é muito usado em investigação de surtos.",
+      "Não calcula incidência nem risco relativo (o pesquisador escolhe quantos casos e controles entram), e sim odds ratio, que aproxima o RR quando a doença é rara. Os vieses típicos são o de memória (casos lembram mais das exposições) e o de seleção dos controles, que devem vir da mesma base populacional dos casos. O caso-controle aninhado em uma coorte reduz esses problemas."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Se o enunciado diz que foram \"selecionados pacientes com a doença e comparados a pessoas sem a doença\", é caso-controle, mesmo que use prontuários antigos."
+      }
+     ]
+    },
+    {
+     "t": "Coorte",
+     "texto": [
+      "Parte da exposição: acompanha expostos e não expostos, todos livres do desfecho no início, e compara a incidência. Estabelece a temporalidade, calcula incidência, RR e risco atribuível, e permite estudar vários desfechos de uma exposição. É o melhor desenho observacional para causalidade e o de escolha para exposições raras (ex.: trabalhadores expostos a benzeno).",
+      "A coorte pode ser prospectiva (concorrente) ou retrospectiva (histórica, não concorrente — usa registros do passado, mas a lógica continua sendo da exposição para o desfecho). As desvantagens são custo, tempo, ineficiência para doenças raras e perdas de seguimento, que geram viés de seleção se forem diferenciais. A Coorte de Pelotas e o ELSA-Brasil (com centro em Salvador) são exemplos nacionais."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Coorte retrospectiva NÃO é caso-controle: o que define o desenho é a direção da lógica (exposição → desfecho), não a data em que os dados foram coletados."
+      }
+     ]
+    },
+    {
+     "t": "Ensaio clínico randomizado",
+     "texto": [
+      "O pesquisador aloca a intervenção por sorteio. A randomização distribui igualmente entre os grupos os fatores de confusão conhecidos e desconhecidos, por isso o ECR é o padrão-ouro para avaliar eficácia. O sigilo da alocação impede que se saiba para qual grupo irá o próximo participante (evita viés de seleção); o cegamento (mascaramento) de participantes, equipe e avaliadores evita vieses de aferição e de desempenho.",
+      "A análise por intenção de tratar mantém cada participante no grupo para o qual foi randomizado, preservando a randomização — é a análise principal nos estudos de superioridade. A análise por protocolo só inclui quem aderiu e superestima o efeito. Ensaios de não inferioridade testam se a nova intervenção não é pior que o padrão além de uma margem predefinida. A publicação segue o checklist CONSORT, atualizado em 2025 (30 itens, com nova seção de ciência aberta)."
+     ],
+     "itens": [
+      "Fase I: segurança e farmacocinética, poucos voluntários.",
+      "Fase II: eficácia preliminar e dose, dezenas a centenas de doentes.",
+      "Fase III: eficácia comparativa em larga escala (base do registro).",
+      "Fase IV: pós-comercialização, farmacovigilância (efeitos raros)."
+     ]
+    },
+    {
+     "t": "Quadro comparativo",
+     "tabela": {
+      "cab": [
+       "Desenho",
+       "Direção",
+       "Medida típica",
+       "Ponto forte",
+       "Ponto fraco"
+      ],
+      "linhas": [
+       [
+        "Ecológico",
+        "Agregado, sem direção individual",
+        "Correlação",
+        "Barato, dados secundários",
+        "Falácia ecológica"
+       ],
+       [
+        "Transversal",
+        "Simultâneo",
+        "Razão de prevalências",
+        "Prevalência, rapidez",
+        "Sem temporalidade"
+       ],
+       [
+        "Caso-controle",
+        "Desfecho → exposição",
+        "Odds ratio",
+        "Doença rara, várias exposições",
+        "Viés de memória e de seleção"
+       ],
+       [
+        "Coorte",
+        "Exposição → desfecho",
+        "Risco relativo, incidência",
+        "Temporalidade, exposição rara",
+        "Custo, tempo, perdas"
+       ],
+       [
+        "Ensaio clínico",
+        "Intervenção → desfecho",
+        "RR, RRA, NNT",
+        "Controla confundimento",
+        "Custo, ética, validade externa"
+       ],
+       [
+        "Revisão sistemática",
+        "Síntese de estudos",
+        "Medida combinada (metanálise)",
+        "Topo da evidência",
+        "Depende dos estudos incluídos"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Outros desenhos que aparecem nas provas",
+     "texto": [
+      "Alguns desenhos são variações dos clássicos e costumam confundir. O ensaio comunitário (ou de intervenção comunitária) aloca a intervenção a grupos inteiros — escolas, bairros, municípios —, como a fluoretação da água de abastecimento. O ensaio por conglomerados (cluster) randomiza unidades como equipes de Saúde da Família, útil quando a intervenção é aplicada ao serviço e não ao indivíduo, mas exige amostra maior. O ensaio cruzado (crossover) faz cada participante receber as duas intervenções em sequência, separadas por um período de washout; serve para doenças crônicas estáveis e efeitos rápidos e reversíveis.",
+      "Estudos quase experimentais têm intervenção, mas sem randomização (como o antes e depois de um programa de vacinação). Na prática da vigilância, a série temporal interrompida avalia o efeito de uma política comparando a tendência antes e depois da sua implantação. Já o estudo de caso-controle com controles da comunidade é preferido ao de controles hospitalares para evitar o viés de Berkson.",
+      "Na hora de decidir, considere também a ética: não se randomiza uma exposição sabidamente nociva (tabagismo, agrotóxico), por isso a evidência sobre causas de doença vem quase sempre de coortes e casos-controle. E quando já existe tratamento eficaz, o comparador do ensaio deve ser esse tratamento, e não placebo (Declaração de Helsinque e Resolução CNS nº 466/2012)."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Resumo de estudo e pergunta \"qual o desenho?\" — identifique a direção (do desfecho para a exposição = caso-controle).",
+      "Doença rara → caso-controle; exposição rara → coorte; prevalência → transversal; eficácia de tratamento → ECR.",
+      "Qual medida de associação o estudo permite calcular (OR no caso-controle; RR na coorte).",
+      "Falácia ecológica e causalidade reversa como limitações.",
+      "Intenção de tratar × por protocolo; sigilo de alocação × cegamento."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Caso-controle: \"Começa pelo Caso\". Coorte: \"Começa pela Causa (exposição)\"."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Fletcher GS. Epidemiologia Clínica: elementos essenciais. 6ª ed. Porto Alegre: Artmed, 2021.",
+    "Medronho RA et al. Epidemiologia. 2ª ed. São Paulo: Atheneu, 2009.",
+    "Rouquayrol MZ, Silva MGC. Epidemiologia & Saúde. 8ª ed. Rio de Janeiro: MedBook, 2018.",
+    "Gordis L, Celentano DD, Szklo M. Gordis Epidemiology. 6th ed. Elsevier, 2019.",
+    "Hopewell S et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. BMJ/Lancet/JAMA, abr/2025.",
+    "von Elm E et al. STROBE statement, 2007.",
+    "Conselho Nacional de Saúde. Resolução CNS nº 466/2012 (pesquisa com seres humanos); Declaração de Helsinque (AMM, revisão 2024)."
+   ]
+  },
+  {
+   "tema": "Vieses e confundimento",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Toda associação encontrada em um estudo pode ter quatro explicações: acaso (erro aleatório), viés (erro sistemático), confundimento ou uma relação causal verdadeira. O acaso se avalia com estatística (valor de p, intervalo de confiança) e diminui com amostras maiores. O viés, não: aumentar a amostra apenas torna mais precisa uma estimativa errada.",
+      "Validade interna é o grau em que os resultados são verdadeiros para a população estudada (ausência de viés e confundimento). Validade externa (generalização) é o quanto eles se aplicam a outras populações — um ECR feito só com homens jovens europeus pode ter validade interna excelente e validade externa limitada para idosas baianas."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Erro aleatório → afeta a precisão (resolve-se com amostra maior). Erro sistemático (viés) → afeta a validade (resolve-se no desenho do estudo)."
+      }
+     ]
+    },
+    {
+     "t": "Viés de seleção",
+     "texto": [
+      "Ocorre quando a forma de escolher ou de manter os participantes faz com que os grupos comparados sejam diferentes de modo relacionado ao desfecho ou à exposição. Ele precisa ser evitado no desenho, porque raramente é corrigido na análise."
+     ],
+     "itens": [
+      "Viés de Berkson (admissão hospitalar): casos e controles hospitalares têm probabilidades diferentes de internação, criando associações espúrias.",
+      "Efeito do trabalhador sadio: trabalhadores são mais saudáveis que a população geral, mascarando riscos ocupacionais.",
+      "Viés de voluntário (autosseleção): quem aceita participar costuma ser mais saudável e mais aderente.",
+      "Perdas de seguimento diferenciais em coortes e ensaios.",
+      "Viés de prevalência (Neyman, incidência-prevalência): estudar casos prevalentes exclui os que morreram rápido ou se curaram.",
+      "Viés de sobrevivência: só quem sobreviveu até a avaliação entra na análise."
+     ]
+    },
+    {
+     "t": "Viés de informação (aferição, classificação)",
+     "texto": [
+      "Ocorre quando exposição ou desfecho são medidos de forma errada. A classificação incorreta não diferencial (o erro é igual nos dois grupos) tende a diluir a associação, puxando a medida para o 1. A diferencial (o erro depende do grupo) pode superestimar ou subestimar o efeito."
+     ],
+     "itens": [
+      "Viés de memória (recordatório): casos lembram mais das exposições que controles — típico do caso-controle (mães de crianças com malformação relatam mais medicamentos na gestação).",
+      "Viés do entrevistador/observador: quem coleta os dados sabe o grupo do participante e pergunta ou avalia diferente; prevenido pelo cegamento.",
+      "Efeito Hawthorne: participantes mudam o comportamento por se saberem observados.",
+      "Viés de detecção (vigilância): expostos são mais examinados e por isso têm mais diagnósticos.",
+      "Viés de desejabilidade social: subnotificação de álcool, drogas, comportamento sexual."
+     ]
+    },
+    {
+     "t": "Vieses do rastreamento",
+     "texto": [
+      "Os estudos de rastreamento têm vieses próprios, que fazem um teste parecer benéfico sem reduzir a mortalidade. Por isso, o desfecho que importa é a mortalidade específica em ensaio randomizado, e não a sobrevida a partir do diagnóstico."
+     ],
+     "tabela": {
+      "cab": [
+       "Viés",
+       "O que acontece",
+       "Como evitar"
+      ],
+      "linhas": [
+       [
+        "Tempo de antecipação (lead time)",
+        "Diagnóstico mais precoce aumenta a sobrevida aparente sem adiar a morte",
+        "Comparar mortalidade, não sobrevida"
+       ],
+       [
+        "Duração da doença (length time)",
+        "O rastreamento pega mais tumores indolentes, de evolução longa",
+        "ECR com mortalidade como desfecho"
+       ],
+       [
+        "Sobrediagnóstico",
+        "Detecta doença que nunca causaria sintomas (ex.: câncer de próstata e tireoide indolentes)",
+        "Avaliar incidência e mortalidade juntas"
+       ],
+       [
+        "Seleção (voluntário)",
+        "Quem procura rastreamento é mais saudável",
+        "Randomização"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Confundimento",
+     "texto": [
+      "Confundidor é uma terceira variável associada à exposição e, independentemente, ao desfecho, que não está no caminho causal entre eles. Ele distorce a associação observada. Exemplo clássico: a associação entre consumo de café e câncer de pulmão é confundida pelo tabagismo (fumantes bebem mais café, e o fumo causa câncer). Idade e sexo são os confundidores mais comuns.",
+      "Variável que está no caminho causal (mediadora) não deve ser tratada como confundidor: ajustar por ela apaga parte do efeito real. Já a modificação de efeito (interação) é diferente: o efeito da exposição varia conforme os níveis de uma terceira variável (ex.: o risco de tromboembolismo com anticoncepcional é muito maior em fumantes). A modificação de efeito é um achado biológico a ser descrito, não um erro a ser eliminado."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Na análise estratificada: se as medidas nos estratos são semelhantes entre si e diferentes da bruta → confundimento. Se as medidas nos estratos são diferentes entre si → modificação de efeito."
+      }
+     ]
+    },
+    {
+     "t": "Como controlar o confundimento",
+     "tabela": {
+      "cab": [
+       "Fase",
+       "Estratégia",
+       "Comentário"
+      ],
+      "linhas": [
+       [
+        "Desenho",
+        "Randomização",
+        "A única que controla confundidores desconhecidos"
+       ],
+       [
+        "Desenho",
+        "Restrição",
+        "Incluir só um nível da variável (ex.: só não fumantes); limita a generalização"
+       ],
+       [
+        "Desenho",
+        "Pareamento",
+        "Controles com mesma idade/sexo dos casos; comum no caso-controle"
+       ],
+       [
+        "Análise",
+        "Estratificação (Mantel-Haenszel)",
+        "Calcula a medida em cada estrato e combina"
+       ],
+       [
+        "Análise",
+        "Regressão multivariada",
+        "Ajusta vários confundidores ao mesmo tempo"
+       ],
+       [
+        "Análise",
+        "Padronização",
+        "Por idade, para comparar populações"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Confundimento por indicação: em estudos observacionais de tratamento, os pacientes mais graves recebem o remédio mais forte e parecem evoluir pior por causa dele."
+      }
+     ]
+    },
+    {
+     "t": "Causalidade: critérios de Bradford Hill",
+     "texto": [
+      "Para julgar se uma associação é causal, usam-se os critérios de Hill (1965): força da associação, consistência, especificidade, temporalidade, gradiente biológico (dose-resposta), plausibilidade, coerência, evidência experimental e analogia. Apenas a temporalidade (a causa precede o efeito) é obrigatória. A relação entre vírus Zika e microcefalia foi aceita com base nesse raciocínio: temporalidade, força, plausibilidade biológica e coerência com estudos experimentais."
+     ]
+    },
+    {
+     "t": "Vieses na publicação e na leitura de artigos",
+     "texto": [
+      "Além dos vieses de condução do estudo, há vieses que distorcem o conjunto da literatura. O viés de publicação ocorre porque estudos com resultado positivo e estatisticamente significativo são publicados mais, mais rápido e em revistas de maior impacto; revisões sistemáticas que só incluem estudos publicados superestimam o efeito. O registro prévio de ensaios clínicos (no Brasil, o ReBEC) e a busca de literatura cinzenta reduzem esse problema. O viés de relato seletivo de desfechos acontece quando os autores trocam o desfecho principal depois de ver os dados.",
+      "No ECR, os vieses recebem nomes próprios nas ferramentas de avaliação (RoB 2 da Cochrane): viés decorrente da randomização (geração da sequência e sigilo da alocação), desvios da intervenção pretendida (falta de cegamento, cointervenções), dados faltantes (perdas), aferição do desfecho (avaliador não cego) e seleção do resultado relatado. Em estudos observacionais, a ferramenta equivalente é a ROBINS-I, que acrescenta o confundimento.",
+      "Uma última armadilha é o viés de tempo imortal (immortal time bias), comum em estudos com dados de prontuário: o período em que o paciente precisava sobreviver para chegar a receber o tratamento é contado a favor do grupo tratado, criando um benefício falso."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Nomear o viés descrito em um caso (memória no caso-controle, Berkson em controles hospitalares, trabalhador sadio, lead time no rastreamento).",
+      "Reconhecer confundidor e o método que o controla; randomização é a única estratégia para confundidores desconhecidos.",
+      "Diferenciar confundimento de modificação de efeito em tabela estratificada.",
+      "Aumentar a amostra reduz erro aleatório, não viés.",
+      "Critério de Hill indispensável: temporalidade."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "As 4 explicações de uma associação: ACVC — Acaso, Confundimento, Viés, Causa."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Fletcher GS. Epidemiologia Clínica: elementos essenciais. 6ª ed. Porto Alegre: Artmed, 2021.",
+    "Medronho RA et al. Epidemiologia. 2ª ed. São Paulo: Atheneu, 2009.",
+    "Rothman KJ, Greenland S, Lash TL. Modern Epidemiology. 4th ed. Wolters Kluwer, 2021.",
+    "Gordis L, Celentano DD, Szklo M. Gordis Epidemiology. 6th ed. Elsevier, 2019.",
+    "Hill AB. The environment and disease: association or causation? Proc R Soc Med, 1965.",
+    "Rasmussen SA et al. Zika virus and birth defects — reviewing the evidence for causality. N Engl J Med, 2016.",
+    "Sterne JAC et al. RoB 2 (BMJ, 2019) e ROBINS-I (BMJ, 2016); Registro Brasileiro de Ensaios Clínicos (ReBEC)."
+   ]
+  },
+  {
+   "tema": "Testes diagnósticos",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Nenhum teste é perfeito. Avaliar um teste diagnóstico é comparar seus resultados com os de um padrão-ouro (referência) em uma tabela 2 × 2: verdadeiros positivos (a), falsos positivos (b), falsos negativos (c) e verdadeiros negativos (d). Daí saem as propriedades intrínsecas do teste (sensibilidade e especificidade) e os valores preditivos, que dependem da população onde o teste é aplicado.",
+      "Questões de prova sobre o tema são quase sempre de cálculo ou de interpretação. Monte a tabela com a doença nas colunas e o teste nas linhas antes de qualquer conta."
+     ],
+     "tabela": {
+      "cab": [
+       "",
+       "Doente (padrão-ouro +)",
+       "Não doente (padrão-ouro −)"
+      ],
+      "linhas": [
+       [
+        "Teste +",
+        "a = verdadeiro positivo",
+        "b = falso positivo"
+       ],
+       [
+        "Teste −",
+        "c = falso negativo",
+        "d = verdadeiro negativo"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Sensibilidade e especificidade",
+     "texto": [
+      "Sensibilidade = a/(a + c): proporção de doentes que o teste identifica como positivos. Especificidade = d/(b + d): proporção de não doentes que o teste identifica como negativos. São características do teste e, em princípio, não variam com a prevalência (podem variar com o espectro da doença: testes parecem mais sensíveis em populações com doença avançada).",
+      "Teste muito sensível tem poucos falsos negativos: um resultado negativo descarta a doença. É o que se quer em triagem, em doenças graves e tratáveis que não podem passar despercebidas (triagem de doadores de sangue para HIV, teste do pezinho). Teste muito específico tem poucos falsos positivos: um resultado positivo confirma a doença. É o que se quer para confirmar diagnósticos com tratamento agressivo ou carga emocional (Western blot, biópsia)."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "SnNout: alta Sensibilidade, resultado Negativo, exclui (rule out). SpPin: alta Especificidade, resultado Positivo, confirma (rule in)."
+      }
+     ]
+    },
+    {
+     "t": "Valores preditivos e prevalência",
+     "texto": [
+      "Valor preditivo positivo (VPP) = a/(a + b): probabilidade de ter a doença dado teste positivo. Valor preditivo negativo (VPN) = d/(c + d): probabilidade de não ter a doença dado teste negativo. São os valores que respondem à pergunta do paciente (\"meu exame deu positivo, tenho a doença?\"), mas dependem da prevalência (probabilidade pré-teste).",
+      "Quanto maior a prevalência, maior o VPP e menor o VPN. Por isso, um teste aplicado na população geral, onde a doença é rara, gera muitos falsos positivos, e o mesmo teste aplicado em pacientes sintomáticos de ambulatório especializado tem VPP muito maior. É o fundamento para não rastrear doenças raras com testes imperfeitos."
+     ],
+     "tabela": {
+      "cab": [
+       "Se a prevalência…",
+       "Sensibilidade",
+       "Especificidade",
+       "VPP",
+       "VPN"
+      ],
+      "linhas": [
+       [
+        "Aumenta",
+        "Não muda",
+        "Não muda",
+        "Aumenta",
+        "Diminui"
+       ],
+       [
+        "Diminui",
+        "Não muda",
+        "Não muda",
+        "Diminui",
+        "Aumenta"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha clássica: perguntar o que acontece com a sensibilidade quando o teste é levado para uma população de menor prevalência. Resposta: nada; quem cai é o VPP."
+      }
+     ]
+    },
+    {
+     "t": "Razões de verossimilhança e raciocínio bayesiano",
+     "texto": [
+      "A razão de verossimilhança positiva (RV+) = sensibilidade/(1 − especificidade) diz quantas vezes um resultado positivo é mais provável em doentes que em não doentes. A RV− = (1 − sensibilidade)/especificidade. Elas não dependem da prevalência e permitem atualizar a probabilidade: chance pós-teste = chance pré-teste × RV (chance = p/(1 − p)).",
+      "Na prática: RV+ > 10 ou RV− < 0,1 mudam muito a probabilidade; entre 2 e 5 ou entre 0,2 e 0,5 mudam pouco. O nomograma de Fagan faz essa conta graficamente."
+     ],
+     "itens": [
+      "Acurácia = (a + d)/total: proporção de acertos; depende da prevalência e pode enganar em doenças raras.",
+      "Probabilidade pré-teste vem da prevalência local e da clínica (ex.: escores de Wells para TEP).",
+      "Limiar de teste e de tratamento: abaixo do limiar de teste, não testar; acima do limiar de tratamento, tratar sem testar."
+     ]
+    },
+    {
+     "t": "Ponto de corte e curva ROC",
+     "texto": [
+      "Para testes com resultado contínuo (glicemia, PSA, troponina), o ponto de corte define o equilíbrio entre sensibilidade e especificidade: baixar o corte aumenta a sensibilidade e reduz a especificidade (mais positivos, verdadeiros e falsos); subir o corte faz o contrário. A curva ROC plota sensibilidade (eixo y) contra 1 − especificidade (eixo x) para cada corte possível. O ponto mais próximo do canto superior esquerdo é o melhor equilíbrio, e a área sob a curva (AUC) mede a capacidade global de discriminação: 0,5 equivale ao acaso, 1,0 é o teste perfeito."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Ao comparar testes, a curva mais próxima do canto superior esquerdo (maior AUC) é a do teste mais acurado."
+      }
+     ]
+    },
+    {
+     "t": "Testes em série e em paralelo",
+     "texto": [
+      "Combinar testes muda as propriedades do conjunto. Em paralelo (fazer os dois e considerar positivo se qualquer um der positivo), aumenta a sensibilidade e cai a especificidade — útil em emergência, quando não se pode perder o diagnóstico. Em série (fazer o segundo só se o primeiro for positivo, e considerar positivo apenas se ambos forem), aumenta a especificidade e cai a sensibilidade — economiza recursos e confirma diagnósticos, como no fluxograma do HIV, em que um teste rápido reagente é seguido de um segundo teste rápido de fabricante diferente."
+     ],
+     "tabela": {
+      "cab": [
+       "Estratégia",
+       "Sensibilidade",
+       "Especificidade",
+       "Uso típico"
+      ],
+      "linhas": [
+       [
+        "Paralelo",
+        "Aumenta",
+        "Diminui",
+        "Emergência, exclusão de doença grave"
+       ],
+       [
+        "Série",
+        "Diminui",
+        "Aumenta",
+        "Confirmação, testes caros ou invasivos, fluxograma do HIV"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Confiabilidade e qualidade dos estudos de acurácia",
+     "texto": [
+      "Validade (acurácia) é medir o que se quer medir; confiabilidade (reprodutibilidade, precisão) é obter o mesmo resultado em medidas repetidas. A concordância entre observadores para variáveis categóricas é medida pelo índice kappa, que desconta a concordância esperada pelo acaso (> 0,8 quase perfeita; 0,6–0,8 substancial; < 0,4 fraca, pela classificação de Landis e Koch).",
+      "Estudos de acurácia sofrem de viés de verificação (só os positivos fazem o padrão-ouro), viés de espectro e viés de incorporação. Seguem o checklist STARD e são avaliados pelo instrumento QUADAS-2."
+     ]
+    },
+    {
+     "t": "Exemplo resolvido passo a passo",
+     "texto": [
+      "Suponha um teste com sensibilidade de 80% e especificidade de 95% aplicado a 1.000 pessoas com prevalência de 10%. Primeiro, distribua os doentes: 100 doentes e 900 não doentes. Entre os doentes, 80% dão positivo: 80 verdadeiros positivos e 20 falsos negativos. Entre os não doentes, 95% dão negativo: 855 verdadeiros negativos e 45 falsos positivos. O VPP é 80/(80 + 45) = 64%, e o VPN é 855/(855 + 20) ≈ 98%.",
+      "Agora aplique o mesmo teste a uma população com prevalência de 1%: 10 doentes (8 VP, 2 FN) e 990 não doentes (940,5 VN, 49,5 FP). O VPP despenca para cerca de 14%: de cada sete positivos, seis são falsos. Esse exercício mostra por que exames de rastreamento em populações de baixo risco geram cascatas de exames confirmatórios, ansiedade e sobrediagnóstico — tema que conversa com a prevenção quaternária.",
+      "Usando as razões de verossimilhança, chega-se ao mesmo resultado: RV+ = 0,80/0,05 = 16. Com prevalência de 10%, a chance pré-teste é 0,1/0,9 = 0,11; a chance pós-teste é 0,11 × 16 = 1,78, que corresponde a probabilidade de 1,78/2,78 = 64%."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Montar a tabela 2 × 2 a partir dos números do enunciado e calcular S, E, VPP, VPN ou acurácia.",
+      "Efeito da prevalência sobre VPP e VPN (S e E não mudam).",
+      "Escolher o teste mais sensível para triagem e o mais específico para confirmação.",
+      "Efeito de mudar o ponto de corte; interpretação da curva ROC.",
+      "Testes em série × paralelo; fluxograma do HIV como exemplo de série."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Sensibilidade e VPN \"andam juntos\" para descartar; especificidade e VPP \"andam juntos\" para confirmar."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Fletcher GS. Epidemiologia Clínica: elementos essenciais. 6ª ed. Porto Alegre: Artmed, 2021.",
+    "Medronho RA et al. Epidemiologia. 2ª ed. São Paulo: Atheneu, 2009.",
+    "Gordis L, Celentano DD, Szklo M. Gordis Epidemiology. 6th ed. Elsevier, 2019.",
+    "Ministério da Saúde. Manual Técnico para o Diagnóstico da Infecção pelo HIV em Adultos e Crianças (fluxogramas com testes rápidos em série).",
+    "Bossuyt PM et al. STARD 2015; Whiting PF et al. QUADAS-2, 2011.",
+    "Landis JR, Koch GG. The measurement of observer agreement for categorical data. Biometrics, 1977."
+   ]
+  },
+  {
+   "tema": "Bioestatística",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "As provas de residência cobram a bioestatística necessária para ler um artigo: tipos de variáveis, medidas de tendência central e dispersão, distribuição normal, testes de hipótese, erros tipo I e II, intervalo de confiança e escolha do teste estatístico. Raramente pedem cálculos complexos; pedem interpretação.",
+      "O ponto de partida é sempre o tipo de variável, porque ele decide como descrever e como comparar os dados."
+     ],
+     "tabela": {
+      "cab": [
+       "Tipo",
+       "Subtipo",
+       "Exemplo"
+      ],
+      "linhas": [
+       [
+        "Qualitativa (categórica)",
+        "Nominal",
+        "Sexo, tipo sanguíneo, raça/cor"
+       ],
+       [
+        "Qualitativa (categórica)",
+        "Ordinal",
+        "Estadiamento, escala de dor leve/moderada/grave"
+       ],
+       [
+        "Quantitativa",
+        "Discreta",
+        "Número de filhos, de consultas"
+       ],
+       [
+        "Quantitativa",
+        "Contínua",
+        "Peso, glicemia, pressão arterial"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Estatística descritiva",
+     "texto": [
+      "Medidas de tendência central: média (sensível a valores extremos), mediana (valor central, resistente a extremos) e moda (valor mais frequente). Em distribuição simétrica, as três coincidem. Na assimetria positiva (cauda à direita, como renda ou tempo de internação), média > mediana > moda; na assimetria negativa, o inverso. Por isso, variáveis assimétricas são descritas por mediana e intervalo interquartil.",
+      "Medidas de dispersão: amplitude, variância, desvio-padrão (DP, dispersão dos indivíduos em torno da média) e coeficiente de variação (DP/média). Não confundir DP com erro-padrão da média (EP = DP/√n), que mede a precisão da estimativa da média e diminui com o aumento da amostra."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Na assimetria, a média \"corre atrás da cauda\": cauda à direita puxa a média para a direita."
+      }
+     ]
+    },
+    {
+     "t": "Distribuição normal",
+     "texto": [
+      "A curva normal (gaussiana) é simétrica, em forma de sino, com média, mediana e moda iguais. Cerca de 68% dos valores ficam a ±1 DP da média, 95% a ±1,96 DP (≈ 2 DP) e 99,7% a ±3 DP. Os intervalos de referência de exames laboratoriais geralmente usam média ± 2 DP; por definição, 5% das pessoas saudáveis ficam fora do \"normal\" — quanto mais exames se pedem, maior a chance de um resultado alterado em pessoa sadia.",
+      "O escore z indica a quantos desvios-padrão um valor está da média; é a base das curvas de crescimento da OMS usadas na Caderneta da Criança (z < −2 = baixo peso para a idade)."
+     ]
+    },
+    {
+     "t": "Testes de hipótese, valor de p e erros",
+     "texto": [
+      "A hipótese nula (H0) afirma que não há diferença entre os grupos. O valor de p é a probabilidade de observar um resultado tão extremo quanto o encontrado (ou mais) se H0 fosse verdadeira. Se p < α (em geral 0,05), rejeita-se H0. O valor de p não é a probabilidade de H0 ser verdadeira e não mede o tamanho nem a importância clínica do efeito.",
+      "Erro tipo I (α) é rejeitar H0 verdadeira — um falso positivo (concluir que o remédio funciona quando não funciona). Erro tipo II (β) é não rejeitar H0 falsa — um falso negativo. O poder do estudo (1 − β, geralmente 80% a 90%) é a capacidade de detectar uma diferença real; aumenta com amostra maior, efeito maior, menor variabilidade e α maior. Estudos pequenos com resultado \"negativo\" podem simplesmente não ter poder."
+     ],
+     "tabela": {
+      "cab": [
+       "",
+       "H0 verdadeira (sem efeito)",
+       "H0 falsa (há efeito)"
+      ],
+      "linhas": [
+       [
+        "Rejeita H0",
+        "Erro tipo I (α) — falso positivo",
+        "Acerto (poder = 1 − β)"
+       ],
+       [
+        "Não rejeita H0",
+        "Acerto (1 − α)",
+        "Erro tipo II (β) — falso negativo"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Múltiplas comparações aumentam a chance de erro tipo I: testar 20 desfechos com α = 0,05 tende a gerar um resultado \"significativo\" por acaso. Correção de Bonferroni divide o α pelo número de testes."
+      }
+     ]
+    },
+    {
+     "t": "Intervalo de confiança",
+     "texto": [
+      "O intervalo de confiança de 95% (IC 95%) é a faixa de valores compatível com os dados para o parâmetro verdadeiro; mostra o tamanho do efeito e a precisão. Intervalos estreitos indicam estimativas precisas (amostras grandes). Para medidas de razão (RR, OR, HR), o IC que contém o 1 indica ausência de significância estatística; para diferenças (diferença de médias, redução absoluta de risco), o valor nulo é o 0.",
+      "Significância estatística não é relevância clínica: um anti-hipertensivo que reduz a PA em 1 mmHg com p < 0,001 em 50 mil pacientes é estatisticamente significativo e clinicamente irrelevante."
+     ]
+    },
+    {
+     "t": "Escolha do teste estatístico",
+     "tabela": {
+      "cab": [
+       "Situação",
+       "Teste paramétrico",
+       "Alternativa não paramétrica"
+      ],
+      "linhas": [
+       [
+        "Comparar médias de 2 grupos independentes",
+        "t de Student",
+        "Mann-Whitney"
+       ],
+       [
+        "Comparar 2 medidas no mesmo indivíduo (antes/depois)",
+        "t pareado",
+        "Wilcoxon"
+       ],
+       [
+        "Comparar médias de 3 ou mais grupos",
+        "ANOVA",
+        "Kruskal-Wallis"
+       ],
+       [
+        "Associação entre 2 variáveis categóricas",
+        "Qui-quadrado",
+        "Exato de Fisher (frequências esperadas < 5)"
+       ],
+       [
+        "Correlação entre 2 variáveis contínuas",
+        "Pearson",
+        "Spearman"
+       ],
+       [
+        "Comparar sobrevida",
+        "Curva de Kaplan-Meier + log-rank",
+        "Regressão de Cox (HR)"
+       ]
+      ]
+     },
+     "texto": [
+      "Testes paramétricos pressupõem distribuição normal; quando ela não existe ou a amostra é pequena, usam-se os não paramétricos, que trabalham com postos (ranks). O coeficiente de correlação (r) varia de −1 a +1 e mede associação linear, não causalidade; r² é a proporção da variação de uma variável explicada pela outra. A regressão linear modela desfechos contínuos; a logística, desfechos binários (gerando OR ajustadas)."
+     ]
+    },
+    {
+     "t": "Análise de sobrevida e regressão",
+     "texto": [
+      "Quando o desfecho é o tempo até um evento (óbito, recidiva), usa-se a análise de sobrevida, porque nem todos os participantes completam o seguimento: alguns são perdidos, saem do estudo ou ainda não tiveram o evento ao final. Essas observações incompletas são chamadas censuradas e continuam contribuindo com o tempo em que estiveram em observação. A curva de Kaplan-Meier mostra, em degraus, a proporção de pacientes livres do evento ao longo do tempo; a mediana de sobrevida é o tempo em que a curva cruza 50%. Duas curvas são comparadas pelo teste de log-rank.",
+      "A regressão de Cox estima a hazard ratio (HR), a razão entre as taxas instantâneas de evento nos dois grupos, ajustada para outras variáveis. Uma HR de 0,70 significa redução de 30% na taxa de eventos ao longo do seguimento. Como no RR, o IC que contém o 1 indica ausência de significância.",
+      "Nos modelos de regressão, a escolha depende do desfecho: linear para desfechos contínuos (pressão arterial), logística para binários (óbito sim/não, gerando OR ajustada), Poisson para contagens e taxas (útil para obter razões de prevalência em estudos transversais) e Cox para tempo até o evento. Em todos, o objetivo comum é controlar fatores de confusão e estimar o efeito independente de cada variável."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Classificar variável (escala de dor = qualitativa ordinal).",
+      "Relação média/mediana na assimetria; escolher mediana para variáveis assimétricas.",
+      "Definir erro tipo I, tipo II e poder; o que aumenta o poder.",
+      "Interpretar IC de RR que cruza o 1 (não significativo).",
+      "Escolher o teste: duas proporções → qui-quadrado; duas médias → t; três médias → ANOVA; sobrevida → Kaplan-Meier/log-rank."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "p < 0,05 não prova que o efeito é grande nem que é verdadeiro: só diz que o resultado seria improvável se não houvesse efeito."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Fletcher GS. Epidemiologia Clínica: elementos essenciais. 6ª ed. Porto Alegre: Artmed, 2021.",
+    "Medronho RA et al. Epidemiologia. 2ª ed. São Paulo: Atheneu, 2009 (capítulos de bioestatística).",
+    "Altman DG. Practical Statistics for Medical Research. Chapman & Hall, 1991.",
+    "Wasserstein RL, Lazar NA. The ASA statement on p-values: context, process, and purpose. Am Stat, 2016.",
+    "OMS. WHO Child Growth Standards, 2006 (escores z da Caderneta da Criança).",
+    "Kaplan EL, Meier P, 1958; Cox DR, 1972 (métodos de análise de sobrevida)."
+   ]
+  },
+  {
+   "tema": "Medicina baseada em evidências",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "Medicina baseada em evidências (MBE) é a integração da melhor evidência científica disponível com a experiência clínica e os valores e preferências do paciente (Sackett, 1996). Não é \"medicina de artigo\": a evidência informa a decisão, mas não a substitui. No SUS, a MBE fundamenta os PCDTs e as decisões de incorporação de tecnologias da Conitec, que seguem as Diretrizes Metodológicas do Ministério da Saúde (incluindo o sistema GRADE).",
+      "O processo tem cinco passos: formular a pergunta, buscar a evidência, avaliá-la criticamente, aplicá-la ao paciente e avaliar o resultado."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Os 5 As: Ask (perguntar), Acquire (buscar), Appraise (avaliar), Apply (aplicar), Assess (avaliar o desempenho)."
+      }
+     ]
+    },
+    {
+     "t": "A pergunta estruturada (PICO)",
+     "texto": [
+      "Toda busca começa com uma pergunta clínica estruturada no formato PICO: Paciente/População, Intervenção (ou exposição), Comparação e Outcome (desfecho). Por exemplo: em adultos com hipertensão estágio 1 (P), a combinação de dois anti-hipertensivos (I), comparada com monoterapia (C), reduz eventos cardiovasculares (O)? Às vezes se acrescenta o T (tipo de estudo) ou o tempo.",
+      "Desfechos clinicamente relevantes (morte, infarto, AVC, qualidade de vida) valem mais que desfechos substitutos (intermediários), como colesterol, HbA1c ou densidade óssea. Remédios que melhoram o desfecho substituto sem melhorar o clínico — e às vezes piorando-o — são um alerta clássico."
+     ]
+    },
+    {
+     "t": "Hierarquia da evidência",
+     "texto": [
+      "Para perguntas sobre tratamento, a pirâmide clássica coloca no topo as revisões sistemáticas de ensaios clínicos randomizados, seguidas dos ECR individuais, coortes, casos-controle, séries de casos e, na base, opinião de especialistas e estudos in vitro/animais. O melhor desenho depende da pergunta: para prognóstico, coorte; para acurácia diagnóstica, estudo transversal com padrão-ouro aplicado a todos; para efeitos adversos raros, caso-controle ou farmacovigilância."
+     ],
+     "tabela": {
+      "cab": [
+       "Pergunta",
+       "Melhor desenho primário"
+      ],
+      "linhas": [
+       [
+        "Tratamento/prevenção",
+        "Ensaio clínico randomizado"
+       ],
+       [
+        "Diagnóstico",
+        "Transversal com comparação cega ao padrão-ouro"
+       ],
+       [
+        "Prognóstico",
+        "Coorte (de início)"
+       ],
+       [
+        "Etiologia/dano",
+        "Coorte; caso-controle se desfecho raro"
+       ],
+       [
+        "Frequência/prevalência",
+        "Inquérito transversal com amostra aleatória"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Medidas de efeito para a decisão clínica",
+     "texto": [
+      "Para traduzir um ensaio em decisão, calcule as medidas a partir do risco no grupo controle (RC) e no grupo tratado (RT). Redução absoluta do risco: RAR = RC − RT. Redução relativa do risco: RRR = RAR/RC = 1 − RR. Número necessário para tratar: NNT = 1/RAR, isto é, quantos pacientes é preciso tratar, pelo tempo do estudo, para evitar um desfecho. Para danos, NNH (número necessário para causar dano) = 1/aumento absoluto do risco.",
+      "Exemplo: mortalidade de 10% no placebo e 8% no tratamento. RAR = 2% (0,02); RRR = 20%; NNT = 50. A RRR parece mais impressionante e é a mais usada em propaganda; a RAR e o NNT mostram o benefício real e dependem do risco basal do paciente — o mesmo remédio tem NNT menor em pacientes de alto risco."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "A RRR tende a ser constante entre populações; a RAR e o NNT mudam com o risco basal. Por isso o benefício absoluto de uma estatina é maior na prevenção secundária."
+      }
+     ]
+    },
+    {
+     "t": "Revisão sistemática e metanálise",
+     "texto": [
+      "A revisão sistemática responde a uma pergunta definida com busca abrangente e reprodutível, critérios de inclusão predefinidos e avaliação do risco de viés de cada estudo (RoB 2 para ECR, ROBINS-I para observacionais). A metanálise é a etapa estatística que combina os resultados em uma estimativa única. O relato segue o PRISMA 2020.",
+      "No gráfico de floresta (forest plot), cada linha é um estudo (quadrado = estimativa, tamanho proporcional ao peso; traço = IC 95%), a linha vertical é o efeito nulo (1 para razões) e o losango final é a estimativa combinada: se o losango não toca a linha do nulo, o resultado é significativo. A heterogeneidade é medida pelo I² (acima de 50% a 75% sugere heterogeneidade importante, levando a modelo de efeitos aleatórios e a investigar a causa). O gráfico de funil (funnel plot) assimétrico sugere viés de publicação (estudos pequenos e negativos não publicados)."
+     ]
+    },
+    {
+     "t": "Sistema GRADE",
+     "texto": [
+      "O GRADE, adotado pelo Ministério da Saúde e pela Conitec, classifica a certeza (qualidade) da evidência por desfecho em alta, moderada, baixa ou muito baixa, e a força da recomendação em forte ou condicional (fraca), a favor ou contra. ECR começam como evidência alta; estudos observacionais, como baixa."
+     ],
+     "tabela": {
+      "cab": [
+       "Rebaixam a certeza",
+       "Elevam a certeza (observacionais)"
+      ],
+      "linhas": [
+       [
+        "Risco de viés",
+        "Efeito de grande magnitude"
+       ],
+       [
+        "Inconsistência (heterogeneidade)",
+        "Gradiente dose-resposta"
+       ],
+       [
+        "Evidência indireta",
+        "Confundidores residuais que reduziriam o efeito observado"
+       ],
+       [
+        "Imprecisão (IC largo, poucos eventos)",
+        "—"
+       ],
+       [
+        "Viés de publicação",
+        "—"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "A força da recomendação não depende só da certeza da evidência: pesa também o balanço benefício/dano, valores e preferências, custos e viabilidade. Pode haver recomendação forte com evidência baixa em situações específicas."
+      }
+     ]
+    },
+    {
+     "t": "Avaliação crítica e aplicação ao paciente",
+     "texto": [
+      "Avaliar criticamente um artigo é responder a três perguntas: os resultados são válidos (desenho adequado, randomização com sigilo, cegamento, seguimento completo, análise por intenção de tratar)? Quais são os resultados (tamanho do efeito e precisão, com RAR, NNT e IC)? Eles se aplicam ao meu paciente (semelhança com os participantes, desfechos relevantes, balanço entre benefícios, danos e custos, valores do paciente)?",
+      "Desconfie de estudos interrompidos precocemente por benefício (superestimam o efeito), de desfechos compostos em que o componente mais leve puxa o resultado e de análises de subgrupo não planejadas. Diretrizes de qualidade explicitam conflitos de interesse e são avaliadas com o instrumento AGREE II.",
+      "Na Atenção Primária, a MBE também ajuda a não fazer: o NNT de muitas intervenções preventivas em pacientes de baixo risco é alto, e o NNH pode ser menor que ele. Compartilhar a decisão com o paciente, apresentando riscos absolutos (\"de cada 100 pessoas como você, 2 evitam o evento\") em vez de relativos, é parte do método e se conecta à prevenção quaternária."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Calcular RAR, RRR e NNT a partir de um ensaio; interpretar NNT.",
+      "Montar a pergunta PICO de um cenário clínico.",
+      "Ler um forest plot: losango cruzando a linha do 1 = sem significância.",
+      "Funnel plot assimétrico = viés de publicação; I² alto = heterogeneidade.",
+      "Fatores que rebaixam a certeza no GRADE; desfecho substituto × clínico."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Quando a questão dá riscos em percentual, converta para decimal antes de calcular o NNT (RAR de 2% = 0,02 → NNT = 50). Arredonde o NNT para cima."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. Diretrizes metodológicas: Sistema GRADE — manual de graduação da qualidade da evidência e força de recomendação para tomada de decisão em saúde. Brasília, 2014 (Conitec).",
+    "Ministério da Saúde. Diretrizes metodológicas: elaboração de diretrizes clínicas. Brasília, 2020 (Conitec).",
+    "Sackett DL et al. Evidence based medicine: what it is and what it isn't. BMJ, 1996.",
+    "Guyatt G et al. Users' Guides to the Medical Literature. 3rd ed. JAMA/McGraw-Hill, 2015.",
+    "Page MJ et al. The PRISMA 2020 statement. BMJ, 2021.",
+    "Fletcher GS. Epidemiologia Clínica: elementos essenciais. 6ª ed. Porto Alegre: Artmed, 2021.",
+    "Cochrane Handbook for Systematic Reviews of Interventions, versão 6 (RoB 2, I²).",
+    "Brouwers MC et al. AGREE II, 2010."
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-freq01",
+   "area": "prev",
+   "tema": "Medidas de frequência e indicadores",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Um município baiano de 40.000 habitantes registrou, em 2025, 600 nascidos vivos, 9 óbitos de menores de 1 ano (6 deles entre 0 e 6 dias de vida) e 5 óbitos fetais com 22 semanas ou mais.",
+   "enunciado": "Qual o coeficiente de mortalidade perinatal?",
+   "alternativas": [
+    "10,0 por 1.000 nascidos vivos",
+    "18,2 por 1.000 nascimentos",
+    "15,0 por 1.000 nascidos vivos",
+    "18,3 por 1.000 nascidos vivos",
+    "23,1 por 1.000 nascimentos"
+   ],
+   "correta": 1,
+   "comentario": "Perinatal = (óbitos fetais ≥ 22 semanas + óbitos neonatais precoces) / (nascidos vivos + óbitos fetais) × 1.000 = (5 + 6)/(600 + 5) × 1.000 = 18,2. O erro comum é usar só nascidos vivos no denominador (18,3). Definição conforme fichas da RIPSA (Indicadores básicos para a saúde no Brasil, 2008)."
+  },
+  {
+   "id": "f-freq02",
+   "area": "prev",
+   "tema": "Medidas de frequência e indicadores",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Com a introdução de um novo tratamento que reduz a mortalidade, mas não cura uma doença crônica, os gestores observam mudança nos indicadores epidemiológicos dessa doença nos anos seguintes.",
+   "enunciado": "O que se espera, mantida a incidência?",
+   "alternativas": [
+    "Queda da prevalência",
+    "Aumento da incidência",
+    "Aumento da prevalência",
+    "Queda da incidência e da prevalência",
+    "Nenhuma alteração da prevalência"
+   ],
+   "correta": 2,
+   "comentario": "Pela relação P ≈ I × D, prolongar a duração da doença sem curar aumenta a prevalência — como ocorreu com a terapia antirretroviral no HIV. A incidência (casos novos) não muda com o tratamento. Fundamento: Rouquayrol & Silva, Epidemiologia & Saúde (8ª ed.) e Gordis Epidemiology."
+  },
+  {
+   "id": "f-freq03",
+   "area": "prev",
+   "tema": "Medidas de frequência e indicadores",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Em um surto de doença diarreica após uma festa em Feira de Santana, 120 pessoas comeram o vatapá; 48 adoeceram, das quais 2 morreram.",
+   "enunciado": "Calcule a taxa de ataque entre os que comeram o vatapá e a letalidade da doença.",
+   "resposta": "Taxa de ataque = 48/120 = 40%. Letalidade = 2/48 ≈ 4,2%.",
+   "comentario": "Taxa de ataque é a incidência cumulativa em surto (casos/expostos). Letalidade usa os doentes no denominador (gravidade), enquanto a mortalidade usaria a população total. Conceitos padronizados no Guia de Vigilância em Saúde (MS) e em Medronho, Epidemiologia."
+  },
+  {
+   "id": "f-desen01",
+   "area": "prev",
+   "tema": "Desenhos de estudo",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Pesquisadores de Salvador selecionaram 150 crianças com leucemia linfoblástica aguda e 300 crianças sem a doença, da mesma área de residência, e entrevistaram as mães sobre exposição a agrotóxicos durante a gestação.",
+   "enunciado": "Qual o desenho do estudo e a medida de associação adequada?",
+   "alternativas": [
+    "Coorte retrospectiva; risco relativo",
+    "Transversal; razão de prevalências",
+    "Caso-controle; odds ratio",
+    "Ecológico; coeficiente de correlação",
+    "Ensaio clínico; NNT"
+   ],
+   "correta": 2,
+   "comentario": "O estudo parte do desfecho (doentes × não doentes) e investiga a exposição passada: caso-controle, desenho de escolha para doença rara, cuja medida é a odds ratio. Atenção ao viés de memória. Fletcher, Epidemiologia Clínica (6ª ed.)."
+  },
+  {
+   "id": "f-desen02",
+   "area": "prev",
+   "tema": "Desenhos de estudo",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Um estudo comparou, entre os 417 municípios da Bahia, a cobertura da Estratégia Saúde da Família e a taxa de mortalidade infantil, encontrando correlação negativa.",
+   "enunciado": "Qual a principal limitação desse tipo de estudo?",
+   "alternativas": [
+    "Viés de memória",
+    "Perda de seguimento",
+    "Falácia ecológica",
+    "Ausência de randomização do sigilo de alocação",
+    "Viés de verificação"
+   ],
+   "correta": 2,
+   "comentario": "Estudo ecológico usa dados agregados; inferir que as crianças acompanhadas pela ESF são as que deixaram de morrer é falácia ecológica. Medronho, Epidemiologia (2ª ed.) e Gordis Epidemiology."
+  },
+  {
+   "id": "f-desen03",
+   "area": "prev",
+   "tema": "Desenhos de estudo",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Em um ensaio clínico, 15% dos pacientes do grupo da nova droga a abandonaram por efeitos adversos. Os autores analisaram apenas os que completaram o tratamento.",
+   "enunciado": "Que tipo de análise foi feito, qual seu problema e qual deveria ser a análise principal?",
+   "resposta": "Análise por protocolo; quebra a randomização e tende a superestimar o efeito. A principal deveria ser por intenção de tratar.",
+   "comentario": "A análise por intenção de tratar mantém todos no grupo randomizado e preserva a comparabilidade entre grupos; é a recomendada como principal em estudos de superioridade (CONSORT 2025; Fletcher, Epidemiologia Clínica)."
+  },
+  {
+   "id": "f-vies01",
+   "area": "prev",
+   "tema": "Vieses e confundimento",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Um estudo observou que trabalhadores de uma indústria química de Camaçari tinham mortalidade geral menor que a da população do estado, e concluiu que a exposição ocupacional não traz risco.",
+   "enunciado": "Qual viés compromete essa conclusão?",
+   "alternativas": [
+    "Viés de memória",
+    "Efeito do trabalhador sadio",
+    "Viés de tempo de antecipação",
+    "Efeito Hawthorne",
+    "Viés de publicação"
+   ],
+   "correta": 1,
+   "comentario": "Trabalhadores empregados são, em média, mais saudáveis que a população geral (que inclui doentes e incapazes), o que mascara riscos ocupacionais — um viés de seleção. Rothman, Modern Epidemiology (4ª ed.) e Medronho, Epidemiologia."
+  },
+  {
+   "id": "f-vies02",
+   "area": "prev",
+   "tema": "Vieses e confundimento",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Um estudo encontrou associação entre consumo de café e infarto (RR bruto = 2,0). Estratificando por tabagismo, o RR foi 1,0 entre fumantes e 1,0 entre não fumantes.",
+   "enunciado": "Como interpretar o papel do tabagismo?",
+   "alternativas": [
+    "Modificador de efeito",
+    "Variável mediadora",
+    "Fator de confusão",
+    "Viés de informação",
+    "Erro aleatório"
+   ],
+   "correta": 2,
+   "comentario": "Medidas iguais entre os estratos e diferentes da bruta indicam confundimento: o tabagismo associa-se ao café e, independentemente, ao infarto. Se os estratos fossem diferentes entre si, seria modificação de efeito. Fletcher, Epidemiologia Clínica (6ª ed.)."
+  },
+  {
+   "id": "f-vies03",
+   "area": "prev",
+   "tema": "Vieses e confundimento",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Um programa de rastreamento de câncer de pulmão com tomografia mostrou sobrevida em 5 anos maior nos casos detectados pelo rastreamento que nos diagnosticados por sintomas, sem diferença na mortalidade pela doença.",
+   "enunciado": "Cite dois vieses que explicam a maior sobrevida sem redução da mortalidade.",
+   "resposta": "Viés de tempo de antecipação (lead time) e viés de duração (length time); também sobrediagnóstico.",
+   "comentario": "Diagnosticar mais cedo aumenta o tempo de sobrevida medido sem adiar a morte (lead time), e o rastreamento detecta preferencialmente tumores lentos (length time). Por isso a eficácia do rastreamento se mede pela mortalidade em ECR. Gordis Epidemiology (6ª ed.), capítulo de rastreamento."
+  },
+  {
+   "id": "f-tdiag01",
+   "area": "prev",
+   "tema": "Testes diagnósticos",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Um novo teste rápido foi avaliado em 1.000 pessoas: 200 tinham a doença pelo padrão-ouro. O teste foi positivo em 180 doentes e em 80 não doentes.",
+   "enunciado": "Quais a sensibilidade e o valor preditivo positivo do teste?",
+   "alternativas": [
+    "90% e 69%",
+    "90% e 90%",
+    "69% e 90%",
+    "80% e 69%",
+    "90% e 97%"
+   ],
+   "correta": 0,
+   "comentario": "S = 180/200 = 90%. VP = 180, FP = 80; VPP = 180/(180 + 80) = 69%. Especificidade = 720/800 = 90%; VPN = 720/740 = 97%. Fletcher, Epidemiologia Clínica (6ª ed.)."
+  },
+  {
+   "id": "f-tdiag02",
+   "area": "prev",
+   "tema": "Testes diagnósticos",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Um teste com sensibilidade de 95% e especificidade de 90%, validado em ambulatório especializado (prevalência de 30%), passa a ser usado para rastreamento na população geral (prevalência de 1%).",
+   "enunciado": "O que acontece com as propriedades do teste?",
+   "alternativas": [
+    "Sensibilidade e especificidade caem",
+    "VPP cai e VPN sobe",
+    "VPP sobe e VPN cai",
+    "Sensibilidade cai e VPP se mantém",
+    "Nada muda"
+   ],
+   "correta": 1,
+   "comentario": "Sensibilidade e especificidade são propriedades do teste; os valores preditivos dependem da prevalência. Com prevalência menor, há proporcionalmente mais falsos positivos (VPP cai) e o VPN aumenta. Gordis Epidemiology (6ª ed.)."
+  },
+  {
+   "id": "f-tdiag03",
+   "area": "prev",
+   "tema": "Testes diagnósticos",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "No fluxograma do Ministério da Saúde para diagnóstico de HIV com testes rápidos, um primeiro teste reagente é seguido de um segundo teste rápido de outro fabricante, e o diagnóstico só é firmado se ambos forem reagentes.",
+   "enunciado": "Que estratégia de combinação de testes é essa e o que ela faz com sensibilidade e especificidade do conjunto?",
+   "resposta": "Testes em série; aumenta a especificidade (e reduz a sensibilidade) do conjunto.",
+   "comentario": "Em série, só é positivo quem é positivo em ambos: reduz falsos positivos, por isso é usada para confirmar. Em paralelo, o inverso. Manual Técnico para o Diagnóstico da Infecção pelo HIV (MS) e Fletcher, Epidemiologia Clínica."
+  },
+  {
+   "id": "f-bioe01",
+   "area": "prev",
+   "tema": "Bioestatística",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Um estudo descreve o tempo de internação de pacientes com dengue em hospital de Salvador: a maioria ficou 2 a 3 dias, mas alguns ficaram mais de 30 dias.",
+   "enunciado": "Qual a relação esperada entre as medidas de tendência central e a melhor forma de descrever esses dados?",
+   "alternativas": [
+    "Média = mediana; usar média e desvio-padrão",
+    "Média > mediana; usar mediana e intervalo interquartil",
+    "Média < mediana; usar média",
+    "Moda > média; usar moda",
+    "Média > mediana; usar média e erro-padrão"
+   ],
+   "correta": 1,
+   "comentario": "Distribuição com cauda à direita (assimetria positiva): média > mediana > moda. Variáveis assimétricas são descritas por mediana e intervalo interquartil, resistentes a valores extremos. Altman, Practical Statistics for Medical Research."
+  },
+  {
+   "id": "f-bioe02",
+   "area": "prev",
+   "tema": "Bioestatística",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Um ensaio com 60 pacientes não encontrou diferença significativa entre dois antibióticos (p = 0,30). O cálculo amostral não foi descrito.",
+   "enunciado": "Qual a interpretação mais adequada?",
+   "alternativas": [
+    "Os antibióticos são equivalentes",
+    "Houve erro tipo I",
+    "O estudo pode não ter tido poder suficiente; há risco de erro tipo II",
+    "O valor de p indica 30% de chance de a hipótese nula ser verdadeira",
+    "Deveria ter sido usado o teste de Kruskal-Wallis"
+   ],
+   "correta": 2,
+   "comentario": "Ausência de significância em estudo pequeno não prova equivalência: pode ser falta de poder (1 − β), com risco de erro tipo II (não rejeitar H0 falsa). O valor de p não é a probabilidade de H0 ser verdadeira (declaração da ASA sobre valores de p, 2016)."
+  },
+  {
+   "id": "f-bioe03",
+   "area": "prev",
+   "tema": "Bioestatística",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Pesquisadores querem comparar a proporção de crianças com anemia entre usuárias de dois tipos de leite (fórmula × leite de vaca integral) em creches de Vitória da Conquista.",
+   "enunciado": "Qual teste estatístico é o mais indicado? E se uma das caselas tivesse frequência esperada menor que 5?",
+   "resposta": "Qui-quadrado; com frequência esperada < 5, teste exato de Fisher.",
+   "comentario": "Duas variáveis categóricas (tipo de leite × anemia sim/não) → qui-quadrado; frequências esperadas pequenas → exato de Fisher. Altman, Practical Statistics for Medical Research; Medronho, Epidemiologia."
+  },
+  {
+   "id": "f-mbe01",
+   "area": "prev",
+   "tema": "Medicina baseada em evidências",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Em um ensaio clínico, a incidência de AVC em 5 anos foi de 4% no grupo placebo e 3% no grupo tratado.",
+   "enunciado": "Quais a redução relativa do risco e o NNT?",
+   "alternativas": [
+    "1% e 100",
+    "25% e 100",
+    "25% e 4",
+    "75% e 33",
+    "1% e 25"
+   ],
+   "correta": 1,
+   "comentario": "RAR = 4% − 3% = 1% (0,01); RRR = 0,01/0,04 = 25%; NNT = 1/0,01 = 100 pacientes tratados por 5 anos para evitar um AVC. Guyatt, Users' Guides to the Medical Literature; Fletcher, Epidemiologia Clínica."
+  },
+  {
+   "id": "f-mbe02",
+   "area": "prev",
+   "tema": "Medicina baseada em evidências",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Uma metanálise de 12 ensaios mostra losango final cujo IC 95% vai de 0,78 a 0,92 (risco relativo), I² = 15%, e gráfico de funil simétrico.",
+   "enunciado": "Qual a interpretação correta?",
+   "alternativas": [
+    "Resultado não significativo, pois cruza o 1",
+    "Redução significativa do risco, com baixa heterogeneidade e sem sinal de viés de publicação",
+    "Heterogeneidade importante entre os estudos",
+    "Forte sinal de viés de publicação",
+    "Aumento significativo do risco"
+   ],
+   "correta": 1,
+   "comentario": "IC inteiramente abaixo de 1 = redução significativa; I² de 15% = heterogeneidade baixa; funil simétrico não sugere viés de publicação. Cochrane Handbook (v6) e PRISMA 2020."
+  },
+  {
+   "id": "f-mbe03",
+   "area": "prev",
+   "tema": "Medicina baseada em evidências",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Ao elaborar um PCDT, a Conitec avaliou uma recomendação baseada em ensaios clínicos randomizados com intervalos de confiança muito largos e poucos eventos.",
+   "enunciado": "No sistema GRADE, qual o nível de partida da certeza da evidência de ECR e qual domínio justifica rebaixá-la nesse caso?",
+   "resposta": "Parte de alta; rebaixa por imprecisão.",
+   "comentario": "No GRADE, ECR iniciam como certeza alta e observacionais como baixa; os domínios de rebaixamento são risco de viés, inconsistência, evidência indireta, imprecisão e viés de publicação. Diretrizes Metodológicas: Sistema GRADE (MS/Conitec, 2014)."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-freq01",
+   "a": "prev",
+   "tema": "Medidas de frequência e indicadores",
+   "f": "Relação entre prevalência, incidência e duração?",
+   "v": "P ≈ I × D (doença estável e pouco prevalente)."
+  },
+  {
+   "id": "c-freq02",
+   "a": "prev",
+   "tema": "Medidas de frequência e indicadores",
+   "f": "Tratamento que prolonga a vida sem curar faz o que com a prevalência?",
+   "v": "Aumenta a prevalência (incidência inalterada)."
+  },
+  {
+   "id": "c-freq03",
+   "a": "prev",
+   "tema": "Medidas de frequência e indicadores",
+   "f": "Denominador da razão de mortalidade materna?",
+   "v": "Nascidos vivos, × 100.000 (óbitos até 42 dias pós-parto)."
+  },
+  {
+   "id": "c-freq04",
+   "a": "prev",
+   "tema": "Medidas de frequência e indicadores",
+   "f": "Mortalidade × letalidade?",
+   "v": "Mortalidade: óbitos/população. Letalidade: óbitos/doentes (gravidade)."
+  },
+  {
+   "id": "c-freq05",
+   "a": "prev",
+   "tema": "Medidas de frequência e indicadores",
+   "f": "Componentes da mortalidade infantil?",
+   "v": "Neonatal precoce (0–6 d), neonatal tardia (7–27 d) e pós-neonatal (28 d a < 1 ano)."
+  },
+  {
+   "id": "c-freq06",
+   "a": "prev",
+   "tema": "Medidas de frequência e indicadores",
+   "f": "Índice de Swaroop-Uemura?",
+   "v": "% de óbitos com ≥ 50 anos sobre o total; quanto maior, melhor o nível de saúde."
+  },
+  {
+   "id": "c-desen01",
+   "a": "prev",
+   "tema": "Desenhos de estudo",
+   "f": "Desenho de escolha para doença rara?",
+   "v": "Caso-controle (medida: odds ratio)."
+  },
+  {
+   "id": "c-desen02",
+   "a": "prev",
+   "tema": "Desenhos de estudo",
+   "f": "Desenho de escolha para exposição rara?",
+   "v": "Coorte."
+  },
+  {
+   "id": "c-desen03",
+   "a": "prev",
+   "tema": "Desenhos de estudo",
+   "f": "Principal limitação do estudo transversal?",
+   "v": "Ausência de temporalidade (causalidade reversa)."
+  },
+  {
+   "id": "c-desen04",
+   "a": "prev",
+   "tema": "Desenhos de estudo",
+   "f": "O que é falácia ecológica?",
+   "v": "Atribuir ao indivíduo associação observada em dados agregados."
+  },
+  {
+   "id": "c-desen05",
+   "a": "prev",
+   "tema": "Desenhos de estudo",
+   "f": "Para que serve o sigilo da alocação?",
+   "v": "Impedir que se preveja o grupo do próximo participante (evita viés de seleção)."
+  },
+  {
+   "id": "c-desen06",
+   "a": "prev",
+   "tema": "Desenhos de estudo",
+   "f": "Análise principal em ECR de superioridade?",
+   "v": "Intenção de tratar."
+  },
+  {
+   "id": "c-vies01",
+   "a": "prev",
+   "tema": "Vieses e confundimento",
+   "f": "Aumentar a amostra corrige viés?",
+   "v": "Não; reduz apenas o erro aleatório."
+  },
+  {
+   "id": "c-vies02",
+   "a": "prev",
+   "tema": "Vieses e confundimento",
+   "f": "Viés típico do caso-controle?",
+   "v": "Viés de memória (recordatório)."
+  },
+  {
+   "id": "c-vies03",
+   "a": "prev",
+   "tema": "Vieses e confundimento",
+   "f": "Única estratégia que controla confundidores desconhecidos?",
+   "v": "Randomização."
+  },
+  {
+   "id": "c-vies04",
+   "a": "prev",
+   "tema": "Vieses e confundimento",
+   "f": "Estratos iguais entre si e diferentes da bruta indicam?",
+   "v": "Confundimento (estratos diferentes entre si = modificação de efeito)."
+  },
+  {
+   "id": "c-vies05",
+   "a": "prev",
+   "tema": "Vieses e confundimento",
+   "f": "Viés de lead time?",
+   "v": "Diagnóstico antecipado aumenta a sobrevida aparente sem adiar a morte."
+  },
+  {
+   "id": "c-vies06",
+   "a": "prev",
+   "tema": "Vieses e confundimento",
+   "f": "Critério de Hill obrigatório?",
+   "v": "Temporalidade."
+  },
+  {
+   "id": "c-tdiag01",
+   "a": "prev",
+   "tema": "Testes diagnósticos",
+   "f": "Fórmula da sensibilidade?",
+   "v": "VP/(VP + FN) = a/(a + c)."
+  },
+  {
+   "id": "c-tdiag02",
+   "a": "prev",
+   "tema": "Testes diagnósticos",
+   "f": "Fórmula do VPP?",
+   "v": "VP/(VP + FP) = a/(a + b)."
+  },
+  {
+   "id": "c-tdiag03",
+   "a": "prev",
+   "tema": "Testes diagnósticos",
+   "f": "Prevalência cai: o que acontece com VPP e VPN?",
+   "v": "VPP cai, VPN sobe; S e E não mudam."
+  },
+  {
+   "id": "c-tdiag04",
+   "a": "prev",
+   "tema": "Testes diagnósticos",
+   "f": "SnNout e SpPin?",
+   "v": "Sensível negativo exclui; específico positivo confirma."
+  },
+  {
+   "id": "c-tdiag05",
+   "a": "prev",
+   "tema": "Testes diagnósticos",
+   "f": "Testes em paralelo?",
+   "v": "Aumentam a sensibilidade e reduzem a especificidade."
+  },
+  {
+   "id": "c-tdiag06",
+   "a": "prev",
+   "tema": "Testes diagnósticos",
+   "f": "Fórmula da RV+?",
+   "v": "Sensibilidade/(1 − especificidade)."
+  },
+  {
+   "id": "c-bioe01",
+   "a": "prev",
+   "tema": "Bioestatística",
+   "f": "Assimetria positiva: ordem das medidas?",
+   "v": "Média > mediana > moda."
+  },
+  {
+   "id": "c-bioe02",
+   "a": "prev",
+   "tema": "Bioestatística",
+   "f": "Erro tipo I?",
+   "v": "Rejeitar H0 verdadeira (falso positivo), probabilidade α."
+  },
+  {
+   "id": "c-bioe03",
+   "a": "prev",
+   "tema": "Bioestatística",
+   "f": "Erro tipo II e poder?",
+   "v": "Não rejeitar H0 falsa (β); poder = 1 − β."
+  },
+  {
+   "id": "c-bioe04",
+   "a": "prev",
+   "tema": "Bioestatística",
+   "f": "IC 95% de RR que contém o 1 significa?",
+   "v": "Ausência de significância estatística."
+  },
+  {
+   "id": "c-bioe05",
+   "a": "prev",
+   "tema": "Bioestatística",
+   "f": "Teste para comparar médias de 3 ou mais grupos?",
+   "v": "ANOVA (não paramétrico: Kruskal-Wallis)."
+  },
+  {
+   "id": "c-bioe06",
+   "a": "prev",
+   "tema": "Bioestatística",
+   "f": "Erro-padrão da média?",
+   "v": "DP/√n; mede a precisão da estimativa da média."
+  },
+  {
+   "id": "c-mbe01",
+   "a": "prev",
+   "tema": "Medicina baseada em evidências",
+   "f": "Fórmula do NNT?",
+   "v": "1/RAR (redução absoluta do risco)."
+  },
+  {
+   "id": "c-mbe02",
+   "a": "prev",
+   "tema": "Medicina baseada em evidências",
+   "f": "Componentes da pergunta PICO?",
+   "v": "População, Intervenção, Comparação, Outcome (desfecho)."
+  },
+  {
+   "id": "c-mbe03",
+   "a": "prev",
+   "tema": "Medicina baseada em evidências",
+   "f": "Funnel plot assimétrico sugere?",
+   "v": "Viés de publicação."
+  },
+  {
+   "id": "c-mbe04",
+   "a": "prev",
+   "tema": "Medicina baseada em evidências",
+   "f": "I² > 50–75% indica?",
+   "v": "Heterogeneidade importante entre os estudos."
+  },
+  {
+   "id": "c-mbe05",
+   "a": "prev",
+   "tema": "Medicina baseada em evidências",
+   "f": "Níveis de certeza no GRADE?",
+   "v": "Alta, moderada, baixa e muito baixa."
+  },
+  {
+   "id": "c-mbe06",
+   "a": "prev",
+   "tema": "Medicina baseada em evidências",
+   "f": "Domínios que rebaixam a certeza no GRADE?",
+   "v": "Risco de viés, inconsistência, evidência indireta, imprecisão, viés de publicação."
+  }
+ ]
+}
