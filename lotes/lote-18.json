@@ -1,0 +1,1425 @@
+{
+ "resumos": [
+  {
+   "tema": "Vulvovaginites e DIP",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Conteúdo vaginal normal e abordagem do corrimento",
+     "texto": [
+      "A vagina da mulher em idade reprodutiva é colonizada sobretudo por lactobacilos, que convertem glicogênio em ácido lático e mantêm o pH entre 3,8 e 4,5. O corrimento fisiológico é branco ou transparente, sem odor, e varia com o ciclo (aumenta na ovulação, na gestação e com contraceptivos hormonais). Corrimento só é doença quando há mudança de cor, odor, volume ou sintomas como prurido, ardor e dispareunia.",
+      "O PCDT de Atenção Integral às Pessoas com IST (MS, 2022) orienta anamnese com avaliação de risco, exame especular e, sempre que possível, testes de baixo custo no próprio consultório: medida do pH vaginal com fita, teste das aminas (KOH a 10%, odor de peixe) e microscopia a fresco. Com esses recursos o tratamento passa a ser etiológico; sem eles, a abordagem é sindrômica pelo fluxograma de corrimento vaginal. Toda pessoa com corrimento deve ser avaliada para cervicite e receber oferta de testes para HIV, sífilis e hepatites B e C."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Candidíase e vaginose bacteriana NÃO são IST: não se trata a parceria de rotina. Tricomoníase, gonorreia e clamídia são IST: a parceria sempre é tratada."
+      }
+     ]
+    },
+    {
+     "t": "Tabela comparativa das vaginites",
+     "tabela": {
+      "cab": [
+       "",
+       "Candidíase",
+       "Vaginose bacteriana",
+       "Tricomoníase"
+      ],
+      "linhas": [
+       [
+        "Agente",
+        "Candida albicans (maioria)",
+        "Gardnerella e anaeróbios (perda de lactobacilos)",
+        "Trichomonas vaginalis (protozoário)"
+       ],
+       [
+        "Corrimento",
+        "Branco, grumoso, aderido (\"leite coalhado\")",
+        "Branco-acinzentado, homogêneo, fino, odor fétido",
+        "Amarelo-esverdeado, bolhoso, abundante"
+       ],
+       [
+        "Sintomas",
+        "Prurido intenso, ardor, edema vulvar, dispareunia",
+        "Odor que piora após o coito e na menstruação; pouco prurido",
+        "Prurido, disúria, dispareunia; colo \"em framboesa\""
+       ],
+       [
+        "pH",
+        "< 4,5 (normal)",
+        "> 4,5",
+        "> 4,5 (geralmente > 5,0)"
+       ],
+       [
+        "Teste das aminas",
+        "Negativo",
+        "Positivo",
+        "Pode ser positivo"
+       ],
+       [
+        "Microscopia",
+        "Hifas e pseudo-hifas",
+        "Clue cells, poucos lactobacilos",
+        "Protozoário flagelado móvel"
+       ],
+       [
+        "Tratar parceria?",
+        "Não (só se sintomático)",
+        "Não",
+        "Sim"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Candidíase vulvovaginal",
+     "texto": [
+      "É favorecida por gestação, diabetes descompensado, uso de antibióticos, corticoides, imunossupressão e contraceptivos com alta dose de estrogênio. O diagnóstico é clínico, confirmado pela microscopia com KOH; a cultura fica para casos recorrentes ou refratários (Candida não albicans, como C. glabrata, responde mal a azóis).",
+      "Pelo PCDT-IST 2022, a 1ª opção é miconazol creme 2% intravaginal, um aplicador ao deitar por 7 dias (alternativa: nistatina 100.000 UI por 14 dias); a 2ª opção é fluconazol 150 mg VO dose única. Na gestante e na lactante, só via vaginal. Candidíase recorrente é definida por 4 ou mais episódios sintomáticos em um ano: indução com fluconazol 150 mg nos dias 1, 4 e 7, seguida de manutenção com fluconazol 150 mg semanal por 6 meses, investigando fatores predisponentes (glicemia, HIV)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Gestante com candidíase: tratamento tópico. Fluconazol oral é contraindicado na gestação pelo PCDT."
+      }
+     ]
+    },
+    {
+     "t": "Vaginose bacteriana",
+     "texto": [
+      "É a causa mais comum de corrimento com odor. Não é infecção, e sim desequilíbrio da microbiota, com substituição dos lactobacilos por anaeróbios. Associa-se a parto prematuro, rotura de membranas, endometrite pós-parto e maior aquisição de IST e HIV.",
+      "O diagnóstico clínico usa os critérios de Amsel (3 de 4): corrimento homogêneo, pH > 4,5, clue cells na microscopia e teste das aminas positivo. O padrão-ouro laboratorial é o escore de Nugent no Gram (7 ou mais = vaginose). O tratamento, inclusive na gestante e na lactante, é metronidazol 250 mg, 2 comprimidos VO de 12/12 h por 7 dias, ou metronidazol gel 100 mg/g por 5 noites; a alternativa é clindamicina 300 mg VO 12/12 h por 7 dias. Na recorrente, estende-se o metronidazol para 10 a 14 dias ou usa-se o esquema supressivo com gel. Mulheres assintomáticas e não gestantes não precisam de tratamento."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Orientar a não ingerir álcool durante e até 24 h após o metronidazol (efeito dissulfiram)."
+      }
+     ]
+    },
+    {
+     "t": "Tricomoníase e cervicites",
+     "texto": [
+      "A tricomoníase é IST e pode cursar com colpite focal (colo em framboesa, visto no teste de Schiller como \"colo tigroide\"). O tratamento, também na gestante, é metronidazol 2 g VO em dose única (5 comprimidos de 400 mg) ou 250 mg, 2 comprimidos de 12/12 h por 7 dias, com o mesmo esquema para a parceria e abstinência até o fim do tratamento.",
+      "A cervicite por gonococo ou clamídia é frequentemente assintomática; sinais são muco-pus endocervical, friabilidade e sangramento ao toque do colo. O diagnóstico preferencial é por biologia molecular (NAAT). O tratamento da gonorreia não complicada é ceftriaxona 500 mg IM dose única mais azitromicina 1 g VO dose única; a clamídia isolada é tratada com azitromicina 1 g dose única ou doxiciclina 100 mg 12/12 h por 7 dias (doxiciclina contraindicada na gestação)."
+     ]
+    },
+    {
+     "t": "Doença inflamatória pélvica: diagnóstico",
+     "texto": [
+      "A DIP é a infecção ascendente do trato genital superior (endometrite, salpingite, ooforite, abscesso tubo-ovariano, peritonite), causada principalmente por N. gonorrhoeae e C. trachomatis, com participação polimicrobiana de anaeróbios e da microbiota da vaginose. Fatores de risco: idade jovem, múltiplas parcerias, IST prévia, ausência de preservativo e inserção de DIU nas primeiras semanas (o risco depois disso é baixo).",
+      "O diagnóstico é clínico e deve ser feito com baixo limiar, porque o atraso no tratamento aumenta as sequelas. Pelo PCDT-IST, diagnostica-se DIP com 3 critérios maiores mais 1 menor, ou com 1 critério elaborado."
+     ],
+     "itens": [
+      "Maiores: dor no hipogástrio; dor à palpação dos anexos; dor à mobilização do colo uterino.",
+      "Menores: temperatura axilar > 37,5 °C (ou oral > 38,3 °C); conteúdo vaginal ou secreção endocervical anormal; massa pélvica; mais de 5 leucócitos por campo de imersão na secreção endocervical; leucocitose; PCR ou VHS elevadas; comprovação laboratorial de gonococo, clamídia ou micoplasma.",
+      "Elaborados: evidência histopatológica de endometrite; abscesso tubo-ovariano ou de fundo de saco em exame de imagem; laparoscopia com evidência de DIP."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Sempre pedir β-hCG: gravidez ectópica é o grande diferencial, e gestante com DIP deve ser internada."
+      }
+     ]
+    },
+    {
+     "t": "DIP: tratamento, internação e complicações",
+     "texto": [
+      "O tratamento ambulatorial de 1ª opção (PCDT-IST 2022) é ceftriaxona 500 mg IM dose única + doxiciclina 100 mg VO 12/12 h por 14 dias + metronidazol 250 mg, 2 comprimidos VO 12/12 h por 14 dias. No hospital, ceftriaxona 1 g IV/dia + doxiciclina 100 mg VO 12/12 h + metronidazol 400 mg IV 12/12 h; alternativas são clindamicina + gentamicina ou ampicilina-sulbactam + doxiciclina. A via parenteral é suspensa 24 h após a melhora clínica, completando 14 dias por via oral. Espera-se melhora em até 72 h; sem ela, reavaliar e internar.",
+      "Não é necessário retirar o DIU; se houver indicação de remoção, fazê-la só após pelo menos duas doses do antibiótico. As parcerias dos últimos 2 meses devem ser tratadas empiricamente para gonorreia e clamídia (ceftriaxona 500 mg IM + azitromicina 1 g VO). Sequelas: infertilidade por fator tubário, gravidez ectópica, dor pélvica crônica e síndrome de Fitz-Hugh-Curtis (peri-hepatite com aderências em \"corda de violino\"). O abscesso tubo-ovariano é tratado com antibiótico parenteral e drenagem se não houver resposta, se for grande ou se romper (abdome agudo, choque)."
+     ],
+     "itens": [
+      "Internar se: abscesso tubo-ovariano; gravidez; falha do tratamento oral em 72 h; intolerância ao tratamento oral ou dificuldade de seguimento; estado geral grave com febre, náuseas e vômitos; dúvida diagnóstica com emergência cirúrgica (apendicite, ectópica)."
+     ]
+    },
+    {
+     "t": "Contexto e prevenção",
+     "texto": [
+      "Na Bahia, como no restante do país, os corrimentos e a DIP não são de notificação compulsória (a sífilis, o HIV e as hepatites são), mas cada atendimento é oportunidade de testagem rápida, vacinação contra hepatite B e HPV, oferta de preservativos e de PrEP quando indicada. A Doxi-PEP (doxiciclina 200 mg até 72 h após a relação) foi incorporada ao SUS em 2026 para HSH e mulheres trans com IST bacteriana recente; não é indicada de rotina para mulheres cisgênero."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Caso de corrimento: identifique pelo pH e pelo teste das aminas. pH normal + prurido = candidíase; pH alto + odor + clue cells = vaginose; pH alto + bolhoso + colo em framboesa = tricomoníase.",
+      "Pegadinha clássica: tratar parceiro de vaginose ou candidíase (errado) e esquecer o parceiro na tricomoníase (errado).",
+      "DIP: decorar os 3 critérios maiores, o esquema tríplice ambulatorial por 14 dias e os critérios de internação; o DIU não precisa ser removido.",
+      "Dor abdominal baixa em jovem: β-hCG sempre antes de fechar DIP.",
+      "Questões discursivas do SUS-BA costumam pedir \"cite a conduta com a parceria\" e \"cite dois critérios de internação\"."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "DIP ambulatorial = \"CDM 14\": Ceftriaxona dose única, Doxiciclina e Metronidazol por 14 dias."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Ministério da Saúde. Protocolo Clínico e Diretrizes Terapêuticas para Atenção Integral às Pessoas com IST (PCDT-IST), 2022 (Portaria SCTIE/MS nº 12/2021).",
+    "Brasil. Ministério da Saúde. Portaria SCTIE/MS nº 16, de 10/03/2026 — incorporação da doxiciclina como profilaxia pós-exposição (Doxi-PEP).",
+    "Febrasgo. Tratado de Ginecologia, 2ª ed., 2023.",
+    "CDC. Sexually Transmitted Infections Treatment Guidelines, 2021."
+   ]
+  },
+  {
+   "tema": "Rastreamento do câncer de colo (DNA-HPV)",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que rastrear com DNA-HPV",
+     "texto": [
+      "O câncer do colo do útero é causado pela infecção persistente por HPV de alto risco oncogênico; os tipos 16 e 18 respondem por cerca de 70% dos casos. A maioria das infecções é transitória e regride em até 2 anos, sobretudo em mulheres jovens. As lesões precursoras (NIC 2, NIC 3 e adenocarcinoma in situ, AIS) levam anos para progredir, e é essa janela que o rastreamento explora. Os principais fatores de risco para a persistência são tabagismo, imunossupressão (HIV, transplante), multiparidade, uso prolongado de contraceptivos orais e coinfecção por outras IST; o rastreamento deficiente é, na prática, o principal determinante da mortalidade, que é maior no Norte e no Nordeste.",
+      "O teste molecular de DNA-HPV é mais sensível que a citologia para detectar NIC 2 ou mais grave e tem valor preditivo negativo muito alto: um teste negativo dá segurança para intervalos longos. Por isso o Ministério da Saúde incorporou os testes moleculares ao SUS (Portaria SECTICS/MS nº 3, de 07/03/2024) e o INCA publicou as Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero, Parte I — rastreamento organizado com DNA-HPV oncogênico (3ª edição, 2025)."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Novo padrão: DNA-HPV oncogênico com genotipagem, de 25 a 64 anos, a cada 5 anos se negativo. Coteste (HPV + citologia juntos) NÃO é recomendado."
+      }
+     ]
+    },
+    {
+     "t": "Quem e quando rastrear",
+     "texto": [
+      "A população-alvo é de 25 a 64 anos. O início aos 25 anos é recomendação forte a partir dos 30 e condicional entre 25 e 29. Não se rastreia antes dos 25 anos, mesmo com início sexual precoce; se um teste for feito antes, o resultado não deve ser considerado. Mulheres que nunca tiveram atividade sexual não devem ser rastreadas.",
+      "O rastreamento termina quando o último teste após os 60 anos for negativo. Mulher com mais de 60 anos que nunca fez teste deve fazer um; se negativo, encerra. Quem teve NIC 2, NIC 3 ou AIS tratados continua por 25 anos após o tratamento. A prioridade na busca ativa são as mulheres de 30 a 49 anos com citologia atrasada há mais de 36 meses ou nunca feita. O status vacinal contra HPV não muda o rastreamento."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: adolescente de 19 anos com vida sexual ativa pedindo \"preventivo\" — não rastrear. Orientar vacinação, preservativo e testagem de IST."
+      }
+     ]
+    },
+    {
+     "t": "Conduta conforme o resultado",
+     "tabela": {
+      "cab": [
+       "Resultado do DNA-HPV",
+       "Conduta (INCA 2025)"
+      ],
+      "linhas": [
+       [
+        "Negativo",
+        "Repetir em 5 anos"
+       ],
+       [
+        "Positivo para HPV 16 e/ou 18",
+        "Colposcopia direta"
+       ],
+       [
+        "Positivo para outros tipos oncogênicos",
+        "Citologia reflexa na mesma amostra (sem novo pedido)"
+       ],
+       [
+        "Outros tipos + citologia ASC-US ou mais grave, ou insatisfatória",
+        "Colposcopia"
+       ],
+       [
+        "Outros tipos + citologia negativa",
+        "Repetir DNA-HPV em 12 meses"
+       ],
+       [
+        "Persistência de outros tipos por 24 meses",
+        "Colposcopia, mesmo com citologia negativa"
+       ],
+       [
+        "Inválido para todos os genótipos",
+        "Nova coleta"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Após investigação colposcópica negativa, a mulher volta ao rastreamento de rotina em 5 anos."
+      }
+     ]
+    },
+    {
+     "t": "Situações especiais",
+     "texto": [
+      "Mulheres com HIV ou imunossuprimidas (transplantadas, em uso de imunossupressores) iniciam o rastreamento após o início da atividade sexual, em qualquer idade, não encerram aos 64 anos, repetem o teste a cada 3 anos se negativo e vão direto para colposcopia com qualquer DNA-HPV positivo.",
+      "Gestantes podem fazer o teste no pré-natal em qualquer idade gestacional, inclusive com coleta endocervical. Na pós-menopausa valem as regras gerais; se a citologia vier insatisfatória por atrofia, pode-se usar estrogênio tópico antes da colposcopia. Histerectomizadas por doença benigna, sem história de lesão de alto grau, saem do rastreamento; se a histerectomia foi por lesão precursora ou câncer, o seguimento continua por pelo menos 25 anos."
+     ]
+    },
+    {
+     "t": "Autocoleta e transição da citologia",
+     "texto": [
+      "A amostra pode ser coletada por médico, enfermeiro ou pela própria mulher. A autocoleta é recomendada para ampliar o acesso em situações específicas (mulheres que não comparecem, populações vulneráveis, pessoas LGBTQIAPN+), preferencialmente distribuída pelos agentes comunitários de saúde; se a amostra autocoletada vier positiva para outros tipos, é preciso nova coleta por profissional para a citologia.",
+      "A transição é gradual. Onde o teste ainda não chegou, mantém-se a citologia de 25 a 64 anos, a cada 3 anos após dois exames anuais negativos (Diretrizes de 2016). Onde já chegou, o DNA-HPV substitui a citologia na próxima data de rastreio e a citologia de rastreamento é interrompida. Mulheres com indicação de colposcopia por citologia anterior devem ser encaminhadas, sem fazer DNA-HPV. A conduta nas lesões e o tratamento estão sendo atualizados na Parte II das diretrizes (em consulta pública em 2026); até sua publicação, conferir a versão vigente."
+     ]
+    },
+    {
+     "t": "Colposcopia e tratamento das lesões",
+     "texto": [
+      "A colposcopia avalia a zona de transformação (tipos 1, 2 e 3) e guia a biópsia de achados anormais (epitélio acetobranco denso, mosaico, pontilhado grosseiro, vasos atípicos). NIC 1 em geral é seguida, pois tende a regredir. NIC 2 e NIC 3 são tratadas com exérese da zona de transformação (EZT, por alça diatérmica), que é ao mesmo tempo diagnóstica e terapêutica; em mulheres jovens com NIC 2 pode-se considerar seguimento, conforme a diretriz. AIS e suspeita de invasão exigem conização."
+     ]
+    },
+    {
+     "t": "Prevenção primária e o cenário na Bahia",
+     "texto": [
+      "A vacina HPV4 no SUS é aplicada em dose única para meninas e meninos de 9 a 14 anos desde 2024; imunossuprimidos e pessoas vivendo com HIV recebem esquema estendido (conferir faixa etária e número de doses no Calendário Nacional vigente). Estratégias de resgate de adolescentes mais velhos foram adotadas em 2025; conferir a vigência.",
+      "A implantação do DNA-HPV no SUS começou em 2025 com apoio da OPAS e, em outubro de 2026, já alcançava 26 unidades da Federação, com cerca de 153 mil amostras coletadas. Na Bahia, a oferta começou por Camaçari, na Região Metropolitana de Salvador, e deve se expandir por etapas; até lá, a maior parte dos municípios baianos segue com citologia. Os kits são produzidos pelo IBMP/Fiocruz."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Faixa etária (25–64), intervalo (5 anos com DNA-HPV; 3 anos com citologia) e quem não rastrear (< 25, sem atividade sexual, histerectomia por doença benigna).",
+      "Fluxo do resultado: 16/18 → colposcopia; outros tipos → citologia reflexa; citologia negativa → repetir em 1 ano.",
+      "Imunossuprimida/HIV: início com a atividade sexual, intervalo de 3 anos, qualquer positivo → colposcopia, não encerra.",
+      "Questão de gestão (Preventiva): busca ativa de 30–49 anos com exame atrasado, papel do ACS na autocoleta, indicador de cobertura.",
+      "Coteste e citologia junto com DNA-HPV: alternativa errada."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "\"16/18 vai direto; o resto lê a lâmina\": 16 ou 18 = colposcopia; outros tipos = citologia reflexa."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "INCA/MS. Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero. Parte I: rastreamento organizado utilizando testes moleculares para detecção de DNA-HPV oncogênico. 3ª ed., 2025.",
+    "Brasil. Portaria SECTICS/MS nº 3, de 07/03/2024 (incorporação dos testes moleculares de DNA-HPV); Relatório Conitec nº 878/2024.",
+    "INCA. Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero, 2ª ed., 2016 (citologia, transição).",
+    "Conitec. Relatório preliminar — Rastreamento do câncer do colo do útero, Parte II (CP nº 57/2026).",
+    "Agência Gov/MS. Teste para detecção precoce do câncer do colo do útero já está disponível em 26 estados, 28/10/2026; Bahia Notícias, 30/10/2026 (oferta em Camaçari)."
+   ]
+  },
+  {
+   "tema": "Câncer de mama e rastreamento",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Epidemiologia e fatores de risco",
+     "texto": [
+      "O câncer de mama é o mais incidente e a principal causa de morte por câncer entre as mulheres brasileiras, excluído o câncer de pele não melanoma. A incidência aumenta com a idade, especialmente após os 50 anos, e cerca de 1% dos casos ocorre em homens.",
+      "Os fatores de risco refletem a exposição estrogênica ao longo da vida e a predisposição genética. Os fatores hormonais (menarca precoce, menopausa tardia, nuliparidade, primeira gestação após os 30 anos, terapia hormonal combinada prolongada) aumentam pouco o risco individual; já mutações em BRCA1/BRCA2 (risco cumulativo muito elevado), outras síndromes hereditárias (TP53, PALB2), radioterapia torácica antes dos 30 anos e história de hiperplasia atípica ou carcinoma lobular in situ elevam muito o risco. Obesidade pós-menopausa, sedentarismo e álcool são modificáveis; amamentação e atividade física protegem."
+     ]
+    },
+    {
+     "t": "Rastreamento no SUS: o que mudou",
+     "texto": [
+      "Em setembro de 2025 o Ministério da Saúde ampliou o rastreamento: a mamografia bienal para mulheres assintomáticas passou a ir de 50 a 74 anos (antes, 50 a 69). Para as mulheres de 40 a 49 anos, o rastreamento populacional organizado não é recomendado, mas o acesso à mamografia não pode ser restringido: o exame é feito por demanda, após decisão compartilhada, com informação sobre benefícios e riscos (sobrediagnóstico, falso-positivos, biópsias desnecessárias). A Nota Técnica Conjunta nº 360/2026 (Outubro Rosa) reafirmou essa orientação e lembrou que a faixa do indicador de desempenho da APS não deve limitar o acesso de 70 a 74 anos.",
+      "A Lei 11.664/2008 garante a mamografia pelo SUS a partir dos 40 anos. A Lei 13.896/2019 fixa prazo de até 30 dias para os exames de diagnóstico quando há suspeita de câncer, e a Lei 12.732/2012 garante o início do tratamento em até 60 dias após o diagnóstico. Sociedades médicas (SBM, CBR e Febrasgo) recomendam mamografia anual a partir dos 40 anos; em prova, siga o que o enunciado pede (MS x sociedades)."
+     ],
+     "tabela": {
+      "cab": [
+       "Grupo",
+       "Ministério da Saúde/INCA",
+       "SBM/CBR/Febrasgo"
+      ],
+      "linhas": [
+       [
+        "40–49 anos, risco habitual",
+        "Por demanda, decisão compartilhada (sem rastreamento organizado)",
+        "Mamografia anual"
+       ],
+       [
+        "50–74 anos, risco habitual",
+        "Mamografia bienal (rastreamento organizado)",
+        "Mamografia anual"
+       ],
+       [
+        "≥ 75 anos",
+        "Decisão individual (não incluído no rastreamento organizado)",
+        "Enquanto expectativa de vida > 7 anos"
+       ],
+       [
+        "Alto risco (BRCA, RT torácica, risco ≥ 20%)",
+        "Acompanhamento em serviço especializado",
+        "Mamografia + RM anuais a partir dos 25–30 anos (conferir consenso)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "SUS hoje: 50–74 anos bienal; 40–49 por demanda com decisão compartilhada. Autoexame NÃO é método de rastreamento; o MS estimula o \"conhecimento do próprio corpo\"."
+      }
+     ]
+    },
+    {
+     "t": "BI-RADS e investigação",
+     "texto": [
+      "O laudo mamográfico segue o BI-RADS (ACR, 5ª edição): 0 = inconclusivo, completar com outro exame; 1 = negativo; 2 = achado benigno; 3 = provavelmente benigno (risco < 2%), controle em 6 meses; 4 = suspeito (4A, 4B, 4C), biópsia; 5 = altamente suspeito (≥ 95%), biópsia; 6 = câncer já comprovado. Achados suspeitos clássicos são nódulo espiculado, microcalcificações pleomórficas ou lineares finas e ramificadas, e distorção arquitetural.",
+      "Mulher com nódulo palpável não está em rastreamento: é investigação diagnóstica. Abaixo de 30–35 anos, começa-se pela ultrassonografia; acima, mamografia mais ultrassonografia. A confirmação histológica é feita por biópsia percutânea com agulha grossa (core biopsy) ou a vácuo, guiada por imagem; a punção aspirativa com agulha fina serve para cistos e linfonodos. A imuno-histoquímica (RE, RP, HER2, Ki-67) define o subtipo e o tratamento."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "BI-RADS 3 não se biopsia de rotina: controle em 6 meses. BI-RADS 0 não é \"normal\": exige complementação."
+      }
+     ]
+    },
+    {
+     "t": "Tipos histológicos e subtipos moleculares",
+     "texto": [
+      "O carcinoma invasivo de tipo não especial (antigo ductal invasivo) é o mais comum; o lobular invasivo tende à multicentricidade e bilateralidade e perde a E-caderina. O carcinoma ductal in situ é lesão não invasiva, frequentemente detectada por microcalcificações. A doença de Paget do mamilo (lesão eczematosa unilateral que não melhora) associa-se a carcinoma subjacente. O carcinoma inflamatório (pele em casca de laranja, eritema em mais de um terço da mama, evolução rápida) é sempre T4d e pode ser confundido com mastite."
+     ],
+     "tabela": {
+      "cab": [
+       "Subtipo",
+       "Perfil",
+       "Prognóstico e tratamento sistêmico"
+      ],
+      "linhas": [
+       [
+        "Luminal A",
+        "RE+ e/ou RP+, HER2−, Ki-67 baixo",
+        "Melhor prognóstico; hormonioterapia"
+       ],
+       [
+        "Luminal B",
+        "RE+, HER2− com Ki-67 alto ou HER2+",
+        "Hormonioterapia ± quimioterapia (± anti-HER2)"
+       ],
+       [
+        "HER2 superexpresso",
+        "RE−, RP−, HER2+",
+        "Agressivo; quimioterapia + trastuzumabe"
+       ],
+       [
+        "Triplo-negativo",
+        "RE−, RP−, HER2−",
+        "Pior prognóstico, mais em jovens e BRCA1; quimioterapia"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Estadiamento e princípios do tratamento",
+     "texto": [
+      "O estadiamento segue o TNM da AJCC (8ª edição), que incorpora grau e biomarcadores. Exames de estadiamento sistêmico (tomografia, cintilografia óssea) são reservados para doença localmente avançada (estádio III), sintomas ou alterações laboratoriais.",
+      "O tratamento local é a cirurgia conservadora (setorectomia/quadrantectomia com margens livres) seguida obrigatoriamente de radioterapia, ou a mastectomia. A axila é estadiada pela biópsia do linfonodo sentinela quando clinicamente negativa; o esvaziamento axilar fica para axila comprometida. A quimioterapia neoadjuvante é preferida em tumores localmente avançados, HER2+ e triplo-negativos, permitindo cirurgia conservadora e avaliando a resposta. Hormonioterapia adjuvante por 5 a 10 anos: tamoxifeno na pré-menopausa (risco de câncer de endométrio e TEV) e inibidor de aromatase na pós-menopausa (perda óssea, artralgia). A reconstrução mamária é direito garantido pela Lei 9.797/1999 e pode ser imediata."
+     ]
+    },
+    {
+     "t": "Câncer hereditário",
+     "texto": [
+      "Sinais de alerta para síndrome hereditária: câncer de mama antes dos 50 anos, bilateral, triplo-negativo em jovem, câncer de mama masculino, câncer de ovário em qualquer idade na família, múltiplos casos na mesma linhagem e ascendência judaica asquenaze. Essas pacientes devem ser encaminhadas para aconselhamento genético. Em portadoras de BRCA, discute-se mastectomia redutora de risco e salpingo-ooforectomia redutora de risco após a prole constituída. Em 2026 o SUS anunciou a incorporação de teste genético para mutações hereditárias associadas ao câncer de mama; conferir os critérios de elegibilidade publicados."
+     ]
+    },
+    {
+     "t": "Bahia e organização da rede",
+     "texto": [
+      "Na Bahia, os municípios ofertam a mamografia pela APS e por unidades móveis, com tratamento oncológico concentrado em centros habilitados (CACON/UNACON) em Salvador, Feira de Santana, Vitória da Conquista, Itabuna e outras regiões. Questões de Preventiva podem explorar o indicador de cobertura, a busca ativa de faltosas e o cumprimento dos prazos das Leis 13.896/2019 e 12.732/2012."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Faixas etárias do MS (50–74 bienal; 40–49 por demanda) versus sociedades (anual a partir de 40).",
+      "Conduta por BI-RADS: 0 complementar, 3 controle em 6 meses, 4 e 5 biópsia.",
+      "Nódulo palpável em jovem: ultrassonografia primeiro; diagnóstico por core biopsy.",
+      "Associação subtipo–tratamento: RE+ → hormonioterapia; HER2+ → trastuzumabe; triplo-negativo → quimioterapia.",
+      "Mastite que não melhora com antibiótico em não lactante = pensar em carcinoma inflamatório e biopsiar."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Prazos da lei: \"30 para saber, 60 para tratar\" (Lei 13.896/2019 e Lei 12.732/2012)."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Ministério da Saúde. Nota Técnica Conjunta nº 360/2026-DGCI/DESF/DEPROS/SAPS/MS (Outubro Rosa 2026; rastreamento 50–74 anos bienal, 40–49 por demanda).",
+    "Ministério da Saúde. Anúncio de ampliação da faixa etária da mamografia (23/09/2025); Nota Técnica nº 626/2025-CGCAN/DECAN/SAES/MS (citada na NT 360/2026).",
+    "INCA. Diretrizes para a Detecção Precoce do Câncer de Mama no Brasil, 2015.",
+    "Leis 11.664/2008, 12.732/2012, 13.896/2019 e 9.797/1999.",
+    "ACR. BI-RADS Atlas, 5ª ed., 2013; AJCC Cancer Staging Manual, 8ª ed.",
+    "Recomendações do CBR, SBM e Febrasgo para o rastreamento do câncer de mama (2023)."
+   ]
+  },
+  {
+   "tema": "Câncer de endométrio e ovário",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Câncer de endométrio: quem tem risco",
+     "texto": [
+      "É o câncer ginecológico mais comum em países de alta renda e incide sobretudo após a menopausa. O principal mecanismo do tipo mais frequente (endometrioide) é o estímulo estrogênico sem oposição da progesterona: obesidade (aromatização periférica), anovulação crônica e SOP, nuliparidade, menopausa tardia, terapia estrogênica isolada sem progestagênio, tamoxifeno, diabetes e síndrome de Lynch (câncer colorretal e endometrial hereditários, por defeito no reparo de mismatch). Contraceptivos combinados, DIU-LNG, multiparidade e atividade física protegem.",
+      "A hiperplasia endometrial é a lesão precursora. A classificação da OMS divide em hiperplasia sem atipia (baixo risco, tratada com progestagênio, de preferência DIU-LNG, e correção do fator de risco) e hiperplasia atípica/neoplasia intraepitelial endometrial (risco alto de câncer concomitante; tratamento é histerectomia, com progestagênio reservado a quem deseja gestar)."
+     ]
+    },
+    {
+     "t": "Sangramento pós-menopausa: a porta de entrada",
+     "texto": [
+      "Todo sangramento após a menopausa deve ser investigado, porque cerca de 10% corresponde a câncer de endométrio. A ultrassonografia transvaginal é o exame inicial: espessura endometrial de até 4 mm em mulher sem terapia hormonal tem alto valor preditivo negativo (ACOG). Espessura maior, sangramento persistente ou recorrente e endométrio mal visualizado exigem amostragem do endométrio, por biópsia ambulatorial (Pipelle) ou histeroscopia com biópsia dirigida, que é o padrão de referência. Mulheres em uso de tamoxifeno não fazem ultrassonografia de rotina sem sangramento."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "O corte de 4 mm vale para pós-menopausa com sangramento. Endométrio espesso ASSINTOMÁTICO achado ao acaso não segue o mesmo corte; não há indicação de rastreamento populacional do câncer de endométrio."
+      }
+     ]
+    },
+    {
+     "t": "Classificação e estadiamento do endométrio",
+     "texto": [
+      "A classificação clássica separava o tipo I (endometrioide, estrogênio-dependente, bom prognóstico) do tipo II (seroso, células claras, carcinossarcoma; mulheres mais velhas, atrofia, agressivo). Hoje usa-se a classificação molecular (TCGA/ProMisE) em quatro grupos: POLE mutado (excelente prognóstico), deficiência de reparo de mismatch (MMRd, rastrear Lynch), sem perfil molecular específico (NSMP) e p53 anormal (pior prognóstico).",
+      "O estadiamento é cirúrgico. A FIGO 2023 incorporou tipo histológico agressivo ou não, invasão linfovascular substancial e perfil molecular: um tumor POLE mutado restrito ao corpo é rebaixado (IAm POLEmut), e um p53 anormal com invasão miometrial é elevado (IICm p53abn). O tratamento-padrão é a histerectomia total com salpingo-ooforectomia bilateral, preferencialmente minimamente invasiva, com estadiamento linfonodal por linfonodo sentinela; a adjuvância (braquiterapia, radioterapia, quimioterapia, imunoterapia) depende do risco."
+     ]
+    },
+    {
+     "t": "Câncer de ovário: o mais letal",
+     "texto": [
+      "O câncer epitelial de ovário é o tumor ginecológico de maior letalidade, porque costuma ser diagnosticado em estádio avançado (III ou IV), com sintomas vagos: distensão abdominal, saciedade precoce, dor pélvica, ascite. O carcinoma seroso de alto grau, a forma mais comum, origina-se em grande parte nas fímbrias da tuba uterina, o que justifica a salpingectomia oportunística em cirurgias pélvicas.",
+      "Fatores de risco: idade, história familiar, mutações BRCA1/2 e síndrome de Lynch, nuliparidade, endometriose (tipos células claras e endometrioide). Proteção: contraceptivos combinados, gestação, amamentação, laqueadura e salpingectomia. Não existe rastreamento eficaz para a população geral: CA-125 e ultrassonografia periódicos não reduziram mortalidade e não são recomendados."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Portadora de BRCA: salpingo-ooforectomia redutora de risco após a prole constituída, em geral 35–40 anos (BRCA1) e 40–45 anos (BRCA2)."
+      }
+     ]
+    },
+    {
+     "t": "Massa anexial e tipos histológicos",
+     "texto": [
+      "Na avaliação de massa anexial, sugerem malignidade: componente sólido, septos espessos, projeções papilíferas, vascularização interna ao Doppler, bilateralidade, ascite e implantes peritoneais. Sistemas como as regras simples da IOTA e o O-RADS padronizam o risco. O CA-125 eleva-se no carcinoma epitelial, mas também em endometriose, miomas, DIP, gestação e menstruação, o que reduz seu valor na pré-menopausa. Cisto simples unilocular em pós-menopausa, pequeno, pode ser acompanhado."
+     ],
+     "tabela": {
+      "cab": [
+       "Grupo",
+       "Exemplos",
+       "Pistas de prova"
+      ],
+      "linhas": [
+       [
+        "Epitelial (≈ 90%)",
+        "Seroso de alto grau, mucinoso, endometrioide, células claras",
+        "Pós-menopausa; CA-125; ascite; carcinomatose"
+       ],
+       [
+        "Células germinativas",
+        "Teratoma maduro (cisto dermoide), disgerminoma, tumor do seio endodérmico, coriocarcinoma",
+        "Jovens; dermoide é o tumor ovariano mais comum na menacme; marcadores: LDH (disgerminoma), AFP (seio endodérmico), β-hCG (coriocarcinoma)"
+       ],
+       [
+        "Cordão sexual-estroma",
+        "Tumor de células da granulosa, Sertoli-Leydig, fibroma",
+        "Granulosa: estrogênio (puberdade precoce, sangramento pós-menopausa, hiperplasia), inibina; Sertoli-Leydig: virilização; fibroma: síndrome de Meigs"
+       ],
+       [
+        "Metastático",
+        "Tumor de Krukenberg",
+        "Bilateral, células em anel de sinete; primário gástrico"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Estadiamento e tratamento do ovário",
+     "texto": [
+      "O estadiamento também é cirúrgico (FIGO 2014): I, restrito aos ovários; II, extensão pélvica; III, peritônio extrapélvico e/ou linfonodos retroperitoneais; IV, metástases a distância (derrame pleural com citologia positiva, parênquima hepático). O tratamento do carcinoma epitelial avançado combina cirurgia citorredutora com o objetivo de não deixar doença residual macroscópica e quimioterapia com carboplatina e paclitaxel; quando a citorredução primária completa não é viável, faz-se quimioterapia neoadjuvante seguida de cirurgia de intervalo. Inibidores de PARP (olaparibe e outros) são usados na manutenção, especialmente com mutação BRCA ou deficiência de recombinação homóloga. Toda paciente com carcinoma epitelial de ovário deve ser encaminhada para teste genético.",
+      "Nos tumores germinativos de jovens, a cirurgia preservadora de fertilidade (salpingo-ooforectomia unilateral) é a regra, e a quimioterapia com BEP tem altas taxas de cura."
+     ]
+    },
+    {
+     "t": "Síndrome de Lynch e prevenção",
+     "texto": [
+      "A síndrome de Lynch é autossômica dominante, causada por mutações nos genes de reparo de mismatch (MLH1, MSH2, MSH6, PMS2) ou em EPCAM. As portadoras têm risco elevado de câncer colorretal, de endométrio (que muitas vezes é o primeiro tumor, o \"sentinela\") e de ovário, além de tumores de estômago, intestino delgado, vias urinárias e vias biliares. Por isso, recomenda-se testar todo câncer de endométrio e colorretal para deficiência de reparo (imuno-histoquímica das proteínas MMR ou instabilidade de microssatélites) e encaminhar ao aconselhamento genético quando alterado.",
+      "Nas portadoras, discute-se histerectomia com salpingo-ooforectomia bilateral redutora de risco após a prole constituída, em geral a partir dos 40 anos (varia conforme o gene), e colonoscopia periódica. Na população geral, a prevenção do câncer de endométrio passa por controle do peso, tratamento da anovulação crônica com progestagênio (ou contraceptivo combinado) e uso de progestagênio associado sempre que se prescreve estrogênio a mulher com útero."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Estrogênio na mulher COM útero = sempre associar progestagênio. Estrogênio isolado só em histerectomizadas."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Sangramento pós-menopausa + obesidade/diabetes: USG TV; endométrio > 4 mm → biópsia/histeroscopia.",
+      "Hiperplasia com atipia → histerectomia (ou progestagênio se deseja gestar).",
+      "Lynch: câncer colorretal jovem + endométrio na família; tumor MMRd.",
+      "Massa anexial com ascite e derrame pleural que regridem após retirada de fibroma = síndrome de Meigs.",
+      "Jovem com massa anexial e LDH alto = disgerminoma; AFP alta = seio endodérmico.",
+      "Rastreamento do câncer de ovário com CA-125 + USG: alternativa errada."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Fatores do endométrio — \"estrogênio sem oposição\": Obesidade, Anovulação/SOP, Nuliparidade, Tamoxifeno, Estrogênio isolado, Lynch."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "FIGO. Staging of endometrial cancer: 2023 (Berek JS et al., Int J Gynecol Obstet 2023).",
+    "FIGO. Staging classification for cancer of the ovary, fallopian tube, and peritoneum, 2014.",
+    "WHO Classification of Female Genital Tumours, 5ª ed., 2020.",
+    "ACOG Committee Opinion nº 734 — role of transvaginal ultrasonography in postmenopausal bleeding, 2018 (reafirmada).",
+    "USPSTF. Screening for Ovarian Cancer, 2018; NCCN Genetic/Familial High-Risk Assessment (salpingo-ooforectomia redutora de risco).",
+    "Febrasgo. Tratado de Ginecologia, 2ª ed., 2023; Berek & Novak's Gynecology, 16ª ed.",
+    "NCCN Guidelines — Genetic/Familial High-Risk Assessment: Colorectal, Endometrial and Gastric (síndrome de Lynch)."
+   ]
+  },
+  {
+   "tema": "Doenças benignas da mama",
+   "area": "Ginecologia e Obstetrícia",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "A maior parte das queixas mamárias no consultório é benigna: dor, nódulos, alterações funcionais, descarga papilar e processos inflamatórios. O papel do médico é diferenciar o que é fisiológico do que precisa de investigação, sem deixar passar um câncer e sem submeter a mulher a exames e biópsias desnecessários. A ferramenta central é o tripé exame clínico + imagem + histologia (quando indicada): se os três forem concordantes e benignos, a conduta pode ser conservadora.",
+      "A imagem inicial depende da idade: abaixo de 30–35 anos, ultrassonografia (mama densa, baixa exposição); acima, mamografia associada à ultrassonografia. O laudo usa o BI-RADS, e a conduta segue a categoria."
+     ],
+     "tabela": {
+      "cab": [
+       "BI-RADS",
+       "Significado",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "0",
+        "Inconclusivo",
+        "Complementar (USG, incidências adicionais, comparação)"
+       ],
+       [
+        "1",
+        "Negativo",
+        "Rotina conforme idade"
+       ],
+       [
+        "2",
+        "Benigno (cisto simples, fibroadenoma calcificado, linfonodo intramamário)",
+        "Rotina"
+       ],
+       [
+        "3",
+        "Provavelmente benigno (< 2% de malignidade)",
+        "Controle em 6 meses (e seguimento por 2–3 anos)"
+       ],
+       [
+        "4 (A, B, C)",
+        "Suspeito",
+        "Biópsia"
+       ],
+       [
+        "5",
+        "Altamente suspeito (≥ 95%)",
+        "Biópsia"
+       ],
+       [
+        "6",
+        "Malignidade comprovada",
+        "Tratamento"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Mastalgia",
+     "texto": [
+      "A dor mamária cíclica é a queixa mais comum: bilateral, difusa, pior nos quadrantes superolaterais e na fase lútea, melhora com a menstruação. Decorre da resposta hormonal normal do tecido e quase nunca indica câncer. A mastalgia acíclica é mais localizada e pode ter causa extramamária (costocondrite — síndrome de Tietze, dor muscular, radiculopatia, angina).",
+      "A conduta de primeira linha é tranquilizar a paciente após exame normal (a orientação verbal resolve a maioria dos casos), sutiã adequado, analgésico simples ou anti-inflamatório tópico. Casos graves e refratários podem receber tamoxifeno em dose baixa ou danazol por curto período, com atenção aos efeitos adversos. Não há evidência para vitamina E, óleo de prímula ou restrição de metilxantinas."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Mastalgia isolada, com exame normal, não exige exame de imagem fora do rastreamento indicado para a idade. Mastalgia focal persistente + achado ao exame: investigar."
+      }
+     ]
+    },
+    {
+     "t": "Fibroadenoma e tumor filoides",
+     "texto": [
+      "O fibroadenoma é o tumor benigno mais comum da mama em mulheres jovens (15–35 anos). É um nódulo fibroepitelial bem delimitado, elástico, móvel (\"foge\" ao toque) e indolor. Na ultrassonografia é oval, circunscrito, paralelo à pele. Pode crescer na gestação e regredir/calcificar na menopausa (calcificações grosseiras em \"pipoca\").",
+      "Com tripé concordante em mulher jovem, a conduta pode ser seguimento clínico e ecográfico. Indica-se biópsia ou exérese se houver crescimento rápido, tamanho grande (em geral > 3 cm, conforme serviço), achado discordante, idade mais avançada ou desejo da paciente. O principal diferencial é o tumor filoides: também fibroepitelial, mas de crescimento rápido, frequentemente volumoso, em mulheres em torno dos 40–50 anos, podendo ser benigno, limítrofe ou maligno; o tratamento é exérese com margens livres, sem necessidade de abordagem axilar."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Fibroadenoma gigante ou juvenil em adolescente também existe: crescimento rápido em adolescente não é sinônimo de filoides, mas exige exérese."
+      }
+     ]
+    },
+    {
+     "t": "Cistos e alterações funcionais benignas",
+     "texto": [
+      "Os cistos são mais frequentes na perimenopausa (35–50 anos). O cisto simples (anecoico, paredes finas, reforço acústico posterior) é BI-RADS 2: não precisa de seguimento especial; a punção aspirativa fica para cistos dolorosos ou volumosos. O líquido turvo ou esverdeado pode ser descartado; o sanguinolento vai para citologia. Indicam investigação: cisto complexo com componente sólido (BI-RADS 4), recidiva rápida após punção, massa residual após o esvaziamento ou conteúdo hemorrágico.",
+      "As alterações funcionais benignas da mama (antigamente \"doença fibrocística\") incluem adensamentos, microcistos e dor cíclica; não são doença e não aumentam o risco de câncer. O que eleva o risco são as lesões proliferativas com atipia (hiperplasia ductal ou lobular atípica) e o carcinoma lobular in situ, marcadores de risco que pedem seguimento rigoroso e, às vezes, quimioprevenção."
+     ]
+    },
+    {
+     "t": "Descarga papilar",
+     "texto": [
+      "A descarga fisiológica é bilateral, multiductal, provocada pela expressão, clara, leitosa ou esverdeada. A galactorreia (leitosa bilateral fora da lactação) é investigada com β-hCG, prolactina, TSH e revisão de medicamentos (antipsicóticos, metoclopramida, antidepressivos), lembrando do prolactinoma.",
+      "A descarga patológica é unilateral, uniductal, espontânea, serosa ou sanguinolenta (\"água de rocha\"). A causa mais comum é o papiloma intraductal, lesão benigna retroareolar, mas o carcinoma deve ser excluído, principalmente após os 50 anos. A investigação inclui mamografia e ultrassonografia (e ressonância ou ductografia quando a imagem é negativa); o tratamento é a exérese seletiva do ducto comprometido (ressecção ductal) para diagnóstico histológico."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Uniductal + unilateral + espontânea + sanguinolenta/cristalina = patológica → imagem e ressecção do ducto. Bilateral + multiductal + à expressão = fisiológica."
+      }
+     ]
+    },
+    {
+     "t": "Mastites e abscessos",
+     "texto": [
+      "A mastite lactacional (puerperal) ocorre geralmente nas primeiras semanas após o parto, por estase de leite e entrada de bactérias pelas fissuras; o principal agente é Staphylococcus aureus. Apresenta-se com dor, calor, eritema em cunha, febre e mal-estar. A conduta é manter a amamentação (inclusive na mama afetada, o leite não faz mal ao bebê), esvaziar bem a mama, corrigir a pega, analgesia e anti-inflamatório; antibiótico antiestafilocócico (cefalexina ou dicloxacilina, por 10 a 14 dias) se os sintomas não melhoram em 12–24 h ou se o quadro é grave.",
+      "O abscesso mamário (área flutuante, dor persistente, febre apesar do antibiótico) é confirmado pela ultrassonografia e tratado preferencialmente com aspiração por agulha guiada (repetida se necessário) ou drenagem cirúrgica, mantendo o antibiótico; a amamentação continua na mama contralateral e, em geral, na afetada se a incisão estiver longe da aréola.",
+      "A mastite não lactacional periductal (abscesso subareolar recidivante, doença de Zuska) está muito associada ao tabagismo, cursa com fístulas periareolares e recidiva; o tratamento definitivo é a ressecção dos ductos principais e cessar o tabagismo. A mastite granulomatosa idiopática exige biópsia para excluir carcinoma e tuberculose."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Mama vermelha, edemaciada e endurecida em mulher que NÃO amamenta e não melhora com antibiótico = biópsia de pele para afastar carcinoma inflamatório."
+      }
+     ]
+    },
+    {
+     "t": "Outras situações",
+     "itens": [
+      "Necrose gordurosa: após trauma ou cirurgia (inclusive radioterapia e reconstrução); pode simular câncer (nódulo endurecido, retração); a imagem com cistos oleosos ajuda; na dúvida, biópsia.",
+      "Ginecomastia: proliferação do tecido glandular no homem; fisiológica no neonato, na puberdade e no idoso; investigar medicamentos (espironolactona, finasterida), cirrose, hipogonadismo, tumores produtores de hCG ou estrogênio; unilateral, endurecida e excêntrica → excluir câncer de mama masculino.",
+      "Mama acessória (polimastia) e mamilo extranumerário (politelia): ao longo da linha mamária, mais comum na axila."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Jovem de 20 anos com nódulo móvel, elástico, indolor: fibroadenoma; conduta inicial USG; seguimento se tripé concordante.",
+      "Nódulo que cresceu rápido em mulher de 45 anos com USG de lesão fibroepitelial: pensar em filoides; exérese com margens, sem axila.",
+      "Descarga uniductal sanguinolenta: papiloma intraductal é a causa mais comum, mas a conduta é investigar e ressecar o ducto.",
+      "Puérpera com mastite: NÃO suspender a amamentação; antibiótico antiestafilocócico; abscesso → aspiração/drenagem.",
+      "Cisto simples: BI-RADS 2; punção só se sintomático.",
+      "Discursiva: \"cite três características da descarga papilar suspeita\"."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Descarga suspeita \"U-U-E-S\": Unilateral, Uniductal, Espontânea, Sanguinolenta (ou cristalina)."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Febrasgo. Tratado de Ginecologia, 2ª ed., 2023 — seção Mastologia.",
+    "ACR. BI-RADS Atlas, 5ª ed., 2013.",
+    "Brasil. Ministério da Saúde. Caderno de Atenção Básica nº 23 — Saúde da criança: aleitamento materno e alimentação complementar, 2ª ed., 2015 (mastite e abscesso).",
+    "Academy of Breastfeeding Medicine. Clinical Protocol #36: The Mastitis Spectrum, 2022.",
+    "INCA. Controle do câncer de mama: documento de consenso; Parâmetros técnicos para rastreamento e investigação diagnóstica (MS/INCA).",
+    "Harris JR et al. Diseases of the Breast, 6ª ed."
+   ]
+  },
+  {
+   "tema": "Reanimação neonatal",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa e o que é novo",
+     "texto": [
+      "Cerca de 1 em cada 10 recém-nascidos precisa de ajuda para iniciar a respiração ao nascer, e uma pequena fração precisa de manobras avançadas. A asfixia perinatal segue entre as principais causas de morte neonatal precoce no Brasil, e a ventilação adequada no primeiro minuto é a intervenção que mais salva vidas.",
+      "A Sociedade Brasileira de Pediatria, pelo Programa de Reanimação Neonatal (PRN-SBP), publicou em 2026 as diretrizes do ciclo 2026–2030 (RN ≥ 34 semanas e RN < 34 semanas), atualizadas a partir das recomendações do ILCOR de outubro de 2025. Destaques: estímulo tátil antes de clampear no RN sem boa vitalidade, ordenha do cordão como opção quando não há resposta, VPP em ar ambiente no RN ≥ 34 semanas e início da VPP com O2 a 60% no RN < 34 semanas."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Minuto de Ouro: iniciar a VPP nos primeiros 60 segundos de vida. Cada 30 s de atraso aumenta em 16% o risco de morte ou internação prolongada."
+      }
+     ]
+    },
+    {
+     "t": "Preparo e avaliação inicial",
+     "texto": [
+      "Antes de todo parto: anamnese materna (fatores de risco), sala aquecida a 23–25 °C, material testado (calor radiante, aspirador, balão autoinflável e/ou ventilador mecânico manual em T, máscaras, laringoscópio, máscara laríngea, oxímetro, monitor cardíaco, medicações) e pelo menos um profissional capacitado em reanimação neonatal dedicado ao RN; se houver fatores de risco, um médico apto a intubar e fazer todas as manobras presente.",
+      "Ao nascer, a avaliação define a vitalidade: o RN respira ou chora e tem tônus em flexão? Se sim (boa vitalidade), independentemente do aspecto do líquido amniótico, ele vai para o contato pele a pele com a mãe, com clampeamento do cordão após pelo menos 60 segundos. Se não, aplica-se estímulo tátil no dorso por cerca de 15 segundos ainda com o cordão intacto: se começar a respirar, clampear após pelo menos 60 segundos; se continuar em apneia, respiração irregular ou flácido, clampear e levar à mesa de reanimação (a ordenha do cordão, comprimindo cerca de 20 cm em direção ao RN 3 vezes, é uma opção)."
+     ]
+    },
+    {
+     "t": "Passos iniciais e avaliação",
+     "texto": [
+      "Sob calor radiante, em até 30 segundos: manter a temperatura (meta axilar 36,5–37,5 °C, evitando > 38 °C), posicionar a cabeça em leve extensão, aspirar boca e narinas apenas se houver obstrução por secreções (sonda 8–10, pressão 80–100 mmHg), secar e desprezar campos úmidos. Aspiração de rotina não é recomendada, nem a laringoscopia com aspiração traqueal no líquido meconial.",
+      "A seguir, avaliam-se respiração e frequência cardíaca. A FC é o principal indicador de resposta: inicialmente por ausculta do precórdio por 6 segundos multiplicada por 10; uma vez indicada a VPP, usa-se o monitor cardíaco de 3 eletrodos (mais rápido e confiável) e o oxímetro no membro superior direito (pré-ductal)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Mecônio NÃO muda o fluxo: RN com boa vitalidade vai para a mãe; RN sem vitalidade recebe passos iniciais e VPP no Minuto de Ouro, sem aspiração traqueal de rotina."
+      }
+     ]
+    },
+    {
+     "t": "Ventilação com pressão positiva",
+     "texto": [
+      "A VPP está indicada se, após os passos iniciais, houver apneia, respiração irregular e/ou FC < 100 bpm. No RN ≥ 34 semanas inicia-se com ar ambiente (21%); no RN < 34 semanas, com O2 a 60% (exige blender). A oferta de O2 é ajustada em 20% a cada 30 segundos conforme a SpO2 pré-ductal alvo. Frequência de 30 a 60 ventilações por minuto, pressão inspiratória inicial de 20–30 cmH2O (aumentar de 5 em 5, máximo 40) e PEEP de 5 cmH2O quando se usa ventilador em T.",
+      "A VPP efetiva é a que faz o tórax se expandir. Se a FC não sobe, revisar a técnica: ajuste da máscara à face, permeabilidade das vias aéreas (reposicionar, aspirar, abrir a boca) e aumento da pressão. Se a ventilação com máscara não for efetiva, usar máscara laríngea (nº 1, para RN de 2 a 5 kg) ou intubação traqueal; cada tentativa de intubação dura no máximo 30 segundos. Interrompe-se a VPP quando o RN apresenta respiração espontânea regular e FC ≥ 100 bpm."
+     ],
+     "tabela": {
+      "cab": [
+       "Minutos de vida",
+       "SpO2 pré-ductal alvo"
+      ],
+      "linhas": [
+       [
+        "2 min",
+        "65–70%"
+       ],
+       [
+        "3 min",
+        "70–75%"
+       ],
+       [
+        "4 min",
+        "75–80%"
+       ],
+       [
+        "5 min",
+        "80–85%"
+       ],
+       [
+        "10 min",
+        "85–95%"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Massagem cardíaca, medicações e volume",
+     "texto": [
+      "A massagem cardíaca é iniciada se a FC permanecer < 60 bpm após 30 segundos de VPP com técnica adequada (preferencialmente já com via aérea avançada). Técnica dos dois polegares sobre o terço inferior do esterno, deprimindo 1/3 do diâmetro anteroposterior, sempre coordenada com a ventilação na relação 3:1 (90 compressões e 30 ventilações por minuto) e O2 a 100%. Reavaliar após 60 segundos; suspender a massagem quando a FC for > 60 bpm.",
+      "Se a FC persistir < 60 bpm apesar de VPP e massagem adequadas, administra-se adrenalina, de preferência por via intravascular (cateter venoso umbilical ou intraóssea). A diluição é 1 mL da ampola de 1 mg/mL em 9 mL de soro fisiológico (0,1 mg/mL)."
+     ],
+     "tabela": {
+      "cab": [
+       "Medicação",
+       "Dose (SBP 2026)",
+       "Observações"
+      ],
+      "linhas": [
+       [
+        "Adrenalina IV/IO",
+        "0,01–0,03 mg/kg (na prática 0,02 mg/kg = 0,2 mL/kg da solução diluída)",
+        "Repetir a cada 3–5 min"
+       ],
+       [
+        "Adrenalina endotraqueal",
+        "0,05–0,10 mg/kg (na prática 0,1 mg/kg), dose única",
+        "Só enquanto não há acesso vascular"
+       ],
+       [
+        "Expansor de volume (SF 0,9%)",
+        "10 mL/kg em 5–10 min, pode repetir",
+        "Se suspeita de hipovolemia (perda sanguínea, palidez, pulsos fracos) ou sem resposta"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Bicarbonato, naloxona e atropina NÃO fazem parte do algoritmo de reanimação em sala de parto."
+      }
+     ]
+    },
+    {
+     "t": "Prematuro < 34 semanas: diferenças",
+     "texto": [
+      "No prematuro, a prioridade é evitar a hipotermia e a lesão pulmonar. Sala a 23–25 °C, saco plástico envolvendo o corpo sem secar (face para fora), touca dupla e, abaixo de 30 semanas, colchão térmico químico; temperatura axilar medida a cada 10 minutos. O clampeamento segue a mesma lógica (≥ 60 s se boa vitalidade); a ordenha do cordão é contraindicada abaixo de 28 semanas.",
+      "Se o RN tem FC ≥ 100 bpm e respiração espontânea, mas com desconforto ou SpO2 abaixo do alvo, aplica-se CPAP com ventilador em T e máscara (5–6 cmH2O); o balão autoinflável não fornece CPAP. A VPP começa com O2 a 60%. Surfactante não é feito na sala de parto: está indicado no desconforto respiratório após a estabilização, de preferência nas primeiras 2 horas."
+     ]
+    },
+    {
+     "t": "Quando parar e o cenário na Bahia",
+     "texto": [
+      "Se não houver retorno da circulação espontânea após 10 a 20 minutos de reanimação avançada adequada, a decisão de interromper deve ser individualizada e discutida com a equipe e a família; Apgar 0–1 aos 10 minutos é forte preditor de morte ou sequela grave. O Apgar não é usado para decidir o início da reanimação.",
+      "Na Bahia, os cursos do PRN-SBP são oferecidos por instrutores credenciados ligados à filial estadual da SBP, e o treinamento das equipes é parte da qualificação das maternidades de referência, como a Maternidade Climério de Oliveira, da UFBA. Questões do SUS-BA gostam de casos em maternidades do interior, com um único profissional, para testar a sequência correta das manobras."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Sequência: avaliação → passos iniciais (30 s) → VPP no Minuto de Ouro → corrigir técnica → via aérea avançada → massagem 3:1 → adrenalina.",
+      "Gatilhos: VPP se apneia, respiração irregular ou FC < 100; massagem se FC < 60 após 30 s de VPP efetiva.",
+      "O2 inicial: ar ambiente no ≥ 34 semanas; 60% no < 34 semanas (SBP 2026); 100% durante a massagem.",
+      "Adrenalina IV 0,02 mg/kg (preferencial) versus endotraqueal 0,1 mg/kg.",
+      "Pegadinhas: aspirar traqueia no mecônio (errado), começar com O2 a 100% (errado), usar bicarbonato (errado)."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "\"60-100-60\": VPP nos primeiros 60 s se FC < 100; massagem se FC < 60."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Sociedade Brasileira de Pediatria/PRN-SBP. Reanimação do recém-nascido ≥ 34 semanas em sala de parto: Diretrizes 2026 (12/06/2026).",
+    "Sociedade Brasileira de Pediatria/PRN-SBP. Reanimação do recém-nascido < 34 semanas em sala de parto: Diretrizes 2026.",
+    "ILCOR Neonatal Life Support Task Force. 2025 International Consensus on CPR and ECC Science with Treatment Recommendations (Circulation/Resuscitation/Pediatrics, out/2025).",
+    "Brasil. Ministério da Saúde. Atenção à Saúde do Recém-Nascido: guia para os profissionais de saúde, vol. 1, 2ª ed., 2014."
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-vvd01",
+   "area": "go",
+   "tema": "Vulvovaginites e DIP",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 28 anos procura USF em Lauro de Freitas com corrimento acinzentado, fino e com odor desagradável, que piora após as relações. Nega prurido. Ao exame: pH vaginal 5,5 e teste das aminas positivo.",
+   "enunciado": "Qual a conduta adequada?",
+   "alternativas": [
+    "Fluconazol 150 mg VO dose única para ela e o parceiro",
+    "Metronidazol 250 mg, 2 comprimidos VO 12/12 h por 7 dias, sem tratar o parceiro",
+    "Metronidazol 2 g VO dose única para ela e o parceiro",
+    "Ceftriaxona 500 mg IM + azitromicina 1 g VO",
+    "Miconazol creme vaginal por 7 noites"
+   ],
+   "correta": 1,
+   "comentario": "Quadro de vaginose bacteriana (critérios de Amsel). Pelo PCDT-IST 2022 (MS), trata-se com metronidazol 250 mg 2 cp 12/12 h por 7 dias ou gel vaginal por 5 dias; não é IST e a parceria não precisa ser tratada."
+  },
+  {
+   "id": "f-vvd02",
+   "area": "go",
+   "tema": "Vulvovaginites e DIP",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 22 anos, usuária de DIU de cobre há 2 anos, com dor em baixo ventre há 3 dias, febre de 38,2 °C, dor à mobilização do colo e à palpação dos anexos e secreção endocervical purulenta. β-hCG negativo. USG sem coleções. Bom estado geral, tolera dieta.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Internação e antibiótico venoso",
+    "Retirar o DIU imediatamente e iniciar azitromicina",
+    "Ceftriaxona 500 mg IM dose única + doxiciclina 100 mg 12/12 h + metronidazol 500 mg 12/12 h por 14 dias, mantendo o DIU e reavaliando em 72 h",
+    "Laparoscopia diagnóstica",
+    "Fluconazol e metronidazol por 7 dias"
+   ],
+   "correta": 2,
+   "comentario": "DIP leve a moderada sem critérios de internação. PCDT-IST 2022: ceftriaxona 500 mg IM + doxiciclina 100 mg 12/12 h + metronidazol 250 mg 2 cp (500 mg) 12/12 h por 14 dias; não é necessário retirar o DIU; espera-se melhora em 72 h."
+  },
+  {
+   "id": "f-vvd03",
+   "area": "go",
+   "tema": "Vulvovaginites e DIP",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Gestante de 24 semanas apresenta corrimento amarelo-esverdeado bolhoso, prurido e disúria. O exame especular mostra colo com pontos hemorrágicos (\"em framboesa\"). A microscopia a fresco evidencia protozoários flagelados móveis.",
+   "enunciado": "Cite o tratamento indicado para ela e a conduta com a parceria.",
+   "resposta": "Metronidazol 2 g VO em dose única (ou 250 mg 2 cp 12/12 h por 7 dias), mesmo na gestação; tratar a parceria com o mesmo esquema, orientar abstinência até o fim do tratamento e oferecer testagem para HIV, sífilis e hepatites.",
+   "comentario": "Tricomoníase é IST. O PCDT-IST 2022 indica metronidazol 2 g dose única ou 7 dias, inclusive em gestantes e lactantes, com tratamento da parceria."
+  },
+  {
+   "id": "f-colo01",
+   "area": "go",
+   "tema": "Rastreamento do câncer de colo (DNA-HPV)",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 38 anos, em Camaçari, fez rastreamento com teste de DNA-HPV oncogênico. Resultado: positivo para HPV de alto risco de outros tipos (não 16/18). A citologia reflexa foi negativa para lesão intraepitelial.",
+   "enunciado": "Segundo as Diretrizes Brasileiras (INCA, 2025), qual a conduta?",
+   "alternativas": [
+    "Colposcopia imediata",
+    "Repetir o DNA-HPV em 12 meses",
+    "Repetir o DNA-HPV em 5 anos",
+    "Exérese da zona de transformação",
+    "Repetir a citologia em 6 meses"
+   ],
+   "correta": 1,
+   "comentario": "Diretrizes INCA 2025 (Parte I): HPV de outros tipos com citologia reflexa negativa → repetir o teste em 12 meses; persistência por 24 meses → colposcopia. HPV 16/18 → colposcopia direta."
+  },
+  {
+   "id": "f-colo02",
+   "area": "go",
+   "tema": "Rastreamento do câncer de colo (DNA-HPV)",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 34 anos, vivendo com HIV, em TARV, CD4 650 células/mm³, carga viral indetectável. Teste de DNA-HPV positivo para outros tipos oncogênicos (não 16/18).",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Citologia reflexa e, se negativa, repetir em 12 meses",
+    "Repetir DNA-HPV em 3 anos",
+    "Encaminhar para colposcopia",
+    "Repetir DNA-HPV em 5 anos",
+    "Exérese da zona de transformação sem biópsia"
+   ],
+   "correta": 2,
+   "comentario": "Em mulheres com HIV ou imunossuprimidas, qualquer DNA-HPV positivo indica colposcopia; o intervalo após teste negativo é de 3 anos e o rastreamento não é encerrado (INCA, Diretrizes 2025)."
+  },
+  {
+   "id": "f-colo03",
+   "area": "prev",
+   "tema": "Rastreamento do câncer de colo (DNA-HPV)",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "A coordenadora da APS de um município baiano que acaba de implantar o teste de DNA-HPV quer organizar o rastreamento.",
+   "enunciado": "Informe a faixa etária-alvo, o intervalo após teste negativo e o grupo prioritário para busca ativa.",
+   "resposta": "25 a 64 anos; repetir em 5 anos após teste negativo; prioridade para mulheres de 30 a 49 anos com exame atrasado há mais de 36 meses ou nunca rastreadas.",
+   "comentario": "Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero, Parte I (INCA, 2025), recomendações 9, 15 e 18. Coteste não é recomendado."
+  },
+  {
+   "id": "f-mama01",
+   "area": "go",
+   "tema": "Câncer de mama e rastreamento",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 44 anos, sem queixas e sem história familiar de câncer, pergunta na USF se deve fazer mamografia.",
+   "enunciado": "Segundo a orientação vigente do Ministério da Saúde, qual a conduta?",
+   "alternativas": [
+    "Negar o exame, pois o rastreamento começa aos 50 anos",
+    "Solicitar mamografia anual obrigatória",
+    "Discutir benefícios e riscos e garantir o acesso à mamografia, por demanda, em decisão compartilhada",
+    "Solicitar ultrassonografia mamária anual",
+    "Ensinar o autoexame mensal como método de rastreamento"
+   ],
+   "correta": 2,
+   "comentario": "Desde 2025 o MS mantém rastreamento organizado bienal de 50 a 74 anos e garante a mamografia de 40 a 49 anos por demanda, após decisão compartilhada (NT Conjunta nº 360/2026; Lei 11.664/2008)."
+  },
+  {
+   "id": "f-mama02",
+   "area": "go",
+   "tema": "Câncer de mama e rastreamento",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 52 anos com mamografia de rastreamento mostrando nódulo irregular, espiculado, de 1,4 cm no quadrante superolateral esquerdo, sem linfonodos palpáveis.",
+   "enunciado": "Qual a classificação BI-RADS mais provável e a próxima conduta?",
+   "alternativas": [
+    "BI-RADS 3; controle em 6 meses",
+    "BI-RADS 0; repetir mamografia em 1 ano",
+    "BI-RADS 5; biópsia percutânea com agulha grossa",
+    "BI-RADS 2; rotina bienal",
+    "BI-RADS 6; mastectomia imediata"
+   ],
+   "correta": 2,
+   "comentario": "Nódulo espiculado é achado altamente suspeito (BI-RADS 5, ACR 5ª ed.). A conduta é confirmação histológica por core biopsy guiada por imagem, com imuno-histoquímica, antes de qualquer tratamento."
+  },
+  {
+   "id": "f-mama03",
+   "area": "go",
+   "tema": "Câncer de mama e rastreamento",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 47 anos recebe o laudo de biópsia: carcinoma invasivo de tipo não especial, receptores de estrogênio e progesterona negativos, HER2 3+ na imuno-histoquímica.",
+   "enunciado": "Qual o subtipo molecular e qual medicação-alvo deve compor o tratamento sistêmico?",
+   "resposta": "Subtipo HER2 superexpresso (não luminal); tratamento com quimioterapia associada a anti-HER2 (trastuzumabe).",
+   "comentario": "RE/RP negativos e HER2 positivo definem o subtipo HER2-enriquecido; o bloqueio anti-HER2 (trastuzumabe, com ou sem pertuzumabe) muda o prognóstico (Febrasgo, Tratado de Ginecologia 2023)."
+  },
+  {
+   "id": "f-ceo01",
+   "area": "go",
+   "tema": "Câncer de endométrio e ovário",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 61 anos, obesa (IMC 36), diabética, nuligesta, menopausa aos 53 anos, refere sangramento vaginal há 2 semanas. Não usa terapia hormonal.",
+   "enunciado": "Qual o exame inicial e o achado que indica amostragem do endométrio?",
+   "alternativas": [
+    "CA-125; valor > 35 U/mL",
+    "Ultrassonografia transvaginal; espessura endometrial > 4 mm",
+    "Citologia oncótica; ASC-H",
+    "Tomografia de pelve; massa anexial",
+    "Ressonância; invasão miometrial"
+   ],
+   "correta": 1,
+   "comentario": "Sangramento pós-menopausa é investigado inicialmente com USG transvaginal; espessura > 4 mm (ou sangramento persistente) indica biópsia endometrial ou histeroscopia (ACOG CO 734). A paciente tem múltiplos fatores de estrogênio sem oposição."
+  },
+  {
+   "id": "f-ceo02",
+   "area": "go",
+   "tema": "Câncer de endométrio e ovário",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Jovem de 17 anos com dor abdominal e massa anexial sólida de 12 cm à direita. Marcadores: LDH muito elevada, AFP e β-hCG normais.",
+   "enunciado": "Qual o diagnóstico mais provável e a abordagem cirúrgica adequada?",
+   "alternativas": [
+    "Cistoadenocarcinoma seroso; histerectomia total com anexectomia bilateral",
+    "Disgerminoma; cirurgia com preservação da fertilidade (salpingo-ooforectomia unilateral e estadiamento)",
+    "Tumor do seio endodérmico; quimioterapia exclusiva",
+    "Teratoma maduro; observação",
+    "Tumor de Krukenberg; gastrectomia"
+   ],
+   "correta": 1,
+   "comentario": "Tumor germinativo em jovem com LDH elevada sugere disgerminoma. A regra é cirurgia preservadora de fertilidade com estadiamento; quimioterapia BEP quando indicada (FIGO 2014; WHO 2020)."
+  },
+  {
+   "id": "f-ceo03",
+   "area": "go",
+   "tema": "Câncer de endométrio e ovário",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 38 anos, com dois filhos e prole constituída, é portadora de mutação patogênica em BRCA1 (mãe faleceu de câncer de ovário). Pergunta se deve fazer CA-125 e USG semestrais.",
+   "enunciado": "Qual a conduta recomendada para reduzir o risco de câncer de ovário?",
+   "resposta": "Rastreamento com CA-125 e USG não reduz mortalidade; recomendar salpingo-ooforectomia bilateral redutora de risco (BRCA1: em geral entre 35 e 40 anos, após prole constituída), com aconselhamento genético.",
+   "comentario": "Não há rastreamento eficaz do câncer de ovário (USPSTF 2018). Em portadoras de BRCA1, a salpingo-ooforectomia redutora de risco é indicada entre 35 e 40 anos (NCCN)."
+  },
+  {
+   "id": "f-mben01",
+   "area": "go",
+   "tema": "Doenças benignas da mama",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Puérpera de 25 anos, 3ª semana pós-parto, com febre de 38,8 °C, dor e eritema em cunha no quadrante superior da mama direita há 48 h, sem melhora com esvaziamento e compressas. Sem área de flutuação.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Suspender a amamentação e iniciar cabergolina",
+    "Manter a amamentação, esvaziamento adequado e cefalexina por 10 a 14 dias",
+    "Drenagem cirúrgica imediata",
+    "Mamografia e biópsia",
+    "Amamentar só com a mama esquerda e prescrever metronidazol"
+   ],
+   "correta": 1,
+   "comentario": "Mastite lactacional sem melhora em 12–24 h: antibiótico antiestafilocócico (cefalexina ou dicloxacilina) por 10–14 dias, mantendo a amamentação (MS, CAB 23; ABM Protocol #36, 2022)."
+  },
+  {
+   "id": "f-mben02",
+   "area": "go",
+   "tema": "Doenças benignas da mama",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 46 anos refere saída espontânea de secreção sanguinolenta pelo mamilo esquerdo, por um único ducto, há 1 mês. Exame sem nódulos. Mamografia BI-RADS 1 e USG com ducto retroareolar dilatado.",
+   "enunciado": "Qual a causa mais provável e a conduta?",
+   "alternativas": [
+    "Ectasia ductal; tranquilizar",
+    "Galactorreia; dosar prolactina",
+    "Papiloma intraductal; ressecção do ducto comprometido para histologia",
+    "Fibroadenoma; seguimento semestral",
+    "Mastite periductal; antibiótico"
+   ],
+   "correta": 2,
+   "comentario": "Descarga uniductal, unilateral, espontânea e sanguinolenta é patológica; a causa mais comum é papiloma intraductal, mas a ressecção ductal seletiva é necessária para excluir carcinoma (Febrasgo, Tratado de Ginecologia 2023)."
+  },
+  {
+   "id": "f-mben03",
+   "area": "go",
+   "tema": "Doenças benignas da mama",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 21 anos com nódulo de 2 cm na mama direita, móvel, elástico, indolor, há 6 meses, sem crescimento. USG: nódulo oval, circunscrito, paralelo à pele (BI-RADS 3).",
+   "enunciado": "Qual o diagnóstico mais provável e a conduta?",
+   "resposta": "Fibroadenoma; com tripé (clínica + imagem concordantes) benigno, seguimento clínico e ecográfico em 6 meses; biópsia/exérese se crescer, se houver discordância ou desejo da paciente.",
+   "comentario": "Fibroadenoma é o tumor benigno mais comum na jovem; BI-RADS 3 → controle em 6 meses (ACR BI-RADS 5ª ed.)."
+  },
+  {
+   "id": "f-rean01",
+   "area": "ped",
+   "tema": "Reanimação neonatal",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "RN a termo, parto vaginal em maternidade de Feira de Santana, líquido meconial espesso. Ao nascer está hipotônico e em apneia. Após estímulo tátil no dorso com o cordão intacto, permanece em apneia.",
+   "enunciado": "Qual a conduta correta?",
+   "alternativas": [
+    "Laringoscopia e aspiração traqueal antes de ventilar",
+    "Clampear o cordão, levar à mesa de reanimação, passos iniciais e VPP com ar ambiente no primeiro minuto",
+    "VPP com O2 a 100% sem passos iniciais",
+    "Aguardar 60 s para clampear o cordão e então avaliar",
+    "Iniciar massagem cardíaca"
+   ],
+   "correta": 1,
+   "comentario": "SBP 2026 (RN ≥ 34 semanas): sem resposta ao estímulo, clampear e levar à mesa; passos iniciais e VPP com ar ambiente no Minuto de Ouro. Aspiração traqueal de rotina no mecônio não é recomendada."
+  },
+  {
+   "id": "f-rean02",
+   "area": "ped",
+   "tema": "Reanimação neonatal",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "RN de 39 semanas recebe VPP por cânula traqueal com técnica adequada há 30 s. FC no monitor: 50 bpm.",
+   "enunciado": "Qual a próxima conduta?",
+   "alternativas": [
+    "Adrenalina endotraqueal imediatamente",
+    "Massagem cardíaca com dois polegares, 3:1, e O2 a 100%",
+    "Massagem 15:2 em ar ambiente",
+    "Expansor de volume 20 mL/kg",
+    "Bicarbonato de sódio"
+   ],
+   "correta": 1,
+   "comentario": "FC < 60 bpm após 30 s de VPP adequada indica massagem cardíaca (dois polegares, terço inferior do esterno, relação 3:1, O2 100%) — SBP 2026. Adrenalina vem se a FC seguir < 60 apesar de VPP + massagem."
+  },
+  {
+   "id": "f-rean03",
+   "area": "ped",
+   "tema": "Reanimação neonatal",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "RN de 39 semanas, 3 kg, em reanimação com VPP por cânula e massagem coordenada adequadas, mantém FC de 40 bpm. Foi cateterizada a veia umbilical.",
+   "enunciado": "Qual medicação e qual dose devem ser administradas?",
+   "resposta": "Adrenalina IV 0,01–0,03 mg/kg (na prática 0,02 mg/kg = 0,06 mg, ou 0,6 mL da solução 0,1 mg/mL), repetindo a cada 3–5 minutos se necessário.",
+   "comentario": "SBP 2026: adrenalina intravascular 0,01–0,03 mg/kg (diluída a 0,1 mg/mL: 1 mL da ampola 1 mg/mL + 9 mL de SF), repetida a cada 3–5 min; via endotraqueal 0,05–0,10 mg/kg só enquanto não há acesso."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-vvd01",
+   "a": "go",
+   "tema": "Vulvovaginites e DIP",
+   "f": "Critérios de Amsel (3 de 4)?",
+   "v": "Corrimento homogêneo, pH > 4,5, clue cells, teste das aminas positivo."
+  },
+  {
+   "id": "c-vvd02",
+   "a": "go",
+   "tema": "Vulvovaginites e DIP",
+   "f": "Tratamento da vaginose bacteriana (PCDT-IST)?",
+   "v": "Metronidazol 250 mg 2 cp 12/12 h por 7 dias ou gel 100 mg/g 5 noites; parceria não é tratada."
+  },
+  {
+   "id": "c-vvd03",
+   "a": "go",
+   "tema": "Vulvovaginites e DIP",
+   "f": "Candidíase recorrente: definição?",
+   "v": "≥ 4 episódios sintomáticos em 1 ano."
+  },
+  {
+   "id": "c-vvd04",
+   "a": "go",
+   "tema": "Vulvovaginites e DIP",
+   "f": "Critérios maiores da DIP?",
+   "v": "Dor no hipogástrio, dor à palpação dos anexos e dor à mobilização do colo."
+  },
+  {
+   "id": "c-vvd05",
+   "a": "go",
+   "tema": "Vulvovaginites e DIP",
+   "f": "Esquema ambulatorial da DIP?",
+   "v": "Ceftriaxona 500 mg IM dose única + doxiciclina 100 mg 12/12 h + metronidazol 500 mg 12/12 h por 14 dias."
+  },
+  {
+   "id": "c-vvd06",
+   "a": "go",
+   "tema": "Vulvovaginites e DIP",
+   "f": "DIP em usuária de DIU: retirar?",
+   "v": "Não é necessário; se retirar, só após 2 doses do antibiótico."
+  },
+  {
+   "id": "c-colo01",
+   "a": "go",
+   "tema": "Rastreamento do câncer de colo (DNA-HPV)",
+   "f": "Rastreamento com DNA-HPV: faixa e intervalo?",
+   "v": "25 a 64 anos; 5 anos após teste negativo."
+  },
+  {
+   "id": "c-colo02",
+   "a": "go",
+   "tema": "Rastreamento do câncer de colo (DNA-HPV)",
+   "f": "DNA-HPV 16/18 positivo?",
+   "v": "Colposcopia direta."
+  },
+  {
+   "id": "c-colo03",
+   "a": "go",
+   "tema": "Rastreamento do câncer de colo (DNA-HPV)",
+   "f": "Outros tipos oncogênicos positivos?",
+   "v": "Citologia reflexa: ≥ ASC-US ou insatisfatória → colposcopia; negativa → repetir em 12 meses."
+  },
+  {
+   "id": "c-colo04",
+   "a": "go",
+   "tema": "Rastreamento do câncer de colo (DNA-HPV)",
+   "f": "HIV/imunossuprimida: regras?",
+   "v": "Início após a atividade sexual, intervalo de 3 anos, qualquer positivo → colposcopia, não encerra."
+  },
+  {
+   "id": "c-colo05",
+   "a": "go",
+   "tema": "Rastreamento do câncer de colo (DNA-HPV)",
+   "f": "Quando encerrar o rastreamento?",
+   "v": "Último teste após os 60 anos negativo (sem história de NIC 2+/AIS tratada nos últimos 25 anos)."
+  },
+  {
+   "id": "c-colo06",
+   "a": "go",
+   "tema": "Rastreamento do câncer de colo (DNA-HPV)",
+   "f": "Coteste (HPV + citologia)?",
+   "v": "Não recomendado pelas diretrizes do INCA 2025."
+  },
+  {
+   "id": "c-mama01",
+   "a": "go",
+   "tema": "Câncer de mama e rastreamento",
+   "f": "Rastreamento de mama no SUS (desde 2025)?",
+   "v": "Mamografia bienal 50–74 anos; 40–49 por demanda com decisão compartilhada."
+  },
+  {
+   "id": "c-mama02",
+   "a": "go",
+   "tema": "Câncer de mama e rastreamento",
+   "f": "BI-RADS 3: conduta?",
+   "v": "Controle em 6 meses (risco < 2%)."
+  },
+  {
+   "id": "c-mama03",
+   "a": "go",
+   "tema": "Câncer de mama e rastreamento",
+   "f": "Lei dos 30 dias?",
+   "v": "Lei 13.896/2019: exames diagnósticos em até 30 dias na suspeita de câncer."
+  },
+  {
+   "id": "c-mama04",
+   "a": "go",
+   "tema": "Câncer de mama e rastreamento",
+   "f": "Subtipo com pior prognóstico?",
+   "v": "Triplo-negativo (RE−, RP−, HER2−)."
+  },
+  {
+   "id": "c-mama05",
+   "a": "go",
+   "tema": "Câncer de mama e rastreamento",
+   "f": "Hormonioterapia na pré x pós-menopausa?",
+   "v": "Pré: tamoxifeno; pós: inibidor de aromatase."
+  },
+  {
+   "id": "c-mama06",
+   "a": "go",
+   "tema": "Câncer de mama e rastreamento",
+   "f": "Cirurgia conservadora exige o quê?",
+   "v": "Margens livres + radioterapia adjuvante."
+  },
+  {
+   "id": "c-ceo01",
+   "a": "go",
+   "tema": "Câncer de endométrio e ovário",
+   "f": "Endométrio na pós-menopausa com sangramento: corte da USG?",
+   "v": "> 4 mm → amostragem endometrial (biópsia/histeroscopia)."
+  },
+  {
+   "id": "c-ceo02",
+   "a": "go",
+   "tema": "Câncer de endométrio e ovário",
+   "f": "Hiperplasia endometrial atípica: conduta?",
+   "v": "Histerectomia (progestagênio se deseja gestar)."
+  },
+  {
+   "id": "c-ceo03",
+   "a": "go",
+   "tema": "Câncer de endométrio e ovário",
+   "f": "Grupos moleculares do câncer de endométrio?",
+   "v": "POLE mutado, MMRd, NSMP e p53 anormal."
+  },
+  {
+   "id": "c-ceo04",
+   "a": "go",
+   "tema": "Câncer de endométrio e ovário",
+   "f": "Marcador do disgerminoma? E do seio endodérmico?",
+   "v": "LDH; AFP."
+  },
+  {
+   "id": "c-ceo05",
+   "a": "go",
+   "tema": "Câncer de endométrio e ovário",
+   "f": "Síndrome de Meigs?",
+   "v": "Fibroma ovariano + ascite + derrame pleural, que regridem após a exérese."
+  },
+  {
+   "id": "c-ceo06",
+   "a": "go",
+   "tema": "Câncer de endométrio e ovário",
+   "f": "Quimioterapia padrão do carcinoma epitelial de ovário?",
+   "v": "Carboplatina + paclitaxel, com citorredução cirúrgica."
+  },
+  {
+   "id": "c-mben01",
+   "a": "go",
+   "tema": "Doenças benignas da mama",
+   "f": "Tumor benigno mais comum na mama jovem?",
+   "v": "Fibroadenoma."
+  },
+  {
+   "id": "c-mben02",
+   "a": "go",
+   "tema": "Doenças benignas da mama",
+   "f": "Descarga papilar suspeita?",
+   "v": "Unilateral, uniductal, espontânea, sanguinolenta ou cristalina."
+  },
+  {
+   "id": "c-mben03",
+   "a": "go",
+   "tema": "Doenças benignas da mama",
+   "f": "Causa mais comum de descarga sanguinolenta?",
+   "v": "Papiloma intraductal."
+  },
+  {
+   "id": "c-mben04",
+   "a": "go",
+   "tema": "Doenças benignas da mama",
+   "f": "Mastite lactacional: suspender amamentação?",
+   "v": "Não; manter e esvaziar a mama; antibiótico antiestafilocócico se não melhora."
+  },
+  {
+   "id": "c-mben05",
+   "a": "go",
+   "tema": "Doenças benignas da mama",
+   "f": "Doença de Zuska associa-se a?",
+   "v": "Tabagismo (mastite periductal/abscesso subareolar recidivante)."
+  },
+  {
+   "id": "c-mben06",
+   "a": "go",
+   "tema": "Doenças benignas da mama",
+   "f": "Cisto simples: BI-RADS e conduta?",
+   "v": "BI-RADS 2; punção só se sintomático."
+  },
+  {
+   "id": "c-rean01",
+   "a": "ped",
+   "tema": "Reanimação neonatal",
+   "f": "Indicação de VPP?",
+   "v": "Apneia, respiração irregular e/ou FC < 100 bpm após os passos iniciais."
+  },
+  {
+   "id": "c-rean02",
+   "a": "ped",
+   "tema": "Reanimação neonatal",
+   "f": "O2 inicial da VPP (SBP 2026)?",
+   "v": "≥ 34 sem: ar ambiente (21%); < 34 sem: 60%."
+  },
+  {
+   "id": "c-rean03",
+   "a": "ped",
+   "tema": "Reanimação neonatal",
+   "f": "Quando iniciar massagem cardíaca?",
+   "v": "FC < 60 bpm após 30 s de VPP adequada."
+  },
+  {
+   "id": "c-rean04",
+   "a": "ped",
+   "tema": "Reanimação neonatal",
+   "f": "Relação massagem:ventilação?",
+   "v": "3:1 (90 compressões + 30 ventilações/min), O2 100%."
+  },
+  {
+   "id": "c-rean05",
+   "a": "ped",
+   "tema": "Reanimação neonatal",
+   "f": "Adrenalina IV no RN?",
+   "v": "0,01–0,03 mg/kg (prática 0,02 mg/kg), a cada 3–5 min."
+  },
+  {
+   "id": "c-rean06",
+   "a": "ped",
+   "tema": "Reanimação neonatal",
+   "f": "Clampeamento no RN com boa vitalidade?",
+   "v": "Após pelo menos 60 segundos, com contato pele a pele."
+  }
+ ]
+}
