@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rumo à Residência</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: plantão organizado — clínico, direto, encorajador, sem enfeite.
    IDEA: a prancheta de estudo do interno: ficha de evolução diária + mapa das cinco grandes áreas.
@@ -88,6 +88,45 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px;bord
 pre{white-space:pre-wrap}
 @media(prefers-reduced-motion:no-preference){.bar i{transition:width .6s}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.topic{grid-template-columns:auto minmax(0,1fr)}.tacts{grid-column:1/-1;justify-content:flex-start}}
+
+/* Tema clean (opção B, azul): cartões suaves, uma só cor de destaque */
+:root{--bg:light-dark(#f4f5f7,#0f1115);--card:light-dark(#ffffff,#181b21);--ink:light-dark(#1f2937,#e7e9ee);--mut:light-dark(#6b7280,#9aa1ad);
+--line:light-dark(#eef0f3,#272b33);--blue:light-dark(#2563eb,#7aa7ff);--deep:#2563eb;--tint:light-dark(#eaf1ff,#1c2a47);--soft:light-dark(#f1f2f4,#22262e);
+--red:light-dark(#dc2626,#f87171);--ok:light-dark(#2563eb,#7aa7ff);--warn:light-dark(#b45309,#fbbf24);
+--cm:#1e40af;--cir:#2563eb;--go:#3b82f6;--ped:#60a5fa;--prev:#93c5fd}
+body{font-family:"DM Sans",system-ui,sans-serif;font-size:15px}
+h1,h2,h3,.big,.timer,.fcard .fr,.day b,details.area>summary{font-family:"DM Sans",system-ui,sans-serif}
+h1{font-size:clamp(26px,3.4vw,32px);font-weight:700;letter-spacing:-.02em}h2{font-size:18px;font-weight:700}h3{font-size:16px}
+header{background:transparent;color:var(--ink);display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;padding:24px max(5vw,16px) 0;max-width:1240px;margin:0 auto}
+.top{padding:0;gap:12px}.brand{font-weight:700;font-size:17px;display:flex;align-items:center;gap:10px}.brand::before{content:"";width:26px;height:26px;border-radius:8px;background:var(--blue)}.brand span{color:inherit}
+.sync{margin-left:0;color:var(--mut);opacity:1}
+nav{background:var(--card);border-radius:999px;padding:4px;margin-left:auto;gap:2px;max-width:100%}
+nav a{color:var(--mut);border-radius:999px;padding:8px 14px;min-height:40px;font-weight:500;display:flex;align-items:center}
+nav a.on{background:var(--blue);color:#fff}
+@media(max-width:900px){nav{margin-left:0;width:100%}}
+main{padding-top:clamp(20px,3vw,36px)}
+.card,.q,details.area,.day{border:0;border-radius:16px}
+.pill{font-weight:500;background:var(--soft);color:var(--mut)}
+button,.btn{font-family:"DM Sans",system-ui,sans-serif;font-weight:500;border:0;border-radius:999px;background:var(--soft);color:var(--ink)}
+button.pri,a.btn.pri{background:var(--blue);color:#fff}
+select,input,textarea{font-family:"DM Sans",system-ui,sans-serif;border-radius:12px}
+.big{font-weight:700;font-size:clamp(28px,4vw,36px)}
+.bar{height:8px;background:var(--line)}
+details.area{border-left:0}details.area>summary{font-weight:700}
+details.area>summary::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
+.topic{border-top:1px solid var(--line)}
+.tacts a,.tacts button{border:0;border-radius:999px;background:var(--soft);color:var(--ink);text-decoration:none;padding:6px 14px}
+.tacts a.pdfbtn{background:var(--blue);color:#fff}.tacts button.on{background:var(--tint);color:var(--blue)}
+.ck input{accent-color:var(--blue)}
+.caso{background:var(--soft)}
+.alt{border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.alt.ok{border-color:#16a34a;background:light-dark(#ecfdf3,#13261b)}.alt.bad{border-color:var(--red);background:light-dark(#fef2f2,#2a1616)}.alt.pick{border-color:var(--blue);background:var(--tint)}
+.fcard{border:0;box-shadow:none;border-radius:20px}
+.box{border-left:0;border-radius:12px}
+.note{border-left:0;border-radius:12px}
+.toc a{border:0;background:var(--soft);color:var(--ink)}
+.modal{background:#0f172a80}
+th{font-weight:500}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
