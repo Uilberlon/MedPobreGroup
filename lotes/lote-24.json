@@ -1,0 +1,1365 @@
+{
+ "resumos": [
+  {
+   "tema": "Vigilância e notificação compulsória",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "Vigilância em saúde é tema certo em Preventiva: a prova traz um caso clínico e pergunta se o agravo é de notificação compulsória, em que prazo, para quem e o que fazer além de notificar (investigação, bloqueio, quimioprofilaxia). Também cai a definição legal de vigilância epidemiológica e a diferença entre notificação universal e sentinela.",
+      "A lista nacional fica no Anexo 1 do Anexo V da Portaria de Consolidação GM/MS nº 4/2017 e é substituída a cada atualização. Em 2026 houve duas: a Portaria GM/MS nº 10.175, de 23/01/2026, incluiu as anomalias congênitas, e a Portaria GM/MS nº 12.508, de 16/11/2026, incluiu a brucelose humana (notificação semanal), renomeou caxumba, varicela, SRAG e ESAVI grave e substituiu também a lista de vigilância sentinela (Anexo XLIII da Portaria de Consolidação nº 5/2017). A 12.508 entra em vigor 45 dias após a publicação."
+     ]
+    },
+    {
+     "t": "Conceitos e base legal",
+     "texto": [
+      "A Lei 8.080/1990 (art. 6º, §2º) define vigilância epidemiológica como o conjunto de ações que proporciona o conhecimento, a detecção ou prevenção de qualquer mudança nos fatores determinantes e condicionantes de saúde individual ou coletiva, com a finalidade de recomendar e adotar as medidas de prevenção e controle das doenças ou agravos. A vigilância sanitária (§1º) atua sobre riscos de produtos, serviços e ambiente; a saúde do trabalhador (§3º) tem conceito próprio. A Lei 6.259/1975 organiza a vigilância epidemiológica e o Programa Nacional de Imunizações e estabelece o dever de notificar.",
+      "Notificação compulsória é a comunicação obrigatória à autoridade de saúde da ocorrência de suspeita ou confirmação de doença, agravo ou evento de saúde pública. São obrigados a notificar médicos, outros profissionais de saúde e responsáveis por serviços públicos e privados; qualquer cidadão pode comunicar. A notificação é feita na SUSPEITA — não se espera confirmação laboratorial — e o caso pode ser descartado depois. A notificação negativa (semanal, informando que não houve casos) mostra que o sistema está ativo."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: notificar não quebra sigilo de forma antiética. É dever legal (CEM, art. 73: exceções de motivo justo, dever legal ou consentimento por escrito). Deixar de notificar é infração ética e crime (Código Penal, art. 269 — omissão de notificação de doença)."
+      }
+     ]
+    },
+    {
+     "t": "Prazos: imediata x semanal",
+     "texto": [
+      "A notificação imediata deve ser feita em até 24 horas a partir do conhecimento, pelo meio mais rápido disponível (telefone, e-mail, CIEVS), e depois registrada no Sinan. A semanal é feita em até 7 dias. A lista indica, para cada agravo imediato, a quais esferas (Ministério da Saúde, Secretaria Estadual, Secretaria Municipal) a comunicação deve chegar em 24 horas."
+     ],
+     "tabela": {
+      "cab": [
+       "Notificação imediata (24 h) — exemplos",
+       "Notificação semanal — exemplos"
+      ],
+      "linhas": [
+       [
+        "Sarampo, rubéola e demais doenças exantemáticas suspeitas",
+        "Dengue (casos), chikungunya (casos em área com transmissão), zika"
+       ],
+       [
+        "Óbito por dengue, chikungunya ou zika",
+        "Tuberculose, hanseníase, sífilis (adquirida, gestante, congênita)"
+       ],
+       [
+        "Febre amarela, raiva humana, cólera, botulismo, peste",
+        "HIV/aids, hepatites virais"
+       ],
+       [
+        "Paralisia flácida aguda, difteria, poliomielite",
+        "Acidente de trabalho e acidente com material biológico"
+       ],
+       [
+        "Doença meningocócica e outras meningites",
+        "Acidente por animal peçonhento e por animal potencialmente transmissor da raiva"
+       ],
+       [
+        "SRAG hospitalizada ou óbito por SRAG",
+        "Violência doméstica e outras violências; intoxicação exógena"
+       ],
+       [
+        "Violência sexual e tentativa de suicídio (imediata ao município)",
+        "Brucelose humana (incluída em 2026); caxumba"
+       ],
+       [
+        "Evento de saúde pública que constitua ameaça (surto, agravo inusitado)",
+        "Óbito materno e infantil (vigilância de óbito, com investigação)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Regra prática: tudo que é eliminado/erradicado ou exige bloqueio rápido (sarampo, polio, raiva, febre amarela, meningite, cólera, botulismo) ou é óbito por arbovirose é imediato. Doenças crônicas e de seguimento longo (TB, hanseníase, HIV, sífilis, hepatites) são semanais."
+      }
+     ]
+    },
+    {
+     "t": "Universal, sentinela, ativa e passiva",
+     "texto": [
+      "Na vigilância universal, todos os serviços notificam todos os casos do agravo da lista. Na vigilância sentinela, uma rede selecionada de unidades monitora agravos em que não é necessário captar cada caso, e sim acompanhar tendências e agentes circulantes. A lista sentinela vigente inclui síndrome gripal, doença invasiva por Haemophilus influenzae e por pneumococo, rotavírus, doença diarreica aguda, síndrome hemolítico-urêmica, síndrome do corrimento uretral masculino e síndrome neurológica pós-infecção febril exantemática.",
+      "Vigilância passiva espera a notificação espontânea dos serviços (mais barata, sujeita a subnotificação). Vigilância ativa busca casos — visitas, revisão de prontuários, busca ativa de sintomáticos respiratórios ou de contatos. Vigilância baseada em eventos (rumores, notícias, redes sociais) é feita pelos CIEVS, que funcionam em todas as capitais e estados, inclusive o CIEVS-Bahia, para detectar emergências."
+     ]
+    },
+    {
+     "t": "Sistemas de informação",
+     "itens": [
+      "Sinan — agravos de notificação compulsória (ficha de notificação + ficha de investigação)",
+      "SIM — mortalidade, a partir da Declaração de Óbito",
+      "Sinasc — nascidos vivos, a partir da Declaração de Nascido Vivo (inclui campo de anomalias congênitas)",
+      "SI-PNI — doses aplicadas e cobertura vacinal; e-SUS Notifica e SIVEP-Gripe para síndromes respiratórias",
+      "SIH e SIA — produção hospitalar e ambulatorial (finalidade administrativa, úteis para morbidade)",
+      "GAL — gerenciamento de amostras laboratoriais da rede de LACEN (na Bahia, LACEN-BA)"
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Se a questão pergunta a fonte para calcular mortalidade infantil, a resposta é SIM (numerador) e Sinasc (denominador). Para incidência de dengue, Sinan."
+      }
+     ]
+    },
+    {
+     "t": "Investigação de surto e ESPIN",
+     "texto": [
+      "Diante de surto (aumento de casos acima do esperado, com vínculo epidemiológico), os passos clássicos são: confirmar o diagnóstico e a existência do surto, definir caso, buscar casos e descrevê-los em tempo, lugar e pessoa, formular hipóteses, testá-las (estudo caso-controle ou coorte), adotar medidas de controle desde o início e comunicar os resultados. Medidas de controle não esperam o fim da investigação.",
+      "A Emergência em Saúde Pública de Importância Nacional (ESPIN) é declarada pelo Ministério da Saúde (Decreto 7.616/2011). No plano internacional, o Regulamento Sanitário Internacional (OMS, 2005) obriga os países a notificar eventos que possam constituir Emergência de Saúde Pública de Importância Internacional (ESPII). Emendas aprovadas em 2024 criaram a categoria de 'emergência pandêmica' e estão em vigor desde setembro de 2025."
+     ]
+    },
+    {
+     "t": "Contexto baiano",
+     "texto": [
+      "Na Bahia, as arboviroses (dengue, chikungunya, zika e, mais recentemente, Oropouche no baixo sul e recôncavo) dominam o volume de notificações; óbitos por arbovirose são de notificação imediata e passam por investigação. Leishmanioses, esquistossomose, doença de Chagas e acidentes por escorpião são agravos de alta frequência no interior. A Diretoria de Vigilância Epidemiológica (DIVEP/SESAB) e o CIEVS-BA coordenam a resposta, e o LACEN-BA faz os exames de referência."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Escorpionismo e demais acidentes por peçonhentos são de notificação semanal, mas o tratamento (soro) é imediato. Não confundir prazo de notificação com urgência clínica."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Caso de exantema febril em criança não vacinada → suspeita de sarampo → notificação imediata (24 h), coleta de sorologia e swab, bloqueio vacinal de contatos em até 72 h",
+      "Meningite → imediata; quimioprofilaxia dos contatos próximos (doença meningocócica e Hib)",
+      "Violência sexual → imediata ao município; violência doméstica sem violência sexual → semanal",
+      "Notificar na suspeita, não esperar confirmação",
+      "Pergunta conceitual: definição de vigilância epidemiológica da Lei 8.080 e diferença universal x sentinela",
+      "Atualizações de 2026: anomalias congênitas (Portaria 10.175) e brucelose humana (Portaria 12.508)"
+     ]
+    }
+   ],
+   "refs": [
+    "Lei nº 8.080/1990, art. 6º",
+    "Lei nº 6.259/1975",
+    "Portaria de Consolidação GM/MS nº 4/2017, Anexo V, Anexo 1 (Lista Nacional de Notificação Compulsória)",
+    "Portaria GM/MS nº 10.175, de 23/01/2026 (anomalias congênitas)",
+    "Portaria GM/MS nº 12.508, de 16/11/2026 (brucelose humana; lista sentinela)",
+    "Guia de Vigilância em Saúde, 6ª ed. revisada — MS, 2024",
+    "Regulamento Sanitário Internacional (OMS, 2005; emendas de 2024)",
+    "Código de Ética Médica — Resolução CFM nº 2.217/2018, art. 73"
+   ]
+  },
+  {
+   "tema": "Rastreamento e prevenção quaternária",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "Rastreamento é a aplicação de um teste a pessoas assintomáticas para identificar doença em fase pré-clínica ou fator de risco, de modo que o tratamento precoce mude o desfecho. É diferente de diagnóstico precoce (reconhecer cedo sinais e sintomas de quem já tem queixa) e de busca de casos oportunística. As provas cobram os critérios para um bom rastreamento, as recomendações brasileiras para câncer de colo e de mama (ambas mudaram em 2025), os vieses que inflam falsamente os benefícios e o conceito de prevenção quaternária.",
+      "Os níveis de prevenção de Leavell e Clark são a base: primária (antes da doença — promoção e proteção específica, como vacina), secundária (detecção precoce e tratamento — inclui o rastreamento), terciária (reabilitação e redução de sequelas). Jamoulle acrescentou a quaternária: identificar pessoas em risco de medicalização excessiva e protegê-las de intervenções desnecessárias."
+     ]
+    },
+    {
+     "t": "Critérios de um bom rastreamento",
+     "texto": [
+      "Os critérios de Wilson e Jungner (OMS, 1968) continuam sendo cobrados: a doença deve ser problema de saúde importante, com fase pré-clínica detectável e história natural conhecida; deve haver tratamento eficaz e mais efetivo quando precoce; o teste deve ser aceitável, seguro e com boa acurácia; deve haver estrutura para diagnóstico e tratamento dos positivos; o custo deve ser equilibrado; e o rastreamento deve ser um processo contínuo, não pontual.",
+      "O Caderno de Atenção Primária nº 29 (Rastreamento, MS 2010) reforça que rastreamento só se justifica quando há evidência de redução de mortalidade ou morbidade e que, por envolver pessoas saudáveis, o dano tolerável é muito menor. Programas organizados (convite ativo da população-alvo, controle de qualidade e seguimento) são superiores ao rastreamento oportunístico."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Vieses que fazem o rastreamento parecer melhor do que é: TEMPO de antecipação (lead time — o diagnóstico é antecipado, a morte não muda), DURAÇÃO (length — capta mais tumores indolentes) e SOBREDIAGNÓSTICO (doença que nunca daria sintomas). Só ensaio randomizado com desfecho de mortalidade escapa deles."
+      }
+     ]
+    },
+    {
+     "t": "Câncer do colo do útero: DNA-HPV",
+     "texto": [
+      "As Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero (INCA/MS, 2025 — Parte I, Relatório Conitec nº 977) adotam o teste molecular de DNA-HPV oncogênico como método de rastreamento organizado, em substituição gradual à citologia (Papanicolau). Público-alvo: pessoas com colo do útero de 25 a 64 anos (recomendação forte a partir dos 30 e condicional entre 25 e 29). Teste negativo → repetir em 5 anos.",
+      "HPV 16 e/ou 18 positivo → colposcopia direta. Outros tipos oncogênicos positivos → citologia reflexa na mesma amostra: se ASC-US ou mais grave (ou insatisfatória), colposcopia; se negativa, repetir o DNA-HPV em 12 meses. Encerra-se aos 64 anos (um teste negativo a partir dos 60 encerra). Imunossuprimidas (incluindo pessoas vivendo com HIV): iniciar após o início da atividade sexual, intervalo de 3 anos, não encerrar e qualquer HPV positivo vai para colposcopia. Enquanto a transição não chega a todo o país, segue a citologia trienal após dois exames anuais negativos, de 25 a 64 anos."
+     ]
+    },
+    {
+     "t": "Câncer de mama e outros",
+     "texto": [
+      "Em setembro de 2025 o Ministério da Saúde ampliou o rastreamento mamográfico: 50 a 74 anos, mamografia bienal com convite ativo (antes, 50 a 69); 40 a 49 anos, acesso garantido sem periodicidade pré-definida, por decisão compartilhada após informar benefícios e riscos; acima de 74 anos, decisão individual conforme comorbidades e expectativa de vida. Sociedades como a Sociedade Brasileira de Mastologia e o CBR recomendam mamografia anual a partir dos 40 — a prova pode cobrar a divergência."
+     ],
+     "tabela": {
+      "cab": [
+       "Rastreamento",
+       "Recomendação no SUS/MS",
+       "Observação"
+      ],
+      "linhas": [
+       [
+        "Colo do útero",
+        "DNA-HPV 25–64 anos, a cada 5 anos (citologia trienal onde ainda não implantado)",
+        "Imunossuprimida: 3 anos, sem idade de parar"
+       ],
+       [
+        "Mama",
+        "50–74 anos bienal; 40–49 por decisão compartilhada",
+        "Mudança de set/2025; SBM/CBR: anual a partir de 40"
+       ],
+       [
+        "Próstata",
+        "Não recomenda rastreamento populacional com PSA",
+        "Homem que pede: decisão informada sobre riscos"
+       ],
+       [
+        "Colorretal",
+        "Sem programa populacional organizado no SUS",
+        "Diretrizes internacionais (USPSTF): 45–75 anos"
+       ],
+       [
+        "Pulmão",
+        "Sem programa no SUS",
+        "USPSTF: TC de baixa dose 50–80 anos, ≥ 20 maços-ano"
+       ],
+       [
+        "Hipertensão",
+        "Aferir PA em todo adulto (≥ 18 anos) nas consultas",
+        "Periodicidade conforme a Diretriz Brasileira de HA 2025"
+       ],
+       [
+        "Diabetes tipo 2",
+        "Rastrear adultos com sobrepeso e fator de risco e todos a partir de 35 anos (conferir PCDT vigente)",
+        "Glicemia de jejum, HbA1c ou TOTG"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha clássica: autoexame das mamas NÃO é método de rastreamento recomendado pelo INCA. Recomenda-se a estratégia de conscientização (conhecer o próprio corpo) e o diagnóstico precoce de sinais e sintomas."
+      }
+     ]
+    },
+    {
+     "t": "Danos do rastreamento",
+     "texto": [
+      "Todo rastreamento tem custos para quem é rastreado: falso-positivos geram ansiedade, exames invasivos e complicações; falso-negativos dão falsa tranquilidade; o sobrediagnóstico rotula como doente quem nunca adoeceria (exemplo clássico: câncer de tireoide na Coreia do Sul e câncer de próstata com PSA) e leva a sobretratamento. O número necessário para rastrear (NNR) para evitar uma morte costuma ser alto, e deve ser comparado ao número de pessoas prejudicadas."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Decisão compartilhada é a resposta de prova para rastreamentos de benefício incerto (PSA, mamografia entre 40 e 49 anos): informar benefícios e danos e respeitar a escolha."
+      }
+     ]
+    },
+    {
+     "t": "Prevenção quaternária",
+     "texto": [
+      "O conceito foi proposto pelo médico de família belga Marc Jamoulle e adotado pela WONCA: ação feita para identificar uma pessoa ou população em risco de supermedicalização, protegê-la de intervenções médicas invasivas e propor procedimentos eticamente aceitáveis. Baseia-se no princípio da não maleficência (primum non nocere). Combina com a prevenção quaternária o modelo de cuidado centrado na pessoa, a demora permitida (observar a evolução antes de investigar), o uso racional de exames e a desprescrição.",
+      "Exemplos que caem: pedir check-up com bateria de exames a pessoa assintomática de baixo risco; solicitar PSA sem conversar; investigar com imagem uma lombalgia mecânica sem sinais de alarme; manter benzodiazepínico por anos; rastrear câncer em pessoa com expectativa de vida curta. A prevenção quaternária protege também da medicalização de processos normais da vida (luto, envelhecimento, menopausa)."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Mulher de 26 anos pergunta sobre o preventivo → DNA-HPV a partir de 25 (onde implantado), intervalo de 5 anos se negativo",
+      "HPV 16/18 positivo → colposcopia direta; outros tipos → citologia reflexa",
+      "Mulher de 45 anos pede mamografia → acesso garantido por decisão compartilhada; 50–74 bienal",
+      "Homem de 55 anos assintomático pede PSA → decisão compartilhada; MS não recomenda rastreamento populacional",
+      "Viés de tempo de antecipação: sobrevida aumenta, mortalidade não",
+      "Prevenção quaternária = evitar dano da intervenção excessiva (Jamoulle)"
+     ]
+    }
+   ],
+   "refs": [
+    "Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero — Parte I: DNA-HPV (INCA/MS, 2025; Relatório Conitec nº 977)",
+    "Ministério da Saúde — ampliação do rastreamento mamográfico (apresentação 'Agora Tem Especialistas — Outubro Rosa', set/2025)",
+    "Cadernos de Atenção Primária nº 29 — Rastreamento (MS, 2010)",
+    "Wilson JMG, Jungner G. Principles and practice of screening for disease (OMS, 1968)",
+    "Jamoulle M. Prevenção quaternária (WONCA)",
+    "Diretriz Brasileira de Hipertensão Arterial — SBC 2025",
+    "USPSTF — recomendações de rastreamento (câncer colorretal 2021; pulmão 2021)",
+    "Gusso G, Lopes JMC. Tratado de Medicina de Família e Comunidade, 2ª ed. (2019)"
+   ]
+  },
+  {
+   "tema": "Saúde do trabalhador",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "Saúde do trabalhador aparece nas provas da Bahia em casos de APS: o médico precisa reconhecer que a doença tem relação com o trabalho, registrar a ocupação, notificar no Sinan, orientar a emissão da Comunicação de Acidente de Trabalho (CAT) e articular a rede (CEREST). Também caem conceitos da Lei 8.080, a classificação de Schilling e a Lista de Doenças Relacionadas ao Trabalho (LDRT), atualizada em 2023 depois de 24 anos.",
+      "A Lei 8.080/1990 (art. 6º, §3º) define saúde do trabalhador como o conjunto de atividades que se destina, por meio das ações de vigilância epidemiológica e sanitária, à promoção e proteção da saúde dos trabalhadores, assim como à recuperação e reabilitação dos submetidos aos riscos e agravos das condições de trabalho. Vale para TODOS os trabalhadores — formais, informais, autônomos, domésticos, rurais, desempregados e aposentados —, não só os de carteira assinada."
+     ]
+    },
+    {
+     "t": "Política e rede",
+     "texto": [
+      "A Política Nacional de Saúde do Trabalhador e da Trabalhadora (PNSTT, Portaria GM/MS nº 1.823/2012, hoje na Portaria de Consolidação nº 2/2017) tem como princípios a universalidade, a integralidade, a participação dos trabalhadores, a precaução e a centralidade na vigilância (Visat). A Rede Nacional de Atenção Integral à Saúde do Trabalhador (RENAST) articula a rede SUS, com os Centros de Referência em Saúde do Trabalhador (CEREST) regionais e estaduais dando suporte técnico e matricial — não são porta de entrada.",
+      "A atenção primária é o lugar de identificar a relação saúde-trabalho: perguntar a ocupação atual e as anteriores, mapear os processos produtivos do território (feiras, pedreiras, lavouras com agrotóxico, oficinas) e notificar. Na Bahia, o Centro Estadual de Referência em Saúde do Trabalhador (CESAT/SESAB) coordena a rede de CERESTs regionais."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Contexto baiano clássico: contaminação por chumbo e cádmio em Santo Amaro da Purificação (antiga metalúrgica), intoxicação por agrotóxicos no oeste e no Vale do São Francisco, trabalho infantil e acidentes em atividades rurais e de pesca artesanal."
+      }
+     ]
+    },
+    {
+     "t": "Classificação de Schilling",
+     "texto": [
+      "Schilling classifica as doenças conforme o papel do trabalho na sua causa. A LDRT de 2023 usa esse raciocínio para relacionar agentes de risco e doenças."
+     ],
+     "tabela": {
+      "cab": [
+       "Grupo",
+       "Papel do trabalho",
+       "Exemplos"
+      ],
+      "linhas": [
+       [
+        "I",
+        "Causa necessária (doença profissional típica)",
+        "Silicose, asbestose, intoxicação por chumbo, PAIR"
+       ],
+       [
+        "II",
+        "Fator contributivo, não necessário",
+        "Hipertensão, doença coronariana, varizes, câncer de pulmão em exposto"
+       ],
+       [
+        "III",
+        "Provocador de distúrbio latente ou agravador de doença estabelecida",
+        "Asma agravada, dermatite alérgica, transtornos mentais desencadeados"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Schilling I = 'Indispensável' (sem trabalho não há doença); II = 'Incrementa' o risco; III = 'Instiga' doença latente ou agrava a preexistente."
+      }
+     ]
+    },
+    {
+     "t": "LDRT 2023",
+     "texto": [
+      "A Portaria GM/MS nº 1.999, de 27/11/2023, atualizou a Lista de Doenças Relacionadas ao Trabalho (antes, Portaria 1.339/1999). A nova lista tem duas partes — agentes e fatores de risco com as doenças associadas, e doenças com os respectivos agentes — e incluiu agravos como a síndrome de burnout (esgotamento profissional), transtornos mentais relacionados ao trabalho (ansiedade, depressão, tentativa de suicídio), COVID-19 relacionada ao trabalho e diversos cânceres. Ela serve para vigilância e assistência no SUS e para a perícia previdenciária, ao lado do Nexo Técnico Epidemiológico Previdenciário (NTEP) do INSS.",
+      "Agravos e doenças relacionadas ao trabalho entram na vigilância de duas formas: acidente de trabalho e acidente com exposição a material biológico estão na lista de notificação compulsória (semanal); as doenças como LER/DORT, PAIR, pneumoconioses, dermatoses ocupacionais, câncer relacionado ao trabalho e transtornos mentais relacionados ao trabalho são notificadas no Sinan pela rede sentinela de saúde do trabalhador (conferir a lista vigente)."
+     ]
+    },
+    {
+     "t": "CAT e direitos previdenciários",
+     "texto": [
+      "A Lei 8.213/1991 (arts. 19 a 23) equipara a acidente de trabalho a doença profissional, a doença do trabalho e o acidente de trajeto. A empresa deve emitir a CAT até o primeiro dia útil seguinte à ocorrência e, em caso de morte, imediatamente. Se a empresa não emitir, podem fazê-lo o próprio trabalhador, dependentes, sindicato, médico que o assistiu ou qualquer autoridade pública — sem prazo. O médico preenche o atestado da CAT (diagnóstico, CID, tempo provável de afastamento).",
+      "Para segurados do INSS, os primeiros 15 dias de afastamento são pagos pelo empregador; a partir do 16º dia, o benefício por incapacidade (auxílio por incapacidade temporária acidentária, B91) é do INSS. O segurado que sofreu acidente de trabalho tem estabilidade de 12 meses após a cessação do benefício acidentário (art. 118)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: a CAT é documento previdenciário e só se aplica a segurados (CLT, avulsos, especiais); a notificação no Sinan é epidemiológica e vale para qualquer trabalhador, inclusive informal. Uma não substitui a outra."
+      }
+     ]
+    },
+    {
+     "t": "Agravos que mais caem",
+     "itens": [
+      "Acidente com material biológico: lavar com água e sabão, avaliar fonte, PEP-HIV até 72 h (ideal até 2 h), conferir vacina e anti-HBs para hepatite B; notificar",
+      "PAIR: perda neurossensorial bilateral, simétrica, irreversível, com entalhe em 4 kHz (3–6 kHz); não progride após cessar a exposição",
+      "LER/DORT: tenossinovites, epicondilites, síndrome do túnel do carpo; afastar da tarefa, ergonomia",
+      "Silicose: pedreiras, jateamento de areia; nódulos em lobos superiores, linfonodos em casca de ovo; maior risco de tuberculose",
+      "Intoxicação por organofosforado/carbamato: síndrome colinérgica; atropina, oximas no organofosforado; notificar como intoxicação exógena",
+      "Saturnismo (chumbo): anemia com pontilhado basófilo, dor abdominal, neuropatia motora (punho caído), linha gengival de Burton"
+     ]
+    },
+    {
+     "t": "Saúde ocupacional nas empresas",
+     "texto": [
+      "Na esfera trabalhista, as Normas Regulamentadoras do Ministério do Trabalho regem a saúde ocupacional: a NR-7 institui o Programa de Controle Médico de Saúde Ocupacional (PCMSO) com exames admissional, periódico, de retorno ao trabalho, de mudança de risco e demissional, que geram o Atestado de Saúde Ocupacional (ASO); a NR-4 trata do SESMT; a NR-15 das atividades insalubres; a NR-6 dos EPIs; a NR-1 do gerenciamento de riscos ocupacionais, que passou a incluir os riscos psicossociais. A vigilância em saúde do trabalhador do SUS pode inspecionar ambientes de trabalho, diferentemente da assistência individual."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Trabalhador informal com acidente: notificar no Sinan mesmo sem CAT",
+      "Técnica de enfermagem com picada de agulha de paciente com HIV: PEP em até 72 h, notificação de acidente com material biológico",
+      "Classificar doença pela escala de Schilling (silicose = I; HAS em motorista = II; asma agravada = III)",
+      "CEREST é retaguarda técnica, não porta de entrada; APS identifica e notifica",
+      "Burnout está na LDRT (Portaria GM/MS nº 1.999/2023)",
+      "CAT: até 1º dia útil; morte, imediata; empresa omissa → médico, sindicato ou o trabalhador emitem"
+     ]
+    }
+   ],
+   "refs": [
+    "Lei nº 8.080/1990, art. 6º, §3º",
+    "Portaria GM/MS nº 1.823/2012 — PNSTT (Portaria de Consolidação nº 2/2017)",
+    "Portaria GM/MS nº 1.999, de 27/11/2023 — Lista de Doenças Relacionadas ao Trabalho",
+    "Lei nº 8.213/1991, arts. 19–23 e 118",
+    "Portaria de Consolidação GM/MS nº 4/2017, Anexo V (atualizada pela Portaria GM/MS nº 12.508/2026)",
+    "NR-7 (PCMSO) e NR-1 — Ministério do Trabalho e Emprego",
+    "Mendes R. Patologia do Trabalho, 3ª ed. (2013)",
+    "PCDT para Profilaxia Pós-Exposição de Risco à Infecção pelo HIV, IST e Hepatites Virais — MS"
+   ]
+  },
+  {
+   "tema": "Ferramentas da MFC (genograma, ecomapa, MCCP)",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "As ferramentas de abordagem familiar e o Método Clínico Centrado na Pessoa (MCCP) são o coração da Medicina de Família e Comunidade e caem tanto em questões conceituais quanto em casos: a banca descreve uma consulta e pergunta qual componente do MCCP foi trabalhado, ou mostra um desenho e pede para interpretar o genograma. Também aparecem o ciclo de vida familiar, o APGAR familiar, o FIRO, o PRACTICE e o SIFE (experiência da doença).",
+      "Essas ferramentas servem para colocar em prática os atributos derivados da APS — orientação familiar e comunitária — e a longitudinalidade. Não são burocracia: devem ser usadas quando ajudam a entender um problema (somatização, adesão ruim, cuidado de doente crônico, conflito familiar) e construídas junto com a pessoa."
+     ]
+    },
+    {
+     "t": "Genograma",
+     "texto": [
+      "O genograma é a representação gráfica da família em pelo menos três gerações, com dados de idade, doenças, causas de morte, eventos importantes e qualidade das relações. Convenções básicas: quadrado = homem, círculo = mulher, triângulo para gestação, X dentro do símbolo = falecido, símbolo com contorno duplo = pessoa-índice. O casamento é uma linha contínua ligando os dois, com o homem à esquerda; separação é um traço inclinado na linha e divórcio, dois traços. Os filhos ficam abaixo, do mais velho (à esquerda) ao mais novo; gêmeos saem do mesmo ponto. Quem mora junto é circundado por uma linha tracejada.",
+      "Linhas de relação: três linhas paralelas = relação muito próxima/fusionada; linha em zigue-zague = conflituosa; linha tracejada = distante; linha interrompida = rompimento. O genograma revela padrões repetitivos (alcoolismo, violência, doenças hereditárias), triângulos e alianças, e é útil para risco genético (câncer de mama e ovário, doença falciforme, DM)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: genograma mostra a estrutura e as relações DENTRO da família; ecomapa mostra as relações da família com o MEIO (escola, igreja, UBS, trabalho, CRAS, tráfico)."
+      }
+     ]
+    },
+    {
+     "t": "Ecomapa e outras ferramentas",
+     "texto": [
+      "O ecomapa coloca a família (geralmente um genograma simplificado) num círculo central e, ao redor, círculos para os recursos e sistemas externos. As linhas indicam o tipo de vínculo — forte (linhas grossas ou múltiplas), fraco (tracejada), conflituoso (zigue-zague) — e setas mostram o sentido do fluxo de energia. É dinâmico: retrata um momento e ajuda a identificar rede de apoio e isolamento social."
+     ],
+     "tabela": {
+      "cab": [
+       "Ferramenta",
+       "O que avalia",
+       "Quando usar"
+      ],
+      "linhas": [
+       [
+        "Genograma",
+        "Estrutura familiar em ≥ 3 gerações, doenças e relações",
+        "Risco hereditário, padrões repetitivos, conflitos"
+       ],
+       [
+        "Ecomapa",
+        "Vínculos da família com recursos externos",
+        "Rede de apoio, vulnerabilidade, planejamento de cuidado"
+       ],
+       [
+        "Ciclo de vida familiar",
+        "Fase do ciclo e tarefas esperadas (Carter e McGoldrick)",
+        "Crises normativas: casamento, filhos pequenos, adolescentes, ninho vazio, velhice"
+       ],
+       [
+        "APGAR familiar (Smilkstein)",
+        "Satisfação com a funcionalidade familiar: Adaptação, Participação, Crescimento, Afeição, Resolução",
+        "Triagem de disfunção familiar (pontuação baixa = disfunção)"
+       ],
+       [
+        "FIRO (Schutz)",
+        "Inclusão, controle e intimidade nas relações familiares",
+        "Mudanças de papéis, doença crônica, conflitos de poder"
+       ],
+       [
+        "PRACTICE",
+        "Roteiro de entrevista familiar (Problema, Papéis, Afeto, Comunicação, Tempo no ciclo, Doença, Enfrentamento, Ecologia)",
+        "Conferência familiar e problemas complexos"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "APGAR familiar = Adaptação, Participação, Growth (crescimento), Afeição, Resolução (resolve: tempo compartilhado). Cinco perguntas, 0 a 2 pontos cada."
+      }
+     ]
+    },
+    {
+     "t": "Ciclo de vida familiar",
+     "texto": [
+      "Carter e McGoldrick descrevem estágios com tarefas: jovem adulto saindo de casa (diferenciação da família de origem), formação do casal, família com filhos pequenos, família com adolescentes (flexibilizar fronteiras), lançamento dos filhos (ninho vazio) e família no estágio tardio da vida (perdas, aposentadoria, cuidado dos idosos). As crises normativas (esperadas) diferem das não normativas ou acidentais (morte precoce, doença grave, desemprego, migração), que costumam desorganizar mais. Famílias reconstituídas, monoparentais e de casais do mesmo sexo têm ciclos próprios — o conceito de família na APS é de quem a pessoa considera família."
+     ]
+    },
+    {
+     "t": "Método Clínico Centrado na Pessoa",
+     "texto": [
+      "O MCCP (Stewart e colaboradores, Medicina Centrada na Pessoa, 3ª ed., 2014; edição brasileira 2017) organiza a consulta em quatro componentes interativos. A versão antiga tinha seis (incluía 'incorporar prevenção e promoção' e 'ser realista'); a prova ainda pode cobrar os seis, então vale conhecer as duas.",
+      "1) Explorar a saúde, a doença e a experiência da doença: a perspectiva biomédica (história, exame) e a vivência da pessoa — o SIFE: Sentimentos, Ideias, Funcionalidade (efeito na vida diária) e Expectativas. 2) Entender a pessoa como um todo: história de vida, família, trabalho, contexto próximo e amplo (cultura, comunidade). 3) Elaborar um plano conjunto de manejo: encontrar terreno comum sobre o problema, as metas e os papéis de cada um. 4) Intensificar a relação entre a pessoa e o médico: vínculo, empatia, compaixão, autoconhecimento do médico, transferência e contratransferência."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "SIFE = Sentimentos, Ideias, Funcionalidade, Expectativas — a 'experiência da doença' (illness), diferente da doença biomédica (disease). Perguntar 'o que o senhor acha que está causando isso?' explora as Ideias."
+      }
+     ]
+    },
+    {
+     "t": "Outras técnicas de consulta",
+     "itens": [
+      "Demora permitida: usar o tempo como ferramenta diagnóstica em queixas indiferenciadas sem sinais de alarme",
+      "Abordagem BATHE (Background, Affect, Trouble, Handling, Empathy) para queixas psicossociais em consulta curta",
+      "Registro clínico orientado por problemas (RCOP) com notas SOAP (Subjetivo, Objetivo, Avaliação, Plano)",
+      "Classificação Internacional de Atenção Primária (CIAP-2): codifica motivos de consulta, problemas e procedimentos",
+      "Entrevista motivacional e modelo transteórico (pré-contemplação, contemplação, preparação, ação, manutenção)",
+      "Projeto Terapêutico Singular (PTS) e apoio matricial com a eMulti para casos complexos"
+     ]
+    },
+    {
+     "t": "Abordagem familiar na prática",
+     "texto": [
+      "A abordagem familiar tem níveis crescentes de envolvimento: do mínimo (informar a família sobre aspectos médicos) até a terapia familiar, que fica com especialistas. O médico de família atua sobretudo nos níveis intermediários — dar informação e aconselhamento, lidar com sentimentos e apoio, e fazer avaliação e intervenção sistêmica planejada, como a conferência familiar.",
+      "A conferência familiar é uma reunião planejada com a pessoa, a família e a equipe para discutir um problema complexo: doença grave ou terminal, cuidador sobrecarregado, conflito sobre decisões de tratamento. Segue roteiro (preparação, apresentação, escuta das percepções, informação, discussão de opções, plano e registro) e se beneficia do genograma e do ecomapa construídos antes. Em visita domiciliar, o ACS ajuda a atualizar essas ferramentas e a identificar mudanças na dinâmica da família."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Médico pergunta 'o que mais te preocupa?' e 'o que espera da consulta?' → 1º componente do MCCP (experiência da doença: sentimentos e expectativas)",
+      "Médico e paciente negociam metas de glicemia e quem faz o quê → 3º componente (plano conjunto/terreno comum)",
+      "Família com filho adolescente em conflito → estágio do ciclo de vida 'família com adolescentes'",
+      "Relação da família com igreja, CRAS e escola → ecomapa",
+      "Três gerações, doenças e relações conflituosas (zigue-zague) → genograma",
+      "APGAR familiar baixo → sugere disfunção familiar; aprofundar avaliação"
+     ]
+    }
+   ],
+   "refs": [
+    "Stewart M et al. Medicina Centrada na Pessoa: transformando o método clínico, 3ª ed. (Artmed, 2017)",
+    "Gusso G, Lopes JMC, Dias LC. Tratado de Medicina de Família e Comunidade, 2ª ed. (2019)",
+    "Duncan BB et al. Medicina Ambulatorial, 5ª ed. (2022)",
+    "Carter B, McGoldrick M. As mudanças no ciclo de vida familiar (1995)",
+    "Smilkstein G. APGAR familiar (1978)",
+    "Cadernos de Atenção Básica nº 28 — Acolhimento à demanda espontânea (MS, 2013)"
+   ]
+  },
+  {
+   "tema": "Ética médica e Código de Ética",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "Ética médica cai em quase toda prova de residência, geralmente como caso: adolescente que pede sigilo, paciente que recusa transfusão, familiar que pede para esconder o diagnóstico, colega que pede atestado, paciente terminal em obstinação terapêutica. A resposta se apoia no Código de Ética Médica (CEM) — Resolução CFM nº 2.217/2018, em vigor desde 30/04/2019, modificada pelas Resoluções CFM nº 2.222/2018 e 2.226/2019 — e em resoluções específicas do CFM.",
+      "O CEM tem 26 princípios fundamentais (Capítulo I), 11 normas diceológicas (direitos dos médicos, Capítulo II), 117 normas deontológicas (vedações, Capítulos III a XIV) e 4 disposições gerais. As vedações começam sempre com 'É vedado ao médico'. Em 2026, o CFM publicou a Resolução nº 2.473/2026 (novas regras para as Comissões de Ética Médica, revogando a nº 2.152/2016) e a nº 2.460/2026 (proíbe vantagens financeiras na intermediação de vagas e encaminhamentos), sem alterar o texto do código."
+     ]
+    },
+    {
+     "t": "Princípios bioéticos e direitos do médico",
+     "texto": [
+      "Os quatro princípios de Beauchamp e Childress — autonomia, beneficência, não maleficência e justiça — estruturam a análise dos casos. O CEM incorporou a autonomia de modo forte: o médico aceita as escolhas do paciente relativas a procedimentos, desde que adequadas ao caso e cientificamente reconhecidas (princípio XXI), e oferece cuidados paliativos nas situações clínicas irreversíveis e terminais, evitando procedimentos desnecessários (princípio XXII).",
+      "Entre os direitos do médico estão: recusar-se a exercer a profissão em instituição sem condições dignas ou que prejudiquem o paciente, comunicando ao CRM; suspender atividades coletivamente em caso de condições precárias, exceto urgência e emergência; e a objeção de consciência — recusar-se a realizar atos que, embora permitidos por lei, sejam contrários à sua consciência —, desde que não haja urgência e outro médico possa assumir."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Objeção de consciência NÃO vale em urgência/emergência nem quando não há outro médico para assumir (ex.: aborto legal com risco de vida). O médico deve garantir o encaminhamento."
+      }
+     ]
+    },
+    {
+     "t": "Artigos que mais caem",
+     "tabela": {
+      "cab": [
+       "Artigo",
+       "Vedação (resumo)",
+       "Situação típica de prova"
+      ],
+      "linhas": [
+       [
+        "Art. 22",
+        "Deixar de obter consentimento após esclarecimento, salvo risco iminente de morte",
+        "Cirurgia eletiva sem termo de consentimento"
+       ],
+       [
+        "Art. 31",
+        "Desrespeitar o direito de decidir sobre práticas diagnósticas/terapêuticas, salvo risco iminente de morte",
+        "Paciente lúcido recusa exame"
+       ],
+       [
+        "Art. 34",
+        "Deixar de informar diagnóstico, prognóstico e riscos, salvo se a comunicação direta causar dano — então informar o representante",
+        "Família pede para esconder câncer"
+       ],
+       [
+        "Art. 36",
+        "Abandonar paciente; pode renunciar comunicando previamente e garantindo a continuidade",
+        "Médico rompe relação com paciente difícil"
+       ],
+       [
+        "Art. 37",
+        "Prescrever sem exame direto, salvo urgência ou impossibilidade; telemedicina conforme o CFM",
+        "Receita por telefone"
+       ],
+       [
+        "Art. 41",
+        "Abreviar a vida, ainda que a pedido; na doença incurável e terminal, oferecer cuidados paliativos sem obstinação terapêutica",
+        "Pedido de eutanásia; ortotanásia é permitida"
+       ],
+       [
+        "Art. 73",
+        "Revelar fato sigiloso, salvo motivo justo, dever legal ou consentimento por escrito",
+        "Notificação compulsória (dever legal)"
+       ],
+       [
+        "Art. 74",
+        "Revelar sigilo de criança/adolescente com discernimento, inclusive aos pais, salvo risco de dano",
+        "Adolescente com IST pede sigilo"
+       ],
+       [
+        "Art. 80",
+        "Expedir documento sem ter praticado o ato, tendencioso ou falso",
+        "Atestado 'de favor'"
+       ],
+       [
+        "Art. 88",
+        "Negar ao paciente acesso ao seu prontuário",
+        "Paciente pede cópia"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Sigilo",
+     "texto": [
+      "O sigilo persiste mesmo que o fato seja público ou o paciente tenha morrido. Quando chamado a depor como testemunha, o médico comparece e declara seu impedimento; na investigação de suspeita de crime, não pode revelar segredo que exponha o paciente a processo penal (art. 73, parágrafo único). Assim, o médico NÃO comunica à polícia que a paciente fez aborto provocado — mas notifica as violências previstas em lei.",
+      "Exemplos de dever legal: notificação compulsória, comunicação ao Conselho Tutelar de suspeita de maus-tratos a criança ou adolescente (ECA, art. 13 e art. 245), notificação de violência contra a mulher e comunicação de violência contra a pessoa idosa. Motivo justo: risco grave a terceiros, como parceiro de pessoa com HIV que se recusa a contar — o médico deve primeiro tentar convencer o paciente; se a recusa persiste e há risco real ao parceiro identificado, a revelação pode ser justificada.",
+      "O adolescente com capacidade de discernimento tem direito ao sigilo, inclusive em relação aos pais, salvo quando a não revelação puder causar dano (gravidez de risco, ideação suicida, abuso sexual, uso de drogas com risco). Relação sexual com menor de 14 anos é estupro de vulnerável (CP, art. 217-A): exige notificação e comunicação ao Conselho Tutelar."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Prontuário pertence ao paciente; o médico e a instituição são guardiões. Cópia: ao próprio paciente (ou representante), por ordem judicial ou para defesa do médico. Guarda mínima de 20 anos a partir do último registro (Lei 13.787/2018; Resolução CFM nº 1.821/2007)."
+      }
+     ]
+    },
+    {
+     "t": "Autonomia, recusa e fim de vida",
+     "texto": [
+      "A Resolução CFM nº 2.232/2019 trata da recusa terapêutica: o paciente maior de idade, capaz, lúcido e informado pode recusar tratamento; o médico pode propor alternativas ou exercer objeção de consciência. Em menor de idade ou adulto incapaz, se houver risco relevante à saúde, o médico não aceita a recusa dos representantes e adota o tratamento indicado; em gestante, a recusa pode ser considerada abuso de direito em relação ao feto. Em setembro de 2024, o STF reconheceu o direito de adultos capazes Testemunhas de Jeová recusarem transfusão por motivo religioso, com o SUS oferecendo alternativas disponíveis.",
+      "Ortotanásia é permitida (Resolução CFM nº 1.805/2006 e parágrafo único do art. 41); eutanásia e suicídio assistido são vedados e tipificados como crime. As Diretivas Antecipadas de Vontade (Resolução CFM nº 1.995/2012) prevalecem sobre o desejo dos familiares e podem ser registradas pelo médico no prontuário. Distanásia é a obstinação terapêutica, que o código condena."
+     ]
+    },
+    {
+     "t": "Penalidades e outras normas",
+     "texto": [
+      "A Lei 3.268/1957 (art. 22) prevê penas em ordem crescente: advertência confidencial em aviso reservado; censura confidencial em aviso reservado; censura pública em publicação oficial; suspensão do exercício profissional por até 30 dias; e cassação do exercício profissional, ad referendum do CFM. O processo ético-profissional corre no CRM, com recurso ao CFM."
+     ],
+     "itens": [
+      "Telemedicina: Resolução CFM nº 2.314/2022",
+      "Publicidade médica: Resolução CFM nº 2.336/2023 (permite divulgar preços e usar imagens de pacientes com regras)",
+      "Comissões de Ética Médica: Resolução CFM nº 2.473/2026",
+      "Documentos médicos: Resolução CFM nº 2.381/2024",
+      "Relação com indústria: vedado obter vantagem pela comercialização de medicamentos e órteses (arts. 68 e 69)"
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Penas da Lei 3.268: 'A-C-C-S-C' — Advertência confidencial, Censura confidencial, Censura pública, Suspensão até 30 dias, Cassação."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Adolescente de 16 anos, capaz, pede sigilo sobre contracepção → manter sigilo (art. 74), orientar e incentivar diálogo com a família",
+      "Família pede para não contar o diagnóstico → regra é informar o paciente; exceção só se a comunicação direta causar dano (art. 34)",
+      "Criança Testemunha de Jeová com hemorragia grave → transfundir (Res. 2.232/2019)",
+      "Paciente terminal pede para suspender suporte artificial → ortotanásia permitida com cuidados paliativos",
+      "Médico chamado a depor sobre paciente → comparece e declara impedimento",
+      "Pena máxima do CRM → cassação, ad referendum do CFM"
+     ]
+    }
+   ],
+   "refs": [
+    "Código de Ética Médica — Resolução CFM nº 2.217/2018 (modificada pelas Res. 2.222/2018 e 2.226/2019)",
+    "Lei nº 3.268/1957, art. 22",
+    "Resolução CFM nº 2.232/2019 (recusa terapêutica)",
+    "Resolução CFM nº 1.805/2006 (ortotanásia) e nº 1.995/2012 (diretivas antecipadas)",
+    "Resolução CFM nº 1.821/2007 e Lei nº 13.787/2018 (prontuário)",
+    "Resolução CFM nº 2.473/2026 (Comissões de Ética Médica) e nº 2.460/2026 (intermediação de vagas)",
+    "STF — RE 979.742 e RE 1.212.272 (recusa de transfusão, 2024)",
+    "Beauchamp TL, Childress JF. Princípios de Ética Biomédica"
+   ]
+  },
+  {
+   "tema": "Atestados, declaração de óbito e documentos",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "Documentos médicos são cobrados de duas formas: questões éticas (atestado falso, CID no atestado, quem pode emitir a DO) e questões de preenchimento da Declaração de Óbito, que exigem identificar a causa básica e a sequência correta na Parte I. Como a DO alimenta o SIM, o preenchimento ruim (as chamadas causas mal definidas ou 'garbage codes') distorce as estatísticas de mortalidade — e a Bahia historicamente teve proporção elevada de óbitos por causas mal definidas no interior, o que torna o tema prioritário para a SESAB."
+     ]
+    },
+    {
+     "t": "Resolução CFM nº 2.381/2024",
+     "texto": [
+      "A Resolução CFM nº 2.381/2024 (publicada em 02/07/2024) normatiza a emissão de documentos médicos e revogou a antiga Resolução nº 1.658/2002. Ela define os tipos: atestado médico de afastamento, atestado de acompanhamento, declaração de comparecimento, atestado de saúde, atestado de saúde ocupacional (ASO), declaração de óbito, relatório médico circunstanciado e especializado, parecer técnico, laudo médico-pericial, laudo médico, solicitação de exames e sumário de alta.",
+      "Todo documento deve conter nome do médico, CRM/UF (e RQE, se for o caso), nome do paciente (e CPF, se aplicável), data de emissão, assinatura (eletrônica qualificada ou manuscrita com carimbo ou número do CRM) e contato/endereço profissional. O atestado de afastamento informa o número de dias. O diagnóstico — codificado (CID) ou não — só entra no atestado por justa causa, dever legal ou pedido do paciente/representante, e a concordância deve constar no atestado e no prontuário.",
+      "A declaração de comparecimento é emitida pelo setor administrativo, sem recomendação de afastamento, e só abona a falta com anuência do empregador. O médico assistente não pode preencher formulário com caráter de perícia para concessão de benefício fiscal ao próprio paciente ou familiar. A Resolução nº 2.382/2024, que criou a plataforma Atesta CFM, está com efeitos suspensos por decisão judicial: atestados em papel e digitais continuam válidos."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Atestado é parte do ato médico e não pode ser cobrado à parte; o médico não pode negá-lo quando solicitado pelo paciente sobre atos que executou (CEM, art. 91). Atestado falso é infração ética (art. 80) e crime (Código Penal, art. 302)."
+      }
+     ]
+    },
+    {
+     "t": "Quem emite a Declaração de Óbito",
+     "texto": [
+      "A Resolução CFM nº 1.779/2005 e o manual do Ministério da Saúde (Declaração de Óbito: manual de instruções para preenchimento, 2022) definem a responsabilidade conforme a circunstância. A DO é documento de emissão exclusivamente médica, salvo em localidade sem médico, onde o cartório registra o óbito com duas testemunhas (Lei 6.015/1973). O médico não pode cobrar pela DO nem deixar de emiti-la para paciente a quem vinha prestando assistência, exceto com indício de morte violenta (CEM, art. 84)."
+     ],
+     "tabela": {
+      "cab": [
+       "Situação",
+       "Quem emite"
+      ],
+      "linhas": [
+       [
+        "Morte natural com assistência médica",
+        "Médico assistente; na falta, substituto ou plantonista"
+       ],
+       [
+        "Morte natural sem assistência, em localidade com SVO",
+        "Serviço de Verificação de Óbito (SVO)"
+       ],
+       [
+        "Morte natural sem assistência, sem SVO",
+        "Médico do serviço público de saúde mais próximo ou, na falta, qualquer médico da localidade"
+       ],
+       [
+        "Morte por causa externa (acidente, homicídio, suicídio) ou suspeita, mesmo tardia",
+        "Instituto Médico Legal (IML)"
+       ],
+       [
+        "Causa externa em local sem IML",
+        "Médico designado pela autoridade como perito eventual (ad hoc)"
+       ],
+       [
+        "Óbito fetal ≥ 20 semanas, ou ≥ 500 g, ou ≥ 25 cm",
+        "Médico que assistiu a gestante (DO obrigatória)"
+       ],
+       [
+        "Nascido vivo que morre logo após o parto (qualquer peso/IG)",
+        "DNV + DO"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Qualquer sinal de vida após a expulsão (batimento, respiração, movimento), mesmo por segundos e com qualquer idade gestacional, define nascido vivo: emitir DNV e depois DO. Sem sinal de vida e ≥ 20 semanas/500 g/25 cm: só DO fetal."
+      }
+     ]
+    },
+    {
+     "t": "Preenchimento da causa da morte",
+     "texto": [
+      "O campo 40 tem duas partes. Na Parte I, registra-se a sequência de eventos que levou à morte, de cima para baixo: na linha (a), a causa imediata ou terminal; nas linhas seguintes, as causas antecedentes; e na última linha preenchida, a causa básica — a doença ou lesão que iniciou a cadeia de eventos ou, nas causas externas, as circunstâncias do acidente ou da violência. Cada linha deve ser consequência da linha abaixo ('devido a'). Ao lado, anota-se o tempo aproximado entre o início de cada condição e a morte.",
+      "A Parte II recebe outras condições significativas que contribuíram para a morte sem fazer parte da cadeia (ex.: diabetes em paciente que morreu de pneumonia complicando AVC). Deve-se evitar modos de morrer e termos vagos como causa: parada cardiorrespiratória, falência de múltiplos órgãos, insuficiência respiratória sem causa, senilidade, causa indeterminada. O médico não precisa codificar o CID — a codificação é feita pelos codificadores do SIM."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Exemplo: a) choque séptico (2 dias) — b) pneumonia aspirativa (5 dias) — c) AVC isquêmico (20 dias). Parte II: diabetes melito tipo 2, hipertensão. Causa básica = AVC isquêmico."
+      }
+     ]
+    },
+    {
+     "t": "Vias e fluxo da DO",
+     "itens": [
+      "A DO tem 3 vias, numeradas e fornecidas pelo Ministério da Saúde via secretarias",
+      "1ª via (branca): recolhida pela Secretaria Municipal de Saúde para o SIM",
+      "2ª via (amarela): entregue à família para registro no cartório (certidão de óbito, necessária ao sepultamento)",
+      "3ª via (rosa): arquivada no prontuário da unidade que emitiu (ou no IML/SVO)",
+      "Cremação: exige atestado de dois médicos ou de um médico legista; em morte violenta, autorização judicial (Lei 6.015/1973, art. 77)",
+      "Pessoa não identificada: preencher como 'pessoa não identificada' e acionar a Polícia Científica (Nota Técnica nº 78/2025-CGIAE/SVSA/MS)"
+     ]
+    },
+    {
+     "t": "Outros documentos",
+     "texto": [
+      "A Declaração de Nascido Vivo (DNV) é obrigatória para todo nascido vivo, emitida pelo profissional que assistiu o parto ou pelo serviço, e alimenta o Sinasc. O relatório médico descreve o quadro e o tratamento, enquanto o laudo traz conclusão técnica sobre exame ou perícia. O ASO, previsto na NR-7, define o trabalhador como apto, inapto ou apto com restrições. A receita de controle especial segue a Portaria SVS/MS nº 344/1998 (notificação de receita A amarela, B azul; receita de controle especial em duas vias)."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Idoso acompanhado pela USF morre em casa de causa natural esperada → o médico da equipe que o assistia emite a DO",
+      "Morte em casa sem assistência e com SVO na cidade (Salvador tem SVO) → SVO",
+      "Morte por queda, mesmo semanas após o trauma → IML",
+      "Identificar causa básica: a última linha preenchida da Parte I",
+      "CID no atestado só com justa causa, dever legal ou pedido expresso do paciente (Res. CFM 2.381/2024)",
+      "Natimorto de 22 semanas → DO fetal; RN de 400 g que respirou → DNV + DO"
+     ]
+    }
+   ],
+   "refs": [
+    "Resolução CFM nº 2.381/2024 (documentos médicos; revoga a Res. 1.658/2002)",
+    "Resolução CFM nº 2.382/2024 (Atesta CFM — efeitos suspensos judicialmente)",
+    "Resolução CFM nº 1.779/2005 (responsabilidade pela DO)",
+    "Declaração de Óbito: manual de instruções para preenchimento — Ministério da Saúde, 2022",
+    "Nota Técnica nº 78/2025-CGIAE/DAENT/SVSA/MS (óbito de pessoa não identificada)",
+    "Lei nº 6.015/1973, art. 77",
+    "Código de Ética Médica — Res. CFM 2.217/2018, arts. 80, 83, 84 e 91",
+    "Código Penal, art. 302",
+    "Portaria SVS/MS nº 344/1998"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-vig01",
+   "area": "prev",
+   "tema": "Vigilância e notificação compulsória",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Criança de 4 anos, sem registro vacinal, atendida em UBS de Feira de Santana com febre há 4 dias, coriza, conjuntivite e exantema maculopapular que começou atrás das orelhas.",
+   "enunciado": "Quanto à vigilância, a conduta correta é:",
+   "alternativas": [
+    "Aguardar o resultado da sorologia para notificar, evitando falso alarme",
+    "Notificar em até 7 dias no Sinan, pois o sarampo é de notificação semanal",
+    "Notificar em até 24 horas às autoridades de saúde, coletar amostras e iniciar bloqueio vacinal dos contatos suscetíveis",
+    "Notificar apenas se houver óbito ou internação",
+    "Encaminhar ao hospital de referência, que é o responsável pela notificação"
+   ],
+   "correta": 2,
+   "comentario": "Doença exantemática febril suspeita de sarampo é de notificação imediata (24 h) para as três esferas, feita na suspeita (Lista Nacional — Anexo 1 do Anexo V da PRC nº 4/2017, atualizada pela Portaria GM/MS nº 12.508/2026). O Guia de Vigilância em Saúde (2024) orienta coleta de sorologia e swab e bloqueio vacinal dos contatos em até 72 h. Quem atende notifica — não se transfere o dever."
+  },
+  {
+   "id": "f-vig02",
+   "area": "prev",
+   "tema": "Vigilância e notificação compulsória",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "A Secretaria de Saúde mantém uma rede de unidades selecionadas que coletam amostras de pacientes com síndrome gripal para identificar os vírus respiratórios circulantes, sem registrar todos os casos do município.",
+   "enunciado": "Essa estratégia é chamada de:",
+   "alternativas": [
+    "Vigilância universal",
+    "Vigilância sentinela",
+    "Vigilância sanitária",
+    "Busca ativa",
+    "Notificação negativa"
+   ],
+   "correta": 1,
+   "comentario": "Na vigilância sentinela, uma rede selecionada monitora tendências e agentes, sem captar todos os casos. A síndrome gripal está na Lista Nacional de Doenças e Agravos Monitorados pela Vigilância Sentinela (Anexo XLIII da PRC nº 5/2017, substituído pela Portaria GM/MS nº 12.508/2026). Vigilância universal exige notificação de todos os casos."
+  },
+  {
+   "id": "f-vig03",
+   "area": "prev",
+   "tema": "Vigilância e notificação compulsória",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Adolescente de 15 anos chega à emergência em Salvador após ingestão intencional de medicamentos, relatando que queria morrer. Está estável.",
+   "enunciado": "Esse agravo é de notificação compulsória? Em qual prazo e para qual esfera?",
+   "resposta": "Sim. Tentativa de suicídio é de notificação imediata (até 24 h) à Secretaria Municipal de Saúde, além da notificação da intoxicação exógena; deve-se também comunicar o Conselho Tutelar por ser menor de idade.",
+   "comentario": "A Lista Nacional (PRC nº 4/2017, Anexo V, Anexo 1, atualizada em 2026) prevê notificação imediata ao município para violência sexual e tentativa de suicídio, para garantir rápida inclusão na rede de cuidado. Em criança e adolescente, o ECA (art. 13) exige comunicação ao Conselho Tutelar nos casos de violência, incluindo a autoprovocada."
+  },
+  {
+   "id": "f-rast01",
+   "area": "prev",
+   "tema": "Rastreamento e prevenção quaternária",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mulher de 34 anos, sem comorbidades, faz rastreamento em município baiano que já implantou o teste molecular. Resultado: DNA-HPV positivo para HPV 18.",
+   "enunciado": "Segundo as diretrizes brasileiras de 2025, a conduta é:",
+   "alternativas": [
+    "Repetir o DNA-HPV em 12 meses",
+    "Fazer citologia reflexa e só encaminhar se houver lesão",
+    "Encaminhar diretamente para colposcopia",
+    "Repetir o teste em 5 anos",
+    "Tratar com cirurgia de alta frequência sem biópsia"
+   ],
+   "correta": 2,
+   "comentario": "Pelas Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero (INCA, 2025), HPV 16 e/ou 18 positivo → colposcopia direta. Citologia reflexa é a triagem para os demais tipos oncogênicos; se negativa, repete-se o DNA-HPV em 12 meses. Ver-e-tratar exige achado colposcópico, não é conduta para teste positivo isolado."
+  },
+  {
+   "id": "f-rast02",
+   "area": "prev",
+   "tema": "Rastreamento e prevenção quaternária",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Um novo programa de rastreamento de um câncer mostrou aumento da sobrevida em 5 anos dos pacientes diagnosticados, mas a taxa de mortalidade pela doença na população não mudou.",
+   "enunciado": "O achado é mais bem explicado por:",
+   "alternativas": [
+    "Viés de tempo de antecipação (lead time)",
+    "Viés de seleção por perda de seguimento",
+    "Efeito Hawthorne",
+    "Confundimento por idade",
+    "Regressão à média"
+   ],
+   "correta": 0,
+   "comentario": "No viés de tempo de antecipação, o diagnóstico mais cedo aumenta o tempo entre diagnóstico e morte sem adiar a morte. Por isso a sobrevida não serve para avaliar rastreamento; o desfecho correto é a mortalidade em ensaio randomizado (Cadernos de Atenção Primária nº 29 — Rastreamento, MS 2010; Fletcher, Epidemiologia Clínica)."
+  },
+  {
+   "id": "f-rast03",
+   "area": "prev",
+   "tema": "Rastreamento e prevenção quaternária",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 48 anos, assintomático, procura a USF pedindo 'exames de tudo', incluindo PSA, tomografia de corpo inteiro e marcadores tumorais, porque um colega teve câncer.",
+   "enunciado": "Que conceito orienta a conduta do médico de família e o que ele deve fazer?",
+   "resposta": "Prevenção quaternária: evitar intervenções desnecessárias e seus danos; acolher a preocupação, oferecer apenas rastreamentos com benefício comprovado para a idade e risco e discutir o PSA por decisão compartilhada.",
+   "comentario": "A prevenção quaternária (Jamoulle, WONCA) protege a pessoa da supermedicalização. Marcadores tumorais e imagem de corpo inteiro não são rastreamento recomendado; o MS/INCA não recomenda rastreamento populacional de câncer de próstata. Adequado: aferir PA, avaliar risco cardiovascular e metabólico, oferecer o que tem evidência (Caderno de Atenção Primária nº 29)."
+  },
+  {
+   "id": "f-trab01",
+   "area": "prev",
+   "tema": "Saúde do trabalhador",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 38 anos, pedreiro autônomo sem carteira assinada, atendido na UPA de Vitória da Conquista após queda de andaime com fratura de rádio.",
+   "enunciado": "Em relação à vigilância e aos documentos, é correto:",
+   "alternativas": [
+    "Não há notificação, pois ele não é segurado com carteira assinada",
+    "Emitir a CAT é suficiente e substitui a notificação",
+    "Notificar o acidente de trabalho no Sinan, independentemente do vínculo empregatício",
+    "Apenas o CEREST pode notificar acidentes de trabalho",
+    "A notificação só é obrigatória se houver óbito"
+   ],
+   "correta": 2,
+   "comentario": "A Lei 8.080 (art. 6º, §3º) e a PNSTT (Portaria 1.823/2012) abrangem todos os trabalhadores, inclusive informais. Acidente de trabalho é de notificação compulsória no Sinan (PRC nº 4/2017, Anexo V). A CAT é previdenciária; não substitui a notificação. Qualquer serviço que atende notifica."
+  },
+  {
+   "id": "f-trab02",
+   "area": "prev",
+   "tema": "Saúde do trabalhador",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Trabalhador de 52 anos de uma metalúrgica há 20 anos refere zumbido e dificuldade de entender conversas em ambientes ruidosos. Audiometria: perda neurossensorial bilateral simétrica com entalhe em 4 kHz.",
+   "enunciado": "Sobre o quadro, é correto afirmar:",
+   "alternativas": [
+    "É perda condutiva e reversível com afastamento",
+    "Progride mesmo após cessar a exposição ao ruído",
+    "É doença do grupo I de Schilling e deve ser notificada; a perda é irreversível e não progride após cessar a exposição",
+    "É unilateral na maioria dos casos",
+    "A conduta é aparelho auditivo, sem necessidade de notificação"
+   ],
+   "correta": 2,
+   "comentario": "PAIR é neurossensorial, bilateral, simétrica, irreversível, com entalhe em 3–6 kHz (típico em 4 kHz), e não progride após o fim da exposição. O trabalho é causa necessária (Schilling I). A PAIR está na LDRT (Portaria GM/MS nº 1.999/2023) e é agravo de notificação na vigilância em saúde do trabalhador."
+  },
+  {
+   "id": "f-trab03",
+   "area": "prev",
+   "tema": "Saúde do trabalhador",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Operário com carteira assinada sofre acidente grave na fábrica. A empresa se recusa a emitir a CAT.",
+   "enunciado": "Quem mais pode emitir a CAT e qual o prazo legal da empresa?",
+   "resposta": "O próprio trabalhador, seus dependentes, o sindicato, o médico que o assistiu ou qualquer autoridade pública. A empresa deveria emitir até o 1º dia útil após o acidente (imediatamente em caso de morte).",
+   "comentario": "Lei 8.213/1991, art. 22: prazo da empresa até o primeiro dia útil seguinte ao acidente e, em caso de morte, de imediato; na falta de comunicação pela empresa, podem formalizá-la o acidentado, dependentes, entidade sindical, médico que o assistiu ou qualquer autoridade pública, sem prazo. Além disso, o serviço notifica o acidente no Sinan."
+  },
+  {
+   "id": "f-fmfc01",
+   "area": "prev",
+   "tema": "Ferramentas da MFC (genograma, ecomapa, MCCP)",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Na USF, dona Lúcia, 58 anos, hipertensa, vem por cefaleia. A médica pergunta: 'O que a senhora acha que está causando essa dor?', 'Como isso tem atrapalhado seu dia a dia?' e 'O que espera que a gente faça hoje?'.",
+   "enunciado": "As perguntas exploram qual componente do Método Clínico Centrado na Pessoa?",
+   "alternativas": [
+    "Entender a pessoa como um todo",
+    "Explorar a saúde, a doença e a experiência da doença",
+    "Elaborar um plano conjunto de manejo",
+    "Intensificar a relação médico-pessoa",
+    "Incorporar prevenção e promoção da saúde"
+   ],
+   "correta": 1,
+   "comentario": "As perguntas exploram ideias, funcionalidade e expectativas (SIFE), que formam a experiência da doença — 1º componente do MCCP (Stewart et al., Medicina Centrada na Pessoa, 3ª ed.). O plano conjunto é a negociação do problema, metas e papéis; o 'todo' envolve contexto de vida e família."
+  },
+  {
+   "id": "f-fmfc02",
+   "area": "prev",
+   "tema": "Ferramentas da MFC (genograma, ecomapa, MCCP)",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "A equipe quer representar graficamente os vínculos de uma família em vulnerabilidade com escola, igreja, CRAS, UBS e vizinhos, identificando quais são fortes, fracos ou conflituosos.",
+   "enunciado": "A ferramenta mais adequada é:",
+   "alternativas": [
+    "Genograma",
+    "APGAR familiar",
+    "Ecomapa",
+    "FIRO",
+    "Ciclo de vida familiar"
+   ],
+   "correta": 2,
+   "comentario": "O ecomapa representa as ligações da família com recursos e sistemas externos e a qualidade desses vínculos (Tratado de MFC, Gusso e Lopes, 2019). O genograma retrata a estrutura e as relações internas em três ou mais gerações; o APGAR avalia satisfação com a funcionalidade familiar; o FIRO, inclusão, controle e intimidade."
+  },
+  {
+   "id": "f-fmfc03",
+   "area": "prev",
+   "tema": "Ferramentas da MFC (genograma, ecomapa, MCCP)",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Questão sobre o Método Clínico Centrado na Pessoa.",
+   "enunciado": "Cite os quatro componentes do MCCP na versão atual e o significado da sigla SIFE.",
+   "resposta": "1) Explorar a saúde, a doença e a experiência da doença; 2) entender a pessoa como um todo; 3) elaborar um plano conjunto de manejo dos problemas; 4) intensificar a relação entre a pessoa e o médico. SIFE = Sentimentos, Ideias, Funcionalidade e Expectativas.",
+   "comentario": "Stewart et al. (3ª ed., 2014; ed. brasileira 2017) reduziram os seis componentes antigos a quatro, incorporando a prevenção/promoção ao primeiro e o 'ser realista' aos demais. O SIFE descreve a experiência da doença (illness)."
+  },
+  {
+   "id": "f-etic01",
+   "area": "prev",
+   "tema": "Ética médica e Código de Ética",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Adolescente de 16 anos, lúcida, procura a USF em Camaçari pedindo método contraceptivo e solicita que a mãe não saiba da consulta. Não há sinais de violência e o parceiro tem 17 anos.",
+   "enunciado": "A conduta ética correta é:",
+   "alternativas": [
+    "Chamar a mãe, pois a paciente é menor de idade",
+    "Recusar o atendimento sem a presença do responsável legal",
+    "Atender, orientar, prescrever o método adequado e manter o sigilo, estimulando o diálogo com a família",
+    "Notificar o Conselho Tutelar por atividade sexual na adolescência",
+    "Prescrever apenas preservativo, pois hormônio exige autorização dos pais"
+   ],
+   "correta": 2,
+   "comentario": "O art. 74 do CEM (Res. CFM 2.217/2018) veda revelar sigilo de adolescente com capacidade de discernimento, inclusive aos pais, salvo risco de dano. Não há indício de violência (parceiro de idade próxima, maior de 14 anos), logo não há dever de comunicar o Conselho Tutelar. O ECA e as diretrizes do MS para saúde do adolescente garantem atendimento sem acompanhante."
+  },
+  {
+   "id": "f-etic02",
+   "area": "prev",
+   "tema": "Ética médica e Código de Ética",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Menino de 8 anos, vítima de atropelamento, chega em choque hemorrágico. Os pais, Testemunhas de Jeová, recusam transfusão por escrito. Não há alternativa terapêutica eficaz disponível e o risco de morte é iminente.",
+   "enunciado": "A conduta correta é:",
+   "alternativas": [
+    "Respeitar a recusa, pois a autonomia dos pais prevalece",
+    "Aguardar autorização judicial antes de transfundir",
+    "Transfundir, registrando a justificativa no prontuário",
+    "Transferir a criança para outro hospital",
+    "Usar apenas cristaloides para respeitar a crença da família"
+   ],
+   "correta": 2,
+   "comentario": "A Resolução CFM nº 2.232/2019 determina que, em menor de idade ou incapaz com risco relevante à saúde, o médico não deve aceitar a recusa dos representantes e deve adotar o tratamento indicado, independentemente de autorização judicial em risco iminente de morte (CEM, arts. 22 e 31 — exceção do risco iminente). A decisão do STF de 2024 sobre recusa de transfusão vale para adultos capazes."
+  },
+  {
+   "id": "f-etic03",
+   "area": "prev",
+   "tema": "Ética médica e Código de Ética",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Questão sobre o processo ético-profissional nos Conselhos de Medicina.",
+   "enunciado": "Cite, em ordem crescente, as penas disciplinares previstas na Lei 3.268/1957.",
+   "resposta": "Advertência confidencial em aviso reservado; censura confidencial em aviso reservado; censura pública em publicação oficial; suspensão do exercício profissional por até 30 dias; cassação do exercício profissional, ad referendum do CFM.",
+   "comentario": "Lei 3.268/1957, art. 22. As penas são aplicadas pelo CRM após processo ético-profissional, com recurso ao CFM. A cassação depende de referendo do CFM."
+  },
+  {
+   "id": "f-atst01",
+   "area": "prev",
+   "tema": "Atestados, declaração de óbito e documentos",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Homem de 72 anos, acompanhado há 3 anos pela USF por câncer de pulmão metastático em cuidados paliativos, morre em casa durante a noite. A família chama a médica da equipe pela manhã; não há sinais de violência.",
+   "enunciado": "Quem deve emitir a Declaração de Óbito?",
+   "alternativas": [
+    "O Serviço de Verificação de Óbito",
+    "O Instituto Médico Legal",
+    "A médica da equipe que acompanhava o paciente, após examinar o corpo",
+    "O cartório, com duas testemunhas",
+    "Qualquer médico de plantão na UPA, sem examinar o corpo"
+   ],
+   "correta": 2,
+   "comentario": "Morte natural de paciente com assistência: a DO cabe ao médico que vinha prestando assistência (Res. CFM 1.779/2005; Manual da DO, MS 2022). O CEM veda deixar de atestar óbito de paciente assistido, salvo indício de morte violenta (art. 84), e atestar sem verificar pessoalmente (art. 83). SVO é para morte natural sem assistência; IML para causas externas."
+  },
+  {
+   "id": "f-atst02",
+   "area": "prev",
+   "tema": "Atestados, declaração de óbito e documentos",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher de 80 anos internada por AVC isquêmico há 20 dias evolui com pneumonia aspirativa e morre de choque séptico. Era diabética e hipertensa.",
+   "enunciado": "No preenchimento da DO, a causa básica do óbito é:",
+   "alternativas": [
+    "Choque séptico",
+    "Pneumonia aspirativa",
+    "Acidente vascular cerebral isquêmico",
+    "Diabetes melito",
+    "Parada cardiorrespiratória"
+   ],
+   "correta": 2,
+   "comentario": "A causa básica é a doença que iniciou a cadeia de eventos e fica na última linha preenchida da Parte I: a) choque séptico, b) pneumonia aspirativa, c) AVC isquêmico. Diabetes e hipertensão vão para a Parte II. Parada cardiorrespiratória é modo de morrer e não deve ser usada (Declaração de Óbito: manual de instruções, MS 2022)."
+  },
+  {
+   "id": "f-atst03",
+   "area": "prev",
+   "tema": "Atestados, declaração de óbito e documentos",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Trabalhador pede atestado de 3 dias por lombalgia e solicita que o CID não apareça, pois não quer que a empresa saiba do diagnóstico.",
+   "enunciado": "O médico deve colocar o CID? Em que situações o diagnóstico pode constar do atestado?",
+   "resposta": "Não. O diagnóstico (codificado ou não) só consta do atestado por justa causa, dever legal ou pedido/autorização expressa do paciente ou representante, registrada no atestado e no prontuário.",
+   "comentario": "Resolução CFM nº 2.381/2024, art. 5º, §§3º e 4º, e sigilo do CEM (art. 73). O atestado de afastamento precisa trazer o número de dias, identificação do médico e do paciente, data e assinatura."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-vig01",
+   "a": "prev",
+   "tema": "Vigilância e notificação compulsória",
+   "f": "Prazo da notificação imediata?",
+   "v": "Até 24 horas, pelo meio mais rápido, depois registro no Sinan."
+  },
+  {
+   "id": "c-vig02",
+   "a": "prev",
+   "tema": "Vigilância e notificação compulsória",
+   "f": "Quando notificar: suspeita ou confirmação?",
+   "v": "Na suspeita — não aguardar confirmação."
+  },
+  {
+   "id": "c-vig03",
+   "a": "prev",
+   "tema": "Vigilância e notificação compulsória",
+   "f": "Agravo incluído na lista nacional pela Portaria GM/MS 12.508/2026?",
+   "v": "Brucelose humana, notificação semanal."
+  },
+  {
+   "id": "c-vig04",
+   "a": "prev",
+   "tema": "Vigilância e notificação compulsória",
+   "f": "Violência sexual: prazo de notificação?",
+   "v": "Imediata (24 h) ao município."
+  },
+  {
+   "id": "c-vig05",
+   "a": "prev",
+   "tema": "Vigilância e notificação compulsória",
+   "f": "Onde está a lista nacional de notificação compulsória?",
+   "v": "Anexo 1 do Anexo V da Portaria de Consolidação GM/MS nº 4/2017."
+  },
+  {
+   "id": "c-vig06",
+   "a": "prev",
+   "tema": "Vigilância e notificação compulsória",
+   "f": "Óbito por dengue: prazo?",
+   "v": "Imediato (24 h) para MS, SES e SMS; casos de dengue são semanais."
+  },
+  {
+   "id": "c-rast01",
+   "a": "prev",
+   "tema": "Rastreamento e prevenção quaternária",
+   "f": "DNA-HPV no SUS: faixa etária e intervalo?",
+   "v": "25 a 64 anos; repetir a cada 5 anos se negativo (INCA 2025)."
+  },
+  {
+   "id": "c-rast02",
+   "a": "prev",
+   "tema": "Rastreamento e prevenção quaternária",
+   "f": "Outros HPV oncogênicos (não 16/18) positivos?",
+   "v": "Citologia reflexa: ≥ ASC-US → colposcopia; negativa → DNA-HPV em 12 meses."
+  },
+  {
+   "id": "c-rast03",
+   "a": "prev",
+   "tema": "Rastreamento e prevenção quaternária",
+   "f": "Mamografia no SUS desde set/2025?",
+   "v": "50–74 anos bienal; 40–49 por decisão compartilhada; > 74 individualizar."
+  },
+  {
+   "id": "c-rast04",
+   "a": "prev",
+   "tema": "Rastreamento e prevenção quaternária",
+   "f": "Quem propôs a prevenção quaternária?",
+   "v": "Marc Jamoulle (médico de família belga), adotada pela WONCA."
+  },
+  {
+   "id": "c-rast05",
+   "a": "prev",
+   "tema": "Rastreamento e prevenção quaternária",
+   "f": "Viés de duração (length bias)?",
+   "v": "Rastreamento capta mais doenças de evolução lenta, de melhor prognóstico."
+  },
+  {
+   "id": "c-rast06",
+   "a": "prev",
+   "tema": "Rastreamento e prevenção quaternária",
+   "f": "Imunossuprimida: rastreamento de colo?",
+   "v": "Início após a sexarca, a cada 3 anos, sem idade para parar; qualquer HPV+ → colposcopia."
+  },
+  {
+   "id": "c-trab01",
+   "a": "prev",
+   "tema": "Saúde do trabalhador",
+   "f": "Portaria da LDRT atualizada?",
+   "v": "Portaria GM/MS nº 1.999, de 27/11/2023 (inclui burnout)."
+  },
+  {
+   "id": "c-trab02",
+   "a": "prev",
+   "tema": "Saúde do trabalhador",
+   "f": "Schilling grupo I?",
+   "v": "Trabalho como causa necessária (silicose, saturnismo, PAIR)."
+  },
+  {
+   "id": "c-trab03",
+   "a": "prev",
+   "tema": "Saúde do trabalhador",
+   "f": "Prazo da CAT pela empresa?",
+   "v": "Até o 1º dia útil seguinte; morte, imediatamente (Lei 8.213, art. 22)."
+  },
+  {
+   "id": "c-trab04",
+   "a": "prev",
+   "tema": "Saúde do trabalhador",
+   "f": "Portaria da PNSTT?",
+   "v": "Portaria GM/MS nº 1.823/2012."
+  },
+  {
+   "id": "c-trab05",
+   "a": "prev",
+   "tema": "Saúde do trabalhador",
+   "f": "Estabilidade após acidente de trabalho?",
+   "v": "12 meses após cessar o auxílio acidentário (Lei 8.213, art. 118)."
+  },
+  {
+   "id": "c-trab06",
+   "a": "prev",
+   "tema": "Saúde do trabalhador",
+   "f": "Audiometria típica da PAIR?",
+   "v": "Neurossensorial bilateral simétrica com entalhe em 4 kHz."
+  },
+  {
+   "id": "c-fmfc01",
+   "a": "prev",
+   "tema": "Ferramentas da MFC (genograma, ecomapa, MCCP)",
+   "f": "Genograma: quantas gerações no mínimo?",
+   "v": "Três gerações."
+  },
+  {
+   "id": "c-fmfc02",
+   "a": "prev",
+   "tema": "Ferramentas da MFC (genograma, ecomapa, MCCP)",
+   "f": "Linha em zigue-zague no genograma/ecomapa?",
+   "v": "Relação conflituosa."
+  },
+  {
+   "id": "c-fmfc03",
+   "a": "prev",
+   "tema": "Ferramentas da MFC (genograma, ecomapa, MCCP)",
+   "f": "SIFE?",
+   "v": "Sentimentos, Ideias, Funcionalidade, Expectativas (experiência da doença)."
+  },
+  {
+   "id": "c-fmfc04",
+   "a": "prev",
+   "tema": "Ferramentas da MFC (genograma, ecomapa, MCCP)",
+   "f": "APGAR familiar avalia o quê?",
+   "v": "Satisfação com a função familiar: Adaptação, Participação, Crescimento, Afeição, Resolução."
+  },
+  {
+   "id": "c-fmfc05",
+   "a": "prev",
+   "tema": "Ferramentas da MFC (genograma, ecomapa, MCCP)",
+   "f": "Ecomapa representa o quê?",
+   "v": "Vínculos da família com recursos e sistemas externos."
+  },
+  {
+   "id": "c-fmfc06",
+   "a": "prev",
+   "tema": "Ferramentas da MFC (genograma, ecomapa, MCCP)",
+   "f": "3º componente do MCCP?",
+   "v": "Elaborar plano conjunto de manejo (terreno comum: problema, metas, papéis)."
+  },
+  {
+   "id": "c-etic01",
+   "a": "prev",
+   "tema": "Ética médica e Código de Ética",
+   "f": "Resolução do Código de Ética Médica vigente?",
+   "v": "Resolução CFM nº 2.217/2018 (vigente desde 30/04/2019)."
+  },
+  {
+   "id": "c-etic02",
+   "a": "prev",
+   "tema": "Ética médica e Código de Ética",
+   "f": "Exceções ao sigilo (art. 73)?",
+   "v": "Motivo justo, dever legal ou consentimento por escrito do paciente."
+  },
+  {
+   "id": "c-etic03",
+   "a": "prev",
+   "tema": "Ética médica e Código de Ética",
+   "f": "Ortotanásia: permitida?",
+   "v": "Sim (Res. CFM 1.805/2006; art. 41, parágrafo único). Eutanásia é vedada."
+  },
+  {
+   "id": "c-etic04",
+   "a": "prev",
+   "tema": "Ética médica e Código de Ética",
+   "f": "Diretivas antecipadas de vontade: resolução?",
+   "v": "Res. CFM 1.995/2012; prevalecem sobre o desejo dos familiares."
+  },
+  {
+   "id": "c-etic05",
+   "a": "prev",
+   "tema": "Ética médica e Código de Ética",
+   "f": "Tempo mínimo de guarda do prontuário?",
+   "v": "20 anos a partir do último registro (Lei 13.787/2018)."
+  },
+  {
+   "id": "c-etic06",
+   "a": "prev",
+   "tema": "Ética médica e Código de Ética",
+   "f": "Médico chamado como testemunha sobre paciente?",
+   "v": "Comparece e declara impedimento (art. 73, parágrafo único)."
+  },
+  {
+   "id": "c-atst01",
+   "a": "prev",
+   "tema": "Atestados, declaração de óbito e documentos",
+   "f": "Resolução CFM sobre documentos médicos (2024)?",
+   "v": "Res. CFM nº 2.381/2024 (revogou a 1.658/2002)."
+  },
+  {
+   "id": "c-atst02",
+   "a": "prev",
+   "tema": "Atestados, declaração de óbito e documentos",
+   "f": "Morte natural sem assistência com SVO disponível?",
+   "v": "DO emitida pelo SVO."
+  },
+  {
+   "id": "c-atst03",
+   "a": "prev",
+   "tema": "Atestados, declaração de óbito e documentos",
+   "f": "Morte por causa externa: quem emite a DO?",
+   "v": "IML (onde não houver, perito eventual designado)."
+  },
+  {
+   "id": "c-atst04",
+   "a": "prev",
+   "tema": "Atestados, declaração de óbito e documentos",
+   "f": "Onde fica a causa básica na DO?",
+   "v": "Última linha preenchida da Parte I."
+  },
+  {
+   "id": "c-atst05",
+   "a": "prev",
+   "tema": "Atestados, declaração de óbito e documentos",
+   "f": "Critérios de DO em óbito fetal?",
+   "v": "IG ≥ 20 semanas ou peso ≥ 500 g ou estatura ≥ 25 cm."
+  },
+  {
+   "id": "c-atst06",
+   "a": "prev",
+   "tema": "Atestados, declaração de óbito e documentos",
+   "f": "Destino das 3 vias da DO?",
+   "v": "Branca: secretaria (SIM); amarela: família/cartório; rosa: prontuário da unidade."
+  }
+ ]
+}
