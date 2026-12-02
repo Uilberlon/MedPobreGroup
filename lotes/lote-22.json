@@ -1,0 +1,1494 @@
+{
+ "resumos": [
+  {
+   "tema": "Intoxicações e acidentes",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "Acidentes (causas externas) são a principal causa de morte de crianças a partir de 1 ano e de adolescentes no Brasil. O padrão muda com a idade: no lactente predominam sufocação, quedas e queimaduras; no pré-escolar, intoxicações domésticas, afogamento e atropelamento; no escolar e no adolescente, trânsito, afogamento e violência. A prova costuma juntar dois blocos: a conduta na criança que ingeriu algo (ou foi picada) e a prevenção por faixa etária, que é papel da puericultura.",
+      "Na Bahia o escorpionismo merece destaque: o estado registra milhares de acidentes por ano, com Tityus serrulatus e T. stigmurus em áreas urbanas, e as crianças pequenas concentram os casos graves e os óbitos. Em 2025 o Ministério da Saúde publicou o primeiro PCDT de Acidentes Escorpiônicos (Portaria SECTICS/MS nº 59, de 01/08/2025), que virou a referência para a conduta."
+     ]
+    },
+    {
+     "t": "Abordagem inicial da criança intoxicada",
+     "texto": [
+      "A sequência é a mesma de qualquer emergência: estabilizar (ABCDE, glicemia capilar sempre — hipoglicemia é comum em criança pequena intoxicada por álcool, betabloqueador, sulfonilureia), depois identificar o agente e a dose, buscar a síndrome tóxica (toxíndrome) e só então pensar em descontaminação, antídoto e eliminação. A história deve registrar o produto, a embalagem, a hora, a quantidade máxima possível e o peso da criança — o cálculo em mg/kg define a conduta.",
+      "Ligue para o Centro de Informação e Assistência Toxicológica (CIATox) ou para o Disque-Intoxicação da Anvisa (0800 722 6001) sempre que houver dúvida. A intoxicação exógena é agravo de notificação compulsória no SINAN; na criança, considere sempre a possibilidade de negligência ou de intoxicação intencional por terceiros."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Uma única dose de alguns medicamentos pode matar uma criança de 10 kg: sulfonilureias, bloqueadores de canal de cálcio, betabloqueadores, antidepressivos tricíclicos, clonidina, opioides (incluindo metadona e codeína), salicilato de metila e cânfora. Ingestão suspeita desses agentes = observação hospitalar, mesmo assintomática."
+      }
+     ]
+    },
+    {
+     "t": "Toxíndromes e antídotos",
+     "texto": [
+      "Reconhecer a toxíndrome encurta o caminho até o antídoto. A tabela resume as que mais caem. Lembre que o carbamato e o organofosforado (os ‘chumbinhos’ vendidos ilegalmente como raticida) produzem síndrome colinérgica muscarínica e nicotínica; a atropina é dada até secar as secreções brônquicas, não até normalizar a frequência cardíaca ou a pupila."
+     ],
+     "tabela": {
+      "cab": [
+       "Síndrome",
+       "Achados",
+       "Exemplos",
+       "Antídoto / medida"
+      ],
+      "linhas": [
+       [
+        "Anticolinérgica",
+        "Pele seca e quente, rubor, midríase, retenção urinária, delirium, taquicardia",
+        "Anti-histamínicos, tricíclicos, atropina, plantas (Datura)",
+        "Suporte; benzodiazepínico se agitação; bicarbonato no tricíclico com QRS > 100 ms"
+       ],
+       [
+        "Colinérgica",
+        "Sialorreia, broncorreia, miose, bradicardia, diarreia, fasciculações",
+        "Organofosforados, carbamatos",
+        "Atropina em doses repetidas; pralidoxima no organofosforado"
+       ],
+       [
+        "Opioide",
+        "Miose, depressão respiratória, sonolência",
+        "Codeína, morfina, metadona, tramadol",
+        "Naloxona"
+       ],
+       [
+        "Simpatomimética",
+        "Midríase, sudorese, hipertermia, taquicardia, agitação",
+        "Cocaína, anfetaminas, descongestionantes",
+        "Benzodiazepínico, resfriamento"
+       ],
+       [
+        "Sedativo-hipnótica",
+        "Sonolência com sinais vitais pouco alterados",
+        "Benzodiazepínicos, barbitúricos",
+        "Suporte (flumazenil não é rotina)"
+       ],
+       [
+        "Extrapiramidal",
+        "Distonia aguda, torcicolo, crise oculogírica",
+        "Metoclopramida, bromoprida, haloperidol",
+        "Biperideno ou difenidramina"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Descontaminação e agentes clássicos",
+     "texto": [
+      "Indução de vômito (xarope de ipeca) e lavagem gástrica de rotina foram abandonadas. O carvão ativado em dose única (cerca de 1 g/kg, máximo usual de 50 g) é considerado quando o agente é adsorvível e a ingestão ocorreu há até 1 hora, com via aérea protegida. Ele não adsorve ferro, lítio, álcoois, cáusticos nem hidrocarbonetos.",
+      "Paracetamol: dose potencialmente tóxica a partir de cerca de 150 mg/kg na ingestão aguda. Dosa-se o nível sérico a partir de 4 horas e plota-se no nomograma de Rumack-Matthew; se acima da linha de tratamento (ou se o nível não estiver disponível em até 8 horas da ingestão), inicia-se N-acetilcisteína — esquema IV clássico de 21 horas (150 mg/kg em 1 h, 50 mg/kg em 4 h, 100 mg/kg em 16 h). Ferro: toxicidade a partir de cerca de 20 mg/kg de ferro elemental, grave acima de 60 mg/kg; vômitos, sangramento digestivo, acidose e choque; tratamento com deferoxamina nos casos graves.",
+      "Cáusticos (soda cáustica, alvejantes concentrados): não provocar vômito, não neutralizar, não passar sonda; jejum, analgesia e endoscopia digestiva em 12 a 24 horas (até 48 h) se sintomas ou ingestão intencional — a ausência de lesão oral não exclui lesão esofágica. Hidrocarbonetos (querosene, gasolina): o risco é a pneumonite aspirativa; nunca induzir vômito e observar por 6 horas com radiografia."
+     ]
+    },
+    {
+     "t": "Corpos estranhos: bateria e ímãs",
+     "texto": [
+      "A bateria em botão (de lítio, 20 mm) impactada no esôfago causa necrose em menos de 2 horas pela corrente elétrica local, com risco de fístula aortoesofágica e traqueoesofágica. É emergência endoscópica: retirada imediata, mesmo em criança assintomática. Enquanto aguarda, em criança com mais de 1 ano e ingestão há menos de 12 horas, as diretrizes de toxicologia sugerem mel (10 mL a cada 10 minutos, até 6 doses) para proteger a mucosa. Na radiografia, a bateria mostra o ‘duplo contorno’ (halo) que a diferencia da moeda.",
+      "Múltiplos ímãs (ou um ímã e um objeto metálico) atraem-se através das alças e perfuram; indicam remoção ou acompanhamento cirúrgico próximo. Moedas no esôfago assintomáticas podem ser observadas por até 24 horas; no estômago, a maioria passa espontaneamente."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Bateria no esôfago = retirar já (ideal < 2 h). Moeda no estômago = observar. Dois ou mais ímãs = risco de perfuração."
+      }
+     ]
+    },
+    {
+     "t": "Escorpião e outros peçonhentos",
+     "texto": [
+      "O PCDT de 2025 classifica o acidente escorpiônico em leve (dor local, parestesia, eventualmente vômito ou taquicardia discretos ligados à dor), moderado (manifestações sistêmicas de pequena intensidade: sudorese, náuseas, alguns vômitos, alteração de frequência cardíaca e PA, agitação) e grave (vômitos profusos e incoercíveis, sudorese profusa, sialorreia, agitação alternada com sonolência, taquidispneia, priapismo, convulsões, insuficiência cardíaca, edema agudo de pulmão, choque).",
+      "Criança com 10 anos ou menos é fator de gravidade, sobretudo abaixo de 7 anos. O vômito é o principal sinal precoce de envenenamento sistêmico. Dor: compressa morna, analgésico e infiltração local de lidocaína sem vasoconstritor. Soro antiescorpiônico (SAEsc) — ou antiaracnídico (SAA) se faltar — 3 ampolas no moderado e 6 no grave, IV, independentemente da idade, sem passar de 6. Observação: 4 h se sem sinais de envenenamento, 6 a 12 h nos leves e no mínimo 24 h após soro; casos graves em UTI, mas a falta de leito não pode atrasar o soro."
+     ],
+     "tabela": {
+      "cab": [
+       "Gravidade",
+       "Quadro",
+       "Soro (SAEsc)",
+       "Observação"
+      ],
+      "linhas": [
+       [
+        "Leve",
+        "Dor, parestesia, eritema, sudorese local",
+        "Não indicado",
+        "6–12 h (criança pequena: observar com cautela)"
+       ],
+       [
+        "Moderado",
+        "Sistêmicos discretos: sudorese, náusea, poucos vômitos, taquicardia, HAS, agitação",
+        "3 ampolas IV",
+        "≥ 24 h após o soro"
+       ],
+       [
+        "Grave",
+        "Vômitos profusos, sialorreia, sonolência/agitação, taquidispneia, EAP, choque, convulsão",
+        "6 ampolas IV (máximo)",
+        "UTI, monitorização contínua"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: criança picada por escorpião que começa a vomitar não tem ‘gastrite pela dor’ — vômito é sinal de envenenamento sistêmico e indica soro (moderado). Não espere edema agudo de pulmão."
+      }
+     ]
+    },
+    {
+     "t": "Afogamento",
+     "texto": [
+      "Afogamento é a principal causa de morte acidental de crianças de 1 a 4 anos em muitos estados; acontece em baldes, piscinas, rios e no mar, em poucos minutos e em silêncio. A hipóxia é o mecanismo central, por isso a reanimação prioriza a ventilação: no afogado em parada, iniciar com 5 ventilações de resgate antes das compressões. Não há manobra para ‘retirar água dos pulmões’ (Heimlich é contraindicada). A Sociedade Brasileira de Salvamento Aquático (SOBRASA) classifica em graus 1 a 6 conforme ausculta, PA e parada; graus 3 a 6 (edema pulmonar ou mais) vão para hospital com oxigênio e, se necessário, ventilação com PEEP.",
+      "Prevenção: supervisão a um braço de distância, cercas de 1,5 m com portão de autofechamento em piscinas, coletes, aulas de natação a partir de 1 ano em famílias com exposição e esvaziar baldes e bacias."
+     ]
+    },
+    {
+     "t": "Prevenção por idade e transporte",
+     "texto": [
+      "A orientação de prevenção faz parte de toda consulta de puericultura (Caderneta da Criança e SBP). No trânsito, a Lei 14.071/2020 levou ao Código de Trânsito a obrigatoriedade dos dispositivos de retenção, regulamentada pela Resolução Contran nº 819/2021: crianças menores de 10 anos que não atingiram 1,45 m viajam no banco traseiro, com dispositivo adequado à idade, peso e altura."
+     ],
+     "itens": [
+      "Até 1 ano (até 13 kg): bebê-conforto voltado para trás.",
+      "1 a 4 anos (9–18 kg): cadeirinha voltada para a frente, cinto de 5 pontos.",
+      "4 a 7 anos e meio (15–36 kg, < 1,45 m): assento de elevação com cinto de 3 pontos.",
+      "7 anos e meio a 10 anos (< 1,45 m): cinto de segurança no banco traseiro (SBP e especialistas recomendam manter o assento de elevação até 1,45 m).",
+      "Lactente: dormir de barriga para cima, sem travesseiros e brinquedos no berço; não usar andador.",
+      "Pré-escolar: produtos de limpeza e remédios trancados e fora do alcance, nunca em garrafas de refrigerante; telas em janelas; cabos de panela para dentro."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Cadeirinha por fase: ‘1-4-7,5-10’ — bebê-conforto até 1 ano, cadeirinha até 4, assento de elevação até 7,5, banco traseiro até 10 anos ou 1,45 m."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "SUS-BA adora o caso de pré-escolar em cidade do interior baiano picado por escorpião, com vômitos e sudorese: a resposta é soro antiescorpiônico (3 ampolas se moderado) e observação por 24 horas. Outras clássicas: não induzir vômito em ingestão de soda cáustica, bateria de lítio no esôfago com retirada imediata, criança com miose, sialorreia e broncorreia após contato com ‘chumbinho’ (atropina), distonia após bromoprida (biperideno) e a lei da cadeirinha.",
+      "No ENARE, cai o raciocínio por toxíndrome, o nomograma do paracetamol e a prevenção de acidentes por faixa etária na puericultura. Em questão aberta, escreva sempre a dose em mg/kg e a conduta prioritária (ABC, glicemia, antídoto)."
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. PCDT de Acidentes Escorpiônicos — Portaria SECTICS/MS nº 59, de 01/08/2025 (versão resumida Conitec 2026).",
+    "Ministério da Saúde. Guia de Vigilância em Saúde, 6ª ed. revisada, 2024 (acidentes por animais peçonhentos; intoxicação exógena).",
+    "Brasil. Lei 14.071/2020 e Resolução Contran nº 819, de 17/03/2021 (transporte de crianças).",
+    "Sociedade Brasileira de Pediatria. Tratado de Pediatria, 5ª ed., 2022 — capítulos de acidentes e intoxicações; Manual de prevenção de acidentes (SBP).",
+    "SOBRASA. Diretrizes de afogamento (classificação de Szpilman).",
+    "Nelson Textbook of Pediatrics, 22ª ed., 2024 — Poisoning; National Capital Poison Center — Button Battery Ingestion Guideline."
+   ]
+  },
+  {
+   "tema": "Violência contra a criança",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "A violência contra crianças e adolescentes é frequente, subnotificada e quase sempre doméstica: o agressor costuma ser pai, mãe, padrasto ou outro cuidador. O pediatra e o médico de família são muitas vezes os únicos profissionais fora da família que veem a criança, por isso a prova cobra três habilidades: suspeitar (sinais de alerta na história e no exame), proteger (atendimento, profilaxias e acionamento da rede) e cumprir as obrigações legais (comunicação ao Conselho Tutelar e notificação no SINAN).",
+      "As formas clássicas são a violência física, a sexual, a psicológica e a negligência (a mais comum). Também entram a síndrome de Munchausen por procuração (sintomas fabricados ou induzidos pelo cuidador), a alienação parental, a violência autoprovocada e, no adolescente, a exploração sexual e o trabalho infantil."
+     ]
+    },
+    {
+     "t": "Quando suspeitar",
+     "texto": [
+      "A suspeita nasce da incoerência: lesão incompatível com a história ou com o desenvolvimento da criança (fratura em lactente que ainda não anda), história que muda a cada relato ou entre os cuidadores, demora injustificada para procurar atendimento, lesões em diferentes estágios de cicatrização e comportamento da criança (medo, retraimento, hipervigilância, comportamento sexualizado incompatível com a idade, regressão, enurese secundária)."
+     ],
+     "tabela": {
+      "cab": [
+       "Achado",
+       "Sugere acidente",
+       "Sugere violência"
+      ],
+      "linhas": [
+       [
+        "Localização de equimoses",
+        "Proeminências: testa, joelhos, cotovelos, canelas",
+        "Áreas protegidas: orelhas, pescoço, tronco, nádegas, face interna das coxas, genitais; qualquer hematoma em lactente que não se desloca"
+       ],
+       [
+        "Padrão",
+        "Irregular, compatível com queda",
+        "Marcas de objeto (fivela, fio em alça), mãos, mordidas"
+       ],
+       [
+        "Queimaduras",
+        "Respingos irregulares (derramar líquido)",
+        "Imersão em ‘luva’ ou ‘meia’ com bordas nítidas, poupando dobras; queimaduras circulares de cigarro"
+       ],
+       [
+        "Fraturas",
+        "Diafisária com mecanismo claro em criança que anda",
+        "Metafisária em ‘canto’ ou ‘alça de balde’, arcos costais posteriores, múltiplas em idades diferentes, fratura de crânio complexa em lactente"
+       ],
+       [
+        "História",
+        "Consistente, procura imediata",
+        "Vaga, contraditória, atribuída a irmão pequeno, demora no atendimento"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "TEN-4: equimose em Tronco, orelhas (Ears) e pescoço (Neck) em qualquer criança < 4 anos, ou qualquer equimose em lactente < 4 meses, exige investigação de violência."
+      }
+     ]
+    },
+    {
+     "t": "Traumatismo craniano abusivo e investigação",
+     "texto": [
+      "O traumatismo craniano abusivo (antes chamado síndrome do bebê sacudido) é a principal causa de morte por violência física no lactente. A tríade clássica é hematoma subdural (frequentemente em idades diferentes), hemorragias retinianas extensas e multicamadas e encefalopatia, muitas vezes sem sinais externos. O quadro pode ser inespecífico: irritabilidade, vômitos, recusa alimentar, convulsões, apneia ou macrocrania.",
+      "Na suspeita de violência física em criança menor de 2 anos, a investigação mínima inclui inventário ósseo radiológico completo (repetido em cerca de 2 semanas), fundoscopia por oftalmologista, neuroimagem (TC na urgência; RM para detalhamento), hemograma e coagulograma (para afastar coagulopatia), enzimas hepáticas e pancreáticas e exame de urina (trauma abdominal oculto). Examine e investigue também os irmãos."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Prevenção primária na maternidade e na puericultura: orientar os pais sobre o choro do lactente (pico entre 6 e 8 semanas) e que nunca se deve sacudir o bebê — se perder a paciência, colocar o bebê em local seguro e sair do cômodo por alguns minutos."
+      }
+     ]
+    },
+    {
+     "t": "Violência sexual: atendimento",
+     "texto": [
+      "O atendimento à vítima de violência sexual é urgência e não depende de boletim de ocorrência. A história é colhida uma única vez, com escuta acolhedora e sem perguntas sugestivas, evitando revitimização — princípio da Lei 13.431/2017, que criou a escuta especializada (na rede de proteção, inclusive saúde) e o depoimento especial (na polícia e na Justiça). O exame físico pode ser normal mesmo em abuso crônico; a ausência de lesão himenal não exclui o abuso.",
+      "A Nota Técnica nº 222/2025 do Ministério da Saúde orienta as profilaxias. Para HIV, os antirretrovirais devem começar o mais cedo possível e no máximo em 72 horas, com esquema por idade e peso conforme o PCDT de PEP, entregue completo; violência crônica não contraindica PEP se o último episódio foi há menos de 72 h. Para as IST bacterianas e tricomoníase, há doses pediátricas para menores de 45 kg. Hepatite B: vacinar quem não tem esquema completo e dar imunoglobulina (0,06 mL/kg, ideal em 24 h, até 14 dias) aos não imunes. Contracepção de emergência até 120 horas e vacina HPV para vítimas de abuso."
+     ],
+     "tabela": {
+      "cab": [
+       "Profilaxia (NT 222/2025)",
+       "Acima de 45 kg",
+       "Abaixo de 45 kg"
+      ],
+      "linhas": [
+       [
+        "Sífilis",
+        "Penicilina G benzatina 2,4 milhões UI IM",
+        "50.000 UI/kg IM (máx. 2,4 milhões)"
+       ],
+       [
+        "Gonorreia/clamídia",
+        "Ceftriaxona 500 mg IM + azitromicina 1 g VO",
+        "Ceftriaxona 125 mg IM + azitromicina 20 mg/kg VO (máx. 1 g)"
+       ],
+       [
+        "Tricomoníase",
+        "Metronidazol 2 g VO dose única",
+        "Metronidazol 15 mg/kg/dia de 8/8 h por 7 dias (máx. 2 g/dia)"
+       ],
+       [
+        "Gravidez",
+        "Levonorgestrel 1,5 mg dose única até 120 h (ou DIU de cobre)",
+        "Idem na adolescente que já menstrua"
+       ],
+       [
+        "HIV",
+        "PEP até 72 h, 28 dias, esquema do PCDT",
+        "Esquema pediátrico por idade/peso (PCDT PEP)"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Gestação decorrente de estupro: o aborto é permitido por lei (art. 128 do Código Penal) e não exige boletim de ocorrência nem autorização judicial. Relação sexual com menor de 14 anos é estupro de vulnerável (art. 217-A do CP), independentemente de consentimento."
+      }
+     ]
+    },
+    {
+     "t": "Obrigações legais e rede de proteção",
+     "texto": [
+      "O ECA (art. 13) obriga a comunicação ao Conselho Tutelar de todo caso suspeito ou confirmado de castigo físico, tratamento cruel ou degradante e maus-tratos; o art. 245 prevê multa ao médico, professor ou responsável por estabelecimento de saúde ou de ensino que deixar de comunicar. A Lei Henry Borel (Lei 14.344/2022) estendeu o dever a qualquer pessoa que saiba da violência (art. 23) e tornou crime deixar de comunicá-la à autoridade pública (art. 26, detenção de 6 meses a 3 anos, agravada se resultar lesão grave ou morte). A Lei 13.010/2014 (Menino Bernardo) proibiu o castigo físico como forma de educar.",
+      "Paralelamente, há a notificação epidemiológica no SINAN (ficha de violência interpessoal/autoprovocada), que é compulsória para qualquer suspeita contra criança ou adolescente. Pela lista nacional vigente (Portaria de Consolidação nº 4/2017, com as alterações de 2026), violência sexual e tentativa de suicídio são de notificação imediata, em até 24 horas, à Secretaria Municipal de Saúde; as demais violências, semanal. Notificar não é denunciar à polícia: é registro de saúde e porta de entrada na rede de cuidado."
+     ],
+     "itens": [
+      "Conselho Tutelar: órgão que aplica medidas de proteção; comunicação obrigatória.",
+      "Disque 100: canal nacional de denúncias de violações de direitos humanos.",
+      "Afastamento do agressor e medidas protetivas: Lei 14.344/2022 (juiz decide em 24 h).",
+      "Internação hospitalar como medida de proteção quando a criança não está segura em casa."
+     ]
+    },
+    {
+     "t": "Negligência e outras formas",
+     "texto": [
+      "Negligência é a omissão dos cuidados básicos — alimentação, higiene, vacinas, consultas, escola, supervisão — que não se explica apenas pela pobreza. Diferenciar privação material de omissão é essencial: famílias em vulnerabilidade precisam primeiro de apoio da rede socioassistencial (CRAS, CREAS), e a notificação serve justamente para acionar essa rede.",
+      "Munchausen por procuração deve ser lembrada diante de sintomas que só aparecem na presença do cuidador, exames contraditórios e múltiplas internações sem diagnóstico; a separação monitorada costuma esclarecer. Violência psicológica (humilhação, ameaça, exposição à violência entre os pais) também é violência e também é notificada."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "SUS-BA gosta do lactente com fratura de fêmur ‘porque caiu do sofá’ ou com equimoses em orelha e tronco — a resposta envolve internar para proteção, inventário ósseo, fundo de olho, notificar no SINAN e comunicar o Conselho Tutelar. Em questão aberta, cite as duas obrigações separadamente: notificação compulsória (SINAN) e comunicação ao Conselho Tutelar (ECA, art. 13).",
+      "No ENARE e no Enamed, aparecem as profilaxias após violência sexual (prazo de 72 h para PEP, 120 h para contracepção), o fato de que boletim de ocorrência não é exigido para atendimento nem para aborto legal, o estupro de vulnerável abaixo de 14 anos e a distinção entre escuta especializada e depoimento especial."
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Estatuto da Criança e do Adolescente — Lei 8.069/1990 (arts. 13, 18-A, 18-B, 245), com alterações da Lei 13.010/2014 e da Lei 14.344/2022 (Lei Henry Borel).",
+    "Brasil. Lei 13.431/2017 (escuta especializada e depoimento especial) e Decreto 9.603/2018.",
+    "Ministério da Saúde. Nota Técnica nº 222/2025-CGHA/DATHI/SVSA/MS — profilaxias pós-exposição em violência sexual (2025/2026).",
+    "Ministério da Saúde. PCDT para Profilaxia Pós-Exposição (PEP) de risco ao HIV, IST e hepatites virais, 2021 (com atualizações).",
+    "Ministério da Saúde. Portaria de Consolidação nº 4/2017, Anexo 1 do Anexo V (lista de notificação compulsória), alterada pela Portaria GM/MS nº 12.508, de 16/11/2026.",
+    "Sociedade Brasileira de Pediatria. Manual de Atendimento às Crianças e Adolescentes Vítimas de Violência, 2ª ed., 2018.",
+    "Código Penal, arts. 128 e 217-A."
+   ]
+  },
+  {
+   "tema": "Atenção Primária e PNAB",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "A Atenção Primária à Saúde (APS) é o tema mais cobrado de Preventiva nas provas da Bahia. A Política Nacional de Atenção Básica (PNAB) vigente é a da Portaria GM/MS nº 2.436, de 21/09/2017, hoje consolidada no Anexo XXII da Portaria de Consolidação nº 2/2017. Em 2026 o Ministério da Saúde e o Conselho Nacional de Saúde discutem uma revisão da PNAB, com expectativa de nova versão até o fim do ano — até a publicação, vale a de 2017.",
+      "O que mudou de fato nos últimos anos foi o entorno da PNAB: as equipes multiprofissionais (eMulti, Portaria GM/MS nº 635/2023) substituíram o antigo NASF, o Programa Mais Médicos foi retomado (Lei 14.621/2023) e o financiamento federal deixou o Previne Brasil para a nova metodologia de cofinanciamento (Portaria GM/MS nº 3.493/2024), em implantação ao longo de 2026."
+     ]
+    },
+    {
+     "t": "Conceitos e atributos",
+     "texto": [
+      "A PNAB 2017 trata Atenção Básica e Atenção Primária como termos equivalentes e define a APS como o conjunto de ações individuais, familiares e coletivas de promoção, prevenção, diagnóstico, tratamento, reabilitação, redução de danos e cuidados paliativos, feitas por equipe multiprofissional para população em território definido. É a principal porta de entrada e o centro de comunicação da Rede de Atenção à Saúde (RAS), coordenando o cuidado e ordenando a rede.",
+      "Os atributos de Barbara Starfield caem quase sempre. Os essenciais são quatro; os derivados, três. Guardar o significado de cada um é mais útil do que decorar a lista, porque a prova descreve uma situação e pede o atributo."
+     ],
+     "tabela": {
+      "cab": [
+       "Atributo",
+       "Tipo",
+       "O que significa na prática"
+      ],
+      "linhas": [
+       [
+        "Acesso de primeiro contato",
+        "Essencial",
+        "A UBS é a porta de entrada procurada a cada novo problema; acessibilidade de horário e acolhimento à demanda espontânea"
+       ],
+       [
+        "Longitudinalidade",
+        "Essencial",
+        "Relação de vínculo ao longo do tempo com a mesma equipe, independentemente da presença de doença"
+       ],
+       [
+        "Integralidade",
+        "Essencial",
+        "Oferta de serviços para a maioria das necessidades e reconhecimento das que exigem outros pontos da rede"
+       ],
+       [
+        "Coordenação do cuidado",
+        "Essencial",
+        "Integrar informações e garantir a continuidade quando o usuário passa por outros serviços (referência e contrarreferência)"
+       ],
+       [
+        "Orientação familiar",
+        "Derivado",
+        "Considerar o contexto e a dinâmica familiar (genograma, ecomapa)"
+       ],
+       [
+        "Orientação comunitária",
+        "Derivado",
+        "Conhecer as necessidades do território e agir sobre elas"
+       ],
+       [
+        "Competência cultural",
+        "Derivado",
+        "Adaptar o cuidado às características culturais da população"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha clássica: longitudinalidade não é o mesmo que continuidade de um episódio. Longitudinalidade é vínculo ao longo da vida com a equipe; continuidade de informação entre serviços é coordenação."
+      }
+     ]
+    },
+    {
+     "t": "Princípios e diretrizes da PNAB 2017",
+     "texto": [
+      "Os princípios são os do SUS: universalidade, equidade e integralidade. As diretrizes da PNAB são operacionais e aparecem muito em questões de ‘assinale a incorreta’."
+     ],
+     "itens": [
+      "Regionalização e hierarquização",
+      "Territorialização",
+      "População adscrita",
+      "Cuidado centrado na pessoa",
+      "Resolutividade",
+      "Longitudinalidade do cuidado",
+      "Coordenação do cuidado",
+      "Ordenação da rede",
+      "Participação da comunidade"
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Princípios = UEI (Universalidade, Equidade, Integralidade). Diretrizes = ‘RegiTerra PoCuRe LoCoOr Par’: Regionalização, Territorialização, População adscrita, Cuidado centrado na pessoa, Resolutividade, Longitudinalidade, Coordenação, Ordenação, Participação."
+      }
+     ]
+    },
+    {
+     "t": "Equipes e composição",
+     "texto": [
+      "A Estratégia Saúde da Família (ESF) é a estratégia prioritária de expansão e consolidação da APS. A equipe de Saúde da Família (eSF) tem no mínimo médico (preferencialmente especialista em MFC), enfermeiro (preferencialmente especialista em saúde da família), auxiliar ou técnico de enfermagem e agentes comunitários de saúde (ACS), com carga horária de 40 horas semanais para todos. Pode-se acrescentar o agente de combate às endemias (ACE) e a equipe de saúde bucal.",
+      "A PNAB 2017 permitiu também equipes de Atenção Básica com outra configuração; hoje elas correspondem às equipes de Atenção Primária (eAP), com médico e enfermeiro de 20 ou 30 horas. Há ainda equipes para populações específicas: Consultório na Rua (eCR), Saúde da Família Ribeirinha (eSFR), Unidades Básicas de Saúde Fluviais e equipes de Atenção Primária Prisional. As eMulti (ampliada, complementar ou estratégica) reúnem profissionais de diferentes áreas — inclusive especialistas médicos, como pediatra, ginecologista e psiquiatra — e atuam de forma integrada às eSF/eAP, com atendimento compartilhado, apoio matricial e ações coletivas, também por teleatendimento."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "ACS na PNAB 2017: até 750 pessoas por ACS e número suficiente para cobrir 100% da população em áreas de risco e vulnerabilidade. A PNAB 2017 tornou possível a eSF com número menor de ACS fora dessas áreas — ponto muito criticado."
+      }
+     ]
+    },
+    {
+     "t": "População por equipe: PNAB x cofinanciamento 2024",
+     "texto": [
+      "A PNAB 2017 recomendava de 2.000 a 3.500 pessoas por equipe, considerando a vulnerabilidade do território. A Portaria 3.493/2024 passou a usar parâmetros de pessoas vinculadas por porte populacional do município, combinados com o Índice de Equidade e Dimensionamento (IED, que inclui o Índice de Vulnerabilidade Social do Ipea). O limite máximo é o parâmetro acrescido de 50%."
+     ],
+     "tabela": {
+      "cab": [
+       "Porte do município",
+       "eSF: parâmetro / limite",
+       "eAP 30 h: parâmetro / limite",
+       "eAP 20 h: parâmetro / limite"
+      ],
+      "linhas": [
+       [
+        "Até 20 mil hab.",
+        "2.000 / 3.000",
+        "1.500 / 2.250",
+        "1.000 / 1.500"
+       ],
+       [
+        "20 a 50 mil",
+        "2.500 / 3.750",
+        "1.875 / 2.813",
+        "1.250 / 1.875"
+       ],
+       [
+        "50 a 100 mil",
+        "2.750 / 4.125",
+        "2.063 / 3.095",
+        "1.375 / 2.063"
+       ],
+       [
+        "Acima de 100 mil",
+        "3.000 / 4.500",
+        "2.250 / 3.375",
+        "1.500 / 2.250"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Financiamento federal da APS",
+     "texto": [
+      "O Previne Brasil (2019) pagava por capitação ponderada (cadastro), desempenho em indicadores e ações estratégicas. A Portaria GM/MS nº 3.493/2024 instituiu nova metodologia com seis componentes: (I) fixo, por equipe, estratificado pelo IED; (II) vínculo e acompanhamento territorial, para eSF e eAP; (III) qualidade, para eSF, eAP, saúde bucal e eMulti; (IV) implantação e manutenção de programas, serviços, profissionais e outras composições de equipes (eCR, eSFR, ACS, PSE etc.); (V) atenção à saúde bucal; (VI) per capita de base populacional. Vínculo e qualidade classificam as equipes em ótimo, bom, suficiente ou regular.",
+      "Os indicadores de qualidade das eSF/eAP se organizam em eixos: mais acesso, cuidado da pessoa com diabetes, com hipertensão, desenvolvimento infantil, gestação e puerpério, pessoa idosa e prevenção do câncer na mulher. A Portaria GM/MS nº 10.994/2026 fixou o cronograma: implantação parcial da qualidade no 2º quadrimestre de 2026, do vínculo no 3º quadrimestre, e pagamento integral conforme a classificação a partir do 1º quadrimestre de 2027."
+     ]
+    },
+    {
+     "t": "Processo de trabalho na UBS",
+     "itens": [
+      "Territorialização e mapeamento de riscos; cadastro individual e domiciliar no e-SUS APS (SISAB).",
+      "Acolhimento à demanda espontânea com classificação de risco e vulnerabilidade (Caderno de Atenção Básica 28), sem fila por ordem de chegada para casos agudos.",
+      "Agenda que equilibra demanda programada e espontânea; acesso avançado (‘faça hoje o trabalho de hoje’).",
+      "Visita domiciliar e atenção domiciliar AD1 (a AD2 e AD3 são do Melhor em Casa).",
+      "Ferramentas de abordagem familiar: genograma, ecomapa, APGAR familiar, ciclo de vida, PRACTICE e FIRO.",
+      "Apoio matricial e Projeto Terapêutico Singular com eMulti e CAPS; regulação para a atenção especializada com protocolos e telessaúde.",
+      "Gerente de UBS (recomendado pela PNAB 2017) e reuniões de equipe; educação permanente."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "SUS-BA cobra a identificação dos atributos de Starfield em casos (a paciente que procura a mesma médica há 10 anos = longitudinalidade; a médica que busca o resultado da consulta com o cardiologista = coordenação), composição mínima da eSF, carga horária de 40 h, limite de 750 pessoas por ACS e o papel da APS como ordenadora da RAS. Em questão aberta, cite o atributo e explique em uma frase.",
+      "No ENARE/Enamed aparecem as mudanças recentes: eMulti substituindo o NASF, fim do Previne Brasil e os componentes do novo cofinanciamento, além de acolhimento com classificação de risco e ferramentas de abordagem familiar. Se a questão mencionar ‘nova PNAB’, confira a data: a revisão estava em discussão em 2026 e a referência vigente segue sendo a Portaria 2.436/2017."
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. Portaria GM/MS nº 2.436, de 21/09/2017 — Política Nacional de Atenção Básica (Anexo XXII da Portaria de Consolidação nº 2/2017).",
+    "Ministério da Saúde. Portaria GM/MS nº 635, de 22/05/2023 (eMulti).",
+    "Ministério da Saúde. Portaria GM/MS nº 3.493, de 10/04/2024 (nova metodologia de cofinanciamento federal da APS) e Portaria GM/MS nº 10.994, de 13/05/2026 (cronograma de implantação).",
+    "Brasil. Lei 14.621/2023 (Programa Mais Médicos).",
+    "Starfield B. Atenção Primária: equilíbrio entre necessidades de saúde, serviços e tecnologia. UNESCO/Ministério da Saúde, 2002.",
+    "Ministério da Saúde. Cadernos de Atenção Básica nº 28 — Acolhimento à demanda espontânea, 2013.",
+    "Gusso G, Lopes JMC, Dias LC. Tratado de Medicina de Família e Comunidade, 2ª ed., 2019."
+   ]
+  },
+  {
+   "tema": "Financiamento e gestão do SUS",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "Financiamento e gestão são o ‘direito administrativo’ do SUS e caem com frequência em provas com banca própria, como a do SUS-BA. O estudante precisa saber de onde vem o dinheiro (pisos constitucionais), como ele chega aos entes (fundo a fundo, blocos), quem decide (comissões intergestores e controle social) e quais instrumentos amarram planejamento e prestação de contas. Quase tudo está em quatro normas: Constituição de 1988 (arts. 196 a 200), Lei 8.080/1990, Lei 8.142/1990, Decreto 7.508/2011 e Lei Complementar 141/2012.",
+      "O SUS é financiado com recursos do orçamento da seguridade social da União, dos estados, do Distrito Federal e dos municípios, além de outras fontes. Não há ‘contribuição do usuário’ nem cobrança no ponto de atendimento — gratuidade é princípio."
+     ]
+    },
+    {
+     "t": "Pisos constitucionais (EC 29 e LC 141)",
+     "texto": [
+      "A Emenda Constitucional 29/2000 vinculou recursos à saúde e a LC 141/2012 a regulamentou, definindo o que conta e o que não conta como ação e serviço público de saúde (ASPS). Estados aplicam no mínimo 12% e municípios no mínimo 15% da receita de impostos e transferências constitucionais; o Distrito Federal aplica 12% ou 15% conforme a natureza do tributo (estadual ou municipal).",
+      "A regra da União mudou várias vezes. A LC 141 manteve o valor do ano anterior corrigido pela variação nominal do PIB; a EC 86/2015 passou para percentual da receita corrente líquida (RCL), com escada de 13,2% a 15%; a EC 95/2016 (teto de gastos) congelou o piso no valor de 2017 corrigido pelo IPCA. Com a EC 126/2022 e a LC 200/2023 (novo arcabouço fiscal), o art. 110 do ADCT foi revogado e a União voltou à regra permanente: 15% da RCL, a partir de setembro de 2023."
+     ],
+     "tabela": {
+      "cab": [
+       "Ente",
+       "Piso mínimo em saúde",
+       "Base"
+      ],
+      "linhas": [
+       [
+        "União",
+        "15% da receita corrente líquida",
+        "CF art. 198 §2º, I (EC 86/2015); restabelecido pela LC 200/2023"
+       ],
+       [
+        "Estados",
+        "12%",
+        "Impostos estaduais + transferências constitucionais, deduzidas as repassadas aos municípios"
+       ],
+       [
+        "Municípios",
+        "15%",
+        "Impostos municipais + transferências constitucionais"
+       ],
+       [
+        "Distrito Federal",
+        "12% ou 15%",
+        "Conforme a base seja de natureza estadual ou municipal"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Não contam como ASPS (LC 141, art. 4º): pagamento de aposentadorias e pensões, inclusive de servidores da saúde; merenda escolar; saneamento custeado por taxas ou tarifas; limpeza urbana; assistência social; obras de infraestrutura não ligadas à saúde; e assistência à saúde de clientela fechada (plano de servidores)."
+      }
+     ]
+    },
+    {
+     "t": "Como o dinheiro chega: fundos e blocos",
+     "texto": [
+      "Os recursos federais são transferidos de forma regular e automática ‘fundo a fundo’, do Fundo Nacional de Saúde para os fundos estaduais e municipais. A Lei 8.142/1990 condiciona o recebimento à existência de fundo de saúde, conselho de saúde, plano de saúde, relatório de gestão, contrapartida de recursos no orçamento e comissão para elaborar o plano de carreira (PCCS).",
+      "Os antigos seis blocos de financiamento (atenção básica, média e alta complexidade, vigilância, assistência farmacêutica, gestão e investimento) foram reduzidos a dois pela Portaria GM/MS nº 3.992/2017, depois renomeados pela Portaria GM/MS nº 828/2020: Bloco de Manutenção das Ações e Serviços Públicos de Saúde (custeio) e Bloco de Estruturação da Rede de Serviços Públicos de Saúde (investimento). Dentro dos blocos, o recurso deve ser aplicado conforme as ações a que se vincula no orçamento federal."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Lei 8.142 para receber recursos: ‘FuCo PlaRe CoPa’ — Fundo, Conselho, Plano, Relatório de gestão, Contrapartida, Plano de carreira (comissão do PCCS)."
+      }
+     ]
+    },
+    {
+     "t": "Participação social (Lei 8.142/1990)",
+     "texto": [
+      "As instâncias colegiadas são a Conferência de Saúde e o Conselho de Saúde, em cada esfera de governo. A Conferência reúne-se a cada 4 anos, com representação dos segmentos sociais, para avaliar a situação de saúde e propor diretrizes; é convocada pelo Executivo ou, extraordinariamente, por ela própria ou pelo Conselho. O Conselho é permanente e deliberativo, atua na formulação de estratégias e no controle da execução da política, inclusive nos aspectos econômicos e financeiros, e suas decisões são homologadas pelo chefe do poder legalmente constituído.",
+      "A representação dos usuários é paritária em relação ao conjunto dos demais segmentos: 50% usuários; os outros 50% se dividem, pela Resolução CNS nº 453/2012, em 25% trabalhadores de saúde e 25% gestores e prestadores. O presidente do conselho é eleito entre os membros — não é automaticamente o secretário de saúde."
+     ]
+    },
+    {
+     "t": "Gestão compartilhada e regionalização",
+     "texto": [
+      "O SUS é descentralizado com direção única em cada esfera: Ministério da Saúde, secretarias estaduais e municipais. As decisões operacionais são pactuadas em comissões intergestores: a Tripartite (CIT: União, CONASS e CONASEMS), as Bipartites (CIB: estado e COSEMS) e as Regionais (CIR: estado e municípios da região de saúde). As comissões pactuam por consenso; os conselhos de saúde fazem controle social.",
+      "O Decreto 7.508/2011 regulamentou a Lei 8.080: definiu região de saúde (que deve ter, no mínimo, atenção primária, urgência e emergência, atenção psicossocial, atenção ambulatorial especializada e hospitalar e vigilância em saúde), portas de entrada (APS, urgência, atenção psicossocial e serviços especiais de acesso aberto), RENASES, RENAME, Mapa da Saúde e o Contrato Organizativo da Ação Pública (COAP). O planejamento regional atual se dá pelo Planejamento Regional Integrado (PRI), na macrorregião de saúde. A Bahia está organizada em 9 macrorregiões e 28 regiões de saúde, cada uma com sua CIR."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Portas de entrada (Decreto 7.508, art. 9º): atenção primária, urgência e emergência, atenção psicossocial e serviços especiais de acesso aberto. Ambulatório especializado e hospital eletivo NÃO são portas de entrada."
+      }
+     ]
+    },
+    {
+     "t": "Instrumentos de planejamento e prestação de contas",
+     "texto": [
+      "Os instrumentos do SUS conversam com os do orçamento público (PPA, LDO e LOA). A LC 141/2012 e a Portaria de Consolidação nº 1/2017 definem a sequência: o Plano de Saúde orienta a Programação Anual, que é avaliada no Relatório Anual de Gestão, com acompanhamento quadrimestral."
+     ],
+     "tabela": {
+      "cab": [
+       "Instrumento",
+       "Periodicidade",
+       "Conteúdo",
+       "Quem aprova / recebe"
+      ],
+      "linhas": [
+       [
+        "Plano de Saúde (PS)",
+        "4 anos",
+        "Diretrizes, objetivos, metas e indicadores",
+        "Conselho de Saúde"
+       ],
+       [
+        "Programação Anual de Saúde (PAS)",
+        "Anual",
+        "Operacionaliza o PS: ações, metas do ano, recursos",
+        "Conselho de Saúde"
+       ],
+       [
+        "Relatório Detalhado do Quadrimestre Anterior (RDQA)",
+        "Quadrimestral (fev, mai, set)",
+        "Recursos aplicados, auditorias, produção de serviços",
+        "Apresentado em audiência pública na Casa Legislativa e ao Conselho"
+       ],
+       [
+        "Relatório Anual de Gestão (RAG)",
+        "Anual, até 30 de março",
+        "Resultados da PAS; ajustes no PS",
+        "Conselho de Saúde emite parecer"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Saúde suplementar, SIOPS e auditoria",
+     "texto": [
+      "Cerca de um quarto da população tem plano de saúde, regulado pela Agência Nacional de Saúde Suplementar (ANS, Lei 9.961/2000) sob a Lei 9.656/1998. O ressarcimento ao SUS é devido quando um beneficiário de plano é atendido na rede pública em procedimento coberto pelo contrato. A participação complementar de serviços privados no SUS (Lei 8.080, arts. 24 a 26) dá preferência às entidades filantrópicas e sem fins lucrativos, mediante contrato ou convênio.",
+      "O cumprimento dos pisos é declarado no SIOPS (Sistema de Informações sobre Orçamentos Públicos em Saúde). O Sistema Nacional de Auditoria (SNA) e o DENASUS fiscalizam a aplicação; o ente que não aplicar o mínimo deve compensar a diferença no exercício seguinte e pode ter transferências condicionadas."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "SUS-BA cobra percentuais mínimos (12% estados, 15% municípios, 15% da RCL para a União), o que não conta como ASPS, a composição paritária dos conselhos (50/25/25), a periodicidade das conferências (4 anos), os instrumentos de planejamento e a diferença entre comissões intergestores (pactuação) e conselhos (controle social). Em questão aberta, cite a norma de cada resposta.",
+      "No ENARE/Enamed aparecem as portas de entrada do Decreto 7.508, os dois blocos de financiamento e a evolução do piso federal (EC 29, EC 86, EC 95, LC 200). Desconfie de alternativas que dizem que o teto de gastos ainda limita o piso da saúde."
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Constituição Federal de 1988, arts. 196 a 200; EC 29/2000, EC 86/2015, EC 95/2016, EC 126/2022.",
+    "Brasil. Lei Complementar 141/2012 e Lei Complementar 200/2023; Câmara dos Deputados, Nota Técnica nº 20/2023 (pisos da saúde e da educação após a LC 200).",
+    "Brasil. Lei 8.080/1990, Lei 8.142/1990 e Decreto 7.508/2011.",
+    "Ministério da Saúde. Portaria GM/MS nº 3.992/2017 e Portaria GM/MS nº 828/2020 (blocos de financiamento); Portaria de Consolidação nº 1/2017 (planejamento).",
+    "Conselho Nacional de Saúde. Resolução nº 453/2012.",
+    "CONASS. Coleção Para Entender a Gestão do SUS — Financiamento do SUS, 2023."
+   ]
+  },
+  {
+   "tema": "Política Nacional de Saúde Integral da População Negra",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "A Bahia é o estado mais negro do Brasil: no Censo 2022, 79,7% da população se autodeclarou preta ou parda, e o estado tem a maior proporção de pessoas pretas do país. Por isso a Política Nacional de Saúde Integral da População Negra (PNSIPN) é tema quase obrigatório no SUS-BA, e o ENARE/Enamed a cobra dentro de equidade e determinantes sociais.",
+      "A PNSIPN foi instituída pela Portaria GM/MS nº 992, de 13/05/2009, após pactuação na CIT e aprovação no Conselho Nacional de Saúde, como fruto da luta do movimento negro. Seu marco é reconhecer o racismo, as desigualdades étnico-raciais e o racismo institucional como determinantes sociais das condições de saúde."
+     ]
+    },
+    {
+     "t": "Objetivo, marca e princípios",
+     "texto": [
+      "O objetivo geral é promover a saúde integral da população negra, priorizando a redução das desigualdades étnico-raciais e o combate ao racismo e à discriminação nas instituições e serviços do SUS. A política é transversal: não cria uma rede paralela de serviços, mas orienta a gestão, a formação dos trabalhadores, a produção de informação e a atenção em todas as áreas.",
+      "Seus princípios são os do SUS — universalidade, integralidade e equidade — somados à participação popular e ao controle social. Equidade é o princípio central: tratar de forma diferente quem tem necessidades diferentes para reduzir desigualdades evitáveis e injustas.",
+      "Entre as diretrizes gerais estão: incluir os temas racismo e saúde da população negra na formação e na educação permanente dos trabalhadores e no exercício do controle social; ampliar e fortalecer a participação do movimento negro nas instâncias de controle social; incentivar a produção de conhecimento científico e tecnológico sobre o tema; reconhecer os saberes e as práticas populares de saúde, inclusive os preservados pelas religiões de matriz africana; e implementar o monitoramento e a avaliação das ações de combate ao racismo e de redução das desigualdades. A gestão é tripartite: União, estados e municípios têm responsabilidades próprias, e muitos estados e capitais — Salvador entre eles — mantêm comitês técnicos de saúde da população negra."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "A ‘marca’ da PNSIPN: reconhecimento do racismo, das desigualdades étnico-raciais e do racismo institucional como determinantes sociais da saúde, com vistas à promoção da equidade."
+      }
+     ]
+    },
+    {
+     "t": "Racismo institucional e determinantes",
+     "texto": [
+      "Racismo institucional é o fracasso das instituições em prover serviço adequado às pessoas por causa de sua cor, cultura ou origem étnica. Ele aparece em normas, práticas e comportamentos naturalizados — por exemplo, menor oferta de analgesia a mulheres negras no parto, maior tempo de espera, menos exames e menos acompanhantes. Não depende da intenção individual: é um efeito do funcionamento do serviço.",
+      "Os indicadores mostram o impacto: mulheres negras têm maior razão de mortalidade materna e menos consultas de pré-natal; jovens negros concentram a maioria das vítimas de homicídio; a população negra tem maior proporção de pessoas sem plano de saúde, em domicílios sem saneamento e em empregos informais. Esses dados só existem porque o quesito raça/cor é registrado.",
+      "Na prática clínica, o enfrentamento passa por medidas simples: protocolos que padronizam analgesia e conduta independentemente de quem é atendido, auditoria de indicadores por raça/cor (mortalidade materna, tempo de espera, cobertura de pré-natal), ouvidoria acessível e formação das equipes. O médico deve reconhecer seus próprios vieses implícitos e não atribuir à ‘genética’ desfechos que são explicados por acesso desigual."
+     ]
+    },
+    {
+     "t": "Quesito raça/cor",
+     "texto": [
+      "A Portaria GM/MS nº 344, de 01/02/2017, tornou obrigatório o preenchimento do campo raça/cor nos formulários dos sistemas de informação em saúde, segundo as cinco categorias do IBGE: branca, preta, parda, amarela e indígena. O critério é a autodeclaração; em recém-nascidos, óbitos e pessoas incapazes de se declarar, quem informa é o familiar ou responsável. O profissional não deve preencher pela própria percepção.",
+      "Para fins de estatística, a população negra corresponde à soma de pretos e pardos, conceito também usado no Estatuto da Igualdade Racial (Lei 12.288/2010), cujo capítulo sobre saúde reafirma a PNSIPN e determina a inclusão do quesito raça/cor nos sistemas do SUS."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: o profissional NÃO classifica a cor do usuário ‘pela aparência’. Vale a autodeclaração (ou a declaração do responsável quando a pessoa não pode declarar)."
+      }
+     ]
+    },
+    {
+     "t": "Agravos com maior impacto na população negra",
+     "texto": [
+      "A política agrupa agravos geneticamente determinados, adquiridos e derivados de condições socioeconômicas desfavoráveis. A tabela resume os que mais caem."
+     ],
+     "tabela": {
+      "cab": [
+       "Grupo",
+       "Exemplos",
+       "Implicação prática"
+      ],
+      "linhas": [
+       [
+        "Geneticamente determinados",
+        "Doença falciforme, deficiência de G6PD",
+        "Triagem neonatal (teste do pezinho), programa de doença falciforme, hidroxiureia, vacinas especiais, penicilina profilática"
+       ],
+       [
+        "Adquiridos, de evolução agravada",
+        "Hipertensão arterial, diabetes tipo 2, doença renal crônica, miomatose",
+        "Rastreamento oportuno e controle intensivo; HAS mais precoce e mais grave"
+       ],
+       [
+        "Ligados a condições sociais",
+        "Mortalidade materna e infantil, tuberculose, HIV/aids, sífilis, transtornos mentais, violência",
+        "Acesso ao pré-natal, busca ativa, atenção psicossocial, enfrentamento da violência"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Doença falciforme na Bahia",
+     "texto": [
+      "A doença falciforme é a doença genética mais comum no Brasil e a Bahia tem a maior incidência do país — o Ministério da Saúde cita cerca de 1 caso para cada 650 nascidos vivos no estado, com o traço falciforme em torno de 1 para 17. O diagnóstico é feito pela triagem neonatal (eletroforese de hemoglobina no teste do pezinho), e o cuidado é compartilhado entre a APS (vacinação, penicilina profilática, ácido fólico, orientação sobre crises e sinais de alarme, Doppler transcraniano) e os centros de referência, como a Fundação HEMOBA.",
+      "O Dia Nacional de Luta pelos Direitos das Pessoas com Doença Falciforme é 27 de outubro, mesma data do Dia Nacional de Mobilização Pró-Saúde da População Negra."
+     ]
+    },
+    {
+     "t": "Normas e ações recentes",
+     "itens": [
+      "Portaria GM/MS nº 992/2009 — institui a PNSIPN.",
+      "Lei 12.288/2010 — Estatuto da Igualdade Racial (capítulo do direito à saúde).",
+      "Portaria GM/MS nº 344/2017 — quesito raça/cor obrigatório.",
+      "Portaria GM/MS nº 2.198, de 06/12/2023 — Estratégia Antirracista para a Saúde no Ministério da Saúde (com plano de ação 2025).",
+      "Portaria GM/MS nº 12.167, de 15/09/2026 — Política Nacional de Saúde Integral da População Quilombola (PNASQ), pactuada na CIT em agosto de 2026; o plano operativo ainda está em elaboração.",
+      "Lei 14.532/2023 — equipara a injúria racial ao crime de racismo."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Na APS, ações concretas da PNSIPN: registrar raça/cor em todos os cadastros, analisar indicadores desagregados por raça/cor no território, incluir o tema na educação permanente, acolher queixas de discriminação e fortalecer o vínculo com comunidades quilombolas e terreiros."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "SUS-BA cobra a portaria (992/2009), a marca da política (racismo como determinante social), o princípio da equidade, o quesito raça/cor por autodeclaração e as doenças prevalentes — principalmente a doença falciforme na Bahia. Em questão aberta, defina racismo institucional e dê um exemplo no serviço de saúde.",
+      "No ENARE/Enamed, a PNSIPN aparece ao lado das demais políticas de equidade (indígena, campo, floresta e águas, população de rua, LGBT, prisional e, desde 2026, quilombola). Desconfie de alternativas que dizem que a política cria serviços exclusivos para pessoas negras: ela é transversal."
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. Portaria GM/MS nº 992, de 13/05/2009 — PNSIPN; Política Nacional de Saúde Integral da População Negra: uma política do SUS, 3ª ed., 2017.",
+    "Ministério da Saúde. Portaria GM/MS nº 344, de 01/02/2017 (quesito raça/cor).",
+    "Brasil. Lei 12.288/2010 — Estatuto da Igualdade Racial; Lei 14.532/2023.",
+    "Ministério da Saúde. Portaria GM/MS nº 2.198/2023 — Estratégia Antirracista para a Saúde; Plano de Ação 2025.",
+    "Ministério da Saúde. Portaria GM/MS nº 12.167, de 15/09/2026 — PNASQ (Agência Gov, 17/09/2026).",
+    "IBGE. Censo Demográfico 2022 — cor ou raça (Bahia: 79,7% pretos e pardos).",
+    "Ministério da Saúde. Doença falciforme: condutas básicas para tratamento, 2ª ed., 2012."
+   ]
+  },
+  {
+   "tema": "Saúde indígena e populações vulneráveis",
+   "area": "Preventiva e MFC",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "As políticas de equidade organizam o cuidado a grupos com barreiras específicas de acesso: povos indígenas, população em situação de rua, população do campo, da floresta e das águas, população LGBT, pessoas privadas de liberdade, povos ciganos e, desde 2026, quilombolas. A prova cobra o marco legal de cada uma, a estrutura do Subsistema de Atenção à Saúde Indígena e os direitos de acesso (por exemplo, atendimento sem comprovante de endereço).",
+      "A Bahia tem a segunda maior população indígena do país (229.103 pessoas no Censo 2022, cerca de 13,5% do total nacional), com povos como Pataxó, Tupinambá, Kiriri, Tuxá e Pankararé, atendidos pelo DSEI Bahia, além de quase 28 mil indígenas vivendo em Salvador."
+     ]
+    },
+    {
+     "t": "Subsistema de Atenção à Saúde Indígena (SasiSUS)",
+     "texto": [
+      "A Lei 9.836/1999 (Lei Arouca) incluiu na Lei 8.080/1990 o capítulo do Subsistema de Atenção à Saúde Indígena (arts. 19-A a 19-H). Ele é financiado pela União, integrado ao SUS, descentralizado, hierarquizado e regionalizado, e deve considerar a realidade local e as especificidades culturais de cada povo. Estados, municípios e outras instituições podem atuar de forma complementar, e as populações indígenas têm direito de participar dos órgãos de controle social e de acessar todos os níveis do SUS.",
+      "A gestão federal é da Secretaria de Saúde Indígena (SESAI), criada em 2010 no Ministério da Saúde (antes era a Funasa). A base operacional são os 34 Distritos Sanitários Especiais Indígenas (DSEI), definidos por critérios territoriais e étnico-culturais — não seguem as divisas de estados e municípios."
+     ],
+     "tabela": {
+      "cab": [
+       "Estrutura",
+       "Função"
+      ],
+      "linhas": [
+       [
+        "Posto de saúde / UBS indígena (UBSI)",
+        "Na aldeia; atendimento pela EMSI e pelo agente indígena de saúde (AIS)"
+       ],
+       [
+        "Polo base",
+        "Primeira referência das aldeias; sede das EMSI; pode ser tipo I (na terra indígena) ou tipo II (no município)"
+       ],
+       [
+        "Casa de Saúde Indígena (CASAI)",
+        "Apoio, hospedagem e acompanhamento de indígenas encaminhados à rede de média e alta complexidade do SUS"
+       ],
+       [
+        "DSEI",
+        "Unidade gestora descentralizada: planeja e executa a atenção primária no território"
+       ],
+       [
+        "CONDISI e conselhos locais",
+        "Controle social, com 50% de usuários indígenas"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "A atenção primária nas aldeias é do DSEI/SESAI (União). A média e a alta complexidade são da rede do SUS (estados e municípios), com apoio da CASAI. O indígena aldeado não ‘pertence’ a um sistema paralelo: ele é usuário do SUS."
+      }
+     ]
+    },
+    {
+     "t": "PNASPI e atenção diferenciada",
+     "texto": [
+      "A Política Nacional de Atenção à Saúde dos Povos Indígenas (PNASPI, Portaria GM/MS nº 254/2002) tem como eixo a atenção diferenciada: reconhecer a eficácia das medicinas indígenas e articulá-las ao cuidado biomédico, com equipes multidisciplinares de saúde indígena (EMSI), agentes indígenas de saúde (AIS) e agentes indígenas de saneamento (AISAN). Em 2025 a SESAI apresentou minuta de revisão da PNASPI, que insere as medicinas indígenas como práticas reconhecidas no SasiSUS; em 2026 uma portaria do Ministério da Saúde passou a reconhecer especialistas das medicinas indígenas (pajés, parteiras, raizeiros). Até a publicação da nova política, vale a de 2002.",
+      "Os principais problemas de saúde são desnutrição e anemia infantil, diarreia, infecções respiratórias, malária e tuberculose (sobretudo na Amazônia), além de doenças crônicas crescentes, alcoolismo, suicídio em jovens e contaminação por mercúrio do garimpo. A crise yanomami de 2023, declarada Emergência em Saúde Pública de Importância Nacional, é exemplo cobrado de determinantes ambientais e invasão de territórios."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Respeitar a cultura não significa deixar de oferecer a intervenção biomédica: a conduta esperada é negociar, com intérprete e com lideranças e cuidadores tradicionais, o plano de cuidado — por exemplo, autorizar o pajé a acompanhar a internação."
+      }
+     ]
+    },
+    {
+     "t": "População em situação de rua",
+     "texto": [
+      "A Política Nacional para a População em Situação de Rua (Decreto 7.053/2009) define esse grupo como heterogêneo, em pobreza extrema, com vínculos familiares interrompidos ou fragilizados e sem moradia convencional regular. Na saúde, o cuidado é feito pelas equipes de Consultório na Rua (eCR), equipes itinerantes da APS, em articulação com a UBS, CAPS, urgência e assistência social (Centro POP).",
+      "Direitos que caem na prova: a pessoa em situação de rua não precisa apresentar comprovante de residência para ser cadastrada no Cartão SUS nem para ser atendida; pode ser vinculada à UBS de referência do território onde permanece ou à eCR. O cuidado usa redução de danos e não pode ser condicionado à abstinência.",
+      "As eCR têm composição multiprofissional (podem incluir médico, enfermeiro, psicólogo, assistente social, agente social e técnico de enfermagem), funcionam em horários compatíveis com as necessidades dessa população e fazem busca ativa de tuberculose, HIV, sífilis, gestantes e pessoas com transtorno mental grave. A tuberculose merece atenção especial: a incidência nessa população é muitas vezes maior que na população geral, e o tratamento diretamente observado com incentivos sociais melhora a adesão."
+     ]
+    },
+    {
+     "t": "Outras políticas de equidade",
+     "tabela": {
+      "cab": [
+       "População",
+       "Política / norma",
+       "Ponto-chave"
+      ],
+      "linhas": [
+       [
+        "Campo, floresta e águas",
+        "PNSIPCFA — Portaria GM/MS nº 2.866/2011",
+        "Agricultores, ribeirinhos, extrativistas, pescadores; saúde do trabalhador rural, agrotóxicos, equipes ribeirinhas e UBS fluviais"
+       ],
+       [
+        "LGBT",
+        "Política Nacional de Saúde Integral LGBT — Portaria GM/MS nº 2.836/2011",
+        "Nome social em todos os serviços do SUS (Carta dos Direitos dos Usuários, Portaria 1.820/2009); processo transexualizador"
+       ],
+       [
+        "Privados de liberdade",
+        "PNAISP — Portaria Interministerial MS/MJ nº 1/2014",
+        "Equipes de Atenção Primária Prisional; acesso à RAS; TB, HIV e saúde mental prioritários"
+       ],
+       [
+        "Povos ciganos/romani",
+        "Portaria GM/MS nº 4.384/2018",
+        "Atendimento sem exigência de endereço fixo; respeito à itinerância"
+       ],
+       [
+        "Quilombolas",
+        "PNASQ — Portaria GM/MS nº 12.167/2026",
+        "Primeira política específica; plano operativo em elaboração"
+       ],
+       [
+        "Migrantes e refugiados",
+        "Lei de Migração 13.445/2017",
+        "Acesso universal ao SUS independentemente da situação migratória"
+       ]
+      ]
+     },
+     "texto": [
+      "Todas compartilham a lógica da equidade: reconhecer barreiras específicas (geográficas, culturais, documentais, discriminação) e organizar a oferta para superá-las, sem criar sistemas paralelos ao SUS."
+     ]
+    },
+    {
+     "t": "Contexto baiano",
+     "texto": [
+      "Além do DSEI Bahia (sede em Salvador, com polos base no extremo sul, no norte e no oeste do estado), a Bahia concentra centenas de comunidades quilombolas certificadas, populações ribeirinhas do São Francisco e grande população em situação de rua em Salvador, atendida por equipes de Consultório na Rua. Questões locais podem combinar mais de uma política — por exemplo, mulher quilombola em comunidade rural, com doença falciforme."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "SUS-BA cobra a Lei Arouca (9.836/1999), a SESAI, os 34 DSEIs, o papel do polo base e da CASAI, a atenção diferenciada da PNASPI e o direito de atendimento sem comprovante de endereço para a população em situação de rua. Em questão aberta, explique quem responde pela atenção primária nas aldeias (União, via DSEI) e pela média e alta complexidade (rede SUS).",
+      "No ENARE/Enamed, as políticas de equidade aparecem em blocos de ‘associe a política à portaria’ e em casos clínicos de eCR, redução de danos, nome social e saúde prisional. Atualize-se: PNASQ (2026) e minuta da nova PNASPI."
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Lei 9.836/1999 (Lei Arouca) — arts. 19-A a 19-H da Lei 8.080/1990.",
+    "Ministério da Saúde. Portaria GM/MS nº 254/2002 — PNASPI; Agência Gov, 07/08/2025 (minuta de atualização da PNASPI); portaria de reconhecimento de especialistas das medicinas indígenas, abril/2026.",
+    "Ministério da Saúde. Portaria GM/MS nº 940/2011 (Cartão SUS: dispensa de endereço para população de rua, ciganos e nômades).",
+    "Brasil. Decreto 7.053/2009 (Política Nacional para a População em Situação de Rua); Ministério da Saúde, Manual sobre o cuidado à saúde junto à população em situação de rua, 2012.",
+    "Ministério da Saúde. Portarias GM/MS nº 2.866/2011 (PNSIPCFA), nº 2.836/2011 (LGBT), nº 1.820/2009 (Carta dos Direitos dos Usuários), nº 4.384/2018 (povos ciganos), nº 12.167/2026 (PNASQ); Portaria Interministerial nº 1/2014 (PNAISP).",
+    "Brasil. Lei 13.445/2017 (Lei de Migração).",
+    "IBGE. Censo Demográfico 2022 — Indígenas (Bahia: 229.103 pessoas)."
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-intp01",
+   "area": "ped",
+   "tema": "Intoxicações e acidentes",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Menina de 4 anos, 16 kg, em Jequié, picada por escorpião no pé há 1 hora. Chora de dor, apresenta sudorese, 3 episódios de vômito, FC 150 bpm e PA acima do p95. Sem dispneia, sem alteração de consciência.",
+   "enunciado": "Segundo o PCDT de Acidentes Escorpiônicos (2025), a conduta é:",
+   "alternativas": [
+    "Analgesia e alta com orientação, pois é caso leve",
+    "Soro antiescorpiônico 3 ampolas IV, analgesia e observação por pelo menos 24 horas",
+    "Soro antiescorpiônico 6 ampolas IV e intubação imediata",
+    "Soro antiescorpiônico 1 ampola por cada 10 kg de peso",
+    "Corticoide e anti-histamínico IV, sem soro"
+   ],
+   "correta": 1,
+   "comentario": "Vômitos, sudorese, taquicardia e hipertensão sem sinais de falência cardiorrespiratória configuram acidente moderado: 3 ampolas de SAEsc IV (SAA se indisponível), independentemente do peso ou idade, analgesia (incluindo lidocaína local sem vasoconstritor) e observação mínima de 24 h após o soro (PCDT, Portaria SECTICS/MS nº 59/2025). Grave = 6 ampolas; dose não depende do peso."
+  },
+  {
+   "id": "f-intp02",
+   "area": "ped",
+   "tema": "Intoxicações e acidentes",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Menino de 2 anos levado à UPA 40 minutos após engolir uma bateria em botão de controle remoto. Está assintomático. A radiografia mostra imagem circular de 20 mm em esôfago proximal com duplo contorno.",
+   "enunciado": "Qual a conduta correta?",
+   "alternativas": [
+    "Observar por 24 horas e repetir radiografia",
+    "Induzir vômito com xarope de ipeca",
+    "Endoscopia digestiva para retirada imediata",
+    "Laxativo e alta, pois deve ser eliminada nas fezes",
+    "Carvão ativado 1 g/kg"
+   ],
+   "correta": 2,
+   "comentario": "Bateria em botão impactada no esôfago provoca necrose de mucosa em menos de 2 horas, com risco de fístula aortoesofágica: retirada endoscópica imediata, mesmo sem sintomas. Enquanto aguarda, criança > 1 ano com ingestão < 12 h pode receber mel (diretriz do National Capital Poison Center). Moeda esofágica assintomática é que pode ser observada."
+  },
+  {
+   "id": "f-intp03",
+   "area": "ped",
+   "tema": "Intoxicações e acidentes",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Pré-escolar de 3 anos encontrado com um saquinho de grânulos escuros (‘chumbinho’) no quintal. Chega com sialorreia, broncorreia, sibilos, miose puntiforme, bradicardia e fasciculações.",
+   "enunciado": "Cite a síndrome tóxica e o antídoto prioritário, com o critério para repetir as doses.",
+   "resposta": "Síndrome colinérgica (inibidores da colinesterase — carbamato/organofosforado). Antídoto: atropina IV em doses repetidas até secar as secreções brônquicas (atropinização), não pela pupila; pralidoxima se organofosforado.",
+   "comentario": "O ‘chumbinho’ costuma conter carbamato (aldicarbe) ou organofosforado. A meta da atropina é o controle da broncorreia e da ventilação; a midríase e a taquicardia não são metas. Notificar intoxicação exógena e avaliar negligência (Guia de Vigilância em Saúde 2024; Tratado de Pediatria SBP)."
+  },
+  {
+   "id": "f-violc01",
+   "area": "ped",
+   "tema": "Violência contra a criança",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Lactente de 5 meses levado a um hospital de Salvador por choro e recusa a mexer a perna esquerda. A mãe relata que ele ‘rolou do sofá’ na véspera. Radiografia: fratura metafisária em canto do fêmur distal. Há equimose no pavilhão auricular direito.",
+   "enunciado": "Qual a conduta mais adequada?",
+   "alternativas": [
+    "Imobilizar, orientar e dar alta, pois a queda explica a fratura",
+    "Internar, solicitar inventário ósseo, fundoscopia e neuroimagem, notificar no SINAN e comunicar ao Conselho Tutelar",
+    "Comunicar o caso à polícia e aguardar o boletim de ocorrência antes de investigar",
+    "Solicitar apenas densitometria óssea para investigar osteogênese imperfeita e liberar",
+    "Acionar o Conselho Tutelar somente se a mãe confirmar a agressão"
+   ],
+   "correta": 1,
+   "comentario": "Lactente que não se desloca, com fratura metafisária ‘em canto’ e equimose em orelha (regra TEN-4), tem alta suspeita de violência física. Conduta: internação protetora, investigação (inventário ósseo, fundo de olho, TC/RM de crânio, coagulograma), notificação compulsória no SINAN e comunicação obrigatória ao Conselho Tutelar, que não depende de confirmação (ECA, art. 13; SBP 2018). Doenças ósseas entram no diagnóstico diferencial, mas não substituem a proteção."
+  },
+  {
+   "id": "f-violc02",
+   "area": "ped",
+   "tema": "Violência contra a criança",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Adolescente de 13 anos, 40 kg, chega à emergência 30 horas após violência sexual com penetração vaginal por desconhecido. Teste rápido de HIV não reagente. Não deseja registrar boletim de ocorrência.",
+   "enunciado": "Assinale a conduta correta:",
+   "alternativas": [
+    "Não realizar profilaxias sem boletim de ocorrência",
+    "Iniciar PEP para HIV, profilaxias de IST com doses para < 45 kg, contracepção de emergência, avaliar hepatite B, notificar e comunicar ao Conselho Tutelar",
+    "Oferecer apenas contracepção de emergência, pois a PEP só é eficaz até 24 h",
+    "Encaminhar ao IML antes de qualquer medicação",
+    "Dispensar notificação, pois a adolescente pediu sigilo"
+   ],
+   "correta": 1,
+   "comentario": "Atendimento não exige BO. Dentro de 72 h: PEP para HIV; IST com doses para < 45 kg (penicilina benzatina 50.000 UI/kg, ceftriaxona 125 mg + azitromicina 20 mg/kg, metronidazol 15 mg/kg/dia por 7 dias); levonorgestrel até 120 h; vacina e imunoglobulina para hepatite B se não imune (NT 222/2025). Menor de 14 anos = estupro de vulnerável; notificação imediata (24 h) e comunicação ao Conselho Tutelar são obrigatórias."
+  },
+  {
+   "id": "f-violc03",
+   "area": "ped",
+   "tema": "Violência contra a criança",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Em uma USF de Feira de Santana, o médico atende criança de 6 anos com marcas lineares em alça nas costas. A avó diz que foi ‘corrigida com fio de ferro’ pelo padrasto.",
+   "enunciado": "Cite as duas obrigações legais do médico e a base normativa de cada uma.",
+   "resposta": "1) Comunicar o caso ao Conselho Tutelar — ECA, art. 13 (omissão é infração do art. 245 e, pela Lei 14.344/2022, crime). 2) Notificar no SINAN (ficha de violência interpessoal/autoprovocada) — notificação compulsória (Portaria de Consolidação nº 4/2017).",
+   "comentario": "Marcas em alça sugerem objeto (fio). A Lei Menino Bernardo (13.010/2014) proíbe castigo físico como forma de educar. Comunicação ao Conselho Tutelar e notificação epidemiológica são atos distintos e ambos obrigatórios, mesmo na suspeita."
+  },
+  {
+   "id": "f-pnab01",
+   "area": "prev",
+   "tema": "Atenção Primária e PNAB",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Dona Lúcia, 68 anos, hipertensa, é acompanhada há 12 anos pela mesma equipe de Saúde da Família em Camaçari. A médica conhece sua história, sua família e o contexto em que vive, e a paciente procura a equipe para qualquer problema novo.",
+   "enunciado": "Os atributos da APS mais bem representados no caso são:",
+   "alternativas": [
+    "Coordenação e competência cultural",
+    "Longitudinalidade e acesso de primeiro contato",
+    "Integralidade e orientação comunitária",
+    "Hierarquização e regionalização",
+    "Resolutividade e descentralização"
+   ],
+   "correta": 1,
+   "comentario": "Vínculo com a mesma equipe ao longo do tempo = longitudinalidade; procurar a equipe a cada novo problema = acesso de primeiro contato (atributos essenciais de Starfield, adotados pela PNAB 2017). Hierarquização e regionalização são diretrizes do SUS, não atributos da APS."
+  },
+  {
+   "id": "f-pnab02",
+   "area": "prev",
+   "tema": "Atenção Primária e PNAB",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Um secretário municipal de saúde pergunta como funcionam hoje as equipes de apoio multiprofissional à APS e o financiamento federal.",
+   "enunciado": "Assinale a afirmativa correta:",
+   "alternativas": [
+    "O NASF-AB segue como modelo vigente e é financiado por capitação ponderada",
+    "As eMulti (Portaria GM/MS 635/2023) podem incluir especialistas médicos e são financiadas, entre outros, pelo componente de qualidade da Portaria 3.493/2024",
+    "A eMulti substitui a eSF nos municípios com menos de 20 mil habitantes",
+    "O Previne Brasil foi ampliado pela Portaria 3.493/2024 com novos indicadores de desempenho",
+    "A eMulti realiza apenas atendimento individual por encaminhamento"
+   ],
+   "correta": 1,
+   "comentario": "A Portaria 635/2023 criou as eMulti (ampliada, complementar e estratégica), que podem ter pediatra, ginecologista, psiquiatra e outras categorias e atuam de forma integrada, com atendimentos compartilhados, apoio matricial e ações coletivas. A Portaria 3.493/2024 substituiu a lógica do Previne Brasil por seis componentes, incluindo qualidade para eSF, eAP, eSB e eMulti."
+  },
+  {
+   "id": "f-pnab03",
+   "area": "prev",
+   "tema": "Atenção Primária e PNAB",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Em uma USF de Vitória da Conquista, a médica recebe a contrarreferência do cardiologista, ajusta o plano terapêutico do paciente e organiza o seguimento com a enfermeira e o ACS.",
+   "enunciado": "Qual atributo essencial da APS está sendo exercido? Cite também a composição mínima de uma eSF segundo a PNAB 2017.",
+   "resposta": "Coordenação do cuidado. eSF mínima: médico, enfermeiro, auxiliar ou técnico de enfermagem e agentes comunitários de saúde (40 h semanais).",
+   "comentario": "Coordenação é integrar informações de outros pontos da rede e garantir a continuidade (Starfield; PNAB 2017). A PNAB recomenda médico especialista em MFC e enfermeiro especialista em saúde da família, e permite agregar ACE e saúde bucal."
+  },
+  {
+   "id": "f-fsus01",
+   "area": "prev",
+   "tema": "Financiamento e gestão do SUS",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "O Tribunal de Contas analisa as despesas de um município baiano declaradas como ações e serviços públicos de saúde para atingir o piso constitucional.",
+   "enunciado": "Qual despesa pode ser computada como ASPS, segundo a LC 141/2012?",
+   "alternativas": [
+    "Pagamento de aposentadorias de servidores da saúde",
+    "Merenda escolar",
+    "Compra de medicamentos para a assistência farmacêutica do SUS",
+    "Limpeza urbana e coleta de lixo",
+    "Plano de saúde dos servidores municipais"
+   ],
+   "correta": 2,
+   "comentario": "A LC 141/2012 (art. 3º) inclui a assistência farmacêutica e terapêutica; o art. 4º exclui inativos e pensionistas, merenda escolar, limpeza urbana e assistência à clientela fechada. O município deve aplicar no mínimo 15% da receita de impostos e transferências."
+  },
+  {
+   "id": "f-fsus02",
+   "area": "prev",
+   "tema": "Financiamento e gestão do SUS",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Em aula sobre o Decreto 7.508/2011, o preceptor pede que os residentes identifiquem as portas de entrada das Redes de Atenção à Saúde.",
+   "enunciado": "Qual opção lista apenas portas de entrada?",
+   "alternativas": [
+    "Atenção primária, urgência e emergência, atenção psicossocial e serviços especiais de acesso aberto",
+    "Atenção primária, ambulatório de especialidades e hospital geral",
+    "Urgência, centro de especialidades odontológicas e laboratório",
+    "Atenção psicossocial, UTI e atenção domiciliar",
+    "Serviços de alta complexidade e atenção primária"
+   ],
+   "correta": 0,
+   "comentario": "O art. 9º do Decreto 7.508/2011 define como portas de entrada a atenção primária, a urgência e emergência, a atenção psicossocial e os serviços especiais de acesso aberto. A atenção ambulatorial especializada e hospitalar é acessada por referenciamento a partir dessas portas."
+  },
+  {
+   "id": "f-fsus03",
+   "area": "prev",
+   "tema": "Financiamento e gestão do SUS",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "O Conselho Municipal de Saúde de Ilhéus terá 32 conselheiros titulares.",
+   "enunciado": "Como devem ser distribuídas as vagas entre os segmentos e qual a norma que define essa proporção?",
+   "resposta": "16 usuários (50%), 8 trabalhadores de saúde (25%) e 8 gestores/prestadores (25%) — Lei 8.142/1990 (paridade dos usuários) e Resolução CNS nº 453/2012.",
+   "comentario": "A Lei 8.142 garante paridade dos usuários em relação ao conjunto dos demais segmentos; a Resolução CNS 453/2012 detalha 50% usuários, 25% trabalhadores e 25% gestores/prestadores. O presidente é eleito entre os conselheiros."
+  },
+  {
+   "id": "f-pnsn01",
+   "area": "prev",
+   "tema": "Política Nacional de Saúde Integral da População Negra",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Durante o cadastro em uma USF de Salvador, a recepcionista preenche o campo raça/cor de um usuário como ‘parda’ com base na aparência dele, sem perguntar.",
+   "enunciado": "De acordo com a Portaria GM/MS nº 344/2017, a conduta correta seria:",
+   "alternativas": [
+    "Manter o registro, pois a classificação pelo observador é mais objetiva",
+    "Deixar o campo em branco, pois é opcional",
+    "Perguntar ao usuário e registrar a cor/raça autodeclarada, entre as categorias do IBGE",
+    "Registrar ‘negra’, categoria oficial do IBGE",
+    "Registrar a cor informada no documento de identidade"
+   ],
+   "correta": 2,
+   "comentario": "O preenchimento do quesito raça/cor é obrigatório e segue a autodeclaração nas cinco categorias do IBGE (branca, preta, parda, amarela, indígena); só quando a pessoa não pode se declarar (recém-nascido, óbito, incapaz) um familiar ou responsável informa. ‘Negra’ é a soma de pretos e pardos para fins estatísticos, não uma categoria do formulário."
+  },
+  {
+   "id": "f-pnsn02",
+   "area": "prev",
+   "tema": "Política Nacional de Saúde Integral da População Negra",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Uma pesquisa em maternidades mostra que puérperas pretas receberam menos anestesia para episiorrafia e tiveram menos acompanhantes que puérperas brancas, com mesma escolaridade e mesmo tipo de parto.",
+   "enunciado": "O fenômeno descrito e o princípio que a PNSIPN busca promover são, respectivamente:",
+   "alternativas": [
+    "Racismo individual e universalidade",
+    "Racismo institucional e equidade",
+    "Viés de seleção e integralidade",
+    "Discriminação positiva e hierarquização",
+    "Desigualdade natural e resolutividade"
+   ],
+   "correta": 1,
+   "comentario": "Diferenças sistemáticas no cuidado ligadas à raça/cor, que se reproduzem no funcionamento do serviço, caracterizam racismo institucional. A PNSIPN (Portaria 992/2009) reconhece o racismo como determinante social e tem a equidade como princípio central."
+  },
+  {
+   "id": "f-pnsn03",
+   "area": "prev",
+   "tema": "Política Nacional de Saúde Integral da População Negra",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "A coordenação de APS de um município do Recôncavo baiano quer implantar ações da PNSIPN.",
+   "enunciado": "Cite a portaria que instituiu a PNSIPN, a sua ‘marca’ e uma doença genética prioritária para a política na Bahia.",
+   "resposta": "Portaria GM/MS nº 992/2009; marca: reconhecimento do racismo, das desigualdades étnico-raciais e do racismo institucional como determinantes sociais da saúde; doença falciforme.",
+   "comentario": "A Bahia tem a maior incidência de doença falciforme do país (cerca de 1:650 nascidos vivos, segundo o Ministério da Saúde), diagnosticada pela triagem neonatal e acompanhada pela APS em conjunto com a HEMOBA. A deficiência de G6PD também é citada na política."
+  },
+  {
+   "id": "f-indg01",
+   "area": "prev",
+   "tema": "Saúde indígena e populações vulneráveis",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Criança pataxó de 3 anos, de aldeia no extremo sul da Bahia, atendida pela equipe multidisciplinar no polo base, precisa de avaliação cirúrgica em hospital de referência em Porto Seguro.",
+   "enunciado": "Sobre a organização do cuidado nesse caso, é correto afirmar:",
+   "alternativas": [
+    "A cirurgia deve ser feita em hospital exclusivo da SESAI, pois indígenas não usam a rede SUS",
+    "A atenção primária na aldeia é responsabilidade do DSEI/SESAI e a atenção hospitalar é da rede SUS, com apoio da CASAI",
+    "O município de residência responde por toda a atenção, inclusive na aldeia",
+    "A Funai é a gestora do subsistema de saúde indígena",
+    "A criança só pode ser encaminhada com autorização judicial"
+   ],
+   "correta": 1,
+   "comentario": "Pela Lei Arouca (9.836/1999) e pela PNASPI (Portaria 254/2002), a atenção primária nos territórios é feita pelos DSEIs (SESAI, União), e a média e alta complexidade pela rede do SUS; a Casa de Saúde Indígena apoia hospedagem e acompanhamento. A gestão é da SESAI desde 2010, não da Funai nem da Funasa."
+  },
+  {
+   "id": "f-indg02",
+   "area": "prev",
+   "tema": "Saúde indígena e populações vulneráveis",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Homem de 45 anos, em situação de rua em Salvador, procura a UBS com tosse há 4 semanas. A recepção recusa o atendimento por falta de comprovante de residência.",
+   "enunciado": "Qual a conduta correta?",
+   "alternativas": [
+    "Encaminhar ao Centro POP para obter endereço antes do atendimento",
+    "Atender e cadastrar sem exigir comprovante de endereço, investigar tuberculose e articular com a equipe de Consultório na Rua",
+    "Orientar a procurar a UPA, pois a APS só atende população adscrita",
+    "Exigir abstinência de álcool como condição para o tratamento",
+    "Atender apenas se houver vaga na demanda programada"
+   ],
+   "correta": 1,
+   "comentario": "A pessoa em situação de rua tem direito a cadastro no Cartão SUS e atendimento sem comprovante de residência; o cuidado é compartilhado com a eCR (Portaria GM/MS nº 940/2011, Cartão SUS; PNAB 2017; Decreto 7.053/2009). Tosse ≥ 3 semanas = sintomático respiratório: investigar TB. Redução de danos, sem exigir abstinência."
+  },
+  {
+   "id": "f-indg03",
+   "area": "prev",
+   "tema": "Saúde indígena e populações vulneráveis",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Em prova sobre saúde indígena, pede-se a estrutura do subsistema.",
+   "enunciado": "Cite a lei que criou o Subsistema de Atenção à Saúde Indígena, o órgão federal gestor atual e o número de DSEIs.",
+   "resposta": "Lei 9.836/1999 (Lei Arouca); Secretaria de Saúde Indígena (SESAI/Ministério da Saúde, desde 2010); 34 DSEIs.",
+   "comentario": "A Lei Arouca inseriu os arts. 19-A a 19-H na Lei 8.080/1990. Os 34 DSEIs seguem critérios territoriais e étnico-culturais, não divisas político-administrativas. A PNASPI (2002) está em revisão (minuta apresentada em 2025)."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-intp01",
+   "a": "ped",
+   "tema": "Intoxicações e acidentes",
+   "f": "Soro no acidente escorpiônico moderado e grave?",
+   "v": "SAEsc IV: 3 ampolas no moderado, 6 no grave (máximo 6); leve não recebe soro."
+  },
+  {
+   "id": "c-intp02",
+   "a": "ped",
+   "tema": "Intoxicações e acidentes",
+   "f": "Sinal precoce de envenenamento sistêmico no escorpionismo?",
+   "v": "Vômitos (sobretudo repetidos) — indica ao menos moderado."
+  },
+  {
+   "id": "c-intp03",
+   "a": "ped",
+   "tema": "Intoxicações e acidentes",
+   "f": "Bateria em botão no esôfago?",
+   "v": "Endoscopia imediata (necrose em < 2 h); mel se > 1 ano e < 12 h enquanto aguarda."
+  },
+  {
+   "id": "c-intp04",
+   "a": "ped",
+   "tema": "Intoxicações e acidentes",
+   "f": "Carvão ativado: dose e janela?",
+   "v": "≈ 1 g/kg (máx. 50 g), dose única, até 1 h da ingestão, via aérea protegida; não adsorve ferro, lítio, álcool, cáustico."
+  },
+  {
+   "id": "c-intp05",
+   "a": "ped",
+   "tema": "Intoxicações e acidentes",
+   "f": "Cadeirinha: até que idade/altura no banco traseiro?",
+   "v": "Menores de 10 anos que não atingiram 1,45 m (Contran 819/2021)."
+  },
+  {
+   "id": "c-intp06",
+   "a": "ped",
+   "tema": "Intoxicações e acidentes",
+   "f": "Afogado em PCR: como iniciar a RCP?",
+   "v": "5 ventilações de resgate antes das compressões; sem manobra de Heimlich."
+  },
+  {
+   "id": "c-violc01",
+   "a": "ped",
+   "tema": "Violência contra a criança",
+   "f": "Regra TEN-4?",
+   "v": "Equimose em tronco, orelha ou pescoço em < 4 anos, ou qualquer equimose em < 4 meses → investigar violência."
+  },
+  {
+   "id": "c-violc02",
+   "a": "ped",
+   "tema": "Violência contra a criança",
+   "f": "Tríade do traumatismo craniano abusivo?",
+   "v": "Hematoma subdural, hemorragia retiniana e encefalopatia."
+  },
+  {
+   "id": "c-violc03",
+   "a": "ped",
+   "tema": "Violência contra a criança",
+   "f": "Artigo do ECA que obriga comunicar ao Conselho Tutelar?",
+   "v": "Art. 13 (multa ao médico omisso: art. 245)."
+  },
+  {
+   "id": "c-violc04",
+   "a": "ped",
+   "tema": "Violência contra a criança",
+   "f": "Periodicidade da notificação de violência sexual?",
+   "v": "Imediata (até 24 h) à Secretaria Municipal de Saúde."
+  },
+  {
+   "id": "c-violc05",
+   "a": "ped",
+   "tema": "Violência contra a criança",
+   "f": "Prazos da PEP-HIV e da contracepção de emergência após estupro?",
+   "v": "PEP até 72 h; contracepção até 120 h (NT 222/2025)."
+  },
+  {
+   "id": "c-violc06",
+   "a": "ped",
+   "tema": "Violência contra a criança",
+   "f": "Escuta especializada x depoimento especial?",
+   "v": "Escuta: na rede de proteção (saúde, assistência). Depoimento: perante polícia/Justiça (Lei 13.431/2017)."
+  },
+  {
+   "id": "c-pnab01",
+   "a": "prev",
+   "tema": "Atenção Primária e PNAB",
+   "f": "Portaria da PNAB vigente?",
+   "v": "Portaria GM/MS 2.436/2017 (Anexo XXII da PRC nº 2/2017); revisão em discussão em 2026."
+  },
+  {
+   "id": "c-pnab02",
+   "a": "prev",
+   "tema": "Atenção Primária e PNAB",
+   "f": "Atributos essenciais de Starfield?",
+   "v": "Acesso de primeiro contato, longitudinalidade, integralidade, coordenação."
+  },
+  {
+   "id": "c-pnab03",
+   "a": "prev",
+   "tema": "Atenção Primária e PNAB",
+   "f": "Atributos derivados de Starfield?",
+   "v": "Orientação familiar, orientação comunitária, competência cultural."
+  },
+  {
+   "id": "c-pnab04",
+   "a": "prev",
+   "tema": "Atenção Primária e PNAB",
+   "f": "Máximo de pessoas por ACS na PNAB 2017?",
+   "v": "750 pessoas; 100% de cobertura em áreas de risco e vulnerabilidade."
+  },
+  {
+   "id": "c-pnab05",
+   "a": "prev",
+   "tema": "Atenção Primária e PNAB",
+   "f": "O que substituiu o NASF?",
+   "v": "eMulti — Portaria GM/MS 635/2023 (ampliada, complementar, estratégica)."
+  },
+  {
+   "id": "c-pnab06",
+   "a": "prev",
+   "tema": "Atenção Primária e PNAB",
+   "f": "Componentes do cofinanciamento da APS (Portaria 3.493/2024)?",
+   "v": "Fixo; vínculo e acompanhamento territorial; qualidade; programas/serviços; saúde bucal; per capita de base populacional."
+  },
+  {
+   "id": "c-fsus01",
+   "a": "prev",
+   "tema": "Financiamento e gestão do SUS",
+   "f": "Pisos mínimos em saúde de estados e municípios?",
+   "v": "Estados 12%; municípios 15% da receita de impostos e transferências (LC 141/2012)."
+  },
+  {
+   "id": "c-fsus02",
+   "a": "prev",
+   "tema": "Financiamento e gestão do SUS",
+   "f": "Piso federal da saúde hoje?",
+   "v": "15% da receita corrente líquida (CF art. 198), restabelecido pela LC 200/2023 após o fim do teto da EC 95."
+  },
+  {
+   "id": "c-fsus03",
+   "a": "prev",
+   "tema": "Financiamento e gestão do SUS",
+   "f": "Blocos de financiamento federal atuais?",
+   "v": "Manutenção das ASPS (custeio) e Estruturação da Rede (investimento) — Portarias 3.992/2017 e 828/2020."
+  },
+  {
+   "id": "c-fsus04",
+   "a": "prev",
+   "tema": "Financiamento e gestão do SUS",
+   "f": "Periodicidade da Conferência de Saúde?",
+   "v": "A cada 4 anos (Lei 8.142/1990)."
+  },
+  {
+   "id": "c-fsus05",
+   "a": "prev",
+   "tema": "Financiamento e gestão do SUS",
+   "f": "RAG: prazo de envio ao conselho?",
+   "v": "Até 30 de março do ano seguinte (LC 141/2012)."
+  },
+  {
+   "id": "c-fsus06",
+   "a": "prev",
+   "tema": "Financiamento e gestão do SUS",
+   "f": "Comissões intergestores e quem as compõe?",
+   "v": "CIT (União, CONASS, CONASEMS); CIB (estado, COSEMS); CIR (estado e municípios da região)."
+  },
+  {
+   "id": "c-pnsn01",
+   "a": "prev",
+   "tema": "Política Nacional de Saúde Integral da População Negra",
+   "f": "Portaria da PNSIPN?",
+   "v": "Portaria GM/MS nº 992, de 13/05/2009."
+  },
+  {
+   "id": "c-pnsn02",
+   "a": "prev",
+   "tema": "Política Nacional de Saúde Integral da População Negra",
+   "f": "Marca da PNSIPN?",
+   "v": "Reconhecer o racismo, as desigualdades étnico-raciais e o racismo institucional como determinantes sociais da saúde."
+  },
+  {
+   "id": "c-pnsn03",
+   "a": "prev",
+   "tema": "Política Nacional de Saúde Integral da População Negra",
+   "f": "Como se preenche o quesito raça/cor?",
+   "v": "Autodeclaração nas 5 categorias do IBGE; obrigatório (Portaria 344/2017)."
+  },
+  {
+   "id": "c-pnsn04",
+   "a": "prev",
+   "tema": "Política Nacional de Saúde Integral da População Negra",
+   "f": "População negra no Censo 2022 da Bahia?",
+   "v": "79,7% pretos ou pardos; maior proporção de pretos do país."
+  },
+  {
+   "id": "c-pnsn05",
+   "a": "prev",
+   "tema": "Política Nacional de Saúde Integral da População Negra",
+   "f": "Política de saúde quilombola?",
+   "v": "PNASQ — Portaria GM/MS nº 12.167, de 15/09/2026."
+  },
+  {
+   "id": "c-pnsn06",
+   "a": "prev",
+   "tema": "Política Nacional de Saúde Integral da População Negra",
+   "f": "Definição de racismo institucional?",
+   "v": "Falha das instituições em oferecer serviço adequado por causa da cor, cultura ou origem étnica, independente de intenção individual."
+  },
+  {
+   "id": "c-indg01",
+   "a": "prev",
+   "tema": "Saúde indígena e populações vulneráveis",
+   "f": "Lei do Subsistema de Saúde Indígena?",
+   "v": "Lei 9.836/1999 (Lei Arouca), arts. 19-A a 19-H da Lei 8.080."
+  },
+  {
+   "id": "c-indg02",
+   "a": "prev",
+   "tema": "Saúde indígena e populações vulneráveis",
+   "f": "Quantos DSEIs e quem os gere?",
+   "v": "34 DSEIs, geridos pela SESAI/Ministério da Saúde."
+  },
+  {
+   "id": "c-indg03",
+   "a": "prev",
+   "tema": "Saúde indígena e populações vulneráveis",
+   "f": "Função da CASAI?",
+   "v": "Apoio, hospedagem e acompanhamento de indígenas referenciados à média e alta complexidade."
+  },
+  {
+   "id": "c-indg04",
+   "a": "prev",
+   "tema": "Saúde indígena e populações vulneráveis",
+   "f": "Pessoa em situação de rua precisa de comprovante de endereço no SUS?",
+   "v": "Não — cadastro e atendimento sem comprovante; cuidado com Consultório na Rua."
+  },
+  {
+   "id": "c-indg05",
+   "a": "prev",
+   "tema": "Saúde indígena e populações vulneráveis",
+   "f": "Portaria da PNAISP?",
+   "v": "Portaria Interministerial MS/MJ nº 1/2014 (pessoas privadas de liberdade)."
+  },
+  {
+   "id": "c-indg06",
+   "a": "prev",
+   "tema": "Saúde indígena e populações vulneráveis",
+   "f": "População indígena da Bahia no Censo 2022?",
+   "v": "229.103 pessoas — 2ª maior do país."
+  }
+ ]
+}
