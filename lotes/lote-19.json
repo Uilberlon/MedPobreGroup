@@ -1,0 +1,1536 @@
+{
+ "resumos": [
+  {
+   "tema": "Icterícia neonatal",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "A icterícia é o achado mais comum da primeira semana de vida: aparece em cerca de 60% dos RN a termo e em mais de 80% dos prematuros. Na maioria das vezes reflete um processo fisiológico, mas a hiperbilirrubinemia indireta grave pode atravessar a barreira hematoencefálica e causar encefalopatia bilirrubínica aguda e kernicterus, sequela neurológica definitiva e evitável.",
+      "O RN produz mais bilirrubina (massa eritrocitária maior, hemácias com vida média menor), conjuga menos (atividade imatura da UDP-glicuroniltransferase) e reabsorve mais pelo ciclo êntero-hepático. O Manual de Orientação da SBP (2021) lembra que a fração conjugada nunca é fisiológica: bilirrubina direta > 1 mg/dL caracteriza colestase."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Bilirrubina direta > 1 mg/dL é sempre patológica e exige investigação urgente (atresia de vias biliares não espera)."
+      }
+     ]
+    },
+    {
+     "t": "Fisiológica × patológica",
+     "texto": [
+      "A icterícia fisiológica do RN a termo surge depois de 24 horas de vida, atinge o pico entre o 3º e o 4º dia (bilirrubina total em torno de 12 mg/dL) e desaparece em até 2 semanas, num bebê em bom estado geral e mamando bem. No prematuro o pico é mais tardio e mais alto.",
+      "São sinais de alerta: icterícia nas primeiras 24–36 horas (pensar em hemólise), bilirrubina total ≥ 12 mg/dL em qualquer idade, aumento rápido (> 0,2 mg/dL/h), icterícia que persiste além de 14 dias no termo, colúria, acolia fecal e qualquer RN ictérico com aspecto doente (sepse, hipotireoidismo, galactosemia)."
+     ],
+     "tabela": {
+      "cab": [
+       "Característica",
+       "Fisiológica",
+       "Patológica"
+      ],
+      "linhas": [
+       [
+        "Início",
+        "Após 24 h",
+        "Antes de 24–36 h"
+       ],
+       [
+        "Pico",
+        "3º–4º dia, BT ~12 mg/dL",
+        "Qualquer momento, BT ≥ 12 mg/dL ou subida rápida"
+       ],
+       [
+        "Duração",
+        "Até 14 dias (termo)",
+        "> 14 dias ou recorrente"
+       ],
+       [
+        "Fração",
+        "Indireta",
+        "Indireta ou direta (> 1 mg/dL)"
+       ],
+       [
+        "Estado geral",
+        "Bom, mamando, ganhando peso",
+        "Doente, perda ponderal excessiva, sinais de hemólise ou colestase"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Causas de hiperbilirrubinemia indireta",
+     "texto": [
+      "As causas hemolíticas são as que mais levam a níveis de exsanguineotransfusão. A incompatibilidade ABO (mãe O, RN A ou B) é a mais frequente e costuma ser mais leve; a incompatibilidade Rh (mãe Rh negativo sensibilizada) é mais grave e precoce, com Coombs direto positivo e anemia. Deficiência de G6PD e esferocitose hereditária entram no diagnóstico diferencial; na Bahia, pela alta proporção de população afrodescendente, a deficiência de G6PD merece lembrança.",
+      "Entre as não hemolíticas: icterícia do aleitamento (oferta insuficiente nos primeiros dias, com perda de peso > 7–10%), icterícia do leite materno (indireta prolongada, de 2–3 semanas até 3 meses, em bebê bem e ganhando peso), céfalo-hematoma e outras coleções sanguíneas, policitemia, filho de mãe diabética, hipotireoidismo congênito e síndrome de Crigler-Najjar ou Gilbert."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Icterícia do leite materno NÃO indica suspender a amamentação de rotina: é diagnóstico de exclusão (afastar hemólise, G6PD e hipotireoidismo) e o aleitamento deve ser mantido."
+      }
+     ]
+    },
+    {
+     "t": "Avaliação clínica e laboratorial",
+     "texto": [
+      "A progressão é céfalo-caudal (zonas de Kramer: 1 face, 2 até o umbigo, 3 até os joelhos, 4 antebraços e pernas, 5 palmas e plantas), mas a estimativa visual é pouco confiável, principalmente em pele negra e sob luz artificial. Por isso, a decisão terapêutica se baseia na bilirrubina total sérica (ou transcutânea como triagem) relacionada às horas de vida.",
+      "Exames iniciais no RN com icterícia significativa: bilirrubina total e frações, tipagem ABO-Rh da mãe e do RN, Coombs direto, hemoglobina/hematócrito, reticulócitos e esfregaço; dosagem de G6PD quando indicada. O nomograma de Bhutani (percentis 40, 75 e 95 entre 18 e 72 h de vida, para RN ≥ 35 semanas e ≥ 2.000 g) estima o risco de evoluir para bilirrubina > 17,5 mg/dL e orienta o retorno após a alta."
+     ]
+    },
+    {
+     "t": "Fototerapia e exsanguineotransfusão",
+     "texto": [
+      "A fototerapia converte a bilirrubina em isômeros hidrossolúveis excretados sem conjugação; é mais eficaz com luz azul de alta irradiância, maior superfície corporal exposta e proteção ocular. O SBP 2021 usa para o RN ≥ 35 semanas os limiares por idade pós-natal da AAP 2004 e, para o prematuro < 35 semanas, uma tabela por idade gestacional corrigida. A AAP publicou em 2022 novas curvas (limiares um pouco mais altos e ajustados por IG semana a semana); nas provas brasileiras, cobre-se principalmente a lógica do SBP.",
+      "Os limiares abaixo (mg/dL) são para RN sem fatores de risco de neurotoxicidade; com doença hemolítica, deficiência de G6PD, asfixia, letargia, instabilidade térmica, sepse, acidose ou albumina < 3 g/dL, a SBP reduz o limiar em 2 mg/dL. A exsanguineotransfusão é imediata se houver sinais de encefalopatia bilirrubínica ou BT 5 mg/dL acima do limiar de EST."
+     ],
+     "tabela": {
+      "cab": [
+       "Idade pós-natal",
+       "Fototerapia 35–37 6/7 sem",
+       "Fototerapia ≥ 38 sem",
+       "EST 35–37 6/7 sem",
+       "EST ≥ 38 sem"
+      ],
+      "linhas": [
+       [
+        "24 h",
+        "8",
+        "10",
+        "15",
+        "18"
+       ],
+       [
+        "36 h",
+        "9,5",
+        "11,5",
+        "16",
+        "20"
+       ],
+       [
+        "48 h",
+        "11",
+        "13",
+        "17",
+        "21"
+       ],
+       [
+        "72 h",
+        "13",
+        "15",
+        "18",
+        "22"
+       ],
+       [
+        "96 h",
+        "14",
+        "16",
+        "20",
+        "23"
+       ],
+       [
+        "5–7 dias",
+        "15",
+        "17",
+        "21",
+        "24"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Prematuro < 35 semanas (SBP 2021): fototerapia a partir de 5–6 mg/dL (< 28 sem), 6–8 (28–29), 8–10 (30–31) e 10–12 (32–34 sem); use os valores inferiores se houver fator de risco."
+      }
+     ]
+    },
+    {
+     "t": "Isoimunização e outras medidas",
+     "texto": [
+      "Na doença hemolítica por isoimunização com bilirrubina subindo apesar de fototerapia intensiva, ou a 2–3 mg/dL do nível de exsanguineotransfusão, a SBP admite imunoglobulina humana IV 0,5–1 g/kg em 2 horas (pode repetir em 12 h), com evidência limitada. A exsanguineotransfusão troca duas volemias (cerca de 160 mL/kg) e tem riscos relevantes (trombose, enterocolite, distúrbios eletrolíticos, infecção).",
+      "Não há papel para suspender o aleitamento, oferecer água ou soro glicosado: isso piora o ciclo êntero-hepático. O correto é otimizar a amamentação (8–12 mamadas/dia) e, se houver desidratação ou perda ponderal excessiva, complementar com leite materno ordenhado ou fórmula conforme avaliação."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Banho de sol não é tratamento de icterícia neonatal: risco de queimadura e hipertermia, sem dose terapêutica controlada."
+      }
+     ]
+    },
+    {
+     "t": "Colestase neonatal e alta segura",
+     "texto": [
+      "Toda icterícia que persiste além de 14 dias (21 dias no prematuro) exige dosar bilirrubina direta. Colestase com acolia fecal e colúria sugere atresia de vias biliares, cujo resultado da cirurgia de Kasai é muito melhor se feita antes de 60 dias de vida; por isso a Caderneta da Criança traz a escala de cor das fezes para os pais.",
+      "A SBP recomenda alta do RN ≥ 35 semanas após 48 horas de vida, avaliação de icterícia a cada 8–12 horas durante a internação e retorno em 48–72 horas após a alta (primeira consulta até o 5º dia). Dosar bilirrubina antes da alta se: icterícia nas primeiras 24–36 h, incompatibilidade ABO ou Rh, IG 35–36 semanas, icterícia com dificuldade de amamentar ou perda > 7%, ou icterícia abaixo da linha dos mamilos."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Icterícia em < 24 h = patológica até prova em contrário → pensar em hemólise (ABO/Rh), pedir Coombs direto.",
+      "Reconhecer limiares de fototerapia por horas de vida e IG; fatores de risco reduzem o limiar.",
+      "Icterícia prolongada (> 14 dias): sempre bilirrubina direta; acolia + colúria = atresia biliar até prova em contrário (Kasai < 60 dias).",
+      "Icterícia do leite materno: tardia, prolongada, bebê bem → manter amamentação.",
+      "Pegadinhas: banho de sol, suspender amamentação e oferecer água/chá estão errados."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "\"24-14-1\": icterícia antes de 24 h, depois de 14 dias ou direta > 1 mg/dL = investigar."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Sociedade Brasileira de Pediatria. Hiperbilirrubinemia indireta no período neonatal. Manual de Orientação nº 10, Departamento Científico de Neonatologia, 2021.",
+    "American Academy of Pediatrics. Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation. Pediatrics, 2022.",
+    "American Academy of Pediatrics. Management of hyperbilirubinemia in the newborn infant ≥ 35 weeks. Pediatrics, 2004.",
+    "Brasil. Ministério da Saúde. Atenção à Saúde do Recém-Nascido: guia para os profissionais de saúde, vol. 2, 2ª ed., 2014.",
+    "Brasil. Ministério da Saúde. Caderneta da Criança, 6ª ed., 2024."
+   ]
+  },
+  {
+   "tema": "Distúrbios respiratórios do RN",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Visão geral",
+     "texto": [
+      "O desconforto respiratório é a principal causa de internação em UTI neonatal. Manifesta-se por taquipneia (FR > 60 irpm), batimento de asa nasal, gemido expiratório, retrações (intercostal, subcostal, xifoide), tiragem e cianose. O boletim de Silverman-Andersen gradua o esforço respiratório (0 a 10; quanto maior, pior) e é muito cobrado em prova.",
+      "O raciocínio parte de três perguntas: qual a idade gestacional, qual a via de parto e o contexto (cesárea eletiva, mecônio, fatores de risco infeccioso, diabetes materno), e como o quadro evolui nas primeiras horas. As principais causas são taquipneia transitória do RN, síndrome do desconforto respiratório (doença da membrana hialina), síndrome de aspiração meconial, pneumonia neonatal e hipertensão pulmonar persistente; malformações (hérnia diafragmática, atresia de coanas) e causas não pulmonares (cardiopatia, hipotermia, hipoglicemia, acidose) entram no diferencial."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Silverman-Andersen (BRAG-X): Batimento de asa, Retração intercostal, Assincronia tóraco-abdominal (balancim), Gemido, Xifoide. Cada um 0–2; ≥ 5 = desconforto moderado a grave."
+      }
+     ]
+    },
+    {
+     "t": "Comparação das principais causas",
+     "tabela": {
+      "cab": [
+       "Quadro",
+       "Perfil típico",
+       "Radiografia",
+       "Evolução"
+      ],
+      "linhas": [
+       [
+        "Taquipneia transitória (TTRN)",
+        "Termo/pré-termo tardio, cesárea sem trabalho de parto, filho de diabética",
+        "Hiperinsuflação, congestão peri-hilar, líquido em cisuras",
+        "Melhora em 24–72 h, raramente precisa > 40% de O2"
+       ],
+       [
+        "SDR / membrana hialina",
+        "Prematuro (quanto menor a IG, maior o risco), sem corticoide antenatal, filho de diabética, sexo masculino",
+        "Infiltrado reticulogranular difuso (vidro moído), broncograma aéreo, volume reduzido",
+        "Piora nas primeiras 48–72 h; resposta a surfactante"
+       ],
+       [
+        "Aspiração meconial",
+        "Termo/pós-termo, líquido meconial, sofrimento fetal",
+        "Infiltrados grosseiros, áreas de hiperinsuflação e atelectasia, pneumotórax",
+        "Pode complicar com hipertensão pulmonar"
+       ],
+       [
+        "Pneumonia neonatal",
+        "Rotura prolongada de membranas, febre materna, EGB",
+        "Infiltrados variáveis, pode imitar SDR; derrame",
+        "Sinais sistêmicos de sepse"
+       ],
+       [
+        "Hipertensão pulmonar persistente",
+        "Termo, asfixia, mecônio, sepse, hérnia diafragmática",
+        "Pulmões pouco alterados ou da doença de base",
+        "Hipoxemia lábil, diferença de SpO2 pré e pós-ductal"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Taquipneia transitória do RN",
+     "texto": [
+      "Decorre do atraso na reabsorção do líquido pulmonar fetal, que depende dos canais de sódio ativados pelas catecolaminas do trabalho de parto. Por isso é típica da cesárea eletiva sem trabalho de parto, sobretudo antes de 39 semanas.",
+      "O quadro é de taquipneia logo após o nascimento, com pouco esforço e necessidade baixa de oxigênio. O tratamento é suporte: oxigênio ou CPAP se necessário, dieta por sonda ou pausa alimentar quando a FR é muito alta, e observação. Diuréticos não têm benefício. A persistência ou piora após 24–48 horas deve levar a rever o diagnóstico (pneumonia, SDR, cardiopatia)."
+     ]
+    },
+    {
+     "t": "Síndrome do desconforto respiratório",
+     "texto": [
+      "É causada por deficiência de surfactante, que aumenta a tensão superficial alveolar e leva a atelectasia progressiva, shunt e hipoxemia. A prevenção começa antes do parto: o consenso europeu de 2025 (publicado em 2026) recomenda um curso único de corticoide antenatal para gestantes com risco de parto prematuro até 34 semanas completas, idealmente pelo menos 24 horas antes do nascimento.",
+      "Na sala de parto, o prematuro com respiração espontânea recebe CPAP de pelo menos 6 cmH2O; na UTI, CPAP nasal de 6–8 cmH2O ou ventilação não invasiva. O surfactante é indicado (para > 28 semanas) quando o bebê em suporte não invasivo precisa de FiO2 ≥ 0,30 ou pressão média ≥ 6 cmH2O, ou quando a ultrassonografia pulmonar sugere necessidade. A via preferida é a minimamente invasiva (LISA, por cateter fino com o bebê respirando espontaneamente); a dose inicial de poractanto alfa de 200 mg/kg é superior à de 100 mg/kg."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Consenso Europeu SDR 2025: CPAP ≥ 6 cmH2O; surfactante se FiO2 ≥ 0,30; via LISA preferida; cafeína (ataque 20 mg/kg de citrato, manutenção 5–10 mg/kg/dia) para < 32 semanas; SpO2 alvo 90–94% no < 28 semanas em O2."
+      }
+     ]
+    },
+    {
+     "t": "Aspiração meconial e hipertensão pulmonar",
+     "texto": [
+      "O mecônio aspirado causa obstrução mecânica (efeito válvula, com aprisionamento de ar e pneumotórax), pneumonite química e inativação do surfactante. Desde as diretrizes de reanimação vigentes, o RN com líquido meconial que nasce sem vitalidade não é mais submetido a aspiração traqueal de rotina: faz passos iniciais e VPP no primeiro minuto. Na UTI, o tratamento é suporte ventilatório, surfactante em casos graves e manejo da hipertensão pulmonar.",
+      "Na hipertensão pulmonar persistente, a resistência vascular pulmonar continua alta e o sangue desvia da direita para a esquerda pelo canal arterial e forame oval. A diferença de SpO2 pré-ductal (membro superior direito) e pós-ductal maior que 3–5% sugere shunt pelo canal. O manejo inclui oxigenação adequada, evitar acidose e hipotermia, sedação, suporte hemodinâmico e óxido nítrico inalatório; casos refratários podem precisar de ECMO."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha: aspiração traqueal de rotina no RN deprimido com mecônio NÃO é recomendada (PRN-SBP 2026); a prioridade é ventilar no Minuto de Ouro."
+      }
+     ]
+    },
+    {
+     "t": "Apneia da prematuridade e outros",
+     "texto": [
+      "Apneia é a pausa respiratória ≥ 20 segundos ou mais curta acompanhada de bradicardia ou queda de saturação. A apneia da prematuridade é diagnóstico de exclusão (afastar sepse, hipoglicemia, hipotermia, hemorragia intracraniana, anemia, refluxo) e é tratada com cafeína.",
+      "Hérnia diafragmática congênita: abdome escavado, ruídos hidroaéreos no tórax, desvio do ictus; na sala de parto não se ventila com máscara (intubar e passar sonda gástrica). Atresia de coanas bilateral: cianose que melhora com o choro, impossibilidade de passar sonda pelas narinas. Cardiopatias cianóticas: o teste da hiperóxia e o teste do coraçãozinho ajudam a diferenciar.",
+      "Na abordagem inicial de qualquer RN com desconforto, a sequência é a mesma: manter normotermia, monitorizar SpO2 e frequência cardíaca, ofertar o menor suporte que mantenha a saturação no alvo (oxigênio, CPAP ou ventilação), colher gasometria e radiografia de tórax, checar glicemia e considerar sepse quando houver fatores de risco ou evolução atípica. A pneumonia neonatal precoce, em especial pelo estreptococo do grupo B, pode imitar a SDR na radiografia; por isso, no prematuro com desconforto e fatores de risco infeccioso, colhem-se culturas e inicia-se antibiótico, suspenso em 36–48 horas se as culturas forem negativas e o bebê estiver bem."
+     ]
+    },
+    {
+     "t": "Bahia e prevenção",
+     "texto": [
+      "A prevenção da SDR depende do pré-natal: identificar e transferir a gestante em trabalho de parto prematuro para maternidade com UTI neonatal (na Bahia, a regulação estadual concentra leitos de alto risco em Salvador e em polos como Feira de Santana, Vitória da Conquista e Itabuna) e aplicar o corticoide antenatal. Evitar cesárea eletiva antes de 39 semanas reduz a TTRN e a internação desnecessária."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Cesárea eletiva + termo + taquipneia que melhora em 1–3 dias = TTRN.",
+      "Prematuro + vidro moído + broncograma aéreo = SDR → CPAP e surfactante.",
+      "Pós-termo + mecônio + pneumotórax/hiperinsuflação = aspiração meconial; cuidado com hipertensão pulmonar (diferença pré/pós-ductal).",
+      "Boletim de Silverman-Andersen: quanto maior, pior.",
+      "Abdome escavado = hérnia diafragmática: não ventilar com máscara."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Corticoide antenatal é a intervenção isolada que mais reduz SDR, hemorragia intraventricular e mortalidade no prematuro."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Sweet DG et al. European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025 Update. Neonatology 2026;123(4).",
+    "Sociedade Brasileira de Pediatria/PRN-SBP. Reanimação do recém-nascido ≥ 34 e < 34 semanas em sala de parto: Diretrizes 2026.",
+    "Brasil. Ministério da Saúde. Atenção à Saúde do Recém-Nascido: guia para os profissionais de saúde, vol. 3, 2ª ed., 2014.",
+    "Kliegman RM et al. Nelson Textbook of Pediatrics, 22ª ed., 2024.",
+    "Sociedade Brasileira de Pediatria. Tratado de Pediatria, 5ª ed., 2022."
+   ]
+  },
+  {
+   "tema": "Sepse e infecções congênitas",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Sepse neonatal: precoce × tardia",
+     "texto": [
+      "A sepse neonatal precoce (até 48–72 horas de vida) é adquirida da mãe, antes ou durante o parto; os agentes principais são o estreptococo do grupo B (EGB) e a Escherichia coli, além de Listeria. A sepse tardia (após 72 horas) é sobretudo hospitalar no prematuro internado, ligada a cateteres e ventilação, com estafilococos coagulase-negativos, S. aureus, Gram-negativos e fungos.",
+      "Os sinais são inespecíficos: instabilidade térmica, letargia, recusa alimentar, apneia, desconforto respiratório, má perfusão, intolerância alimentar, hipo ou hiperglicemia. Hemograma e PCR ajudam a afastar, mas a SBP alerta que não devem ser usados para diagnosticar nem para manter antibiótico em RN bem com culturas negativas.",
+      "A prevenção da sepse precoce por EGB depende da profilaxia intraparto com penicilina cristalina ou ampicilina (iniciada pelo menos 4 horas antes do parto) nas gestantes colonizadas ou com fatores de risco. Na sepse tardia, as medidas de maior impacto são higiene das mãos, cuidado com cateteres centrais, uso racional de antibióticos de amplo espectro e aleitamento com leite humano. Sempre que houver sepse confirmada ou forte suspeita, colhe-se líquor, porque a meningite muda a escolha e a duração do antibiótico."
+     ],
+     "tabela": {
+      "cab": [
+       "Aspecto",
+       "Sepse precoce",
+       "Sepse tardia"
+      ],
+      "linhas": [
+       [
+        "Início",
+        "≤ 48–72 h",
+        "> 72 h"
+       ],
+       [
+        "Origem",
+        "Vertical (materna)",
+        "Hospitalar ou comunitária"
+       ],
+       [
+        "Agentes",
+        "EGB, E. coli, Listeria",
+        "SCN, S. aureus, Gram-negativos, Candida"
+       ],
+       [
+        "Empírico",
+        "Ampicilina (ou penicilina cristalina) + gentamicina (ou amicacina)",
+        "Conforme flora da unidade (ex.: oxacilina/vancomicina + aminoglicosídeo)"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Fatores de risco e conduta no RN assintomático",
+     "texto": [
+      "A SBP lista como fatores de risco maternos: trabalho de parto prematuro, rotura de membranas ≥ 18 horas, colonização por EGB sem profilaxia adequada, corioamnionite, febre materna nas 48 horas antes do parto, cerclagem ou pessário, procedimentos fetais nas 72 horas anteriores e infecção urinária materna não tratada ou tratada há menos de 72 horas.",
+      "No RN > 35 semanas assintomático com fator de risco, a recomendação é observação clínica seriada e coleta de culturas; o antibiótico só é iniciado se surgirem sinais. Desconforto respiratório leve pode ser observado, iniciando antibiótico se piorar ou persistir por mais de 6 horas. No prematuro ≤ 34 semanas com fator de risco materno ou instabilidade, coleta de culturas e início de antibiótico, com reavaliação em 36–48 horas. Prematuro nascido por cesárea eletiva por indicação materna, com bolsa íntegra, não precisa de antibiótico."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Culturas negativas e RN bem em 36–48 h = suspender antibiótico. Duração: sepse com cultura positiva 7–10 dias; meningite por Gram-positivo 14 dias e por Gram-negativo 21 dias."
+      }
+     ]
+    },
+    {
+     "t": "Sífilis congênita",
+     "texto": [
+      "É a infecção congênita mais importante do Brasil, com incidência ainda muito acima da meta da OMS de 0,5 caso por 1.000 nascidos vivos. Toda gestante com teste reagente no parto tem o RN avaliado com teste não treponêmico (VDRL) de sangue periférico, comparado ao materno; título do RN pelo menos duas diluições acima do materno sugere infecção, mas a ausência não exclui.",
+      "Pelo PCDT de Transmissão Vertical (2022), tratamento materno adequado é o feito com benzilpenicilina benzatina, completo para o estágio, iniciado até 30 dias antes do parto e documentado. Criança exposta de mãe adequadamente tratada, assintomática e com VDRL não reagente ou até uma diluição acima do materno é seguida ambulatorialmente. Mãe não tratada ou inadequadamente tratada: investigar o RN (hemograma, LCR, radiografia de ossos longos, VDRL) e tratar."
+     ],
+     "tabela": {
+      "cab": [
+       "Situação",
+       "Esquema (PCDT TV 2022)"
+      ],
+      "linhas": [
+       [
+        "Mãe não tratada/inadequada, RN assintomático, exames normais e VDRL não reagente",
+        "Benzilpenicilina benzatina 50.000 UI/kg IM, dose única"
+       ],
+       [
+        "Sífilis congênita sem neurossífilis",
+        "Penicilina procaína 50.000 UI/kg IM 1x/dia por 10 dias ou cristalina IV"
+       ],
+       [
+        "Sífilis congênita com neurossífilis (ou LCR não colhido/alterado)",
+        "Penicilina cristalina 50.000 UI/kg/dose IV 12/12 h na 1ª semana e 8/8 h após, por 10 dias"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Atraso de mais de 24 h em uma dose da procaína obriga a reiniciar o esquema. Seguimento: VDRL com 1, 3, 6, 12 e 18 meses; teste treponêmico após 18 meses."
+      }
+     ]
+    },
+    {
+     "t": "Toxoplasmose, CMV e rubéola",
+     "texto": [
+      "Toxoplasmose congênita: tríade clássica de Sabin (coriorretinite, hidrocefalia, calcificações intracranianas difusas). Faz parte do teste do pezinho do SUS (IgM). O tratamento do RN infectado é feito por 12 meses com sulfadiazina, pirimetamina e ácido folínico (conferir doses no protocolo vigente do MS); a espiramicina é droga da gestante, não do RN.",
+      "Citomegalovírus é a infecção congênita mais comum no mundo e a principal causa não genética de surdez neurossensorial. Calcificações periventriculares, microcefalia, petéquias, hepatoesplenomegalia e restrição de crescimento. O diagnóstico exige PCR na urina ou saliva nas primeiras 3 semanas de vida (depois disso, não diferencia de infecção pós-natal). Na doença moderada a grave, o consenso internacional recomenda valganciclovir oral por 6 meses, iniciado no primeiro mês.",
+      "Rubéola congênita (catarata, surdez, cardiopatia — persistência do canal arterial e estenose pulmonar) está eliminada no Brasil, mas é mantida em vigilância."
+     ]
+    },
+    {
+     "t": "Herpes, HIV e Zika",
+     "texto": [
+      "Herpes neonatal: transmissão principalmente no parto, maior risco na primoinfecção materna próxima ao termo. Três formas: pele-olho-boca, sistema nervoso central e disseminada. Tratamento com aciclovir IV em dose alta; nunca esperar confirmação.",
+      "RN exposto ao HIV: banho logo após o parto, profilaxia antirretroviral iniciada idealmente na primeira hora (esquema conforme risco de transmissão, segundo o PCDT de Transmissão Vertical), contraindicação ao aleitamento com fornecimento de fórmula e inibição da lactação materna.",
+      "Síndrome congênita do Zika: a Bahia e o Nordeste foram o epicentro da epidemia de 2015–2016. Microcefalia grave, calcificações subcorticais, desproporção craniofacial, artrogripose e alterações oculares. Segue de notificação compulsória e com acompanhamento multiprofissional das crianças afetadas."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Calcificações: periventriculares = CMV (\"CMV circunda os ventrículos\"); difusas = toxoplasmose; subcorticais = Zika."
+      }
+     ]
+    },
+    {
+     "t": "Comparativo das STORCH",
+     "tabela": {
+      "cab": [
+       "Agente",
+       "Achados marcantes",
+       "Diagnóstico no RN",
+       "Tratamento"
+      ],
+      "linhas": [
+       [
+        "Sífilis",
+        "Pênfigo palmoplantar, rinite serossanguinolenta, hepatoesplenomegalia, periostite",
+        "VDRL comparado ao materno, LCR, RX ossos longos",
+        "Penicilina"
+       ],
+       [
+        "Toxoplasmose",
+        "Coriorretinite, hidrocefalia, calcificações difusas",
+        "IgM/IgA, teste do pezinho",
+        "Sulfadiazina + pirimetamina + ácido folínico, 12 meses"
+       ],
+       [
+        "CMV",
+        "Surdez, microcefalia, calcificações periventriculares, petéquias",
+        "PCR urina/saliva < 3 semanas",
+        "Valganciclovir 6 meses (moderada/grave)"
+       ],
+       [
+        "Rubéola",
+        "Catarata, surdez, PCA",
+        "IgM",
+        "Suporte"
+       ],
+       [
+        "Herpes",
+        "Vesículas, encefalite, sepse viral",
+        "PCR (lesões, LCR, sangue)",
+        "Aciclovir IV"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Mãe tratada com penicilina benzatina há 15 dias do parto = tratamento inadequado (precisa ≥ 30 dias).",
+      "RN de mãe inadequadamente tratada, assintomático, com exames normais e VDRL não reagente = benzatina dose única.",
+      "Neurossífilis ou LCR não colhido = penicilina cristalina 10 dias.",
+      "RN > 35 semanas, assintomático, bolsa rota 20 h = observação e culturas, sem antibiótico de rotina.",
+      "CMV: diagnóstico só nas 3 primeiras semanas; calcificação periventricular."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Antibiótico materno que não seja penicilina (ex.: ceftriaxona, eritromicina) não é considerado tratamento adequado para o RN."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Ministério da Saúde. Protocolo Clínico e Diretrizes Terapêuticas para Prevenção da Transmissão Vertical de HIV, Sífilis e Hepatites Virais, 2022.",
+    "São Paulo (Estado). CRT-DST/Aids. Nota Informativa nº 002/2022 — Manejo do recém-nascido exposto à sífilis (baseada no PCDT TV 2022).",
+    "Sociedade Brasileira de Pediatria. Recomendações sobre sepse neonatal precoce. Departamento Científico de Neonatologia, 2022.",
+    "Rawlinson WD et al. Congenital cytomegalovirus infection in pregnancy and the neonate: consensus recommendations. Lancet Infect Dis, 2017.",
+    "Brasil. Ministério da Saúde. Atenção à Saúde do Recém-Nascido, vol. 2, 2ª ed., 2014.",
+    "Brasil. Ministério da Saúde. Guia de Vigilância em Saúde, 6ª ed. revisada, 2024."
+   ]
+  },
+  {
+   "tema": "Triagem neonatal",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "O que é e por que cai",
+     "texto": [
+      "Triagem neonatal é o rastreamento populacional, logo após o nascimento, de doenças graves que ficam silenciosas nos primeiros dias e têm tratamento capaz de mudar o prognóstico. No SUS ela é organizada pelo Programa Nacional de Triagem Neonatal (PNTN, 2001) e inclui o teste do pezinho (biológico) e quatro testes clínicos: orelhinha, olhinho, coraçãozinho e linguinha.",
+      "As provas cobram principalmente: a janela ideal de coleta do teste do pezinho, quais doenças ele triam no SUS, como interpretar o teste do coraçãozinho e o fluxo da triagem auditiva. Na Bahia, a doença falciforme dá peso especial ao tema: o estado tem uma das maiores prevalências do país, e o Serviço de Referência em Triagem Neonatal (SRTN) estadual é a APAE Salvador, responsável pela análise laboratorial e pelo acompanhamento dos bebês diagnosticados em todo o estado."
+     ]
+    },
+    {
+     "t": "Teste do pezinho",
+     "texto": [
+      "A coleta é feita em papel-filtro, por punção do calcanhar, idealmente entre 48 horas de vida e o 5º dia (3º ao 5º dia na prática). Antes de 48 horas há risco de falso-negativo para fenilcetonúria (o RN ainda não ingeriu proteína suficiente) e de falso-positivo para hipotireoidismo (pico fisiológico de TSH). Coleta após o 28º dia é considerada tardia. Se o RN for transfundido, colher antes da transfusão ou repetir após o intervalo recomendado.",
+      "O Ministério da Saúde lista no PNTN fenilcetonúria, hipotireoidismo congênito, doença falciforme e outras hemoglobinopatias, fibrose cística, hiperplasia adrenal congênita, deficiência de biotinidase e toxoplasmose congênita (primeira etapa de ampliação). A Lei nº 14.154/2021 prevê ampliação escalonada em cinco etapas (galactosemias, aminoacidopatias, distúrbios do ciclo da ureia e da betaoxidação; doenças lisossômicas; imunodeficiências primárias; atrofia muscular espinhal), mas em 2026 não havia cronograma nacional para as etapas seguintes; alguns estados ampliaram por conta própria. Na Bahia, a toxoplasmose congênita foi incluída no teste do SUS em 2023."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Janela do pezinho: entre 48 h e o 5º dia de vida. Antes de 48 h → falso-negativo para PKU; depois de 28 dias → diagnóstico tardio."
+      }
+     ]
+    },
+    {
+     "t": "Doenças do pezinho: o que fazer com o positivo",
+     "tabela": {
+      "cab": [
+       "Doença",
+       "Marcador",
+       "Conduta-chave"
+      ],
+      "linhas": [
+       [
+        "Hipotireoidismo congênito",
+        "TSH elevado",
+        "Confirmar com TSH e T4 livre séricos e iniciar levotiroxina 10–15 µg/kg/dia sem esperar, idealmente até 2 semanas de vida"
+       ],
+       [
+        "Fenilcetonúria",
+        "Fenilalanina elevada",
+        "Dieta restrita em fenilalanina com fórmula especial, iniciada o mais cedo possível e mantida por toda a vida"
+       ],
+       [
+        "Doença falciforme",
+        "Eletroforese/HPLC (Hb FS)",
+        "Penicilina profilática a partir de 2–3 meses até 5 anos, vacinas especiais, ácido fólico, orientar palpação do baço e sinais de alarme"
+       ],
+       [
+        "Fibrose cística",
+        "Tripsinogênio imunorreativo (IRT) em duas dosagens",
+        "Confirmar com teste do suor (cloreto ≥ 60 mmol/L)"
+       ],
+       [
+        "Hiperplasia adrenal congênita",
+        "17-OH-progesterona",
+        "Risco de crise perdedora de sal na 2ª semana; genitália ambígua na menina"
+       ],
+       [
+        "Deficiência de biotinidase",
+        "Atividade da biotinidase",
+        "Biotina oral por toda a vida"
+       ],
+       [
+        "Toxoplasmose congênita",
+        "IgM anti-Toxoplasma",
+        "Confirmação sorológica e tratamento por 12 meses"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Traço falciforme (Hb AS) não é doença: exige orientação e aconselhamento genético da família, não tratamento."
+      }
+     ]
+    },
+    {
+     "t": "Teste do coraçãozinho",
+     "texto": [
+      "É a oximetria de pulso para rastrear cardiopatias congênitas críticas (dependentes do canal arterial), incorporada ao SUS em 2014. Realiza-se em todo RN ≥ 34 semanas, assintomático, entre 24 e 48 horas de vida, antes da alta, medindo a saturação no membro superior direito (pré-ductal) e em um dos membros inferiores (pós-ductal).",
+      "Resultado normal: SpO2 ≥ 95% nas duas medidas e diferença ≤ 3% entre elas. Se uma das medidas for < 95% ou a diferença for > 3%, repete-se em 1 hora; persistindo a alteração, o RN não recebe alta e deve fazer ecocardiograma em até 24 horas. Saturação < 90% em qualquer medida exige avaliação imediata. O teste não substitui o exame físico: não detecta, por exemplo, a maioria das comunicações interventriculares."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "\"95 e 3\": coraçãozinho normal = SpO2 ≥ 95% e diferença ≤ 3% entre braço direito e perna."
+      }
+     ]
+    },
+    {
+     "t": "Testes da orelhinha, do olhinho e da linguinha",
+     "texto": [
+      "Triagem auditiva neonatal (Lei nº 12.303/2010): deve ser feita preferencialmente antes da alta e no máximo até o primeiro mês de vida. RN sem indicador de risco faz emissões otoacústicas evocadas (EOA); RN com indicador de risco para deficiência auditiva (UTI > 5 dias, infecções congênitas, hiperbilirrubinemia com exsanguineotransfusão, anomalias craniofaciais, história familiar, uso de ototóxicos, meningite) faz o potencial evocado auditivo de tronco encefálico automático (PEATE-A), porque a EOA não detecta neuropatia auditiva. Falha no reteste leva a diagnóstico audiológico até o 3º mês e intervenção até o 6º mês.",
+      "Teste do olhinho (reflexo vermelho): feito antes da alta e repetido nas consultas de rotina (a SBP recomenda pelo menos duas a três vezes por ano nos três primeiros anos). Reflexo ausente, branco (leucocoria) ou assimétrico pode indicar catarata congênita, retinoblastoma ou glaucoma e exige encaminhamento urgente ao oftalmologista.",
+      "Teste da linguinha (Lei nº 13.002/2014): avaliação do frênulo lingual, que o Ministério da Saúde orienta fazer com o protocolo Bristol (BTAT) na maternidade; a indicação de frenotomia deve considerar a dificuldade real de amamentação."
+     ]
+    },
+    {
+     "t": "Resumo dos testes",
+     "tabela": {
+      "cab": [
+       "Teste",
+       "Quando",
+       "Positivo → conduta"
+      ],
+      "linhas": [
+       [
+        "Pezinho",
+        "48 h a 5º dia",
+        "Convocação pelo SRTN, exame confirmatório e tratamento precoce"
+       ],
+       [
+        "Coraçãozinho",
+        "24–48 h, ≥ 34 sem",
+        "SpO2 < 95% ou diferença > 3% repetida → ecocardiograma"
+       ],
+       [
+        "Orelhinha",
+        "Antes da alta, até 1 mês",
+        "Reteste → diagnóstico até 3 meses → intervenção até 6 meses"
+       ],
+       [
+        "Olhinho",
+        "Antes da alta e nas consultas",
+        "Reflexo ausente/assimétrico/branco → oftalmologia urgente"
+       ],
+       [
+        "Linguinha",
+        "Na maternidade",
+        "Avaliar mamada; frenotomia se restrição com prejuízo"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Bahia: o peso da doença falciforme",
+     "texto": [
+      "A doença falciforme é a doença genética mais prevalente da Bahia, reflexo da composição étnica do estado, e Salvador concentra muitos casos. A triagem neonatal é a porta de entrada da linha de cuidado: o diagnóstico precoce permite iniciar penicilina profilática, vacinação especial e educação dos pais sobre febre, palidez súbita e aumento do baço (sequestro esplênico), intervenções que reduziram muito a mortalidade nos primeiros anos.",
+      "A SESAB mantém normas técnicas para a linha de cuidado da doença falciforme (Nota Técnica nº 24/2026) e, em prova, é comum o caso de criança baiana com teste do pezinho mostrando Hb FS, perguntando a conduta inicial na atenção primária."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Data ideal do pezinho: 3º–5º dia (nunca antes de 48 h).",
+      "Hipotireoidismo congênito: tratar logo com levotiroxina, sem esperar cintilografia.",
+      "Coraçãozinho: SpO2 ≥ 95% e diferença ≤ 3% = normal; alterado repetido = ecocardiograma antes da alta.",
+      "Orelhinha: EOA no RN sem risco; PEATE-A no RN com indicador de risco (UTI, infecção congênita, ototóxicos).",
+      "Pegadinha: teste do pezinho normal não exclui fibrose cística nem hipotireoidismo se houver clínica sugestiva."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Marcos auditivos 1-3-6: triagem até 1 mês, diagnóstico até 3 meses, intervenção até 6 meses."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Ministério da Saúde. Programa Nacional de Triagem Neonatal — página oficial (gov.br/saude, consulta em 12/2026).",
+    "Brasil. Lei nº 14.154, de 26/05/2021 (amplia o teste do pezinho).",
+    "Brasil. Ministério da Saúde. Triagem Neonatal Biológica: manual técnico, 2016.",
+    "Brasil. Ministério da Saúde. Diretrizes de Atenção da Triagem Auditiva Neonatal, 2012; Lei nº 12.303/2010.",
+    "Brasil. Ministério da Saúde. Portaria SCTIE nº 20/2014 (oximetria de pulso — teste do coraçãozinho); Lei nº 13.002/2014 e Nota Técnica nº 35/2018 (teste da linguinha).",
+    "Sociedade Brasileira de Pediatria. Diagnóstico precoce de cardiopatia congênita crítica: oximetria de pulso como ferramenta de triagem neonatal, 2011.",
+    "APAE Salvador (SRTN-BA): inclusão da toxoplasmose congênita no teste do SUS, 2023; SESAB. Nota Técnica nº 24/2026 — Doença Falciforme."
+   ]
+  },
+  {
+   "tema": "Aleitamento materno",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Recomendações e benefícios",
+     "texto": [
+      "O Ministério da Saúde e a OMS recomendam aleitamento materno exclusivo até os 6 meses e complementado até 2 anos ou mais. Aleitamento exclusivo significa somente leite materno (direto da mama ou ordenhado), permitindo apenas medicamentos, vitaminas e sais de reidratação; água, chás e sucos antes dos 6 meses não são recomendados pelo Guia Alimentar para Crianças Brasileiras Menores de 2 Anos (2019).",
+      "Os benefícios para a criança incluem redução de mortalidade, diarreia, infecções respiratórias e otite, menor risco de sobrepeso e diabetes, melhor desenvolvimento cognitivo e oclusão dentária. Para a mãe: menor sangramento pós-parto, amenorreia lactacional, menor risco de câncer de mama e de ovário e de diabetes tipo 2."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Exclusivo até 6 meses, complementado até 2 anos ou mais; sem água, chá ou suco antes dos 6 meses; nada de açúcar antes dos 2 anos."
+      }
+     ]
+    },
+    {
+     "t": "Fisiologia e composição",
+     "texto": [
+      "A prolactina, estimulada pela sucção, produz o leite; a ocitocina faz a ejeção (reflexo que também contrai o útero e pode ser inibido por estresse e dor). A produção é regulada pela demanda: quanto mais o bebê esvazia a mama, mais leite é produzido. Por isso a livre demanda (em geral 8 a 12 mamadas por dia) é a base do manejo.",
+      "O colostro, dos primeiros dias, é rico em proteínas, IgA secretora e células de defesa, com menos gordura. O leite de transição dá lugar ao leite maduro por volta da 2ª semana. Numa mamada, o leite do início (anterior) é mais rico em água e lactose, e o do fim (posterior) em gordura, por isso o bebê deve esvaziar uma mama antes de passar para a outra.",
+      "Na prática da consulta, o leite é suficiente quando o bebê molha pelo menos 6 fraldas por dia, evacua com frequência nas primeiras semanas, recupera o peso de nascimento até 10–15 dias e mantém ganho adequado na curva. Chupetas e mamadeiras atrapalham a pega (confusão de bicos) e reduzem o estímulo à produção; quando há necessidade real de complemento, prefere-se leite materno ordenhado oferecido em copinho, colher ou translactação. A hipogalactia verdadeira é rara; a percepção de \"leite fraco\" quase sempre reflete insegurança materna ou técnica inadequada e deve ser abordada com apoio, não com fórmula."
+     ]
+    },
+    {
+     "t": "Técnica: posição e pega",
+     "texto": [
+      "Boa posição: bebê com cabeça e corpo alinhados, corpo próximo ao da mãe (barriga com barriga), bem apoiado, com o rosto de frente para a mama e o nariz na altura do mamilo. Boa pega: boca bem aberta, lábio inferior virado para fora, queixo tocando a mama e mais aréola visível acima da boca do que abaixo; bochechas arredondadas, sem estalidos, com deglutição audível.",
+      "A pega incorreta é a principal causa de dor, fissuras, ingurgitamento e baixa produção. Antes de pensar em leite fraco ou insuficiente, a primeira conduta é observar uma mamada."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Pega correta = \"ABCQ\": boca Aberta, lábio inferior para fora (Boca de peixinho), mais aréola visível aCima, Queixo encostado na mama."
+      }
+     ]
+    },
+    {
+     "t": "Problemas comuns",
+     "tabela": {
+      "cab": [
+       "Problema",
+       "Quadro",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Ingurgitamento",
+        "Mamas cheias, duras, dolorosas, 3º–5º dia",
+        "Mamadas frequentes, ordenha da aréola antes da mamada para facilitar a pega, compressas frias entre as mamadas"
+       ],
+       [
+        "Fissuras",
+        "Dor e lesão no mamilo, quase sempre por pega errada",
+        "Corrigir a pega, passar o próprio leite, manter amamentação"
+       ],
+       [
+        "Mastite",
+        "Área vermelha, quente, dolorosa, febre e mal-estar",
+        "Manter amamentação (esvaziar a mama), analgésico, antibiótico se sem melhora em 12–24 h ou sintomas intensos (cobertura para S. aureus, como cefalexina)"
+       ],
+       [
+        "Abscesso",
+        "Massa flutuante, confirmada por ultrassom",
+        "Drenagem (punção ou incisão) e antibiótico; amamentar na mama sadia e voltar na afetada quando possível"
+       ],
+       [
+        "Candidíase",
+        "Dor em agulhada, mamilo brilhante; monilíase oral no bebê",
+        "Tratar mãe e bebê ao mesmo tempo"
+       ],
+       [
+        "Baixa produção percebida",
+        "Choro, mamadas longas",
+        "Avaliar ganho de peso e diurese (≥ 6 fraldas/dia) e corrigir técnica antes de complementar"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Mastite NÃO contraindica amamentar: o leite não faz mal ao bebê e o esvaziamento é parte do tratamento."
+      }
+     ]
+    },
+    {
+     "t": "Contraindicações e falsas contraindicações",
+     "texto": [
+      "São contraindicações absolutas no Brasil: mãe vivendo com HIV (mesmo com carga viral indetectável) e mãe com HTLV-1/2, criança com galactosemia clássica, mãe em uso de quimioterápicos ou radiofármacos (temporária) e uso de drogas como crack e cocaína. Nos casos de HIV e HTLV, o Ministério da Saúde recomenda inibir a lactação com cabergolina 1 mg VO em dose única (dois comprimidos de 0,5 mg) logo após o parto e fornecer fórmula infantil por no mínimo 6 meses. A Bahia tem uma das maiores prevalências de HTLV do país, e a testagem universal da gestante entrou no SUS em 2024.",
+      "Não contraindicam: hepatite B (o RN recebe vacina e imunoglobulina nas primeiras 12 horas), hepatite C, tuberculose (mãe bacilífera usa máscara e o RN recebe profilaxia), mastite, tabagismo (orientar a não fumar perto do bebê), dengue, COVID-19, a maioria dos medicamentos e das vacinas. Na varicela materna com início entre 5 dias antes e 2 dias depois do parto, separa-se temporariamente o RN e oferece-se leite ordenhado, além da imunoglobulina ao bebê."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Herpes simples com lesão na mama: não amamentar naquela mama até a cicatrização; nas demais situações, mantém-se a amamentação com higiene das mãos."
+      }
+     ]
+    },
+    {
+     "t": "Leite ordenhado, proteção legal e Bahia",
+     "texto": [
+      "Leite materno ordenhado cru pode ficar até 12 horas na geladeira e até 15 dias no congelador ou freezer; descongela-se em banho-maria (nunca no micro-ondas) e oferece-se preferencialmente em copinho. Os bancos de leite humano (a Rede Brasileira é referência mundial) recebem doações e distribuem leite pasteurizado para prematuros internados.",
+      "Proteção legal: licença-maternidade de 120 dias (180 dias nas empresas do Programa Empresa Cidadã, Lei nº 11.770/2008); dois descansos especiais de meia hora por dia para amamentar até o bebê completar 6 meses (CLT, art. 396); a NBCAL (Lei nº 11.265/2006) regula a propaganda de fórmulas, mamadeiras e chupetas. A Iniciativa Hospital Amigo da Criança se baseia nos Dez Passos para o Sucesso do Aleitamento Materno (OMS/UNICEF, revisados em 2018), que incluem contato pele a pele e início da amamentação na primeira hora."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Mãe com HIV ou HTLV: não amamentar, cabergolina 1 mg dose única e fórmula.",
+      "Hepatite B materna: amamentar normalmente após vacina e imunoglobulina no RN.",
+      "Mastite: manter a amamentação; abscesso: drenar e amamentar na mama sadia.",
+      "Fissura: corrigir a pega é a primeira conduta.",
+      "Pegadinhas: oferecer água no calor antes de 6 meses, suspender amamentação na icterícia e usar mamadeira para complementar."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Primeira hora de vida: contato pele a pele e início da amamentação (Passo 4 da IHAC)."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Ministério da Saúde. Saúde da Criança: aleitamento materno e alimentação complementar. Cadernos de Atenção Básica nº 23, 2ª ed., 2015.",
+    "Brasil. Ministério da Saúde. Guia Alimentar para Crianças Brasileiras Menores de 2 Anos, 2019.",
+    "Brasil. Ministério da Saúde. Nota Informativa nº 4/2021-CGIST/DCCI/SVS/MS — cabergolina 0,5 mg e fórmula láctea infantil na prevenção da transmissão vertical do HIV e do HTLV.",
+    "Brasil. Ministério da Saúde. Nota Técnica nº 12/2025-CGIST/DATHI/SVSA/MS (vigilância do HTLV; testagem pré-natal incorporada pela Portaria SECTICS nº 13/2024).",
+    "OMS/UNICEF. Ten Steps to Successful Breastfeeding (revisão 2018).",
+    "Brasil. Lei nº 11.265/2006 (NBCAL); Lei nº 11.770/2008; CLT, art. 396."
+   ]
+  },
+  {
+   "tema": "Crescimento e desenvolvimento",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Puericultura no SUS",
+     "texto": [
+      "O acompanhamento do crescimento e do desenvolvimento é o eixo da consulta de puericultura. O Ministério da Saúde (Cadernos de Atenção Básica nº 33) recomenda consultas na 1ª semana de vida, com 1, 2, 4, 6, 9, 12, 18 e 24 meses e, depois, anuais; a SBP sugere calendário mais frequente. A primeira consulta (\"Primeira Semana Saúde Integral\") checa teste do pezinho, vacinas, amamentação, icterícia e coto umbilical.",
+      "A ferramenta principal é a Caderneta da Criança (6ª edição, 2024), que traz as curvas da OMS, os marcos do desenvolvimento por faixa etária, a escala de cor das fezes e, desde 2022, o instrumento M-CHAT-R/F para rastreamento de autismo. Em 2025, a nova linha de cuidado para o Transtorno do Espectro Autista do Ministério da Saúde orientou aplicar o M-CHAT entre 16 e 30 meses nas consultas de rotina."
+     ]
+    },
+    {
+     "t": "Curvas e escores-z (OMS)",
+     "texto": [
+      "O SUS adota as curvas da OMS (2006 para menores de 5 anos; 2007 para 5 a 19 anos), interpretadas em escore-z. Mais importante do que um ponto isolado é a tendência: a curva ascendente e paralela às linhas de referência indica crescimento adequado; a horizontalização ou queda é sinal de alerta mesmo dentro da faixa normal."
+     ],
+     "tabela": {
+      "cab": [
+       "Índice",
+       "Ponto de corte",
+       "Classificação"
+      ],
+      "linhas": [
+       [
+        "Peso/idade",
+        "< −3 / ≥ −3 e < −2 / > +2",
+        "Muito baixo peso / baixo peso / peso elevado"
+       ],
+       [
+        "Estatura/idade",
+        "< −3 / ≥ −3 e < −2",
+        "Muito baixa / baixa estatura"
+       ],
+       [
+        "IMC/idade (< 5 anos)",
+        "> +1 / > +2 / > +3",
+        "Risco de sobrepeso / sobrepeso / obesidade"
+       ],
+       [
+        "IMC/idade (5–19 anos)",
+        "> +1 / > +2 / > +3",
+        "Sobrepeso / obesidade / obesidade grave"
+       ],
+       [
+        "IMC/idade (qualquer idade)",
+        "< −3 / ≥ −3 e < −2",
+        "Magreza acentuada / magreza"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Pegadinha clássica: o ponto de corte +1 escore-z é \"risco de sobrepeso\" no menor de 5 anos, mas já é \"sobrepeso\" dos 5 aos 19 anos."
+      }
+     ]
+    },
+    {
+     "t": "Números do crescimento",
+     "texto": [
+      "Peso: perda fisiológica de até 10% nos primeiros dias, recuperada até 10–15 dias; ganho de cerca de 25–30 g/dia no primeiro trimestre; o peso de nascimento dobra por volta dos 4–5 meses e triplica com 1 ano. Comprimento: cerca de 50 cm ao nascer, ganho de aproximadamente 25 cm no 1º ano e 12 cm no 2º; dos 2 anos até a puberdade, 5–7 cm por ano (velocidade < 4 cm/ano merece investigação).",
+      "Perímetro cefálico: 34–35 cm ao nascer, crescendo cerca de 2 cm/mês no 1º trimestre, 1 cm/mês no 2º e 0,5 cm/mês no 2º semestre. A fontanela posterior fecha até os 2 meses e a anterior entre 9 e 18 meses. A estatura-alvo familiar é a média da altura dos pais, somando 13 cm para meninos ou subtraindo 13 cm para meninas (± 8,5 cm).",
+      "Diante de baixa estatura, o primeiro passo é medir corretamente (comprimento deitado até 2 anos, altura em pé depois), plotar na curva, calcular a estatura-alvo e a velocidade de crescimento. Criança pequena, com velocidade normal e dentro do canal familiar sugere baixa estatura familiar; atraso constitucional do crescimento cursa com idade óssea atrasada e puberdade tardia, com estatura final normal. Velocidade de crescimento reduzida, desproporção corporal ou cruzamento de canais para baixo sugerem causa patológica (hipotireoidismo, deficiência de GH, doença celíaca, doença crônica, síndrome de Turner na menina) e exigem investigação."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Peso \"dobra aos 5, triplica aos 12\" (meses); comprimento \"25 no primeiro, 12 no segundo\"."
+      }
+     ]
+    },
+    {
+     "t": "Marcos do desenvolvimento",
+     "tabela": {
+      "cab": [
+       "Idade",
+       "Motor",
+       "Linguagem/social"
+      ],
+      "linhas": [
+       [
+        "1–2 meses",
+        "Eleva a cabeça de bruços",
+        "Sorriso social (2 meses), fixa o olhar"
+       ],
+       [
+        "3–4 meses",
+        "Sustento cefálico, mãos na linha média",
+        "Ri, vocaliza (arrulhos)"
+       ],
+       [
+        "6 meses",
+        "Rola, senta com apoio",
+        "Balbucia, vira para a voz"
+       ],
+       [
+        "9 meses",
+        "Senta sem apoio, engatinha, pinça inferior",
+        "Estranha desconhecidos, \"tchau\", lalação (\"mamama\")"
+       ],
+       [
+        "12 meses",
+        "Anda com apoio, pinça superior",
+        "Primeiras palavras com sentido, aponta"
+       ],
+       [
+        "15–18 meses",
+        "Anda sozinho (alerta se não anda aos 18 meses)",
+        "Várias palavras, imita"
+       ],
+       [
+        "24 meses",
+        "Corre, chuta bola",
+        "Frases de 2 palavras, brincadeira de faz de conta"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Reflexos primitivos e sinais de alerta",
+     "texto": [
+      "Os reflexos primitivos estão presentes ao nascer e desaparecem com a maturação: Moro e preensão palmar até 4–6 meses, tônico-cervical assimétrico até 3–4 meses, preensão plantar até 9–15 meses. A persistência além do esperado ou a assimetria sugerem lesão neurológica (por exemplo, Moro assimétrico na fratura de clavícula ou na paralisia braquial). O reflexo de Babinski pode estar presente até 12–18 meses.",
+      "Sinais de alerta: ausência de sorriso social aos 2–3 meses, de sustento cefálico aos 4 meses, de sentar sem apoio aos 9 meses, de andar aos 18 meses, ausência de palavras aos 16–18 meses, perda de habilidades já adquiridas (regressão) em qualquer idade, pouco contato visual e falta de resposta ao nome."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Regressão de marcos em qualquer idade é sempre sinal de alerta e exige avaliação imediata."
+      }
+     ]
+    },
+    {
+     "t": "Vigilância do desenvolvimento e autismo",
+     "texto": [
+      "A Caderneta orienta classificar o desenvolvimento a partir dos marcos esperados para a faixa etária: ausência de um ou mais marcos da faixa anterior indica provável atraso (encaminhar para avaliação neuropsicomotora); ausência de marcos da faixa atual é alerta (orientar estimulação e reavaliar em 30 dias); marcos presentes com fatores de risco pedem retorno mais próximo.",
+      "No rastreamento do TEA, o M-CHAT-R/F (respondido pelos pais) classifica o risco em baixo, moderado (aplica-se a entrevista de seguimento) e alto (encaminhar para avaliação diagnóstica e intervenção precoce sem aguardar o diagnóstico final). Rastreamento positivo não é diagnóstico."
+     ]
+    },
+    {
+     "t": "Bahia e desigualdades",
+     "texto": [
+      "Na Bahia, desnutrição e baixa estatura ainda coexistem com o excesso de peso, sobretudo em municípios do semiárido e em famílias em insegurança alimentar. A vigilância alimentar e nutricional (SISVAN) e o acompanhamento das condicionalidades de saúde do Bolsa Família usam os mesmos índices da OMS, e casos de criança com curva estacionária em município do interior são cenários comuns em prova."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "itens": [
+      "Interpretar escore-z: lembrar que IMC > +1 muda de significado antes e depois dos 5 anos.",
+      "Calcular estatura-alvo: (pai + mãe ± 13) ÷ 2.",
+      "Identificar a idade pelos marcos (sorriso social 2 m; senta sem apoio 6–9 m; anda 12–15 m; frases 24 m).",
+      "Saber o calendário mínimo de consultas do MS no 1º ano (7 consultas).",
+      "M-CHAT entre 16 e 30 meses; risco alto → encaminhar para intervenção sem esperar diagnóstico."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Curva que \"cruza\" para baixo dois canais de escore-z é mais preocupante do que uma criança que sempre esteve em −2 e cresce paralela."
+      }
+     ]
+    }
+   ],
+   "refs": [
+    "Brasil. Ministério da Saúde. Saúde da Criança: crescimento e desenvolvimento. Cadernos de Atenção Básica nº 33, 2012.",
+    "Brasil. Ministério da Saúde. Caderneta da Criança — Passaporte da Cidadania, 6ª ed., 2024.",
+    "Brasil. Ministério da Saúde. Linha de cuidado para o Transtorno do Espectro Autista (anúncio de set/2025: M-CHAT de 16 a 30 meses).",
+    "World Health Organization. WHO Child Growth Standards, 2006; Growth reference 5–19 years, 2007.",
+    "Brasil. Ministério da Saúde. Orientações para a coleta e análise de dados antropométricos — Norma Técnica do SISVAN, 2011.",
+    "Sociedade Brasileira de Pediatria. Tratado de Pediatria, 5ª ed., 2022."
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-ictn01",
+   "area": "ped",
+   "tema": "Icterícia neonatal",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "RN de 39 semanas, 3.200 g, nascido de parto vaginal em maternidade de Salvador, apresenta icterícia visível na face e no tronco com 18 horas de vida. Mãe O positivo; RN A positivo. Está ativo e mamando.",
+   "enunciado": "Qual a interpretação e a conduta mais adequada?",
+   "alternativas": [
+    "Icterícia fisiológica; reavaliar no retorno de 48–72 h",
+    "Icterícia patológica pela precocidade; dosar bilirrubinas, hemograma, reticulócitos e Coombs direto",
+    "Icterícia do leite materno; suspender a amamentação por 48 h",
+    "Icterícia fisiológica; orientar banho de sol diário",
+    "Colestase neonatal; solicitar ultrassonografia de vias biliares"
+   ],
+   "correta": 1,
+   "comentario": "Icterícia antes de 24 h é sempre patológica (SBP, Manual de Orientação de Hiperbilirrubinemia Indireta, 2021). Mãe O e RN A sugerem doença hemolítica ABO: dosar BT e frações, hemograma, reticulócitos e Coombs direto, e comparar com os limiares de fototerapia por horas de vida."
+  },
+  {
+   "id": "f-ictn02",
+   "area": "ped",
+   "tema": "Icterícia neonatal",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Lactente de 4 semanas, em aleitamento materno exclusivo, ganhando peso adequadamente, mantém icterícia. A mãe refere fezes \"esbranquiçadas\" e urina escura que mancha a fralda.",
+   "enunciado": "Qual o próximo passo?",
+   "alternativas": [
+    "Tranquilizar: icterícia do leite materno",
+    "Fototerapia domiciliar",
+    "Dosar bilirrubina total e direta com urgência e investigar atresia de vias biliares",
+    "Trocar o leite materno por fórmula por 3 dias",
+    "Reavaliar na consulta de 2 meses"
+   ],
+   "correta": 2,
+   "comentario": "Icterícia > 14 dias exige bilirrubina direta; acolia e colúria indicam colestase e, até prova em contrário, atresia de vias biliares, cuja portoenterostomia de Kasai tem melhor resultado antes de 60 dias (SBP 2021; escala de cor das fezes da Caderneta da Criança)."
+  },
+  {
+   "id": "f-ictn03",
+   "area": "ped",
+   "tema": "Icterícia neonatal",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "RN de 40 semanas, 72 horas de vida, sem fatores de risco para neurotoxicidade, bilirrubina total de 16 mg/dL (indireta 15,4). Coombs direto negativo, mamando bem.",
+   "enunciado": "Há indicação de fototerapia? Justifique com o limiar e cite um fator que reduziria esse limiar.",
+   "resposta": "Sim. Para RN ≥ 38 semanas com 72 h de vida, o limiar de fototerapia é 15 mg/dL (EST 22 mg/dL); BT de 16 está acima. Fatores como doença hemolítica, deficiência de G6PD, asfixia, sepse, acidose, letargia, instabilidade térmica ou albumina < 3 g/dL reduzem o limiar em 2 mg/dL.",
+   "comentario": "Limiares do Manual de Orientação SBP 2021, baseados na AAP 2004, com redução de 2 mg/dL na presença de fatores de risco de neurotoxicidade."
+  },
+  {
+   "id": "f-resn01",
+   "area": "ped",
+   "tema": "Distúrbios respiratórios do RN",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "RN de 38 semanas, nascido por cesárea eletiva sem trabalho de parto, mãe com diabetes gestacional. Com 1 hora de vida tem FR de 80 irpm, discreta retração e SpO2 de 92% em ar ambiente. Radiografia: hiperinsuflação, congestão peri-hilar e líquido na cisura.",
+   "enunciado": "Qual o diagnóstico mais provável?",
+   "alternativas": [
+    "Síndrome do desconforto respiratório (membrana hialina)",
+    "Síndrome de aspiração meconial",
+    "Taquipneia transitória do recém-nascido",
+    "Hipertensão pulmonar persistente",
+    "Pneumonia por estreptococo do grupo B"
+   ],
+   "correta": 2,
+   "comentario": "Cesárea eletiva sem trabalho de parto impede a ativação dos canais de sódio que reabsorvem o líquido pulmonar fetal; quadro leve com congestão peri-hilar e líquido em cisuras é típico de TTRN, que melhora em 24–72 h com suporte (MS, Atenção à Saúde do RN vol. 3, 2014)."
+  },
+  {
+   "id": "f-resn02",
+   "area": "ped",
+   "tema": "Distúrbios respiratórios do RN",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Prematuro de 29 semanas, mãe sem corticoide antenatal, em CPAP nasal de 7 cmH2O. Com 2 horas de vida precisa de FiO2 de 0,40 para manter a saturação alvo. Radiografia com infiltrado reticulogranular difuso e broncograma aéreo.",
+   "enunciado": "Qual a conduta indicada?",
+   "alternativas": [
+    "Manter CPAP e aguardar 24 h",
+    "Surfactante exógeno, preferencialmente por técnica minimamente invasiva (LISA)",
+    "Furosemida IV",
+    "Antibiótico e reavaliar em 72 h sem outras medidas",
+    "Corticoide sistêmico no RN"
+   ],
+   "correta": 1,
+   "comentario": "Consenso Europeu de SDR 2025 (Neonatology 2026): RN > 28 semanas em suporte não invasivo com FiO2 ≥ 0,30 deve receber surfactante, sendo a LISA a via preferida no bebê em respiração espontânea; poractanto 200 mg/kg na dose inicial."
+  },
+  {
+   "id": "f-resn03",
+   "area": "ped",
+   "tema": "Distúrbios respiratórios do RN",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "RN de 42 semanas, líquido meconial espesso, intubado por desconforto grave. Evolui com hipoxemia lábil: SpO2 no membro superior direito 94% e no membro inferior 84%. Radiografia com infiltrados grosseiros e hiperinsuflação.",
+   "enunciado": "Qual a complicação sugerida pela diferença de saturações e qual tratamento específico pode ser usado?",
+   "resposta": "Hipertensão pulmonar persistente do RN com shunt direita-esquerda pelo canal arterial (diferença pré/pós-ductal > 3–5%); além de oxigenação, correção de acidose e suporte hemodinâmico, pode-se usar óxido nítrico inalatório (ECMO nos refratários).",
+   "comentario": "A síndrome de aspiração meconial é causa clássica de HPPN; a diferença entre saturação pré e pós-ductal denuncia o shunt pelo canal arterial (Nelson 22ª ed.; MS, Atenção à Saúde do RN vol. 3)."
+  },
+  {
+   "id": "f-sepn01",
+   "area": "ped",
+   "tema": "Sepse e infecções congênitas",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Puérpera em Vitória da Conquista teve sífilis diagnosticada no 3º trimestre e recebeu a 3ª dose de penicilina benzatina 10 dias antes do parto. O RN de 39 semanas está assintomático; VDRL do RN não reagente (materno 1:8). Hemograma, LCR e radiografia de ossos longos normais.",
+   "enunciado": "Qual a conduta para o RN?",
+   "alternativas": [
+    "Apenas seguimento ambulatorial, pois a mãe foi tratada com penicilina",
+    "Benzilpenicilina benzatina 50.000 UI/kg IM, dose única, e seguimento",
+    "Penicilina cristalina por 14 dias",
+    "Ceftriaxona por 10 dias",
+    "Repetir VDRL com 3 meses antes de decidir"
+   ],
+   "correta": 1,
+   "comentario": "PCDT de Transmissão Vertical (2022): tratamento materno iniciado há menos de 30 dias do parto é inadequado. RN de mãe inadequadamente tratada, assintomático, com exames normais e VDRL não reagente recebe benzilpenicilina benzatina 50.000 UI/kg IM dose única, com seguimento por VDRL com 1, 3, 6, 12 e 18 meses."
+  },
+  {
+   "id": "f-sepn02",
+   "area": "ped",
+   "tema": "Sepse e infecções congênitas",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "RN de 39 semanas, mãe com rotura de membranas há 20 horas e colonização desconhecida por EGB, sem antibiótico intraparto. Com 6 horas de vida o RN está assintomático, mamando bem, sinais vitais normais.",
+   "enunciado": "Segundo a SBP, qual a conduta mais adequada?",
+   "alternativas": [
+    "Iniciar ampicilina e gentamicina por 7 dias",
+    "Hemograma e PCR seriados; tratar se PCR elevada",
+    "Observação clínica seriada e coleta de culturas; antibiótico apenas se surgirem sinais",
+    "Alta com retorno em 7 dias",
+    "Punção lombar e antibiótico empírico"
+   ],
+   "correta": 2,
+   "comentario": "SBP (sepse neonatal precoce, 2022): RN > 35 semanas assintomático com fator de risco deve ter exame clínico frequente e culturas, iniciando antibiótico apenas se surgirem sintomas. Hemograma e PCR não devem guiar início ou manutenção de antibiótico em RN bem."
+  },
+  {
+   "id": "f-sepn03",
+   "area": "ped",
+   "tema": "Sepse e infecções congênitas",
+   "tipo": "curta",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "RN de 37 semanas, pequeno para a idade gestacional, com microcefalia, petéquias e hepatoesplenomegalia. Ultrassom transfontanelar mostra calcificações periventriculares. Falhou na triagem auditiva.",
+   "enunciado": "Qual a principal hipótese, como confirmar e qual a janela para o exame?",
+   "resposta": "Citomegalovírus congênito; PCR para CMV na urina ou saliva colhida nas primeiras 3 semanas de vida (depois disso não se distingue infecção congênita de pós-natal). Na doença moderada a grave, valganciclovir por 6 meses iniciado no 1º mês.",
+   "comentario": "CMV é a infecção congênita mais comum e a principal causa não genética de surdez neurossensorial; calcificações periventriculares são típicas (Rawlinson et al., Lancet Infect Dis 2017)."
+  },
+  {
+   "id": "f-tneo01",
+   "area": "ped",
+   "tema": "Triagem neonatal",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mãe de um RN nascido em Juazeiro pergunta se o teste do pezinho pode ser colhido no hospital com 20 horas de vida, antes da alta.",
+   "enunciado": "Qual a orientação correta?",
+   "alternativas": [
+    "Sim, quanto mais cedo melhor",
+    "Não; o ideal é colher entre 48 horas de vida e o 5º dia, pois antes de 48 h há risco de falso-negativo para fenilcetonúria",
+    "Não; o teste só pode ser colhido após 15 dias",
+    "Sim, desde que o bebê esteja em aleitamento exclusivo",
+    "Não; deve ser colhido somente após a vacina BCG"
+   ],
+   "correta": 1,
+   "comentario": "Ministério da Saúde (PNTN): a primeira amostra deve ser colhida entre 48 h após o parto e o 5º dia de vida; antes disso a ingesta proteica é insuficiente para elevar a fenilalanina e o TSH ainda está no pico fisiológico."
+  },
+  {
+   "id": "f-tneo02",
+   "area": "ped",
+   "tema": "Triagem neonatal",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "RN de 39 semanas, assintomático, com 30 horas de vida faz o teste do coraçãozinho: SpO2 no membro superior direito 98% e no membro inferior 93%. Repetido após 1 hora, o resultado é igual.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Alta, pois as duas saturações estão acima de 90%",
+    "Repetir o teste no retorno de 7 dias",
+    "Não dar alta e realizar ecocardiograma em até 24 horas",
+    "Oxigênio inalatório e alta no dia seguinte",
+    "Solicitar radiografia de tórax e liberar se normal"
+   ],
+   "correta": 2,
+   "comentario": "Teste do coraçãozinho (SBP 2011; Portaria SCTIE 20/2014): normal se SpO2 ≥ 95% nas duas medidas e diferença ≤ 3%. Aqui o MI está < 95% e a diferença é 5%; com alteração persistente após 1 h, o RN não recebe alta e faz ecocardiograma em até 24 h."
+  },
+  {
+   "id": "f-tneo03",
+   "area": "ped",
+   "tema": "Triagem neonatal",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "RN que ficou 8 dias em UTI neonatal por sepse, com uso de gentamicina, vai receber alta.",
+   "enunciado": "Qual exame de triagem auditiva é indicado para ele e por quê? Até quando deve ser concluído o diagnóstico audiológico em caso de falha?",
+   "resposta": "PEATE automático (potencial evocado auditivo de tronco encefálico), pois tem indicador de risco (UTI > 5 dias, ototóxico) e a emissão otoacústica não detecta neuropatia auditiva. Com falha, diagnóstico audiológico até 3 meses e intervenção até 6 meses.",
+   "comentario": "Diretrizes de Atenção da Triagem Auditiva Neonatal (MS, 2012): RN com indicador de risco faz PEATE-A; sem risco, EOA. Metas 1-3-6 meses."
+  },
+  {
+   "id": "f-alei01",
+   "area": "ped",
+   "tema": "Aleitamento materno",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Puérpera em Salvador tem sorologia confirmada para HTLV-1 no pré-natal. O RN nasceu bem, de 39 semanas.",
+   "enunciado": "Qual a orientação correta quanto à alimentação do bebê?",
+   "alternativas": [
+    "Amamentar normalmente, pois o HTLV não é transmitido pelo leite",
+    "Amamentar por até 6 meses e depois suspender",
+    "Não amamentar; inibir a lactação com cabergolina 1 mg VO dose única e fornecer fórmula infantil",
+    "Amamentar com leite ordenhado e pasteurizado em casa",
+    "Amamentação cruzada com outra mulher da família"
+   ],
+   "correta": 2,
+   "comentario": "O aleitamento é a principal via de transmissão vertical do HTLV. A Nota Informativa nº 4/2021-CGIST/MS recomenda, para HIV e HTLV, cabergolina 1 mg em dose única logo após o parto e fórmula por no mínimo 6 meses. Amamentação cruzada é contraindicada."
+  },
+  {
+   "id": "f-alei02",
+   "area": "ped",
+   "tema": "Aleitamento materno",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Mulher no 15º dia pós-parto apresenta área endurecida, quente e vermelha no quadrante superior externo da mama direita, febre de 38,8 °C e mal-estar há 24 horas. Não há flutuação.",
+   "enunciado": "Qual a conduta?",
+   "alternativas": [
+    "Suspender a amamentação na mama direita até a cura",
+    "Suspender totalmente a amamentação e iniciar cabergolina",
+    "Manter a amamentação com esvaziamento da mama, analgésico e antibiótico com cobertura para S. aureus",
+    "Drenagem cirúrgica imediata",
+    "Apenas compressas quentes, sem outras medidas"
+   ],
+   "correta": 2,
+   "comentario": "Mastite não contraindica amamentar; o esvaziamento é parte do tratamento. Com febre e sintomas por mais de 12–24 h, associa-se antibiótico antiestafilocócico (ex.: cefalexina) — Cadernos de Atenção Básica nº 23, 2015."
+  },
+  {
+   "id": "f-alei03",
+   "area": "ped",
+   "tema": "Aleitamento materno",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Mãe de um bebê de 4 meses em aleitamento exclusivo volta ao trabalho com carteira assinada e pergunta como manter a amamentação.",
+   "enunciado": "Cite um direito legal que a ajuda e como armazenar o leite ordenhado.",
+   "resposta": "Direito a dois descansos especiais de 30 minutos por dia para amamentar até o bebê completar 6 meses (CLT, art. 396). Leite ordenhado cru: até 12 horas na geladeira e até 15 dias no congelador/freezer; descongelar em banho-maria e oferecer em copinho.",
+   "comentario": "CLT art. 396 e orientações do Cadernos de Atenção Básica nº 23 (2015) e da Rede Brasileira de Bancos de Leite Humano."
+  },
+  {
+   "id": "f-cresc01",
+   "area": "ped",
+   "tema": "Crescimento e desenvolvimento",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Criança de 3 anos atendida em USF de Feira de Santana tem IMC/idade entre +1 e +2 escores-z na curva da OMS.",
+   "enunciado": "Como ela é classificada?",
+   "alternativas": [
+    "Eutrofia",
+    "Risco de sobrepeso",
+    "Sobrepeso",
+    "Obesidade",
+    "Obesidade grave"
+   ],
+   "correta": 1,
+   "comentario": "Nas curvas OMS para menores de 5 anos, IMC/idade > +1 e ≤ +2 é risco de sobrepeso; > +2 sobrepeso; > +3 obesidade. Dos 5 aos 19 anos, > +1 já é sobrepeso (Norma Técnica do SISVAN, 2011; Caderneta da Criança)."
+  },
+  {
+   "id": "f-cresc02",
+   "area": "ped",
+   "tema": "Crescimento e desenvolvimento",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Na consulta de puericultura, um lactente senta sem apoio, transfere objetos de uma mão para outra, faz pinça inferior, estranha pessoas desconhecidas e fala \"mamama\" sem significado. Ainda não anda com apoio.",
+   "enunciado": "Qual a idade mais compatível com esse desenvolvimento?",
+   "alternativas": [
+    "4 meses",
+    "6 meses",
+    "9 meses",
+    "15 meses",
+    "18 meses"
+   ],
+   "correta": 2,
+   "comentario": "Sentar sem apoio, pinça inferior, estranhamento e lalação são marcos dos 9 meses (Caderneta da Criança, 6ª ed., 2024; Cadernos de Atenção Básica nº 33)."
+  },
+  {
+   "id": "f-cresc03",
+   "area": "ped",
+   "tema": "Crescimento e desenvolvimento",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Menino de 20 meses não fala nenhuma palavra, não aponta para mostrar objetos e pouco responde quando chamado pelo nome. Os pais preenchem o M-CHAT-R/F, com resultado de alto risco.",
+   "enunciado": "Qual a conduta na atenção primária?",
+   "resposta": "Encaminhar para avaliação diagnóstica especializada e iniciar/encaminhar para intervenção precoce (estimulação) sem aguardar a confirmação diagnóstica; registrar na Caderneta e manter acompanhamento. Avaliar audição.",
+   "comentario": "A linha de cuidado do TEA do Ministério da Saúde (2025) orienta o M-CHAT entre 16 e 30 meses; risco alto indica encaminhamento imediato, e rastreamento positivo não é diagnóstico. Afastar déficit auditivo faz parte da avaliação."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-ictn01",
+   "a": "ped",
+   "tema": "Icterícia neonatal",
+   "f": "Icterícia em < 24 h de vida?",
+   "v": "Sempre patológica: pensar em hemólise (ABO/Rh); pedir BT e frações, hemograma, reticulócitos e Coombs direto."
+  },
+  {
+   "id": "c-ictn02",
+   "a": "ped",
+   "tema": "Icterícia neonatal",
+   "f": "Colestase neonatal: definição?",
+   "v": "Bilirrubina direta > 1 mg/dL — sempre patológica (SBP 2021)."
+  },
+  {
+   "id": "c-ictn03",
+   "a": "ped",
+   "tema": "Icterícia neonatal",
+   "f": "Fototerapia ≥ 38 sem com 48 h e 72 h (SBP/AAP 2004)?",
+   "v": "13 mg/dL com 48 h; 15 mg/dL com 72 h (reduzir 2 se fator de risco)."
+  },
+  {
+   "id": "c-ictn04",
+   "a": "ped",
+   "tema": "Icterícia neonatal",
+   "f": "Acolia + colúria em lactente de 4 semanas?",
+   "v": "Atresia de vias biliares até prova em contrário; Kasai antes de 60 dias."
+  },
+  {
+   "id": "c-ictn05",
+   "a": "ped",
+   "tema": "Icterícia neonatal",
+   "f": "Icterícia do leite materno: conduta?",
+   "v": "Excluir hemólise, G6PD e hipotireoidismo; manter a amamentação."
+  },
+  {
+   "id": "c-ictn06",
+   "a": "ped",
+   "tema": "Icterícia neonatal",
+   "f": "Retorno após alta do RN ≥ 35 sem (SBP)?",
+   "v": "Alta após 48 h e reavaliação em 48–72 h (1ª consulta até o 5º dia)."
+  },
+  {
+   "id": "c-resn01",
+   "a": "ped",
+   "tema": "Distúrbios respiratórios do RN",
+   "f": "Cesárea eletiva + taquipneia leve que melhora em 1–3 dias?",
+   "v": "Taquipneia transitória do RN (atraso na reabsorção do líquido pulmonar)."
+  },
+  {
+   "id": "c-resn02",
+   "a": "ped",
+   "tema": "Distúrbios respiratórios do RN",
+   "f": "Radiografia da SDR (membrana hialina)?",
+   "v": "Infiltrado reticulogranular difuso (vidro moído), broncograma aéreo e volume pulmonar reduzido."
+  },
+  {
+   "id": "c-resn03",
+   "a": "ped",
+   "tema": "Distúrbios respiratórios do RN",
+   "f": "Indicação de surfactante (Consenso Europeu 2025)?",
+   "v": "RN em suporte não invasivo com FiO2 ≥ 0,30 (ou MAP ≥ 6 cmH2O/USG pulmonar sugestivo); via LISA preferida."
+  },
+  {
+   "id": "c-resn04",
+   "a": "ped",
+   "tema": "Distúrbios respiratórios do RN",
+   "f": "Componentes do boletim de Silverman-Andersen?",
+   "v": "Balancim tóraco-abdominal, tiragem intercostal, retração xifoide, batimento de asa nasal e gemido (0–2 cada)."
+  },
+  {
+   "id": "c-resn05",
+   "a": "ped",
+   "tema": "Distúrbios respiratórios do RN",
+   "f": "Diferença SpO2 pré e pós-ductal > 3–5% sugere?",
+   "v": "Hipertensão pulmonar persistente com shunt direita-esquerda pelo canal arterial."
+  },
+  {
+   "id": "c-resn06",
+   "a": "ped",
+   "tema": "Distúrbios respiratórios do RN",
+   "f": "Abdome escavado e ruídos hidroaéreos no tórax ao nascer?",
+   "v": "Hérnia diafragmática: não ventilar com máscara; intubar e passar sonda gástrica."
+  },
+  {
+   "id": "c-sepn01",
+   "a": "ped",
+   "tema": "Sepse e infecções congênitas",
+   "f": "Agentes da sepse neonatal precoce?",
+   "v": "EGB, E. coli e Listeria."
+  },
+  {
+   "id": "c-sepn02",
+   "a": "ped",
+   "tema": "Sepse e infecções congênitas",
+   "f": "Esquema empírico na sepse precoce?",
+   "v": "Ampicilina (ou penicilina cristalina) + gentamicina (ou amicacina)."
+  },
+  {
+   "id": "c-sepn03",
+   "a": "ped",
+   "tema": "Sepse e infecções congênitas",
+   "f": "Tratamento materno adequado para sífilis (PCDT TV 2022)?",
+   "v": "Penicilina benzatina, completo para o estágio, iniciado até 30 dias antes do parto e documentado."
+  },
+  {
+   "id": "c-sepn04",
+   "a": "ped",
+   "tema": "Sepse e infecções congênitas",
+   "f": "Neurossífilis congênita: tratamento?",
+   "v": "Penicilina cristalina 50.000 UI/kg/dose IV 12/12 h (1ª semana) e 8/8 h após, por 10 dias."
+  },
+  {
+   "id": "c-sepn05",
+   "a": "ped",
+   "tema": "Sepse e infecções congênitas",
+   "f": "Calcificações periventriculares × difusas?",
+   "v": "Periventriculares = CMV; difusas = toxoplasmose (subcorticais = Zika)."
+  },
+  {
+   "id": "c-sepn06",
+   "a": "ped",
+   "tema": "Sepse e infecções congênitas",
+   "f": "Seguimento sorológico da criança exposta à sífilis?",
+   "v": "VDRL com 1, 3, 6, 12 e 18 meses; teste treponêmico após 18 meses."
+  },
+  {
+   "id": "c-tneo01",
+   "a": "ped",
+   "tema": "Triagem neonatal",
+   "f": "Janela ideal do teste do pezinho?",
+   "v": "Entre 48 h de vida e o 5º dia."
+  },
+  {
+   "id": "c-tneo02",
+   "a": "ped",
+   "tema": "Triagem neonatal",
+   "f": "Doenças do pezinho no SUS (PNTN)?",
+   "v": "Fenilcetonúria, hipotireoidismo congênito, doença falciforme/hemoglobinopatias, fibrose cística, HAC, biotinidase e toxoplasmose congênita."
+  },
+  {
+   "id": "c-tneo03",
+   "a": "ped",
+   "tema": "Triagem neonatal",
+   "f": "Teste do coraçãozinho normal?",
+   "v": "SpO2 ≥ 95% no MSD e no MI, com diferença ≤ 3% (24–48 h, RN ≥ 34 sem)."
+  },
+  {
+   "id": "c-tneo04",
+   "a": "ped",
+   "tema": "Triagem neonatal",
+   "f": "RN com indicador de risco auditivo faz qual teste?",
+   "v": "PEATE automático (não só EOA)."
+  },
+  {
+   "id": "c-tneo05",
+   "a": "ped",
+   "tema": "Triagem neonatal",
+   "f": "Hipotireoidismo congênito no pezinho: conduta?",
+   "v": "Confirmar TSH/T4L séricos e iniciar levotiroxina 10–15 µg/kg/dia sem esperar outros exames."
+  },
+  {
+   "id": "c-tneo06",
+   "a": "ped",
+   "tema": "Triagem neonatal",
+   "f": "SRTN da Bahia?",
+   "v": "APAE Salvador (análise e acompanhamento de todo o estado)."
+  },
+  {
+   "id": "c-alei01",
+   "a": "ped",
+   "tema": "Aleitamento materno",
+   "f": "Recomendação de duração do aleitamento?",
+   "v": "Exclusivo até 6 meses; complementado até 2 anos ou mais."
+  },
+  {
+   "id": "c-alei02",
+   "a": "ped",
+   "tema": "Aleitamento materno",
+   "f": "Contraindicações absolutas maternas?",
+   "v": "HIV, HTLV-1/2, quimioterápicos/radiofármacos, crack/cocaína; galactosemia no bebê."
+  },
+  {
+   "id": "c-alei03",
+   "a": "ped",
+   "tema": "Aleitamento materno",
+   "f": "Inibição da lactação (HIV/HTLV)?",
+   "v": "Cabergolina 1 mg VO dose única logo após o parto + fórmula por ≥ 6 meses."
+  },
+  {
+   "id": "c-alei04",
+   "a": "ped",
+   "tema": "Aleitamento materno",
+   "f": "Sinais de boa pega?",
+   "v": "Boca bem aberta, lábio inferior evertido, queixo na mama, mais aréola visível acima que abaixo."
+  },
+  {
+   "id": "c-alei05",
+   "a": "ped",
+   "tema": "Aleitamento materno",
+   "f": "Hepatite B materna e amamentação?",
+   "v": "Pode amamentar; RN recebe vacina e imunoglobulina nas primeiras 12 h."
+  },
+  {
+   "id": "c-alei06",
+   "a": "ped",
+   "tema": "Aleitamento materno",
+   "f": "Validade do leite ordenhado cru?",
+   "v": "12 h na geladeira; 15 dias no congelador/freezer."
+  },
+  {
+   "id": "c-cresc01",
+   "a": "ped",
+   "tema": "Crescimento e desenvolvimento",
+   "f": "IMC/idade > +1 escore-z em < 5 anos × 5–19 anos?",
+   "v": "< 5 anos: risco de sobrepeso; 5–19 anos: sobrepeso."
+  },
+  {
+   "id": "c-cresc02",
+   "a": "ped",
+   "tema": "Crescimento e desenvolvimento",
+   "f": "Estatura-alvo?",
+   "v": "(Altura do pai + mãe ± 13 cm) ÷ 2 (+13 meninos, −13 meninas)."
+  },
+  {
+   "id": "c-cresc03",
+   "a": "ped",
+   "tema": "Crescimento e desenvolvimento",
+   "f": "Quando o peso de nascimento dobra e triplica?",
+   "v": "Dobra aos 4–5 meses; triplica com 1 ano."
+  },
+  {
+   "id": "c-cresc04",
+   "a": "ped",
+   "tema": "Crescimento e desenvolvimento",
+   "f": "Fechamento das fontanelas?",
+   "v": "Posterior até 2 meses; anterior entre 9 e 18 meses."
+  },
+  {
+   "id": "c-cresc05",
+   "a": "ped",
+   "tema": "Crescimento e desenvolvimento",
+   "f": "Consultas de puericultura do MS nos 2 primeiros anos?",
+   "v": "1ª semana, 1, 2, 4, 6, 9, 12, 18 e 24 meses."
+  },
+  {
+   "id": "c-cresc06",
+   "a": "ped",
+   "tema": "Crescimento e desenvolvimento",
+   "f": "Rastreamento de autismo no SUS?",
+   "v": "M-CHAT-R/F entre 16 e 30 meses (linha de cuidado TEA 2025); alto risco → encaminhar já."
+  }
+ ]
+}
