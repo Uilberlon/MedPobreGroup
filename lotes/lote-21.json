@@ -1,0 +1,1370 @@
+{
+ "resumos": [
+  {
+   "tema": "Asma na infância",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "A asma é a doença crônica mais comum da infância e uma das principais causas de idas à emergência e de internação pediátrica no Brasil. A prova cobra três coisas: reconhecer asma no pré-escolar que sibila (e separar da sibilância transitória por vírus), escolher a etapa de tratamento correta para a idade e conduzir a crise na emergência com doses seguras.",
+      "Há documentos novos em 2026. O Ministério da Saúde publicou o novo PCDT da Asma (Portaria Conjunta SAES/SCTIE nº 43, de 24/03/2026), que revoga o de 2023, e a GINA lançou o relatório 2026, que retirou o SABA isolado como opção de alívio preferida também para crianças de 6 a 11 anos. Na Bahia, o ProAR (Programa para o Controle da Asma na Bahia, criado em Salvador) é exemplo clássico de como o acesso gratuito a corticoide inalatório reduz internações."
+     ]
+    },
+    {
+     "t": "Diagnóstico por faixa etária",
+     "texto": [
+      "Na criança de 6 anos ou mais, o diagnóstico segue o do adulto: sintomas respiratórios variáveis (sibilância, dispneia, aperto no peito, tosse) que pioram à noite, com exercício, riso, choro ou exposição a alérgenos, somados à demonstração de limitação variável ao fluxo expiratório. A espirometria com resposta ao broncodilatador (aumento do VEF1 > 12% do previsto em crianças) ou a variabilidade do pico de fluxo confirmam o quadro; o ideal é documentar antes de iniciar o corticoide inalatório.",
+      "Na criança de 5 anos ou menos não há como fazer espirometria de rotina, e o diagnóstico é de probabilidade. Sugerem asma: episódios recorrentes de sibilância ou tosse que ocorrem também fora das viroses, sintomas com exercício, riso ou choro, atopia pessoal (dermatite atópica, rinite) ou asma em pais, e resposta clara a um teste terapêutico de 2 a 3 meses com corticoide inalatório em dose baixa, com piora ao suspender. O Índice Preditivo de Asma (IPA) é a ferramenta clássica de prova: sibilância recorrente mais um critério maior (pai ou mãe com asma, dermatite atópica, sensibilização a aeroalérgeno) ou dois menores (rinite alérgica, sibilância sem resfriado, eosinofilia ≥ 4%, alergia alimentar)."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Sibilância só durante resfriados, sem sintomas entre os episódios e sem atopia, sugere sibilância transitória viral — muitas vezes não é asma. Antes de rotular, pense em diferenciais: corpo estranho (início súbito, unilateral), fibrose cística, refluxo, cardiopatia, discinesia ciliar e bronquiolite obliterante pós-infecciosa."
+      }
+     ]
+    },
+    {
+     "t": "Avaliação do controle e do risco",
+     "texto": [
+      "O tratamento é guiado pelo controle dos sintomas nas últimas 4 semanas e pelos fatores de risco para crise. Para a criança, a GINA usa quatro perguntas: sintomas diurnos (mais de uma vez por semana no pré-escolar; mais de duas vezes no escolar), despertar noturno ou tosse noturna, necessidade de alívio acima desse limite e limitação de atividades. Nenhum item = controlada; 1 a 2 = parcialmente controlada; 3 a 4 = não controlada. O PCDT 2026 usa a mesma lógica de controlada, parcialmente controlada e não controlada.",
+      "Fatores de risco para crise grave: crise que precisou de UTI ou intubação, uma ou mais crises graves no último ano, uso excessivo de SABA (o PCDT cita mais de 3 frascos de 200 doses por ano como sinal de alerta), técnica inalatória ruim, má adesão, exposição a fumaça de tabaco e vulnerabilidade social. Antes de subir de etapa, confira sempre técnica, adesão, exposição ambiental e comorbidades como rinite."
+     ]
+    },
+    {
+     "t": "Tratamento de manutenção por etapas",
+     "texto": [
+      "Para 6 a 11 anos, a GINA 2026 prefere como alívio o ICS-formoterol em dose baixa sob demanda; o SABA isolado fica apenas quando essa opção não está disponível, e sempre acompanhado de corticoide. Etapa 1: alívio com ICS-formoterol ou ICS + SABA sob demanda. Etapa 2: corticoide inalatório diário em dose baixa (alternativa: montelucaste, menos eficaz). Etapa 3: ICS em dose média, ou ICS-LABA em dose baixa, ou MART em dose baixa. Etapa 4: ICS-LABA em dose média ou MART e encaminhamento ao especialista. Etapa 5: avaliação fenotípica e biológicos.",
+      "Para 5 anos ou menos (GINA e PCDT 2026): etapa 1, SABA sob demanda nas sibilâncias virais infrequentes; etapa 2, corticoide inalatório diário em dose baixa como teste terapêutico (beclometasona 100 mcg/dia em spray com espaçador), com ICS intermitente como alternativa; etapa 3, dobrar a dose baixa; etapa 4, manter e encaminhar. Em menores de 4 anos, o dispositivo é spray com espaçador e máscara facial; a partir de 4 a 6 anos, espaçador com bocal.",
+      "No SUS estão disponíveis beclometasona e budesonida, salbutamol e fenoterol, formoterol e a associação budesonida + formoterol; a beclometasona e o salbutamol também estão no Farmácia Popular. Biológicos pediátricos previstos no PCDT 2026: omalizumabe (> 6 anos, IgE entre 30 e 1.500 UI/mL), mepolizumabe (≥ 6 anos) e dupilumabe (≥ 6 anos); o benralizumabe é só para adultos."
+     ],
+     "tabela": {
+      "cab": [
+       "Faixa",
+       "Etapa 2 (preferida)",
+       "Etapa 3",
+       "Alívio"
+      ],
+      "linhas": [
+       [
+        "≤ 5 anos",
+        "ICS diário em dose baixa (teste de 2–3 meses)",
+        "Dobrar a dose baixa de ICS",
+        "SABA com espaçador"
+       ],
+       [
+        "6–11 anos",
+        "ICS diário em dose baixa",
+        "ICS dose média, ICS-LABA dose baixa ou MART",
+        "ICS-formoterol (preferido) ou ICS + SABA"
+       ],
+       [
+        "≥ 12 anos",
+        "ICS-formoterol sob demanda (trilha 1)",
+        "MART em dose baixa",
+        "ICS-formoterol"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Dose baixa de corticoide inalatório em 6–11 anos (PCDT 2026): beclometasona partícula padrão 100–200 mcg/dia ou budesonida 100–200 mcg/dia. Em ≤ 5 anos, beclometasona 100 mcg/dia."
+      },
+      {
+       "tipo": "dica",
+       "texto": "Espaçador sempre: spray com espaçador é tão eficaz quanto nebulização na crise leve a moderada e é o dispositivo de escolha em criança."
+      }
+     ]
+    },
+    {
+     "t": "Crise de asma na emergência",
+     "texto": [
+      "Classifique a gravidade pela clínica: na crise leve a moderada a criança fala frases, prefere ficar sentada, não está agitada, tem SpO2 ≥ 92% em ar ambiente; na grave ou ameaçadora à vida ela fala palavras isoladas, está agitada, sonolenta ou confusa, usa musculatura acessória, tem SpO2 < 92%, tórax silencioso ou cianose. Escores como o PRAM ajudam a padronizar.",
+      "Tratamento inicial: SABA por spray com espaçador (salbutamol 100 mcg/jato; o PCDT 2026 descreve 4 a 10 jatos a cada 20 minutos na primeira hora na crise leve a moderada), oxigênio para manter SpO2 entre 92% e 95% (GINA 2026), brometo de ipratrópio associado nas crises moderadas e graves, e corticoide sistêmico precoce nas crises moderadas e graves. Prednisolona 1 a 2 mg/kg/dia (máximo 40 mg) por 3 a 5 dias em 6–11 anos; no pré-escolar, a GINA reserva o corticoide oral para crises graves na emergência. Sulfato de magnésio IV é a opção nas crises graves que não respondem; aminofilina e antibiótico de rotina não são indicados.",
+      "Sinais de falência (sonolência, confusão, tórax silencioso, hipercapnia normal ou elevada em criança taquipneica) indicam UTI. Na alta: plano de ação por escrito, revisão da técnica inalatória, iniciar ou subir o tratamento de manutenção e retorno precoce em poucos dias."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "PaCO2 normal em criança em crise grave e taquipneica é sinal de fadiga, não de melhora. Tórax silencioso é pior que sibilância intensa."
+      }
+     ]
+    },
+    {
+     "t": "Medidas não farmacológicas",
+     "texto": [
+      "Afastar fumaça de tabaco (inclusive cigarro eletrônico) e de fogão a lenha, reduzir exposição a ácaros e mofo, estimular atividade física, tratar rinite alérgica, manter vacinação em dia (influenza anual) e entregar plano de ação escrito. A educação da família é parte do tratamento e é responsabilidade da Atenção Primária, que coordena o cuidado e encaminha os casos de etapas 4 e 5."
+     ],
+     "itens": [
+      "Revisar técnica inalatória em toda consulta",
+      "Plano de ação escrito com sinais de piora",
+      "Seguimento após toda crise",
+      "Reduzir etapa após 3 meses de controle"
+     ]
+    },
+    {
+     "t": "Pegadinhas frequentes",
+     "itens": [
+      "Montelucaste é alternativa, não primeira escolha, na etapa 2.",
+      "LABA isolado (sem corticoide) é contraindicado.",
+      "Nebulização não é superior ao spray com espaçador.",
+      "Raio X de tórax não é rotina na crise; pedir se suspeita de complicação (pneumotórax, pneumonia) ou primeira crise atípica.",
+      "Antibiótico não trata crise de asma, salvo infecção bacteriana documentada."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Crise na emergência = O-S-I-C: Oxigênio (92–95%), Salbutamol com espaçador, Ipratrópio nas moderadas/graves, Corticoide oral precoce."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "Caso típico do SUS-BA: escolar com sintomas três vezes por semana e despertar noturno, usando só salbutamol, e a pergunta pede a conduta — iniciar corticoide inalatório diário em dose baixa (ou, pela GINA 2026, trocar o alívio para ICS-formoterol). Outra cobrança comum: pré-escolar que sibila só em viroses (etapa 1) versus pré-escolar com sintomas frequentes (teste com ICS por 2 a 3 meses).",
+      "No ENARE/Enamed aparecem a classificação da crise, a meta de saturação, as doses de prednisolona e a identificação de sinais de gravidade. Lembre-se de que o novo PCDT de 2026 é a referência do SUS e que a GINA 2026 abandonou o SABA isolado como alívio preferencial a partir dos 6 anos."
+     ]
+    }
+   ],
+   "refs": [
+    "Ministério da Saúde. Protocolo Clínico e Diretrizes Terapêuticas da Asma — Portaria Conjunta SAES/SCTIE nº 43, de 24/03/2026 (e versão resumida)",
+    "Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention, 2026, e Summary Guide 2026",
+    "Sociedade Brasileira de Pediatria. Tratado de Pediatria, 5ª ed., 2022 — capítulo de asma",
+    "Castro-Rodriguez JA et al. Índice Preditivo de Asma. Am J Respir Crit Care Med 2000"
+   ]
+  },
+  {
+   "tema": "Infecção urinária",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "A infecção do trato urinário (ITU) é a infecção bacteriana grave mais comum no lactente febril sem foco, e o raciocínio da prova gira em torno de quatro decisões: como coletar a urina, como interpretar a urocultura, quando internar e quem precisa de exame de imagem. A referência brasileira é o Documento Científico do Departamento de Nefrologia da SBP (atualização 2021), que dialoga com as diretrizes da AAP e do NICE.",
+      "No primeiro ano de vida a ITU acomete meninos e meninas em proporção semelhante (com predomínio de meninos não circuncidados nos primeiros meses); depois, predomina nas meninas. Até 7 anos, cerca de 8% das meninas e 2% dos meninos terão um episódio. Escherichia coli responde pela grande maioria dos casos; Proteus sugere menino e cálculo; Enterococcus e Pseudomonas, anomalia ou manipulação do trato urinário."
+     ]
+    },
+    {
+     "t": "Quadro clínico",
+     "texto": [
+      "No recém-nascido e no lactente a apresentação é inespecífica: febre sem foco, irritabilidade, baixo ganho de peso, vômitos, icterícia prolongada no neonato. A SBP recomenda pensar em ITU em todo lactente com febre sem foco aparente por mais de 24 horas. Na criança maior, com controle esfincteriano, aparecem disúria, urgência, polaciúria, incontinência de início recente e dor lombar.",
+      "Pielonefrite é a ITU com febre (em geral ≥ 38,5 °C), dor lombar ou comprometimento sistêmico; cistite é a ITU baixa, sem febre. A distinção importa porque a pielonefrite causa cicatriz renal, e a cicatriz se associa a hipertensão e doença renal crônica no longo prazo."
+     ]
+    },
+    {
+     "t": "Coleta da urina e diagnóstico",
+     "texto": [
+      "Em quem não tem controle esfincteriano, a urina para cultura deve ser obtida por punção suprapúbica ou cateterismo vesical. O saco coletor só tem valor quando o resultado é negativo (alto valor preditivo negativo); se positivo, o exame precisa ser repetido por método invasivo, porque a contaminação é muito frequente. A SBP descreve ainda a técnica de estimulação para jato médio no lactente (oferecer 25 mL/kg de líquido, aguardar 25 minutos e estimular as regiões suprapúbica e sacral). Na criança com controle esfincteriano, usa-se o jato médio após higiene.",
+      "O sumário de urina orienta a decisão de iniciar antibiótico enquanto se aguarda a cultura: nitrito positivo (muito específico, mas pouco sensível no lactente, que esvazia a bexiga com frequência), esterase leucocitária positiva, leucocitúria (> 5 a 10 leucócitos por campo) e bacteriúria ao Gram. A urocultura é o padrão-ouro."
+     ],
+     "tabela": {
+      "cab": [
+       "Método de coleta",
+       "Urocultura positiva (SBP 2021)",
+       "Observação"
+      ],
+      "linhas": [
+       [
+        "Punção suprapúbica",
+        "Qualquer crescimento de bactéria Gram-negativa",
+        "Método de referência"
+       ],
+       [
+        "Cateterismo vesical",
+        "> 1.000 UFC/mL (AAP usa ≥ 50.000)",
+        "Preferido na prática"
+       ],
+       [
+        "Jato médio",
+        "> 50.000 a 100.000 UFC/mL",
+        "Criança com controle esfincteriano"
+       ],
+       [
+        "Saco coletor",
+        "Só vale se negativo",
+        "Positivo → repetir por método invasivo"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Saco coletor positivo não confirma ITU. É a pegadinha mais cobrada do tema."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento",
+     "texto": [
+      "A escolha empírica deve usar o espectro mais estreito eficaz, de acordo com a resistência local da E. coli (usar o antibiótico se a resistência local for < 20%). A via oral é preferida a partir dos 3 meses de idade quando a criança está em bom estado e tolera a via oral; é tão eficaz quanto a parenteral na pielonefrite. Opções orais na ITU febril: cefuroxima 30 mg/kg/dia 12/12 h, cefaclor 40 mg/kg/dia 8/8 h, amoxicilina-clavulanato. Opções parenterais: ceftriaxona, cefotaxima, cefuroxima, gentamicina 5–7,5 mg/kg/dia ou amicacina 15 mg/kg/dia em dose única diária.",
+      "Duração: 10 dias para ITU febril segundo NICE e SBP (AAP aceita 7 a 14 dias); cistite em criança maior, 3 a 5 dias. Nitrofurantoína e ácido nalidíxico não alcançam nível no parênquima renal e são contraindicados na pielonefrite, servindo apenas para cistite e profilaxia. Reavalie em 48 a 72 horas com o antibiograma; se a febre não cede em 48 horas, investigue obstrução ou abscesso com ultrassonografia. Urocultura de controle não é necessária quando há boa resposta clínica e sensibilidade confirmada."
+     ],
+     "itens": [
+      "Internar: idade < 2 meses, toxemia ou sepse, vômitos que impedem via oral, desidratação, falha da via oral, risco de má adesão",
+      "Neonato com ITU: tratar como sepse, colher hemocultura e considerar punção lombar"
+     ]
+    },
+    {
+     "t": "Investigação por imagem",
+     "texto": [
+      "A ultrassonografia de rins e vias urinárias é o exame inicial para menores de 2 anos com primeira pielonefrite e para qualquer ITU atípica ou recorrente. Ela detecta hidronefrose, duplicidade, ureterocele, bexiga neurogênica e abscesso.",
+      "A uretrocistografia miccional (UCM) diagnostica e gradua o refluxo vesicoureteral (graus I a V), mas não é mais rotina após a primeira ITU febril. Pela AAP, faz-se UCM se a ultrassonografia for anormal (hidronefrose, cicatriz, sinais de refluxo alto grau ou uropatia obstrutiva) ou após a segunda ITU febril. O NICE amplia a indicação para ITU atípica (sepse, jato urinário fraco, massa, creatinina elevada, falha em 48 h, germe não E. coli) e recorrente em menores de 6 meses. A cintilografia com DMSA, feita 4 a 6 meses após o episódio, avalia cicatriz renal; na fase aguda confirma pielonefrite quando há dúvida."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Estratégia atual = de baixo para cima (bottom-up): USG para todos os < 2 anos com ITU febril; UCM só se USG alterada, ITU atípica ou recorrente."
+      }
+     ]
+    },
+    {
+     "t": "Profilaxia e prevenção",
+     "texto": [
+      "A profilaxia antibiótica contínua não é rotina; a decisão é individual e compartilhada com a família. A SBP lista como situações em que pode ser indicada: alteração ultrassonográfica pré ou pós-natal até concluir a investigação, refluxo graus IV e V, uropatia obstrutiva e ITU recorrente (duas ou mais pielonefrites; uma pielonefrite e uma cistite; ou três ou mais cistites). A dose é 1/3 a 1/2 da dose terapêutica, uma vez ao dia, à noite, com nitrofurantoína ou sulfametoxazol-trimetoprima.",
+      "A disfunção do trato urinário inferior e a constipação intestinal (disfunção vesicointestinal) são causas muito frequentes de ITU de repetição em escolares e devem ser tratadas: micção a cada 3 horas, ingestão adequada de água e tratamento da constipação."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Bacteriúria assintomática não se trata em criança (diferente da gestante)."
+      }
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "itens": [
+      "Nitrito negativo não exclui ITU no lactente.",
+      "Cefalexina e nitrofurantoína não são para pielonefrite.",
+      "Refluxo vesicoureteral grau I–II costuma resolver espontaneamente.",
+      "Ceftriaxona deve ser evitada no recém-nascido com hiperbilirrubinemia; prefira cefotaxima + ampicilina."
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "SUS-BA adora o lactente de 8 meses com febre de 39 °C há 2 dias sem foco: a resposta é colher urina por cateterismo (não saco coletor), iniciar antibiótico oral se estiver bem e pedir ultrassonografia. Outra versão: urocultura de saco coletor com 100.000 UFC/mL — o candidato deve repetir por método invasivo.",
+      "ENARE/Enamed cobra pontos de corte da urocultura, indicação de UCM e DMSA e a escolha do antibiótico. Questões discursivas pedem justificar por que nitrofurantoína não serve para pielonefrite."
+     ]
+    }
+   ],
+   "refs": [
+    "Sociedade Brasileira de Pediatria. Documento Científico: Infecção do Trato Urinário em Pediatria — atualização 2021 (Departamento de Nefrologia)",
+    "American Academy of Pediatrics. Urinary Tract Infection: Clinical Practice Guideline (2011; reafirmada em 2016)",
+    "NICE. Urinary tract infection in under 16s: diagnosis and management (NG224), 2022",
+    "Kliegman RM et al. Nelson Textbook of Pediatrics, 22ª ed., 2024"
+   ]
+  },
+  {
+   "tema": "Síndromes nefrítica e nefrótica",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "As duas síndromes glomerulares clássicas da pediatria aparecem em quase todas as provas porque o diagnóstico é clínico e o raciocínio é muito previsível. A síndrome nefrítica tem como protótipo a glomerulonefrite difusa aguda pós-estreptocócica (GNPE) no escolar; a síndrome nefrótica, a doença de lesões mínimas no pré-escolar, que responde a corticoide.",
+      "Em 2025 o KDIGO publicou uma diretriz exclusiva de síndrome nefrótica na criança, alinhada às recomendações da IPNA (2022/2023). Em regiões com piodermite frequente, como o interior e a periferia de Salvador, a GNPE após impetigo continua comum, e a pergunta sobre o intervalo entre a infecção e o edema é clássica."
+     ]
+    },
+    {
+     "t": "Síndrome nefrítica: GNPE",
+     "texto": [
+      "A síndrome nefrítica é definida por hematúria (urina cor de coca-cola, hemácias dismórficas, cilindros hemáticos), edema (principalmente palpebral e matinal), hipertensão e oligúria, com proteinúria geralmente subnefrótica e graus variáveis de perda de função renal. O mecanismo é a retenção de sódio e água pela inflamação glomerular, e não a hipoalbuminemia.",
+      "A GNPE ocorre entre 5 e 12 anos, após infecção por estreptococo beta-hemolítico do grupo A de cepas nefritogênicas: o intervalo é de 1 a 3 semanas após faringite e de 3 a 6 semanas após impetigo. A tríade laboratorial é evidência de infecção estreptocócica recente (ASLO elevada após faringite; anti-DNase B após piodermite), C3 baixo e complemento total (CH50) baixo, com C4 normal (via alternativa). O C3 deve normalizar em até 8 semanas."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Sinais de alarme para biópsia na suspeita de GNPE: C3 baixo por mais de 8 semanas, C4 baixo, proteinúria nefrótica persistente, perda rápida de função renal, hematúria macroscópica por mais de 4 semanas ou ausência de evidência de estreptococo. Pense em GN membranoproliferativa, nefrite lúpica ou glomerulopatia C3."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento da GNPE e complicações",
+     "texto": [
+      "O tratamento é de suporte: restrição de sal e de água, diurético de alça (furosemida) para edema e hipertensão, e anti-hipertensivo adicional se necessário (bloqueador de canal de cálcio). Antibiótico (penicilina benzatina ou amoxicilina) é dado para erradicar a cepa e proteger contactantes, mas não altera a evolução da nefrite. Corticoide não tem papel.",
+      "As complicações graves decorrem da hipervolemia: encefalopatia hipertensiva (cefaleia, convulsão, alteração visual), congestão pulmonar e edema agudo, e insuficiência renal aguda com hipercalemia. Diálise é exceção. O prognóstico é excelente: a hematúria microscópica pode persistir por até 1 a 2 anos sem significado."
+     ]
+    },
+    {
+     "t": "Diagnóstico diferencial da hematúria glomerular",
+     "texto": [
+      "A nefropatia por IgA (doença de Berger) causa hematúria macroscópica 1 a 2 dias após uma infecção de vias aéreas (sinfaringítica), com complemento normal. A vasculite por IgA (púrpura de Henoch-Schönlein) associa púrpura palpável em membros inferiores, dor abdominal e artrite. A síndrome de Alport tem hematúria persistente, surdez neurossensorial e alterações oculares, com herança ligada ao X na maioria. Lúpus causa C3 e C4 baixos."
+     ],
+     "tabela": {
+      "cab": [
+       "",
+       "Nefrítica (GNPE)",
+       "Nefrótica (lesão mínima)"
+      ],
+      "linhas": [
+       [
+        "Idade típica",
+        "5–12 anos",
+        "2–6 anos"
+       ],
+       [
+        "Achado central",
+        "Hematúria + HAS + edema + oligúria",
+        "Proteinúria maciça + hipoalbuminemia + edema"
+       ],
+       [
+        "Proteinúria",
+        "Subnefrótica",
+        "≥ 40 mg/m²/h ou RPC ≥ 2 mg/mg"
+       ],
+       [
+        "Complemento",
+        "C3 baixo, C4 normal",
+        "Normal"
+       ],
+       [
+        "Pressão arterial",
+        "Elevada",
+        "Normal ou baixa"
+       ],
+       [
+        "Tratamento",
+        "Suporte: sal, água, furosemida",
+        "Prednisona/prednisolona"
+       ],
+       [
+        "Biópsia",
+        "Só se atípica",
+        "Só se > 12 anos, atípica ou resistente"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Síndrome nefrótica: definição e quadro",
+     "texto": [
+      "Síndrome nefrótica é proteinúria nefrótica (≥ 40 mg/m²/hora, relação proteína/creatinina em amostra ≥ 2 mg/mg ou fita 3+ em amostra) com hipoalbuminemia (< 3,0 g/dL pelas definições IPNA/KDIGO) e edema; hiperlipidemia acompanha. Na criança, 80 a 90% dos casos entre 1 e 12 anos são idiopáticos e sensíveis a corticoide, e a lesão histológica mais comum é a doença de lesões mínimas, seguida da glomeruloesclerose segmentar e focal (GESF).",
+      "O edema é mole, depressível, começa periorbital e evolui para anasarca, ascite e derrame pleural, muitas vezes desencadeado por infecção viral. A hematúria é ausente ou discreta, a pressão é normal e o complemento é normal — se houver hipertensão, hematúria macroscópica, C3 baixo ou função renal alterada, a apresentação é atípica."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Complicações cobradas: peritonite bacteriana espontânea por pneumococo (perda de imunoglobulinas e fator B), trombose (perda de antitrombina III, hemoconcentração) e hipovolemia com IRA. Febre e dor abdominal em criança nefrótica = PBE até prova em contrário."
+      }
+     ]
+    },
+    {
+     "t": "Tratamento da síndrome nefrótica",
+     "texto": [
+      "Na criança de 1 a 12 anos sem sinais atípicos, não se faz biópsia: inicia-se corticoide. O KDIGO 2025 recomenda prednisona ou prednisolona por 8 semanas (4 semanas diárias seguidas de 4 em dias alternados) ou 12 semanas (6 + 6). A dose usual da IPNA é 60 mg/m²/dia ou 2 mg/kg/dia (máximo 60 mg) na fase diária e 40 mg/m² ou 1,5 mg/kg (máximo 40 mg) em dias alternados. Esquemas mais longos não reduzem recaídas.",
+      "Definições: remissão completa é RPC < 0,2 mg/mg ou fita negativa/traços por 3 dias consecutivos. Sensível a corticoide = remissão em até 4 semanas. Se só houver remissão parcial em 4 semanas, entra-se no período de confirmação (semanas 4 a 6), associando IECA ou BRA; sem remissão completa ao fim dele, a doença é corticorresistente e exige biópsia, investigação genética e encaminhamento. Recaída é a volta da proteinúria (fita ≥ 3+ por 3 dias) e é tratada com prednisolona 60 mg/m²/dia até 3 dias de remissão, seguida de 40 mg/m² em dias alternados por 4 semanas.",
+      "Recaídas frequentes ou corticodependência indicam poupador de corticoide: ciclofosfamida ou levamisol (recaídas frequentes); micofenolato, rituximabe ou inibidores de calcineurina (corticodependência). Na corticorresistente, ciclosporina ou tacrolimo são a segunda linha (KDIGO 2025). Medidas de suporte: restrição de sal, diurético com cautela (risco de hipovolemia), albumina só no edema refratário ou sintomático, vacina pneumocócica e contra varicela quando possível, e evitar vacinas de vírus vivo durante corticoide em dose alta."
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "itens": [
+      "Biópsia não é feita na primeira apresentação típica de nefrótica na criança.",
+      "Antibiótico na GNPE não muda o curso da nefrite.",
+      "C3 baixo persistente após 8 semanas não é GNPE.",
+      "Nefrótica com início antes de 1 ano (congênita ou infantil) é sugestiva de causa genética — investigar.",
+      "Acima de 12 anos, sinais sindrômicos ou história familiar: biópsia e/ou teste genético antes de presumir lesão mínima."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Nefrítica: HEHO — Hematúria, Edema, Hipertensão, Oligúria. Nefrótica: PHEL — Proteinúria, Hipoalbuminemia, Edema, Lipídios altos."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "Caso clássico do SUS-BA: escolar de 8 anos com edema palpebral, urina escura e PA elevada três semanas após lesões de pele crostosas. Perguntas: o exame que confirma infecção estreptocócica recente (anti-DNase B), o comportamento do complemento (C3 baixo, normaliza em 8 semanas) e a conduta (restrição hidrossalina e furosemida). Em questão discursiva, explique o mecanismo da hipertensão (hipervolemia).",
+      "O ENARE costuma apresentar o pré-escolar com anasarca e proteinúria maciça: a conduta é prednisolona sem biópsia, e a complicação de febre com dor abdominal é PBE por pneumococo. Saiba também definir corticorresistência pelo KDIGO 2025."
+     ]
+    }
+   ],
+   "refs": [
+    "KDIGO 2025 Clinical Practice Guideline for the Management of Nephrotic Syndrome in Children (Kidney Int, 2025) — Executive Summary",
+    "Trautmann A et al. IPNA clinical practice recommendations for steroid-sensitive nephrotic syndrome in children. Pediatr Nephrol 2023;38:877-919",
+    "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases",
+    "Sociedade Brasileira de Pediatria. Tratado de Pediatria, 5ª ed., 2022 — capítulos de glomerulopatias",
+    "Kliegman RM et al. Nelson Textbook of Pediatrics, 22ª ed., 2024"
+   ]
+  },
+  {
+   "tema": "Cardiopatias congênitas",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "As cardiopatias congênitas acometem cerca de 1 em cada 100 nascidos vivos e são a malformação congênita mais frequente; perto de um quarto delas é crítica, com necessidade de intervenção no primeiro mês de vida. A prova cobra a triagem neonatal (teste do coraçãozinho), a classificação em acianóticas e cianóticas, a fisiologia de cada lesão clássica e a conduta inicial no recém-nascido com cardiopatia canal-dependente.",
+      "A oximetria de pulso neonatal foi incorporada ao SUS pela Portaria SCTIE/MS nº 20/2014, e a SBP atualizou o protocolo em 2022 (Manual de Orientação nº 4, Departamentos de Cardiologia e Neonatologia). Na Bahia, o acesso à cirurgia cardíaca pediátrica é concentrado em poucos centros de Salvador, o que torna o diagnóstico antes da alta e a prostaglandina na maternidade decisivos."
+     ]
+    },
+    {
+     "t": "Teste do coraçãozinho (SBP 2022)",
+     "texto": [
+      "É feito em todo recém-nascido com 35 semanas ou mais, assintomático, preferencialmente entre 24 e 48 horas de vida (testar após 24 horas reduz falsos positivos), medindo a SpO2 na mão direita (pré-ductal) e em um dos pés (pós-ductal).",
+      "Negativo: SpO2 ≥ 95% e diferença entre membro superior direito e inferior ≤ 3%. Duvidoso: SpO2 entre 90% e 94% ou diferença ≥ 4% — repetir após 1 hora, até duas vezes; se persistir duvidoso na terceira medida, é positivo. Positivo: SpO2 ≤ 89% em qualquer membro — não dar alta, reavaliar o RN e solicitar ecocardiograma. Teste negativo não exclui cardiopatia: coarctação e outras lesões de fluxo sistêmico podem passar."
+     ],
+     "tabela": {
+      "cab": [
+       "Resultado",
+       "Critério",
+       "Conduta"
+      ],
+      "linhas": [
+       [
+        "Negativo",
+        "SpO2 ≥ 95% e diferença ≤ 3%",
+        "Rotina"
+       ],
+       [
+        "Duvidoso",
+        "SpO2 90–94% ou diferença ≥ 4%",
+        "Repetir em 1 h (até 2 vezes)"
+       ],
+       [
+        "Positivo",
+        "SpO2 ≤ 89% ou duvidoso na 3ª medida",
+        "Ecocardiograma antes da alta"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Acianóticas: shunts esquerda-direita",
+     "texto": [
+      "A comunicação interventricular (CIV) é a cardiopatia mais comum. A pequena é assintomática, com sopro holossistólico rude no bordo esternal esquerdo baixo, e muitas fecham espontaneamente. A grande causa insuficiência cardíaca entre 4 e 8 semanas de vida, quando a resistência vascular pulmonar cai: taquipneia, sudorese às mamadas, baixo ganho de peso e hepatomegalia. Sem correção, evolui para hipertensão pulmonar e síndrome de Eisenmenger (inversão do shunt e cianose).",
+      "A comunicação interatrial (CIA, tipo ostium secundum) costuma ser assintomática na infância, com sopro sistólico ejetivo em foco pulmonar e desdobramento fixo de B2. O defeito do septo atrioventricular total é típico da síndrome de Down. A persistência do canal arterial (PCA) é frequente no prematuro e na rubéola congênita, com sopro contínuo em maquinaria infraclavicular esquerda e pulsos amplos; no prematuro, fecha com ibuprofeno, indometacina ou paracetamol."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Todo RN com síndrome de Down deve fazer ecocardiograma — cerca de metade tem cardiopatia, sobretudo defeito do septo atrioventricular."
+      }
+     ]
+    },
+    {
+     "t": "Obstrutivas: coarctação da aorta",
+     "texto": [
+      "A coarctação crítica do neonato depende do canal para irrigar a aorta descendente: quando o canal fecha, surgem choque, acidose e pulsos femorais ausentes, simulando sepse. Na criança maior, a forma não crítica se manifesta por hipertensão nos membros superiores, pulsos femorais fracos e atrasados, diferença de pressão braço-perna e, mais tarde, erosão de costelas no raio X (sinal de Roesler) e sinal do 3. Associa-se à valva aórtica bicúspide e à síndrome de Turner."
+     ],
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Palpe sempre os pulsos femorais no exame do RN e na consulta de puericultura: é o exame que pega coarctação."
+      }
+     ]
+    },
+    {
+     "t": "Cianóticas",
+     "texto": [
+      "A tetralogia de Fallot (CIV, estenose pulmonar, dextroposição da aorta e hipertrofia de VD) é a cianótica mais comum após o período neonatal. O raio X mostra coração em bota com trama pulmonar diminuída. As crises hipoxêmicas (de cianose) ocorrem ao chorar, mamar ou evacuar e são tratadas com posição genupeitoral, oxigênio, morfina, volume e, se necessário, fenilefrina ou betabloqueador; a criança maior se agacha espontaneamente (squatting).",
+      "A transposição das grandes artérias é a cianótica mais comum no período neonatal: cianose intensa nas primeiras horas, sem sopro importante, que não melhora com oxigênio, e coração em ovo deitado no raio X. A sobrevida depende da mistura de sangue (CIA, canal); o tratamento é prostaglandina, atriosseptostomia com balão (Rashkind) se necessário e cirurgia de Jatene nas primeiras semanas. Outras: atresia pulmonar, atresia tricúspide, drenagem anômala total de veias pulmonares, truncus arteriosus e síndrome de hipoplasia do coração esquerdo.",
+      "Na insuficiência cardíaca do lactente com shunt esquerda-direita grande, o tratamento clínico inclui diurético (furosemida), otimização calórica (fórmula ou leite materno com maior densidade energética, alimentação fracionada ou por sonda) e IECA em casos selecionados, como ponte para a correção cirúrgica, que idealmente é feita antes de se estabelecer doença vascular pulmonar. A profilaxia de endocardite fica restrita a cardiopatias cianóticas não corrigidas, correções com material protético nos primeiros 6 meses e endocardite prévia."
+     ]
+    },
+    {
+     "t": "RN com suspeita de cardiopatia crítica",
+     "texto": [
+      "O teste da hiperóxia separa cardiopatia de doença pulmonar: com oxigênio a 100%, PaO2 > 250 mmHg (ou SpO2 > 97%) praticamente afasta cardiopatia cianótica; PaO2 < 100 mmHg (ou SpO2 < 85%) torna a cardiopatia muito provável.",
+      "Diante de cardiopatia canal-dependente suspeita (diagnóstico fetal, cianose que não melhora com oxigênio, choque com pulsos femorais ausentes), inicie prostaglandina E1 imediatamente, sem esperar o ecocardiograma: 0,01 mcg/kg/min, aumentando até 0,05 mcg/kg/min conforme resposta, preferencialmente em acesso central. Os efeitos adversos mais comuns são apneia e hipotensão, sobretudo acima de 0,03 mcg/kg/min — prepare suporte ventilatório. Evite oxigênio em alta concentração nas lesões de fluxo sistêmico dependente do canal, porque ele favorece o fechamento do canal e o hiperfluxo pulmonar."
+     ],
+     "tabela": {
+      "cab": [
+       "Canal-dependente",
+       "Exemplos",
+       "Apresentação"
+      ],
+      "linhas": [
+       [
+        "Fluxo pulmonar",
+        "Atresia pulmonar, Fallot grave, atresia tricúspide",
+        "Cianose intensa"
+       ],
+       [
+        "Fluxo sistêmico",
+        "Coarctação crítica, estenose aórtica crítica, hipoplasia do VE",
+        "Choque, pulsos fracos, SpO2 90–95%"
+       ],
+       [
+        "Circulação em paralelo",
+        "Transposição das grandes artérias",
+        "Cianose grave sem melhora com O2"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Pegadinhas",
+     "itens": [
+      "CIV grande dá sintomas com 1–2 meses, não ao nascer (resistência pulmonar ainda alta).",
+      "Desdobramento fixo de B2 = CIA.",
+      "Sopro contínuo em maquinaria = PCA.",
+      "Fallot: quanto mais estenose pulmonar, mais cianose e menor o sopro durante a crise.",
+      "Prostaglandina mantém o canal aberto; indometacina/ibuprofeno fecham."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "Cianóticas com T: Tetralogia, Transposição, Truncus, Tricúspide (atresia), Total anomalous (drenagem anômala total)."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "SUS-BA cobra o teste do coraçãozinho com números (95%, diferença 3%, repetição em 1 hora) e o lactente de 2 meses com cansaço às mamadas e sopro holossistólico (CIV grande com IC). Questões discursivas pedem a primeira medicação no RN com choque e pulsos femorais ausentes: prostaglandina E1.",
+      "No ENARE aparecem associações síndrome–cardiopatia (Down: DSAV; Turner: coarctação e valva bicúspide; Williams: estenose aórtica supravalvar; rubéola: PCA e estenose pulmonar; DiGeorge: lesões conotruncais) e a conduta na crise hipoxêmica do Fallot."
+     ]
+    }
+   ],
+   "refs": [
+    "Sociedade Brasileira de Pediatria. Manual de Orientação nº 4 — Sistematização do atendimento ao recém-nascido com suspeita ou diagnóstico de cardiopatia congênita (DC Cardiologia e Neonatologia, 11/08/2022)",
+    "Ministério da Saúde. Portaria SCTIE/MS nº 20, de 10/06/2014 (oximetria de pulso na triagem neonatal)",
+    "Kliegman RM et al. Nelson Textbook of Pediatrics, 22ª ed., 2024 — Cardiopatias congênitas",
+    "Sociedade Brasileira de Pediatria. Tratado de Pediatria, 5ª ed., 2022"
+   ]
+  },
+  {
+   "tema": "Febre sem sinais localizatórios",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Conceito e por que importa",
+     "texto": [
+      "Febre sem sinais localizatórios (FSSL) é a febre de início agudo, com menos de 7 dias de duração, em criança cuja história e exame físico cuidadosos não revelam a causa (definição usada pela SBP). Na imensa maioria das vezes é uma virose autolimitada, mas uma parcela esconde infecção bacteriana grave (IBG): ITU (a mais comum), bacteremia oculta e meningite. O desafio da prova é estratificar o risco pela idade e pelo estado geral.",
+      "Febre por 7 dias ou mais sem causa é outra entidade, a febre de origem indeterminada. Na Bahia, lembre-se de que dengue, chikungunya e Zika são causas frequentes de febre aguda sem foco no início do quadro; a prova pode incluir dados epidemiológicos que mudam a hipótese."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Febre = temperatura axilar ≥ 37,8 °C ou retal ≥ 38 °C. O estado geral (aspecto toxêmico) pesa mais que o valor da temperatura."
+      }
+     ]
+    },
+    {
+     "t": "Avaliação inicial: aspecto toxêmico",
+     "texto": [
+      "Toda criança febril com aspecto toxêmico — letargia, irritabilidade inconsolável, má perfusão, cianose, hipoventilação ou taquipneia, gemência — deve ser internada, receber investigação completa (hemograma, hemocultura, urina tipo 1 e urocultura, líquor, outros conforme o caso) e antibiótico parenteral empírico imediato, em qualquer idade. As faixas etárias abaixo valem para a criança em bom estado geral.",
+      "Também fogem do fluxo habitual: prematuros, crianças com doença crônica, imunodeficiência, uso recente de antibiótico e as que já têm foco identificado."
+     ]
+    },
+    {
+     "t": "Recém-nascidos (até 28 dias)",
+     "texto": [
+      "O neonato tem o maior risco de IBG e o exame físico é pouco confiável. A conduta clássica brasileira (Tratado de Pediatria da SBP) é internar todos, colher hemograma, hemocultura, urina e urocultura por método invasivo e líquor, e iniciar antibiótico empírico parenteral — ampicilina associada a cefotaxima ou gentamicina — enquanto aguarda as culturas. Considere aciclovir se houver vesículas, convulsão, alteração de transaminases ou pleocitose no líquor, ou mãe com herpes genital.",
+      "A diretriz da AAP de 2021 para lactentes de 8 a 60 dias em bom estado é igualmente rígida nos de 8 a 21 dias (urina, hemocultura, punção lombar e antibiótico parenteral para todos) e permite flexibilizar a partir de 22 dias, guiando-se pelos marcadores inflamatórios."
+     ]
+    },
+    {
+     "t": "Lactentes de 1 a 3 meses",
+     "texto": [
+      "Para esta faixa, a abordagem clássica usa critérios de baixo risco (critérios de Rochester): criança previamente hígida, nascida a termo, em bom estado, sem foco ao exame, com leucócitos entre 5.000 e 15.000/mm³, bastões ≤ 1.500/mm³, urina com ≤ 10 leucócitos por campo e, se houver diarreia, ≤ 5 leucócitos por campo nas fezes. O lactente de baixo risco pode ser acompanhado ambulatorialmente com reavaliação em 24 horas e retorno garantido; quem não preenche os critérios é internado, investigado e tratado.",
+      "A AAP 2021 incorporou a procalcitonina: marcadores alterados são procalcitonina > 0,5 ng/mL, PCR > 20 mg/L, neutrófilos > 4.000/mm³ (> 5.200 se não houver procalcitonina) e temperatura > 38,5 °C quando a procalcitonina não está disponível. De 29 a 60 dias, com urina e marcadores normais, a punção lombar não é obrigatória; com urina alterada e marcadores normais, trata-se ITU por via oral."
+     ],
+     "tabela": {
+      "cab": [
+       "Idade",
+       "Investigação",
+       "Conduta (bom estado)"
+      ],
+      "linhas": [
+       [
+        "≤ 28 dias",
+        "Hemograma, hemocultura, urina e urocultura invasiva, líquor",
+        "Internar + antibiótico parenteral para todos"
+       ],
+       [
+        "29 dias–3 meses",
+        "Hemograma/marcadores (PCT, PCR), urina e urocultura, hemocultura; líquor se alterado",
+        "Baixo risco: ambulatorial, reavaliar em 24 h; alto risco: internar e tratar"
+       ],
+       [
+        "3–36 meses",
+        "Urina e urocultura se T ≥ 39 °C (e no risco de ITU); hemograma/hemocultura se vacinação incompleta",
+        "Ambulatorial; antibiótico conforme achados"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Crianças de 3 a 36 meses",
+     "texto": [
+      "Nesta idade o exame clínico é mais confiável, e a vacinação contra pneumococo e Haemophilus influenzae tipo b reduziu drasticamente a bacteremia oculta. Com a criança em bom estado e temperatura ≥ 39 °C, o exame mais rendoso é a urina (sumário e urocultura por coleta adequada), sobretudo em meninas menores de 2 anos e meninos menores de 1 ano ou não circuncidados. Na criança com vacinação completa, hemograma e hemocultura não são rotina.",
+      "Na criança não vacinada ou com vacinação incompleta, com febre ≥ 39 °C, o protocolo clássico pede hemograma; leucocitose ≥ 15.000/mm³ (ou neutrófilos ≥ 10.000) indica hemocultura e ceftriaxona empírica com reavaliação em 24 horas. Radiografia de tórax é pedida se houver leucocitose importante (pneumonia oculta), taquipneia ou hipoxemia. Toda criança liberada precisa de orientação clara de sinais de alarme e reavaliação em 24 a 48 horas se a febre persistir.",
+      "Bacteremia oculta é a presença de bactéria no sangue em criança febril com bom estado geral e sem foco. Antes das vacinas conjugadas, ocorria em cerca de 3% a 5% das crianças de 3 a 36 meses com febre alta, quase sempre por pneumococo; hoje é bem menos frequente nas vacinadas. A maioria resolve espontaneamente, mas uma fração evolui para meningite, pneumonia ou sepse — daí a reavaliação obrigatória e, quando a hemocultura positiva, a reconvocação da criança."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Febre que persiste por 5 dias ou mais em lactente: pense em doença de Kawasaki (exantema, conjuntivite, alterações de lábios e extremidades, adenomegalia) e em ITU não diagnosticada."
+      }
+     ]
+    },
+    {
+     "t": "Antitérmicos e orientações",
+     "texto": [
+      "O objetivo do antitérmico é o conforto da criança, não a normalização da temperatura. Paracetamol, dipirona e ibuprofeno (este a partir de 6 meses e evitado na suspeita de dengue) são opções; a SBP desaconselha alternar antitérmicos de rotina. Banhos frios e compressas com álcool não são indicados. A resposta da febre ao antitérmico não distingue infecção viral de bacteriana.",
+      "Na suspeita de dengue, use paracetamol ou dipirona e evite AINE e salicilatos."
+     ],
+     "itens": [
+      "Sinais de alarme para retorno: prostração, recusa alimentar, vômitos persistentes, dificuldade respiratória, petéquias, convulsão, redução da diurese",
+      "Reavaliar em 24–48 h se a febre persistir"
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "itens": [
+      "Resposta ao antitérmico não diferencia infecção bacteriana de viral.",
+      "Saco coletor positivo não confirma ITU.",
+      "Neonato febril em bom estado também interna e colhe líquor.",
+      "Ceftriaxona no neonato ictérico: preferir cefotaxima.",
+      "Petéquias + febre = afastar meningococcemia antes de tudo."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "FSSL por idade: < 1 mês — tudo (interna, colhe tudo, trata tudo); 1–3 meses — Rochester/marcadores; 3–36 meses — urina primeiro."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "SUS-BA: lactente de 18 dias com febre de 38,3 °C, mamando bem. A resposta correta é internar, colher hemograma, hemocultura, urina por cateterismo e líquor e iniciar ampicilina + cefotaxima (ou gentamicina) — e as alternativas erradas propõem observação domiciliar. Outra: criança de 2 anos vacinada, febre de 39,5 °C há 2 dias, bom estado — pedir urina tipo 1 e urocultura.",
+      "ENARE/Enamed: pede os critérios de baixo risco, o papel da procalcitonina na diretriz da AAP 2021 e a conduta no não vacinado com leucocitose."
+     ]
+    }
+   ],
+   "refs": [
+    "Sociedade Brasileira de Pediatria. Tratado de Pediatria, 4ª ed., 2017 e 5ª ed., 2022 — Febre sem sinais localizatórios",
+    "Sociedade Brasileira de Pediatria. Documento Científico Manejo da Febre Aguda (Departamentos de Pediatria Ambulatorial e Infectologia, 2021)",
+    "Pantell RH et al. Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old — AAP Clinical Practice Guideline. Pediatrics 2021;148(2):e2021052228",
+    "Sociedade Brasileira de Pediatria. Documento Científico Infecção do Trato Urinário — atualização 2021",
+    "Ministério da Saúde. Dengue: diagnóstico e manejo clínico — adulto e criança, 6ª ed., 2024"
+   ]
+  },
+  {
+   "tema": "PALS e choque na criança",
+   "area": "Pediatria",
+   "atualizado": "02/12/2026",
+   "blocos": [
+    {
+     "t": "Por que importa",
+     "texto": [
+      "Na criança, a parada cardiorrespiratória é quase sempre secundária a insuficiência respiratória ou choque não reconhecidos; os ritmos chocáveis são minoria. Por isso o foco da prova e da prática é reconhecer precocemente o paciente grave e tratar antes da parada, e, quando ela ocorre, fazer compressões de qualidade e ventilar bem.",
+      "As diretrizes vigentes são as da AHA 2025 (Part 8: Pediatric Advanced Life Support), as da Surviving Sepsis Campaign pediátrica (2020) e os novos critérios de Phoenix para sepse pediátrica (2024). No SUS-BA, o cenário costuma ser a UPA ou o SAMU, com recursos limitados."
+     ]
+    },
+    {
+     "t": "Avaliação sistemática",
+     "texto": [
+      "A abordagem do PALS começa pela impressão inicial (triângulo de avaliação pediátrica: aparência, trabalho respiratório e circulação da pele), seguida da avaliação primária pelo ABCDE, da secundária (história SAMPLE e exame dirigido) e de exames. A cada etapa, classifica-se o problema em respiratório (desconforto ou insuficiência; obstrução alta, baixa, doença do parênquima ou alteração do controle) ou circulatório (choque compensado ou hipotensivo), e intervém-se imediatamente.",
+      "Hipotensão é sinal tardio na criança. Na faixa de 1 a 10 anos, a pressão sistólica mínima aceitável é estimada por 70 + (2 × idade em anos) mmHg; abaixo de 1 ano, 70 mmHg; acima de 10 anos, 90 mmHg. Taquicardia, extremidades frias, enchimento capilar lento e oligúria aparecem antes."
+     ],
+     "caixas": [
+      {
+       "tipo": "chave",
+       "texto": "Choque compensado = perfusão inadequada com PA normal. Choque hipotensivo = descompensado, risco iminente de parada."
+      }
+     ]
+    },
+    {
+     "t": "Tipos de choque",
+     "texto": [
+      "O choque é a oferta inadequada de oxigênio aos tecidos. Na criança, o hipovolêmico é o mais comum; o séptico é o distributivo mais cobrado. Identificar o tipo muda o volume de fluido e a droga escolhida."
+     ],
+     "tabela": {
+      "cab": [
+       "Tipo",
+       "Exemplos",
+       "Pistas",
+       "Tratamento inicial"
+      ],
+      "linhas": [
+       [
+        "Hipovolêmico",
+        "Diarreia, hemorragia",
+        "Mais comum em crianças; mucosas secas",
+        "Cristaloide 10–20 mL/kg; sangue no trauma"
+       ],
+       [
+        "Distributivo",
+        "Sepse, anafilaxia, neurogênico",
+        "Choque quente ou frio",
+        "Fluido + vasoativo; adrenalina IM na anafilaxia"
+       ],
+       [
+        "Cardiogênico",
+        "Miocardite, cardiopatia",
+        "Hepatomegalia, estertores, piora com fluido",
+        "Bolus pequenos (5–10 mL/kg), inotrópico"
+       ],
+       [
+        "Obstrutivo",
+        "Pneumotórax hipertensivo, tamponamento, canal fechando",
+        "Turgência jugular, pulsos femorais ausentes no RN",
+        "Descompressão; prostaglandina no RN"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "Choque séptico",
+     "texto": [
+      "Os critérios de Phoenix (2024) definem sepse na criança como infecção suspeita com escore de Phoenix ≥ 2 (disfunção respiratória, cardiovascular, de coagulação ou neurológica) e choque séptico como sepse com pelo menos 1 ponto cardiovascular (hipotensão grave para a idade, lactato > 5 mmol/L ou uso de vasoativo). Os critérios de SIRS deixaram de definir sepse.",
+      "Pela AHA 2025, bolus de 10 ou 20 mL/kg de cristaloide são razoáveis, com reavaliação após cada bolus quanto a resposta e sinais de sobrecarga (estertores, hepatomegalia, piora respiratória). A Surviving Sepsis pediátrica (2020) sugere até 40–60 mL/kg na primeira hora onde há UTI, preferindo cristaloide balanceado, e não fazer bolus em criança sem hipotensão quando não há terapia intensiva disponível. Antibiótico em até 1 hora no choque séptico (até 3 horas na sepse provável sem choque), após hemoculturas, sem atrasar o tratamento.",
+      "No choque refratário a fluidos, adrenalina ou noradrenalina são igualmente razoáveis como primeiro vasoativo; dopamina só se nenhuma das duas estiver disponível. Ambas podem começar em acesso periférico ou intraósseo enquanto se obtém acesso central. Hidrocortisona em dose de estresse pode ser considerada no choque que não responde a fluidos e vasoativos."
+     ],
+     "caixas": [
+      {
+       "tipo": "atencao",
+       "texto": "Se surgirem estertores, hepatomegalia ou piora do esforço respiratório após um bolus, pare o volume e inicie vasoativo — pense em componente cardiogênico."
+      }
+     ]
+    },
+    {
+     "t": "Parada cardiorrespiratória",
+     "texto": [
+      "Compressões de 100 a 120 por minuto, profundidade de pelo menos 1/3 do diâmetro anteroposterior do tórax (cerca de 4 cm no lactente e 5 cm na criança), retorno completo do tórax e pausas menores que 10 segundos. Relação 30:2 com um socorrista e 15:2 com dois; com via aérea avançada, compressões contínuas e 1 ventilação a cada 2 a 3 segundos (20 a 30 por minuto). No lactente, a AHA 2025 abandonou a técnica de dois dedos: usar dois polegares com mãos envolvendo o tórax ou a região hipotenar de uma mão.",
+      "Ritmos não chocáveis (assistolia e AESP, os mais comuns): adrenalina 0,01 mg/kg IV/IO (0,1 mL/kg da solução 0,1 mg/mL; máximo 1 mg) o mais cedo possível e a cada 3 a 5 minutos, buscando causas reversíveis (5 H e 5 T, com destaque para hipóxia e hipovolemia). Ritmos chocáveis (FV/TV sem pulso): desfibrilação 2 J/kg, depois 4 J/kg, e doses subsequentes ≥ 4 J/kg até 10 J/kg ou a dose adulta; adrenalina após a segunda tentativa de choque; amiodarona 5 mg/kg ou lidocaína 1 mg/kg na FV refratária. Acesso venoso ou intraósseo, conforme o que for mais rápido."
+     ],
+     "tabela": {
+      "cab": [
+       "Situação",
+       "Dose (AHA 2025 / PALS)"
+      ],
+      "linhas": [
+       [
+        "Adrenalina na PCR",
+        "0,01 mg/kg IV/IO (máx. 1 mg) a cada 3–5 min"
+       ],
+       [
+        "Desfibrilação",
+        "2 J/kg → 4 J/kg → ≥ 4 J/kg (máx. 10 J/kg ou dose adulta)"
+       ],
+       [
+        "Cardioversão sincronizada",
+        "0,5–1 J/kg → 2 J/kg"
+       ],
+       [
+        "Amiodarona (FV/TV refratária)",
+        "5 mg/kg em bolus"
+       ],
+       [
+        "Adenosina (TSV)",
+        "0,1 mg/kg (máx. 6 mg) → 0,2 mg/kg (máx. 12 mg), em push rápido"
+       ],
+       [
+        "Atropina (bradicardia vagal/BAV)",
+        "0,02 mg/kg"
+       ]
+      ]
+     },
+     "caixas": [
+      {
+       "tipo": "dica",
+       "texto": "Pós-PCR (AHA 2025): evitar febre (temperatura central > 37,5 °C), SpO2 94–99%, normocapnia e PA sistólica e média acima do percentil 10 para a idade."
+      }
+     ]
+    },
+    {
+     "t": "Bradicardia e taquicardia",
+     "texto": [
+      "Bradicardia com FC < 60 bpm e sinais de má perfusão apesar de oxigenação e ventilação adequadas exige compressões torácicas. Se persistir, adrenalina; atropina só quando a causa for tônus vagal aumentado ou bloqueio AV primário. Na taquicardia supraventricular (lactente com FC geralmente > 220 bpm, criança > 180 bpm, sem variabilidade e ondas P ausentes ou anormais), estável: manobras vagais (gelo na face no lactente) e adenosina; instável: cardioversão sincronizada."
+     ]
+    },
+    {
+     "t": "Pegadinhas",
+     "itens": [
+      "Atropina não é a primeira droga na bradicardia por hipóxia: ventile e oxigene.",
+      "Bicarbonato e cálcio não são rotina na PCR (só hipercalemia, hipocalcemia, intoxicação por bloqueador de canal de cálcio ou tricíclico).",
+      "Na obstrução de via aérea por corpo estranho no lactente: 5 golpes nas costas e 5 compressões torácicas; Heimlich não é usado no lactente.",
+      "Choque cardiogênico piora com bolus grandes."
+     ],
+     "caixas": [
+      {
+       "tipo": "mnemonico",
+       "texto": "5 H: Hipovolemia, Hipóxia, H+ (acidose), Hipo/Hipercalemia, Hipotermia. 5 T: Tensão no tórax (pneumotórax), Tamponamento, Toxinas, Trombose pulmonar, Trombose coronariana."
+      }
+     ]
+    },
+    {
+     "t": "Como cai na prova",
+     "texto": [
+      "SUS-BA: lactente com diarreia, taquicárdico, enchimento capilar de 4 segundos e PA normal — choque hipovolêmico compensado, conduta com bolus de 10–20 mL/kg de cristaloide e reavaliação; ou criança séptica que desenvolve estertores e hepatomegalia após 40 mL/kg — parar volume e iniciar adrenalina ou noradrenalina.",
+      "ENARE/Enamed: doses de adrenalina, energia de desfibrilação, relação compressão-ventilação com um e dois socorristas e mudança na técnica de compressão do lactente (AHA 2025)."
+     ]
+    }
+   ],
+   "refs": [
+    "American Heart Association. 2025 Guidelines for CPR and ECC — Part 8: Pediatric Advanced Life Support (Circulation, 2025) e Highlights 2025",
+    "Weiss SL et al. Surviving Sepsis Campaign International Guidelines for the Management of Septic Shock and Sepsis-Associated Organ Dysfunction in Children. Pediatr Crit Care Med 2020",
+    "Schlapbach LJ et al. International Consensus Criteria for Pediatric Sepsis and Septic Shock (Phoenix). JAMA 2024;331(8):665-674",
+    "Sociedade Brasileira de Pediatria. Tratado de Pediatria, 5ª ed., 2022 — Urgências"
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "id": "f-asmai01",
+   "area": "ped",
+   "tema": "Asma na infância",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Escolar de 8 anos, em Feira de Santana, com sibilância e tosse 3 vezes por semana e despertar noturno 2 vezes por mês nas últimas 4 semanas. Usa apenas salbutamol spray quando tem crise. Técnica inalatória adequada.",
+   "enunciado": "Segundo o PCDT da Asma (2026) e a GINA, qual a melhor conduta de manutenção?",
+   "alternativas": [
+    "Manter salbutamol sob demanda e reavaliar em 3 meses",
+    "Iniciar montelucaste como primeira escolha",
+    "Iniciar corticoide inalatório diário em dose baixa com espaçador",
+    "Iniciar formoterol isolado de manutenção",
+    "Prescrever prednisolona oral por 5 dias a cada crise"
+   ],
+   "correta": 2,
+   "comentario": "Sintomas mais de duas vezes por semana e despertar noturno indicam asma não controlada, que precisa de corticoide inalatório. Na etapa 2 para 6–11 anos, a preferência é ICS diário em dose baixa (budesonida ou beclometasona 100–200 mcg/dia — PCDT 2026); montelucaste é alternativa menos eficaz e LABA isolado é contraindicado. A GINA 2026 ainda prefere ICS-formoterol como alívio nessa idade."
+  },
+  {
+   "id": "f-asmai02",
+   "area": "ped",
+   "tema": "Asma na infância",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Menino de 7 anos chega à UPA com crise de asma: fala palavras isoladas, está agitado, usa musculatura acessória, SpO2 de 88% em ar ambiente.",
+   "enunciado": "Qual conjunto de medidas iniciais é o mais adequado?",
+   "alternativas": [
+    "Aminofilina IV e antibiótico",
+    "Oxigênio, salbutamol repetido, ipratrópio e corticoide sistêmico",
+    "Apenas nebulização com soro fisiológico e observação",
+    "Intubação imediata antes de qualquer broncodilatador",
+    "Montelucaste oral e alta com plano de ação"
+   ],
+   "correta": 1,
+   "comentario": "Crise grave: oxigênio para SpO2 92–95% (GINA 2026), SABA repetido com espaçador (ou nebulização com O2), ipratrópio associado e corticoide sistêmico precoce (prednisolona 1–2 mg/kg, máx. 40 mg). Sulfato de magnésio IV se não responder. Aminofilina e antibiótico não são rotina."
+  },
+  {
+   "id": "f-asmai03",
+   "area": "ped",
+   "tema": "Asma na infância",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Pré-escolar de 3 anos com 4 episódios de sibilância no último ano, inclusive fora de resfriados, com tosse ao correr e rir. Tem dermatite atópica e a mãe é asmática.",
+   "enunciado": "Qual a conduta terapêutica recomendada e como confirmar o diagnóstico nessa idade?",
+   "resposta": null,
+   "comentario": "Teste terapêutico com corticoide inalatório diário em dose baixa (beclometasona 100 mcg/dia em spray com espaçador e máscara) por 2–3 meses; melhora durante o uso e piora ao suspender reforçam o diagnóstico de asma. SABA sob demanda para alívio."
+  },
+  {
+   "id": "f-itup01",
+   "area": "ped",
+   "tema": "Infecção urinária",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Lactente de 9 meses, sexo feminino, com febre de 39 °C há 48 horas sem foco aparente, em bom estado geral, aceitando dieta. Urina colhida por saco coletor: nitrito positivo e urocultura com 100.000 UFC/mL de E. coli.",
+   "enunciado": "Qual a interpretação e a conduta mais adequadas?",
+   "alternativas": [
+    "ITU confirmada; tratar com nitrofurantoína",
+    "ITU confirmada; internar para ceftriaxona",
+    "Resultado não confirma ITU; colher nova urina por cateterismo e então iniciar antibiótico",
+    "Repetir a urocultura por saco coletor em 7 dias",
+    "Solicitar uretrocistografia miccional imediata"
+   ],
+   "correta": 2,
+   "comentario": "Saco coletor tem alto índice de contaminação e só tem valor quando negativo. Com resultado positivo, a SBP (DC ITU 2021) orienta confirmar por método invasivo (cateterismo ou punção suprapúbica) antes de diagnosticar; o antibiótico pode ser iniciado após a coleta adequada, por via oral se a criança está bem (> 3 meses)."
+  },
+  {
+   "id": "f-itup02",
+   "area": "ped",
+   "tema": "Infecção urinária",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Menino de 14 meses tratado para primeira pielonefrite por E. coli, com boa resposta em 48 horas. Ultrassonografia de rins e vias urinárias normal.",
+   "enunciado": "Qual a conduta em relação à investigação por imagem, segundo a AAP e a SBP?",
+   "alternativas": [
+    "UCM obrigatória após a primeira ITU febril",
+    "DMSA na fase aguda em todos",
+    "Não realizar UCM agora; reavaliar se houver nova ITU febril",
+    "Tomografia de abdome",
+    "Profilaxia antibiótica contínua até 5 anos"
+   ],
+   "correta": 2,
+   "comentario": "Na estratégia atual (bottom-up), a ultrassonografia é o exame inicial para menores de 2 anos com ITU febril. A UCM fica para USG anormal, ITU atípica ou recorrente (AAP 2011/2016; SBP 2021). DMSA não é rotina após primeira ITU típica."
+  },
+  {
+   "id": "f-itup03",
+   "area": "ped",
+   "tema": "Infecção urinária",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Escolar de 6 anos com pielonefrite em tratamento ambulatorial. O responsável pergunta por que o médico não prescreveu a nitrofurantoína que a irmã usou em uma cistite.",
+   "enunciado": "Explique por que a nitrofurantoína não é adequada e cite uma opção oral apropriada.",
+   "resposta": null,
+   "comentario": "Nitrofurantoína (e ácido nalidíxico) não atinge concentração adequada no parênquima renal nem no sangue, servindo só para cistite e profilaxia. Opção oral para ITU febril: cefuroxima 30 mg/kg/dia 12/12 h (ou cefaclor, amoxicilina-clavulanato conforme resistência local), por cerca de 10 dias."
+  },
+  {
+   "id": "f-nefsi01",
+   "area": "ped",
+   "tema": "Síndromes nefrítica e nefrótica",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Escolar de 9 anos, morador de Camaçari, com edema palpebral, urina cor de coca-cola e PA de 135/90 mmHg. Teve lesões crostosas em pernas há 4 semanas.",
+   "enunciado": "Qual o achado laboratorial esperado e a conduta?",
+   "alternativas": [
+    "C3 e C4 baixos; pulsoterapia com metilprednisolona",
+    "C3 baixo, C4 normal, anti-DNase B elevada; restrição hidrossalina e furosemida",
+    "Complemento normal; biópsia renal imediata",
+    "ASLO elevada obrigatoriamente; penicilina para evitar a nefrite",
+    "Proteinúria nefrótica; prednisolona 60 mg/m²/dia"
+   ],
+   "correta": 1,
+   "comentario": "GNPE após impetigo (latência 3–6 semanas): anti-DNase B elevada (melhor marcador após piodermite), C3 baixo com C4 normal, normalização do C3 em até 8 semanas. Tratamento de suporte: restrição de sal e água e furosemida; corticoide não tem papel."
+  },
+  {
+   "id": "f-nefsi02",
+   "area": "ped",
+   "tema": "Síndromes nefrítica e nefrótica",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Menino de 4 anos com edema generalizado há 1 semana. PA normal, sem hematúria macroscópica. Albumina 1,8 g/dL, relação proteína/creatinina urinária 6 mg/mg, colesterol elevado, C3 normal, creatinina normal.",
+   "enunciado": "Qual a conduta inicial?",
+   "alternativas": [
+    "Biópsia renal antes de qualquer tratamento",
+    "Prednisolona em dose plena diária, sem biópsia",
+    "Ciclofosfamida oral",
+    "Albumina e furosemida apenas, aguardando remissão espontânea",
+    "Antibiótico para estreptococo"
+   ],
+   "correta": 1,
+   "comentario": "Apresentação típica de síndrome nefrótica idiopática (provável lesão mínima). Em 1–12 anos sem sinais atípicos não se biopsia: inicia-se prednisona/prednisolona (60 mg/m²/dia por 4–6 semanas, depois dias alternados por 4–6 semanas — KDIGO 2025, IPNA)."
+  },
+  {
+   "id": "f-nefsi03",
+   "area": "ped",
+   "tema": "Síndromes nefrítica e nefrótica",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Criança de 5 anos com síndrome nefrótica em recaída, com ascite, apresenta febre de 38,8 °C e dor abdominal difusa com descompressão dolorosa.",
+   "enunciado": "Qual a principal hipótese, o agente mais provável e a conduta inicial?",
+   "resposta": null,
+   "comentario": "Peritonite bacteriana espontânea, principalmente por Streptococcus pneumoniae. Conduta: paracentese diagnóstica (se possível), hemocultura e antibiótico parenteral empírico (cefalosporina de 3ª geração, como ceftriaxona ou cefotaxima)."
+  },
+  {
+   "id": "f-cardc01",
+   "area": "ped",
+   "tema": "Cardiopatias congênitas",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "RN de 39 semanas, assintomático, com 30 horas de vida no alojamento conjunto. Oximetria: mão direita 96%, pé 92%.",
+   "enunciado": "Segundo a SBP (2022), qual a interpretação e conduta?",
+   "alternativas": [
+    "Teste negativo; alta habitual",
+    "Teste positivo; iniciar prostaglandina",
+    "Teste duvidoso; repetir a medida em 1 hora",
+    "Teste duvidoso; repetir em 24 horas",
+    "Teste inválido; repetir após 48 horas"
+   ],
+   "correta": 2,
+   "comentario": "Diferença de 4% entre MSD e MI = teste duvidoso: repetir após 1 hora (até duas vezes). Se persistir duvidoso na 3ª medida, considerar positivo e solicitar ecocardiograma antes da alta. Negativo exige SpO2 ≥ 95% e diferença ≤ 3% (Manual de Orientação SBP nº 4, 2022)."
+  },
+  {
+   "id": "f-cardc02",
+   "area": "ped",
+   "tema": "Cardiopatias congênitas",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Lactente de 2 meses com cansaço e sudorese às mamadas, baixo ganho de peso, FR 64 irpm, fígado a 4 cm do RCD e sopro holossistólico rude em bordo esternal esquerdo baixo. Acianótico.",
+   "enunciado": "Qual o diagnóstico mais provável?",
+   "alternativas": [
+    "Tetralogia de Fallot",
+    "Comunicação interventricular grande",
+    "Transposição das grandes artérias",
+    "Comunicação interatrial ostium secundum",
+    "Estenose pulmonar leve"
+   ],
+   "correta": 1,
+   "comentario": "CIV grande: o shunt esquerda-direita aumenta à medida que a resistência vascular pulmonar cai (4–8 semanas), levando a IC com hiperfluxo pulmonar. Sopro holossistólico no BEE baixo é o típico (Nelson; Tratado SBP)."
+  },
+  {
+   "id": "f-cardc03",
+   "area": "ped",
+   "tema": "Cardiopatias congênitas",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "RN de 5 dias, que recebeu alta com 36 horas, volta à maternidade com taquipneia, palidez, extremidades frias, acidose metabólica e pulsos femorais não palpáveis. Pulsos braquiais presentes.",
+   "enunciado": "Qual a hipótese diagnóstica e qual medicação deve ser iniciada imediatamente (com dose inicial)?",
+   "resposta": null,
+   "comentario": "Coarctação crítica da aorta (cardiopatia com fluxo sistêmico dependente do canal), manifestada com o fechamento do canal arterial. Iniciar prostaglandina E1 em infusão contínua, 0,01 mcg/kg/min (até 0,05 mcg/kg/min), sem esperar o ecocardiograma, com suporte para apneia."
+  },
+  {
+   "id": "f-fssl01",
+   "area": "ped",
+   "tema": "Febre sem sinais localizatórios",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "RN de 20 dias, termo, previamente hígido, com temperatura retal de 38,4 °C há 6 horas. Mamando bem, ativo, sem foco ao exame.",
+   "enunciado": "Qual a conduta adequada?",
+   "alternativas": [
+    "Antitérmico e reavaliação em 24 h",
+    "Urina por saco coletor e alta se normal",
+    "Internar, investigação completa com líquor e antibiótico parenteral",
+    "Hemograma e, se normal, alta",
+    "Ceftriaxona IM dose única e retorno em 24 h"
+   ],
+   "correta": 2,
+   "comentario": "Neonato febril tem alto risco de infecção bacteriana grave e exame pouco confiável: internar, colher hemograma, hemocultura, urina/urocultura por método invasivo e líquor, e iniciar antibiótico parenteral empírico (ampicilina + cefotaxima ou gentamicina). Tratado SBP; AAP 2021 (8–21 dias: punção lombar e antibiótico para todos)."
+  },
+  {
+   "id": "f-fssl02",
+   "area": "ped",
+   "tema": "Febre sem sinais localizatórios",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Menina de 15 meses, vacinação em dia, febre de 39,4 °C há 2 dias, bom estado geral, sem foco ao exame cuidadoso.",
+   "enunciado": "Qual o exame inicial mais indicado?",
+   "alternativas": [
+    "Hemocultura e hemograma",
+    "Sumário de urina e urocultura colhidos adequadamente",
+    "Radiografia de tórax",
+    "Punção lombar",
+    "Nenhum; antitérmico e alta sem reavaliação"
+   ],
+   "correta": 1,
+   "comentario": "Na criança de 3–36 meses vacinada contra pneumococo e Hib, bacteremia oculta é rara e o principal foco oculto é a ITU, especialmente em meninas < 2 anos com febre ≥ 39 °C. Sumário de urina e urocultura com coleta adequada (Tratado SBP; SBP DC ITU 2021)."
+  },
+  {
+   "id": "f-fssl03",
+   "area": "ped",
+   "tema": "Febre sem sinais localizatórios",
+   "tipo": "curta",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Lactente de 45 dias, bom estado, febre de 38,5 °C sem foco. Urina normal. Na diretriz da AAP de 2021, os marcadores inflamatórios orientam a conduta.",
+   "enunciado": "Cite os pontos de corte dos marcadores inflamatórios considerados alterados nessa diretriz.",
+   "resposta": null,
+   "comentario": "Procalcitonina > 0,5 ng/mL; PCR > 20 mg/L (2,0 mg/dL); neutrófilos > 4.000/mm³ (> 5.200/mm³ se não houver procalcitonina); temperatura > 38,5 °C conta como marcador quando a procalcitonina não está disponível."
+  },
+  {
+   "id": "f-pals01",
+   "area": "ped",
+   "tema": "PALS e choque na criança",
+   "tipo": "mc",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Criança de 2 anos (12 kg) com febre e petéquias, FC 180 bpm, enchimento capilar de 5 s, extremidades frias, PA 70/40 mmHg. Recebeu 40 mL/kg de cristaloide em bolus de 20 mL/kg; após o último, surgiram estertores bibasais e o fígado aumentou 2 cm.",
+   "enunciado": "Qual a próxima conduta?",
+   "alternativas": [
+    "Novo bolus de 20 mL/kg",
+    "Iniciar adrenalina ou noradrenalina em infusão",
+    "Dopamina como primeira escolha",
+    "Bicarbonato de sódio",
+    "Furosemida e aguardar"
+   ],
+   "correta": 1,
+   "comentario": "Choque séptico refratário a fluidos com sinais de sobrecarga: suspender bolus e iniciar vasoativo — adrenalina ou noradrenalina (AHA 2025, PALS; SSC pediátrica 2020), podendo iniciar em acesso periférico ou intraósseo. Antibiótico já deve ter sido dado na 1ª hora."
+  },
+  {
+   "id": "f-pals02",
+   "area": "ped",
+   "tema": "PALS e choque na criança",
+   "tipo": "mc",
+   "estilo": "ENARE",
+   "fonte": "autoral",
+   "caso": "Lactente de 8 meses em parada cardiorrespiratória no pronto-socorro; monitor mostra assistolia. Dois socorristas presentes, sem via aérea avançada.",
+   "enunciado": "Qual a sequência correta?",
+   "alternativas": [
+    "Desfibrilar 2 J/kg imediatamente",
+    "Compressões 30:2 com dois dedos e atropina",
+    "Compressões 15:2 com dois polegares e adrenalina 0,01 mg/kg precoce",
+    "Ventilar apenas, sem compressões",
+    "Adrenalina 0,1 mg/kg endotraqueal como primeira dose"
+   ],
+   "correta": 2,
+   "comentario": "AHA 2025: compressões com dois polegares (técnica de dois dedos abandonada), relação 15:2 com dois socorristas, adrenalina 0,01 mg/kg IV/IO o mais cedo possível em ritmo não chocável e a cada 3–5 min. Assistolia não é chocável."
+  },
+  {
+   "id": "f-pals03",
+   "area": "ped",
+   "tema": "PALS e choque na criança",
+   "tipo": "curta",
+   "estilo": "SUS-BA",
+   "fonte": "autoral",
+   "caso": "Criança de 4 anos (16 kg) em FV após 1º choque. Equipe pergunta as doses da segunda desfibrilação, da adrenalina e do antiarrítmico.",
+   "enunciado": "Informe as doses.",
+   "resposta": null,
+   "comentario": "2º choque: 4 J/kg (64 J). Adrenalina 0,01 mg/kg = 0,16 mg IV/IO (1,6 mL da solução 0,1 mg/mL), a partir do 2º choque, a cada 3–5 min. Amiodarona 5 mg/kg = 80 mg em bolus (ou lidocaína 1 mg/kg = 16 mg) na FV refratária."
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c-asmai01",
+   "a": "ped",
+   "tema": "Asma na infância",
+   "f": "Etapa 2 da asma em 6–11 anos?",
+   "v": "Corticoide inalatório diário em dose baixa (montelucaste é alternativa)."
+  },
+  {
+   "id": "c-asmai02",
+   "a": "ped",
+   "tema": "Asma na infância",
+   "f": "Alívio preferido na GINA 2026 para 6–11 anos?",
+   "v": "ICS-formoterol em dose baixa sob demanda; SABA isolado só se indisponível."
+  },
+  {
+   "id": "c-asmai03",
+   "a": "ped",
+   "tema": "Asma na infância",
+   "f": "Meta de SpO2 na crise de asma (GINA)?",
+   "v": "92–95%."
+  },
+  {
+   "id": "c-asmai04",
+   "a": "ped",
+   "tema": "Asma na infância",
+   "f": "Prednisolona na crise em 6–11 anos?",
+   "v": "1–2 mg/kg/dia (máx. 40 mg) por 3–5 dias."
+  },
+  {
+   "id": "c-asmai05",
+   "a": "ped",
+   "tema": "Asma na infância",
+   "f": "Novo PCDT da Asma?",
+   "v": "Portaria Conjunta SAES/SCTIE nº 43, de 24/03/2026."
+  },
+  {
+   "id": "c-asmai06",
+   "a": "ped",
+   "tema": "Asma na infância",
+   "f": "Sinais de crise ameaçadora à vida?",
+   "v": "Sonolência/confusão, tórax silencioso, cianose, PaCO2 normal ou alta."
+  },
+  {
+   "id": "c-itup01",
+   "a": "ped",
+   "tema": "Infecção urinária",
+   "f": "Urocultura positiva por cateterismo (SBP 2021)?",
+   "v": "> 1.000 UFC/mL."
+  },
+  {
+   "id": "c-itup02",
+   "a": "ped",
+   "tema": "Infecção urinária",
+   "f": "Valor do saco coletor?",
+   "v": "Só quando negativo; positivo deve ser confirmado por método invasivo."
+  },
+  {
+   "id": "c-itup03",
+   "a": "ped",
+   "tema": "Infecção urinária",
+   "f": "Exame de imagem inicial na 1ª ITU febril < 2 anos?",
+   "v": "Ultrassonografia de rins e vias urinárias."
+  },
+  {
+   "id": "c-itup04",
+   "a": "ped",
+   "tema": "Infecção urinária",
+   "f": "Duração do tratamento da ITU febril?",
+   "v": "10 dias (SBP/NICE); 7–14 dias (AAP)."
+  },
+  {
+   "id": "c-itup05",
+   "a": "ped",
+   "tema": "Infecção urinária",
+   "f": "Antibióticos proibidos na pielonefrite?",
+   "v": "Nitrofurantoína e ácido nalidíxico."
+  },
+  {
+   "id": "c-itup06",
+   "a": "ped",
+   "tema": "Infecção urinária",
+   "f": "Indicação de internação na ITU?",
+   "v": "< 2 meses, toxemia, vômitos/intolerância oral, risco de má adesão."
+  },
+  {
+   "id": "c-nefsi01",
+   "a": "ped",
+   "tema": "Síndromes nefrítica e nefrótica",
+   "f": "Latência da GNPE?",
+   "v": "1–3 semanas após faringite; 3–6 semanas após impetigo."
+  },
+  {
+   "id": "c-nefsi02",
+   "a": "ped",
+   "tema": "Síndromes nefrítica e nefrótica",
+   "f": "Complemento na GNPE?",
+   "v": "C3 baixo, C4 normal; normaliza em até 8 semanas."
+  },
+  {
+   "id": "c-nefsi03",
+   "a": "ped",
+   "tema": "Síndromes nefrítica e nefrótica",
+   "f": "Corticoide inicial na nefrótica (KDIGO 2025)?",
+   "v": "8 semanas (4 diárias + 4 alternadas) ou 12 (6 + 6)."
+  },
+  {
+   "id": "c-nefsi04",
+   "a": "ped",
+   "tema": "Síndromes nefrítica e nefrótica",
+   "f": "Corticorresistência?",
+   "v": "Sem remissão completa em 4 semanas de prednisona diária nem ao fim do período de confirmação (4–6 sem)."
+  },
+  {
+   "id": "c-nefsi05",
+   "a": "ped",
+   "tema": "Síndromes nefrítica e nefrótica",
+   "f": "Proteinúria nefrótica na criança?",
+   "v": "≥ 40 mg/m²/h ou RPC ≥ 2 mg/mg."
+  },
+  {
+   "id": "c-nefsi06",
+   "a": "ped",
+   "tema": "Síndromes nefrítica e nefrótica",
+   "f": "Agente da PBE na síndrome nefrótica?",
+   "v": "Streptococcus pneumoniae."
+  },
+  {
+   "id": "c-cardc01",
+   "a": "ped",
+   "tema": "Cardiopatias congênitas",
+   "f": "Teste do coraçãozinho negativo?",
+   "v": "SpO2 ≥ 95% e diferença MSD–MI ≤ 3%."
+  },
+  {
+   "id": "c-cardc02",
+   "a": "ped",
+   "tema": "Cardiopatias congênitas",
+   "f": "Teste do coraçãozinho positivo?",
+   "v": "SpO2 ≤ 89% ou duvidoso na 3ª medida."
+  },
+  {
+   "id": "c-cardc03",
+   "a": "ped",
+   "tema": "Cardiopatias congênitas",
+   "f": "Dose inicial de prostaglandina E1?",
+   "v": "0,01 mcg/kg/min (até 0,05); efeito adverso: apneia."
+  },
+  {
+   "id": "c-cardc04",
+   "a": "ped",
+   "tema": "Cardiopatias congênitas",
+   "f": "Cianótica mais comum no período neonatal?",
+   "v": "Transposição das grandes artérias."
+  },
+  {
+   "id": "c-cardc05",
+   "a": "ped",
+   "tema": "Cardiopatias congênitas",
+   "f": "Desdobramento fixo de B2?",
+   "v": "Comunicação interatrial."
+  },
+  {
+   "id": "c-cardc06",
+   "a": "ped",
+   "tema": "Cardiopatias congênitas",
+   "f": "Cardiopatia típica da síndrome de Down?",
+   "v": "Defeito do septo atrioventricular."
+  },
+  {
+   "id": "c-fssl01",
+   "a": "ped",
+   "tema": "Febre sem sinais localizatórios",
+   "f": "Definição de FSSL?",
+   "v": "Febre < 7 dias sem causa após história e exame cuidadosos."
+  },
+  {
+   "id": "c-fssl02",
+   "a": "ped",
+   "tema": "Febre sem sinais localizatórios",
+   "f": "Conduta no RN febril (≤ 28 dias)?",
+   "v": "Internar, hemograma, hemocultura, urina invasiva, líquor e antibiótico parenteral."
+  },
+  {
+   "id": "c-fssl03",
+   "a": "ped",
+   "tema": "Febre sem sinais localizatórios",
+   "f": "Critérios de Rochester (laboratório)?",
+   "v": "Leucócitos 5.000–15.000, bastões ≤ 1.500, urina ≤ 10 leuc/campo."
+  },
+  {
+   "id": "c-fssl04",
+   "a": "ped",
+   "tema": "Febre sem sinais localizatórios",
+   "f": "Procalcitonina alterada (AAP 2021)?",
+   "v": "> 0,5 ng/mL."
+  },
+  {
+   "id": "c-fssl05",
+   "a": "ped",
+   "tema": "Febre sem sinais localizatórios",
+   "f": "Principal IBG oculta em 3–36 meses vacinados?",
+   "v": "Infecção do trato urinário."
+  },
+  {
+   "id": "c-fssl06",
+   "a": "ped",
+   "tema": "Febre sem sinais localizatórios",
+   "f": "Antitérmico na suspeita de dengue?",
+   "v": "Paracetamol ou dipirona; evitar AINE e AAS."
+  },
+  {
+   "id": "c-pals01",
+   "a": "ped",
+   "tema": "PALS e choque na criança",
+   "f": "Adrenalina na PCR pediátrica?",
+   "v": "0,01 mg/kg IV/IO (máx. 1 mg) a cada 3–5 min."
+  },
+  {
+   "id": "c-pals02",
+   "a": "ped",
+   "tema": "PALS e choque na criança",
+   "f": "Energia de desfibrilação?",
+   "v": "2 J/kg → 4 J/kg → até 10 J/kg ou dose adulta."
+  },
+  {
+   "id": "c-pals03",
+   "a": "ped",
+   "tema": "PALS e choque na criança",
+   "f": "Ventilação com via aérea avançada (AHA 2025)?",
+   "v": "1 a cada 2–3 s (20–30/min)."
+  },
+  {
+   "id": "c-pals04",
+   "a": "ped",
+   "tema": "PALS e choque na criança",
+   "f": "Bolus no choque séptico (AHA 2025)?",
+   "v": "10–20 mL/kg, reavaliando após cada bolus."
+  },
+  {
+   "id": "c-pals05",
+   "a": "ped",
+   "tema": "PALS e choque na criança",
+   "f": "Vasoativo inicial no choque séptico pediátrico?",
+   "v": "Adrenalina ou noradrenalina."
+  },
+  {
+   "id": "c-pals06",
+   "a": "ped",
+   "tema": "PALS e choque na criança",
+   "f": "PAS mínima de 1 a 10 anos?",
+   "v": "70 + (2 × idade) mmHg."
+  }
+ ]
+}
